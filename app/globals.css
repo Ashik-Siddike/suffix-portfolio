@@ -4283,6 +4283,7 @@ h1 em {
 .ft-social-sq:hover {
    background: #0072bc;
    border-color: #3cb4f0;
+   color: #fff;
    transform: translateY(-3px);
    box-shadow: 0 8px 18px rgba(0, 114, 188, .45)
 }

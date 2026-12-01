@@ -717,23 +717,46 @@ export default function Tech() {
                   </button>
                 </div>
 
-                {/* Glowing Stroke Logo Watermark Behind Open Diary */}
+                {/* Aesthetic Corner-Positioned Stroke Watermarks (Like SUFFIX IT outline) */}
                 <div
                   aria-hidden="true"
-                  className={`pointer-events-none absolute inset-0 flex items-center justify-center overflow-hidden transition-all duration-500 ${
-                    isStageHovered ? "scale-105" : "scale-100"
-                  }`}
+                  className="pointer-events-none absolute inset-0 overflow-hidden select-none"
                 >
+                  {/* Large Outline-Stroke Category Wordmark across background */}
+                  <div className="absolute inset-x-0 top-1/2 -translate-y-1/2 flex items-center justify-center">
+                    <span
+                      style={{
+                        WebkitTextStroke: isStageHovered
+                          ? "1.6px rgba(14, 165, 233, 0.34)"
+                          : "1.4px rgba(0, 114, 188, 0.13)",
+                        color: "transparent",
+                        filter: isStageHovered
+                          ? "drop-shadow(0 0 22px rgba(14, 165, 233, 0.35))"
+                          : "none",
+                      }}
+                      className="text-[76px] sm:text-[116px] lg:text-[152px] font-black uppercase tracking-[0.14em] leading-none whitespace-nowrap transition-all duration-500"
+                    >
+                      {currentCategory.wordmark}
+                    </span>
+                  </div>
+
+                  {/* Left Corner Tilted Glowing Stroke Icon */}
                   <div
-                    className={`absolute w-[340px] h-[340px] sm:w-[440px] sm:h-[440px] rounded-full blur-3xl transition-opacity duration-500 ${
-                      isStageHovered ? "opacity-100 bg-sky-400/20" : "opacity-55 bg-[#0072bc]/10"
-                    }`}
-                  />
-                  <div
-                    className={`relative w-[240px] h-[240px] sm:w-[310px] sm:h-[310px] [&_svg]:w-full [&_svg]:h-full [&_svg]:stroke-[0.75] transition-all duration-500 ${
+                    className={`hidden sm:flex absolute left-4 md:left-10 lg:left-16 top-10 md:top-12 items-center justify-center w-28 h-28 md:w-36 md:h-36 lg:w-44 lg:h-44 -rotate-12 [&_svg]:w-full [&_svg]:h-full [&_svg]:stroke-[0.85] [&_svg]:fill-none transition-all duration-500 ${
                       isStageHovered
-                        ? "text-[#0ea5e9]/35 drop-shadow-[0_0_38px_rgba(14,165,233,0.65)]"
-                        : "text-[#0072bc]/14 drop-shadow-[0_0_20px_rgba(0,114,188,0.22)]"
+                        ? "text-[#0ea5e9]/45 scale-110 drop-shadow-[0_0_26px_rgba(14,165,233,0.65)]"
+                        : "text-[#0072bc]/18 drop-shadow-[0_0_12px_rgba(0,114,188,0.18)]"
+                    }`}
+                  >
+                    {currentCategory.coverIcon}
+                  </div>
+
+                  {/* Right Bottom Corner Tilted Glowing Stroke Icon */}
+                  <div
+                    className={`hidden sm:flex absolute right-4 md:right-10 lg:right-16 bottom-12 md:bottom-14 items-center justify-center w-24 h-24 md:w-32 md:h-32 lg:w-40 lg:h-40 rotate-12 [&_svg]:w-full [&_svg]:h-full [&_svg]:stroke-[0.85] [&_svg]:fill-none transition-all duration-500 ${
+                      isStageHovered
+                        ? "text-[#0ea5e9]/40 scale-110 drop-shadow-[0_0_26px_rgba(14,165,233,0.6)]"
+                        : "text-[#0072bc]/16 drop-shadow-[0_0_12px_rgba(0,114,188,0.16)]"
                     }`}
                   >
                     {currentCategory.coverIcon}
