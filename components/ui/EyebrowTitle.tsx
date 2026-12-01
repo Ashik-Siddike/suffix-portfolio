@@ -1,0 +1,62 @@
+"use client";
+
+import React from "react";
+import { motion } from "motion/react";
+
+interface EyebrowTitleProps {
+  text: string;
+  className?: string;
+}
+
+export default function EyebrowTitle({ text, className = "" }: EyebrowTitleProps) {
+  const chars = React.useMemo(() => Array.from(text), [text]);
+  const [settled, setSettled] = React.useState(false);
+
+  const settleDelayMs = Math.round((chars.length * 30 + 380));
+
+  return (
+    <motion.span
+      className={`ey ey-animated ${settled ? "ey-glow-active" : ""} ${className}`}
+      initial="hidden"
+      whileInView="visible"
+      viewport={{ once: true, amount: 0.3 }}
+      onViewportEnter={() => {
+        window.setTimeout(() => setSettled(true), settleDelayMs);
+      }}
+      aria-label={text}
+    >
+      <span className="inline-flex flex-wrap items-center justify-center" aria-hidden="true">
+        {chars.map((char, index) => (
+          <motion.span
+            key={`${char}-${index}`}
+            variants={{
+              hidden: {
+                opacity: 0,
+                y: 18,
+                scale: 0.72,
+                rotateX: -70,
+                filter: "blur(5px)",
+              },
+              visible: {
+                opacity: 1,
+                y: 0,
+                scale: 1,
+                rotateX: 0,
+                filter: "blur(0px)",
+                transition: {
+                  type: "spring",
+                  stiffness: 340,
+                  damping: 20,
+                  delay: index * 0.03,
+                },
+              },
+            }}
+            className="inline-block will-change-transform"
+          >
+            {char === " " ? "\u00A0" : char}
+          </motion.span>
+        ))}
+      </span>
+    </motion.span>
+  );
+}
