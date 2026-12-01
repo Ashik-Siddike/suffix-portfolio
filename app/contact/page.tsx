@@ -194,7 +194,7 @@ export default function ContactPage() {
       <main
         ref={pageContainerRef}
         id="main"
-        className="relative min-h-screen bg-[#F8FAFC] pt-24 pb-12 sm:pt-28 sm:pb-20 overflow-x-hidden"
+        className="relative min-h-screen bg-[#F8FAFC] pt-8 pb-12 sm:pt-12 sm:pb-18 overflow-x-hidden"
       >
         {/* ========================================================
             MODERN AMBIENT GEOMETRIC SHAPES & LIGHTING SYSTEM
@@ -230,35 +230,16 @@ export default function ContactPage() {
         <div className="ambient-shape pointer-events-none absolute -top-24 -left-24 w-[650px] h-[650px] rounded-full border border-sky-400/15 border-dashed animate-orbit-spin z-0" />
         <div className="ambient-shape pointer-events-none absolute top-12 left-12 w-[420px] h-[420px] rounded-full border border-sky-500/10 z-0" />
 
-        {/* 5. Floating Interactive Tech Badges (Modern Shapes) */}
-        <div className="ambient-shape pointer-events-none absolute top-40 right-10 hidden xl:flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/80 backdrop-blur-md border border-slate-200/80 shadow-md animate-float-slow z-0">
-          <Zap className="size-3.5 text-amber-500" />
-          <span className="text-[11px] font-bold text-slate-700">⚡ 2h Rapid Response SLA</span>
-        </div>
-
-        <div className="ambient-shape pointer-events-none absolute top-96 left-8 hidden xl:flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/80 backdrop-blur-md border border-slate-200/80 shadow-md animate-float-reverse z-0">
-          <ShieldCheck className="size-3.5 text-emerald-600" />
-          <span className="text-[11px] font-bold text-slate-700">🛡️ Strict NDA Protection</span>
-        </div>
-
         <div className="w max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           {/* ========================================================
               SECTION 1: SPLIT HERO + TAILORED CONSULTATION FORM
              ======================================================== */}
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-start mb-16 md:mb-24">
             {/* Left Column: Heading, Subtitle & Lead Architect Profile */}
-            <div ref={leftColRef} className="lg:col-span-5 text-left pt-2">
-              <div
-                ref={badgeRef}
-                className="inline-flex items-center gap-2 rounded-full border border-sky-200/90 bg-sky-50/90 px-3.5 py-1 text-xs font-semibold uppercase tracking-wider text-[#0068B5] shadow-xs mb-4"
-              >
-                <Sparkles className="size-3.5 text-[#0068B5]" />
-                <span>Enterprise Inquiries</span>
-              </div>
-
+            <div ref={leftColRef} className="lg:col-span-5 text-left pt-1">
               <h1
                 ref={headingRef}
-                className="text-3xl sm:text-4xl lg:text-5xl font-black tracking-tight text-slate-900 leading-[1.15]"
+                className="text-3xl sm:text-4xl lg:text-[46px] font-black tracking-tight text-slate-900 leading-[1.15]"
               >
                 Let&apos;s start the{" "}
                 <span className="font-serif italic font-normal text-[#0068B5]">
@@ -328,6 +309,31 @@ export default function ContactPage() {
                   </p>
                 </div>
               </div>
+
+              {/* Office Location Quick Card */}
+              <div className="mt-4 p-4 sm:p-5 rounded-2xl bg-white/95 backdrop-blur-md border border-slate-200/90 shadow-[0_8px_30px_rgba(0,104,181,0.05)] flex items-start gap-3.5">
+                <div className="size-10 rounded-xl bg-sky-50 border border-sky-100 text-[#0068B5] flex items-center justify-center shrink-0">
+                  <MapPin className="size-5" />
+                </div>
+                <div className="flex-1 min-w-0">
+                  <div className="flex items-center justify-between gap-2">
+                    <span className="text-[11px] font-extrabold uppercase tracking-wider text-[#0068B5]">
+                      Headquarters
+                    </span>
+                    <a
+                      href="https://maps.google.com/?q=Rupayan+Millennium+Square,+North+Badda,+Dhaka"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-[11px] font-bold text-[#0068B5] hover:underline shrink-0"
+                    >
+                      Open Map →
+                    </a>
+                  </div>
+                  <p className="text-xs text-slate-600 leading-relaxed mt-1">
+                    {site.address}
+                  </p>
+                </div>
+              </div>
             </div>
 
             {/* Right Column: High-End Enterprise Form Card (First on mobile for immediate access) */}
@@ -363,20 +369,14 @@ export default function ContactPage() {
                   </div>
                 ) : (
                   <form onSubmit={handleSubmit} className="space-y-5">
-                    {/* Form Header with SLA Badge */}
-                    <div className="form-element flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-2 border-b border-slate-100">
-                      <div>
-                        <h3 className="text-xl sm:text-2xl font-black text-slate-900 tracking-tight">
-                          Project Inquiry &amp; Consultation
-                        </h3>
-                        <p className="text-xs sm:text-sm text-slate-500 mt-1">
-                          Fill in your details below and we will prepare a tailored demonstration.
-                        </p>
-                      </div>
-                      <span className="self-start sm:self-center inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-50 border border-emerald-200/80 text-[11px] font-bold text-emerald-700 tracking-wide shrink-0">
-                        <span className="size-1.5 rounded-full bg-emerald-500 animate-pulse" />
-                        &lt; 2h Response SLA
-                      </span>
+                    {/* Form Header */}
+                    <div className="form-element pb-3 border-b border-slate-100">
+                      <h3 className="text-xl sm:text-2xl font-black text-slate-900 tracking-tight">
+                        Project Inquiry &amp; Consultation
+                      </h3>
+                      <p className="text-xs sm:text-sm text-slate-500 mt-1">
+                        Fill in your details below and we will prepare a tailored demonstration.
+                      </p>
                     </div>
 
                     <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
@@ -473,8 +473,8 @@ export default function ContactPage() {
                       />
                     </div>
 
-                    {/* Submit Button & Security Micro-bar */}
-                    <div className="form-element pt-2 space-y-3">
+                    {/* Submit Button */}
+                    <div className="form-element pt-2">
                       <button
                         type="submit"
                         className="group w-full h-[52px] inline-flex items-center justify-center gap-2.5 rounded-xl px-6 text-sm sm:text-base font-bold text-white shadow-lg shadow-[#0068B5]/25 transition-all duration-300 hover:shadow-xl hover:shadow-[#0068B5]/40 hover:-translate-y-0.5 active:translate-y-0 cursor-pointer"
@@ -485,22 +485,6 @@ export default function ContactPage() {
                         <span>Send Project Inquiry</span>
                         <ArrowRight className="size-4.5 transition-transform duration-200 group-hover:translate-x-1" />
                       </button>
-
-                      {/* Micro Security & Trust Assurance */}
-                      <div className="flex flex-wrap items-center justify-center gap-x-4 gap-y-1.5 pt-1 text-[11px] font-medium text-slate-500">
-                        <span className="inline-flex items-center gap-1">
-                          <ShieldCheck className="size-3.5 text-emerald-600" />
-                          Strict NDA Protected
-                        </span>
-                        <span className="inline-flex items-center gap-1">
-                          <Lock className="size-3 text-[#0068B5]" />
-                          100% Confidential
-                        </span>
-                        <span className="inline-flex items-center gap-1">
-                          <Clock className="size-3.5 text-sky-600" />
-                          24h Technical Scoping SLA
-                        </span>
-                      </div>
                     </div>
                   </form>
                 )}
@@ -533,7 +517,7 @@ export default function ContactPage() {
                     Global Headquarters
                   </span>
                   <h3 className="text-lg sm:text-xl font-bold text-slate-900">
-                    Suffix IT Limited · Dhaka Campus
+                    Suffix IT Limited
                   </h3>
                 </div>
               </div>
@@ -565,7 +549,7 @@ export default function ContactPage() {
             <div className="p-6 sm:p-8 grid grid-cols-1 md:grid-cols-3 gap-6 text-left border-b border-slate-100 bg-white">
               <div>
                 <span className="text-xs font-bold uppercase tracking-wider text-slate-400">
-                  Campus Address
+                  Office Address
                 </span>
                 <p className="mt-1.5 text-sm font-medium text-slate-700 leading-relaxed">
                   Cha-70, 70/A, Rupayan Millennium Square (9A), Progoti Sharoni, North Badda, Gulshan, Dhaka-1212.

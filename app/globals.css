@@ -1750,11 +1750,41 @@ footer a:hover {
    animation-duration: 1.5s;
 }
 
+.nav-dock-reflect {
+   position: relative;
+   overflow: hidden;
+}
+
+.nav-dock-reflect::after {
+   content: "";
+   position: absolute;
+   top: -25%;
+   left: -65%;
+   width: 34%;
+   height: 150%;
+   background: linear-gradient(
+      90deg,
+      transparent 0%,
+      rgba(255, 255, 255, 0.65) 50%,
+      transparent 100%
+   );
+   transform: skewX(-22deg);
+   pointer-events: none;
+   animation: demoSweepReflect 4.2s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}
+
 .fab {
    position: fixed;
-   right: 18px;
-   bottom: calc(18px + env(safe-area-inset-bottom, 0px));
+   right: 24px;
+   bottom: calc(20px + env(safe-area-inset-bottom, 0px));
    z-index: 40;
+   height: 44px;
+   padding: 0 22px;
+   font-size: 13.5px;
+   line-height: 1;
+   display: inline-flex;
+   align-items: center;
+   justify-content: center;
    background: linear-gradient(135deg, #0072bc, #0284c7);
    box-shadow: inset 0 1px 0 rgba(255, 255, 255, .38), 0 0 24px rgba(0, 114, 188, .55), 0 14px 30px -10px rgba(0, 114, 188, .75);
    animation: ctaGlowPulse 2.6s ease-in-out infinite
@@ -4397,7 +4427,8 @@ h1 em {
 .ft-bottom-bar {
    margin-top: 56px;
    padding-top: 24px;
-   padding-right: 190px;
+   padding-right: 184px;
+   padding-bottom: 2px;
    border-top: 1px solid rgba(255, 255, 255, .1);
    display: flex;
    justify-content: space-between;
@@ -4428,23 +4459,23 @@ h1 em {
 }
 
 .ft-scroll-top {
-   height: 42px;
-   padding: 0 16px;
+   height: 44px;
+   padding: 0 18px;
    border-radius: 999px;
    background: linear-gradient(135deg, rgba(255, 255, 255, .1) 0%, rgba(0, 114, 188, .28) 100%);
    border: 1.5px solid rgba(56, 189, 248, .42);
    backdrop-filter: blur(12px);
    color: #e0f2fe;
-   font-size: 12px;
+   font-size: 12.5px;
    font-weight: 700;
-   letter-spacing: .03em;
+   letter-spacing: .02em;
    display: inline-flex;
    align-items: center;
    gap: 7px;
    white-space: nowrap;
    flex-shrink: 0;
    box-shadow: inset 0 1px 0 rgba(255, 255, 255, .22), 0 8px 24px -6px rgba(0, 114, 188, .45);
-   transition: all .25s ease;
+   transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), background 0.3s ease, border-color 0.3s ease, box-shadow 0.35s ease, color 0.25s ease;
    cursor: pointer;
 }
 
@@ -4918,11 +4949,29 @@ section#hero {
 }
 
 .ey-animated {
+   overflow: hidden;
    background: linear-gradient(135deg, rgba(240, 248, 255, .88) 0%, rgba(255, 255, 255, .98) 100%);
    -webkit-background-clip: border-box;
    background-clip: border-box;
    color: #005494;
    transition: box-shadow 500ms ease, border-color 500ms ease, text-shadow 500ms ease;
+}
+
+.ey-reflect-sweep {
+   position: absolute;
+   top: -25%;
+   left: -65%;
+   width: 42%;
+   height: 150%;
+   background: linear-gradient(
+      90deg,
+      transparent 0%,
+      rgba(255, 255, 255, 0.78) 50%,
+      transparent 100%
+   );
+   transform: skewX(-22deg);
+   pointer-events: none;
+   animation: demoSweepReflect 3.6s cubic-bezier(0.4, 0, 0.2, 1) infinite;
 }
 
 @keyframes eyGlowPulse {

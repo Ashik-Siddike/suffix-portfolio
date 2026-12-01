@@ -252,8 +252,8 @@ export default function Contact() {
             <div className="lg:col-span-7 flex flex-col items-start text-left rv-left">
               {/* Eyebrow Badge */}
               <div className="inline-flex items-center gap-2 rounded-full border border-sky-200/90 bg-sky-50/90 px-3.5 py-1 text-xs font-semibold uppercase tracking-wider text-[#0068B5] shadow-xs backdrop-blur-sm mb-5">
-                <Sparkles className="h-3.5 w-3.5 text-[#0068B5] animate-pulse" />
-                <span>Free Architecture & Consultation</span>
+                <Sparkles className="h-3.5 w-3.5 text-[#0068B5]" />
+                <span>Architecture &amp; Consultation</span>
               </div>
 
               {/* Hero-Matched Headline */}
@@ -271,15 +271,11 @@ export default function Contact() {
                 accurate scoping, and a live demo.
               </p>
 
-              {/* Trust / SLA Badges */}
+              {/* Trust / Engagement Info */}
               <div className="mt-6 flex flex-wrap gap-2.5">
                 <span className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200/90 bg-white/90 px-3 py-1.5 text-xs font-medium text-slate-700 shadow-xs">
-                  <Zap className="h-3.5 w-3.5 text-amber-500" />
-                  24h Scoping SLA
-                </span>
-                <span className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200/90 bg-white/90 px-3 py-1.5 text-xs font-medium text-slate-700 shadow-xs">
-                  <ShieldCheck className="h-3.5 w-3.5 text-emerald-600" />
-                  Strict NDA Protected
+                  <ShieldCheck className="h-3.5 w-3.5 text-[#0068B5]" />
+                  NDA Protected
                 </span>
                 <span className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200/90 bg-white/90 px-3 py-1.5 text-xs font-medium text-slate-700 shadow-xs">
                   <Clock className="h-3.5 w-3.5 text-[#0068B5]" />
@@ -434,7 +430,7 @@ export default function Contact() {
                       <div className="flex-1 text-left">
                         <div className="flex items-center justify-between">
                           <span className="text-xs font-bold uppercase tracking-wider text-slate-500">
-                            Dhaka Campus
+                            Headquarters
                           </span>
                           <a
                             href="https://maps.google.com/?q=Rupayan+Millennium+Square,+North+Badda,+Dhaka"

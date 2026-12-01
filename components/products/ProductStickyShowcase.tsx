@@ -132,7 +132,7 @@ const flagshipProducts: FlagshipProduct[] = [
     name: "Smart POS & Retail Suite",
     slug: "smart-pos",
     category: "Retail & Commerce",
-    badge: "High-Throughput Counter Billing",
+    badge: "Retail POS & Billing",
     subtitle: "Lightning-fast barcode checkout, split tender & multi-branch sync.",
     description:
       "Engineered for high-volume retail counters, supermarkets, and fashion chains. Features an ultra-responsive keyboard & touch interface, instant barcode lookups, split tender support (Cash, bKash, Card), thermal receipt printing, and daily shift cash reconciliations.",

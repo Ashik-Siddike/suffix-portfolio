@@ -935,6 +935,10 @@ const SpatialCardCarousel = React.forwardRef<
                 }}
                 onClick={() => {
                   if (didDragRef.current) return;
+                  if (!isHero) {
+                    selectIndex(idx);
+                    return;
+                  }
                   if (onCardClick) {
                     onCardClick(item, idx);
                     return;
@@ -943,11 +947,7 @@ const SpatialCardCarousel = React.forwardRef<
                     window.location.href = item.href;
                     return;
                   }
-                  if (isHero) {
-                    stepBy(1);
-                  } else {
-                    selectIndex(idx);
-                  }
+                  stepBy(1);
                 }}
                 aria-label={
                   isHero

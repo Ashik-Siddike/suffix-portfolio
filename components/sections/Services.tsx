@@ -54,7 +54,7 @@ const services = [
     "title": "Hosting & Cloud",
     "desc": "Reliable enterprise domain registration, high-speed managed cloud hosting, automated SSL, AWS cloud infrastructure, and 24/7 server monitoring.",
     "tags": [
-      "99.9% Uptime SLA"
+      "Managed Cloud"
     ],
     "gradientFrom": "#10b981",
     "gradientTo": "#059669",
@@ -214,7 +214,7 @@ export default function Services() {
                   </div>
 
                   {/* Title & Description */}
-                  <h3 className="text-xl sm:text-2xl font-extrabold tracking-tight text-[#17162a] mb-2.5">
+                  <h3 className="text-lg xl:text-[19px] font-extrabold tracking-tight text-[#17162a] mb-2.5 whitespace-nowrap">
                     {item.title}
                   </h3>
                   <p className="text-[#515978] text-sm leading-relaxed mb-6 font-normal">

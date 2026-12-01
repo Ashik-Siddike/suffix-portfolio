@@ -10,6 +10,7 @@ import Products from "@/components/sections/Products";
 // import Industries from "@/components/sections/Industries";
 import IndustriesShowcase from "@/components/sections/IndustriesShowcase";
 import Services from "@/components/sections/Services";
+import AiSolutions from "@/components/sections/AiSolutions";
 import FieldForce from "@/components/sections/FieldForce";
 import Process from "@/components/sections/Process";
 import Models from "@/components/sections/Models";
@@ -17,6 +18,7 @@ import Models from "@/components/sections/Models";
 import Tech from "@/components/sections/Tech";
 // import Testimonials3DSection from "@/components/ui/3d-testimonials";
 import { StaggerTestimonialsSection } from "@/components/ui/stagger-testimonials";
+import Contact from "@/components/sections/Contact";
 // import ConnectedStoriesSection from "@/components/sections/ConnectedStories";
 // import Contact from "@/components/sections/Contact";
 
@@ -27,7 +29,7 @@ export default function HomePage() {
       <ScrollProgress />
       <Header />
       <main id="main">
-        
+
         <SpatialHero />
         {/* <Hero /> */}
         {/* <VideoHero /> */}
@@ -42,6 +44,9 @@ export default function HomePage() {
 
         {/* Services use the original glass card design. */}
         <Services />
+
+        {/* 4.5 Dedicated AI Solutions Section (Before Core Products) */}
+        <AiSolutions />
 
         {/* 5. Field Force Section */}
         <FieldForce />
@@ -68,7 +73,7 @@ export default function HomePage() {
         <StaggerTestimonialsSection />
 
         {/* 11. Contact Section moved to /contact page per meeting notes */}
-        {/* <Contact /> */}
+        <Contact />
       </main>
       <Footer />
       <a className="btn p fab" href="/contact">Book A Demo</a>

@@ -26,6 +26,17 @@ export const navigation: NavigationItem[] = [
     ],
   },
   {
+    id: "ai", label: "AI", href: "/#ai-solutions", sectionHash: "#ai-solutions",
+    description: "Enterprise AI assistants, predictive analytics, and intelligent workflow automation.",
+    children: [
+      { label: "AI Chatbot & Virtual Assistant", href: "/contact-sales?solution=ai-chatbot", icon: "message-square", description: "24/7 Bangla & English conversational support" },
+      { label: "AI Business Intelligence (AI BI)", href: "/contact-sales?solution=ai-bi", icon: "cpu", description: "Automated executive insights & forecasting" },
+      { label: "AI Call Center Software", href: "/contact-sales?solution=ai-call-center", icon: "phone", description: "Smart voice routing, sentiment & QA" },
+      { label: "AI Predictive Maintenance", href: "/contact-sales?solution=ai-predictive", icon: "bolt", description: "Early fault detection for industrial assets" },
+      { label: "AI Agent & Workflow Automation", href: "/contact-sales?solution=ai-agents", icon: "bot", description: "Autonomous task execution across ERP & CRM" },
+    ],
+  },
+  {
     id: "iot", label: "IoT", href: "/services/iot-solutions", sectionHash: "#iot",
     description: "Connected industrial devices, remote telemetry and automated monitoring.",
     children: [
@@ -58,6 +69,7 @@ export const navigation: NavigationItem[] = [
   },
   { id: "blog", label: "Blog", href: "/blog" },
   { id: "career", label: "Career", href: "/career" },
+  { id: "contact-sales", label: "Contact Sales", href: "/contact-sales" },
   { id: "contact", label: "Book A Demo", href: "/contact" },
 ];
 
@@ -66,6 +78,20 @@ export function isNavigationActive(item: NavigationItem, pathname: string, hash:
   if (item.id === "home") return path === "/" && !navigation.some(other => other.sectionHash === hash && hash !== "");
   if (item.sectionHash && path === "/" && hash === item.sectionHash) return true;
   if (item.href.startsWith("/#")) return false;
+
+  // Give exact item/child matches priority so broader prefixes (e.g. /services, /products)
+  // never stay highlighted at the same time as IoT or AI routes.
+  const ownsExactChild = item.children?.some((c) => c.href.split("#")[0].split("?")[0] === path) ?? false;
+  if (ownsExactChild) return true;
+
+  const claimedByOther = navigation.some(
+    (other) =>
+      other.id !== item.id &&
+      (other.href.split("?")[0] === path ||
+        other.children?.some((c) => c.href.split("#")[0].split("?")[0] === path))
+  );
+  if (claimedByOther) return false;
+
   return path === item.href || path.startsWith(item.href + "/");
 }
 export function isChildActive(child: NavigationChild, pathname: string, hash: string): boolean {

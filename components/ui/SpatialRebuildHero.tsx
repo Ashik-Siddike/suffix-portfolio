@@ -306,120 +306,102 @@ const SUFFIX_SOFTWARE_ITEMS: SpatialCardItem[] = [
     ),
   },
   {
-    id: "hotel-booking",
-    title: "Hotel & Resort ERP",
-    subtitle: "Centralized Reservation & Guest Folio",
-    image: "/assets/products/hero-hotel-booking-portrait.jpg",
-    href: "/products/hotel-booking",
+    id: "ai-chatbot",
+    title: "AI Chatbot & Assistant",
+    subtitle: "24/7 Bangla & English Conversational AI",
+    image: "/assets/products/hero-ai-chatbot-vibe.jpg",
+    href: "/contact-sales?solution=ai-chatbot",
     renderContent: () => (
       <div className="relative h-full w-full overflow-hidden bg-white group rounded-[14.5px]">
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
-          src="/assets/products/hero-hotel-booking-portrait.jpg"
-          alt="Hotel & Resort ERP"
+          src="/assets/products/hero-ai-chatbot-vibe.jpg"
+          alt="AI Chatbot & Assistant"
           className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
           draggable={false}
         />
         <div className="absolute top-2.5 left-2.5 z-10">
-          <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-white/95 border border-sky-200/90 text-[#0072bc] text-[10px] font-extrabold uppercase tracking-wider shadow-xs backdrop-blur-md">
-            <span className="size-1.5 rounded-full bg-rose-500 animate-pulse" />
-            Hospitality
-          </span>
-        </div>
-        <div className="absolute top-2.5 right-2.5 z-10 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-          <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-rose-500 text-white text-[10px] font-bold shadow-xs">
-            Open <ExternalLink size={10} />
+          <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-white/95 border border-sky-200/90 text-[#0072bc] text-[10px] font-bold tracking-wide shadow-xs backdrop-blur-md">
+            Enterprise AI
           </span>
         </div>
         <div className="absolute inset-x-0 bottom-0 p-3.5 bg-gradient-to-t from-white via-white/95 to-transparent pt-8 text-slate-900 pointer-events-none">
           <div className="flex items-center justify-between">
-            <div className="text-[13px] font-black text-slate-900 tracking-tight leading-tight line-clamp-1">
-              Hotel &amp; Resort ERP
+            <div className="text-[13px] font-bold text-slate-900 tracking-tight leading-tight line-clamp-1">
+              AI Chatbot &amp; Assistant
             </div>
             <ArrowUpRight size={13} className="text-[#0072bc] shrink-0 opacity-75 group-hover:opacity-100 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all" />
           </div>
           <div className="text-[11px] font-medium text-slate-600 line-clamp-1 mt-0.5">
-            Centralized Booking &amp; Housekeeping
+            24/7 Bangla &amp; English Support
           </div>
         </div>
       </div>
     ),
   },
   {
-    id: "sms-meeting",
-    title: "Bulk SMS & HD Meeting",
-    subtitle: "Enterprise Messaging & Video Meetings",
-    image: "/assets/products/hero-sms-meeting-portrait.jpg",
-    href: "/products/bulk-sms-meeting",
+    id: "ai-bi",
+    title: "AI Business Intelligence",
+    subtitle: "Automated Executive Insights & Forecasting",
+    image: "/assets/products/hero-ai-bi-vibe.jpg",
+    href: "/contact-sales?solution=ai-bi",
     renderContent: () => (
       <div className="relative h-full w-full overflow-hidden bg-white group rounded-[14.5px]">
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
-          src="/assets/products/hero-sms-meeting-portrait.jpg"
-          alt="Bulk SMS & HD Meeting"
+          src="/assets/products/hero-ai-bi-vibe.jpg"
+          alt="AI Business Intelligence"
           className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
           draggable={false}
         />
         <div className="absolute top-2.5 left-2.5 z-10">
-          <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-white/95 border border-sky-200/90 text-[#0072bc] text-[10px] font-extrabold uppercase tracking-wider shadow-xs backdrop-blur-md">
-            <span className="size-1.5 rounded-full bg-purple-500 animate-pulse" />
-            Unified Comms
-          </span>
-        </div>
-        <div className="absolute top-2.5 right-2.5 z-10 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-          <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-purple-500 text-white text-[10px] font-bold shadow-xs">
-            Open <ExternalLink size={10} />
+          <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-white/95 border border-sky-200/90 text-[#0072bc] text-[10px] font-bold tracking-wide shadow-xs backdrop-blur-md">
+            AI Analytics
           </span>
         </div>
         <div className="absolute inset-x-0 bottom-0 p-3.5 bg-gradient-to-t from-white via-white/95 to-transparent pt-8 text-slate-900 pointer-events-none">
           <div className="flex items-center justify-between">
-            <div className="text-[13px] font-black text-slate-900 tracking-tight leading-tight line-clamp-1">
-              Bulk SMS &amp; HD Meeting
+            <div className="text-[13px] font-bold text-slate-900 tracking-tight leading-tight line-clamp-1">
+              AI Business Intelligence
             </div>
             <ArrowUpRight size={13} className="text-[#0072bc] shrink-0 opacity-75 group-hover:opacity-100 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all" />
           </div>
           <div className="text-[11px] font-medium text-slate-600 line-clamp-1 mt-0.5">
-            High-Throughput SMS &amp; Video Meetings
+            Predictive Forecasting &amp; KPIs
           </div>
         </div>
       </div>
     ),
   },
   {
-    id: "cloud-infra",
-    title: "Cloud Infrastructure",
-    subtitle: "High-Availability Microservices & SLAs",
-    image: "/assets/products/hero-cloud-infra-portrait.jpg",
-    href: "/products/payroll-system",
+    id: "ai-agents",
+    title: "AI Agent & Automation",
+    subtitle: "Autonomous ERP & CRM Workflows",
+    image: "/assets/products/hero-ai-agents-vibe.jpg",
+    href: "/contact-sales?solution=ai-agents",
     renderContent: () => (
       <div className="relative h-full w-full overflow-hidden bg-white group rounded-[14.5px]">
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
-          src="/assets/products/hero-cloud-infra-portrait.jpg"
-          alt="Cloud Infrastructure"
+          src="/assets/products/hero-ai-agents-vibe.jpg"
+          alt="AI Agent & Automation"
           className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
           draggable={false}
         />
         <div className="absolute top-2.5 left-2.5 z-10">
-          <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-white/95 border border-sky-200/90 text-[#0072bc] text-[10px] font-extrabold uppercase tracking-wider shadow-xs backdrop-blur-md">
-            <span className="size-1.5 rounded-full bg-teal-500 animate-pulse" />
-            Cloud Engine
-          </span>
-        </div>
-        <div className="absolute top-2.5 right-2.5 z-10 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-          <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-teal-500 text-white text-[10px] font-bold shadow-xs">
-            Open <ExternalLink size={10} />
+          <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-white/95 border border-sky-200/90 text-[#0072bc] text-[10px] font-bold tracking-wide shadow-xs backdrop-blur-md">
+            Workflow AI
           </span>
         </div>
         <div className="absolute inset-x-0 bottom-0 p-3.5 bg-gradient-to-t from-white via-white/95 to-transparent pt-8 text-slate-900 pointer-events-none">
           <div className="flex items-center justify-between">
-            <div className="text-[13px] font-black text-slate-900 tracking-tight leading-tight line-clamp-1">
-              Cloud Systems &amp; SLAs
+            <div className="text-[13px] font-bold text-slate-900 tracking-tight leading-tight line-clamp-1">
+              AI Agent &amp; Automation
             </div>
             <ArrowUpRight size={13} className="text-[#0072bc] shrink-0 opacity-75 group-hover:opacity-100 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all" />
           </div>
           <div className="text-[11px] font-medium text-slate-600 line-clamp-1 mt-0.5">
-            99.99% Uptime High-Availability SLA
+            Autonomous Task Execution
           </div>
         </div>
       </div>
@@ -515,10 +497,10 @@ export default function SpatialRebuildHero() {
               <span className="block mt-1 min-h-[2.35em] overflow-visible leading-[1.14]">
                 <HeroTypewriter
                   words={[
+                    "automate with AI.",
                     "power your business.",
                     "scale your enterprise.",
-                    "automate your operations.",
-                    "accelerate your growth.",
+                    "deploy smart agents.",
                     "streamline your finances.",
                   ]}
                   typingSpeed={72}
@@ -530,9 +512,7 @@ export default function SpatialRebuildHero() {
 
             {/* Authoritative Subtitle */}
             <p className="order-3 lg:order-none relative z-30 mt-2 mb-4 sm:mt-3 sm:mb-5 text-[12.5px] sm:text-[15.5px] leading-[1.7] text-[#1e293b] max-w-[500px] font-medium text-left">
-              Suffix IT is a premier enterprise software and ICT solutions company. We architect, develop, and support
-              high-concurrency ERP, automated HR &amp; payroll, fintech payment integrations, mobile applications, and
-              cloud microservices for leading corporations in Bangladesh and beyond.
+              Suffix IT builds enterprise AI assistants, business intelligence, ERP, automated HR &amp; payroll, fintech integrations, and mobile platforms for organizations across Bangladesh and beyond.
             </p>
 
             {/* Dual Action Buttons */}

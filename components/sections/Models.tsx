@@ -123,49 +123,51 @@ export default function Models() {
   };
 
   useEffect(() => {
+    let observer: IntersectionObserver | null = null;
+    let hasRevealed = false;
+
     const ctx = gsap.context(() => {
       createLoop(1);
 
+      const portal = portalRef.current;
+      const track = trackRef.current;
+      if (!portal) return;
+
       const isMobile = window.innerWidth < 768;
       const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-      if (isMobile || reduceMotion) {
-        if (portalRef.current) {
-          portalRef.current.style.clipPath = "circle(150% at 50% 50%)";
-        }
+      if (isMobile || reduceMotion || !track) {
+        portal.style.clipPath = "circle(150% at 50% 50%)";
         return;
       }
 
-      // Initial state for desktop circular portal reveal from exact center (50% 50%)
-      gsap.set(portalRef.current, { clipPath: "circle(0% at 50% 50%)" });
+      gsap.set(portal, { clipPath: "circle(10% at 50% 50%)" });
 
-      const tl = gsap.timeline({
-        scrollTrigger: {
-          trigger: trackRef.current,
-          start: "top 50%",
-          end: "top 10%",
-          scrub: 0.6,
-          invalidateOnRefresh: true,
-        },
-      });
-
-      // Expand portal outwards smoothly as the section scrolls into view
-      tl.fromTo(
-        portalRef.current,
-        { clipPath: "circle(0% at 50% 50%)" },
-        {
+      const revealPortal = () => {
+        if (hasRevealed) return;
+        hasRevealed = true;
+        gsap.to(portal, {
           clipPath: "circle(150% at 50% 50%)",
-          ease: "power2.out",
-          duration: 1,
-        }
+          duration: 0.95,
+          ease: "power3.out",
+          overwrite: "auto",
+        });
+      };
+
+      observer = new IntersectionObserver(
+        (entries) => {
+          if (entries.some((entry) => entry.isIntersecting)) {
+            revealPortal();
+            observer?.disconnect();
+          }
+        },
+        { threshold: 0.16 }
       );
+
+      observer.observe(track);
     }, trackRef);
 
-    const refreshId = setTimeout(() => {
-      ScrollTrigger.refresh();
-    }, 450);
-
     return () => {
-      clearTimeout(refreshId);
+      observer?.disconnect();
       if (masterTl.current) masterTl.current.kill();
       ctx.revert();
     };

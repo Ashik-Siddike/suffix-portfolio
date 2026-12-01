@@ -803,3 +803,133 @@ export default function Tech() {
     </section>
   );
 }
+
+/*
+===============================================================================
+ALTERNATIVE DESIGN (3x2 Architectural Grid) — Commented out so you can switch
+back anytime by swapping this block with the active Tech() export above.
+===============================================================================
+
+const gridCategories = [
+  {
+    id: "frontend",
+    label: "Frontend & UI",
+    summary: "Fast, accessible web portals, admin dashboards, and client interfaces.",
+    items: [
+      { title: "React 19", usedIn: "ERP · HCM" },
+      { title: "Next.js", usedIn: "Web · SaaS" },
+      { title: "TypeScript", usedIn: "All Web" },
+      { title: "Tailwind CSS", usedIn: "UI Systems" },
+    ],
+  },
+  {
+    id: "backend",
+    label: "Backend & APIs",
+    summary: "High-concurrency billing engines, payroll runs, and REST/gRPC APIs.",
+    items: [
+      { title: "Node.js", usedIn: "FFMS · IoT" },
+      { title: "Laravel", usedIn: "ERP · CRM" },
+      { title: ".NET Core", usedIn: "Payroll · PF" },
+      { title: "Python FastAPI", usedIn: "Analytics · AI" },
+    ],
+  },
+  {
+    id: "mobile",
+    label: "Mobile Apps",
+    summary: "Offline-first field force, attendance, retail POS, and mobile apps.",
+    items: [
+      { title: "Flutter", usedIn: "FFMS · HCM" },
+      { title: "Kotlin Native", usedIn: "POS · Field" },
+      { title: "iOS Swift", usedIn: "iPhone · iPad" },
+      { title: "SQLite Sync", usedIn: "Offline Apps" },
+    ],
+  },
+  {
+    id: "database",
+    label: "Database & Cache",
+    summary: "ACID-compliant financial ledgers, queries, and real-time caching.",
+    items: [
+      { title: "PostgreSQL", usedIn: "ERP · Billing" },
+      { title: "MySQL", usedIn: "Web · CRM" },
+      { title: "Redis", usedIn: "OTP · Queue" },
+      { title: "Time-Series", usedIn: "IoT · ICX" },
+    ],
+  },
+  {
+    id: "cloud",
+    label: "Cloud & DevOps",
+    summary: "Zero-downtime deployments, containerized scaling, and ISO 27001 security.",
+    items: [
+      { title: "AWS Multi-AZ", usedIn: "Cloud Infra" },
+      { title: "Docker", usedIn: "Microservices" },
+      { title: "CI/CD Pipelines", usedIn: "GitHub Actions" },
+      { title: "Zero-Trust WAF", usedIn: "Fortinet · Sophos" },
+    ],
+  },
+  {
+    id: "iot-ai",
+    label: "IoT, Telecom & AI",
+    summary: "Industrial grid telemetry, SIP/SMPP routing, and applied AI workflows.",
+    items: [
+      { title: "MQTT & Modbus", usedIn: "Energy Monitor" },
+      { title: "WebRTC & SIP", usedIn: "Call Center" },
+      { title: "Direct SMPP", usedIn: "Bulk SMS" },
+      { title: "LLM Pipelines", usedIn: "AI Automation" },
+    ],
+  },
+];
+
+export function TechGridAlternative() {
+  return (
+    <section
+      className="tech-section bg-white py-12 sm:py-16 border-t border-slate-200/80 scroll-mt-20"
+      id="tech"
+      aria-label="Technology Stack"
+    >
+      <div className="w max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="text-center max-w-3xl mx-auto mb-10 [&_.sh]:mb-0">
+          <SectionHeader
+            eyebrow="Technology stack"
+            text="A unified stack across web, mobile, databases, cloud infrastructure, and connected hardware."
+          >
+            Built on <em>proven</em> technology
+          </SectionHeader>
+        </div>
+
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+          {gridCategories.map((cat) => (
+            <div
+              key={cat.id}
+              className="rounded-2xl border border-slate-200/90 bg-white p-5 sm:p-6 shadow-[0_8px_24px_-14px_rgba(15,23,42,0.06)] hover:border-[#0072bc]/35 hover:shadow-[0_14px_34px_-14px_rgba(0,114,188,0.14)] transition-[border-color,box-shadow] duration-200 flex flex-col justify-between"
+            >
+              <div>
+                <h3 className="text-base font-bold tracking-tight text-[#061c32] mb-2">
+                  {cat.label}
+                </h3>
+                <p className="text-xs text-slate-600 leading-relaxed mb-4">
+                  {cat.summary}
+                </p>
+              </div>
+              <div className="grid grid-cols-2 gap-2.5">
+                {cat.items.map((item) => (
+                  <div
+                    key={item.title}
+                    className="rounded-xl border border-slate-100 bg-[#f8fbff] p-2.5"
+                  >
+                    <div className="text-xs font-bold text-slate-900 truncate">
+                      {item.title}
+                    </div>
+                    <div className="text-[10px] font-medium text-slate-500 truncate">
+                      {item.usedIn}
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}
+*/

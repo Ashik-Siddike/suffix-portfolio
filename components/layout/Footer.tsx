@@ -14,19 +14,18 @@ export default function Footer() {
       window.pageYOffset || document.documentElement.scrollTop || document.body.scrollTop || 0;
     if (startPosition === 0) return;
 
-    const duration = Math.min(1100, Math.max(550, Math.sqrt(startPosition) * 16));
+    const duration = Math.min(950, Math.max(480, Math.sqrt(startPosition) * 14));
     let startTime: number | null = null;
 
-    const easeInOutCubic = (t: number) =>
-      t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+    const easeOutQuart = (t: number) => 1 - Math.pow(1 - t, 4);
 
     const step = (currentTime: number) => {
       if (startTime === null) startTime = currentTime;
       const elapsed = currentTime - startTime;
       const progress = Math.min(elapsed / duration, 1);
-      const ease = easeInOutCubic(progress);
+      const ease = easeOutQuart(progress);
 
-      window.scrollTo(0, Math.round(startPosition * (1 - ease)));
+      window.scrollTo({ top: Math.round(startPosition * (1 - ease)), behavior: "auto" });
 
       if (progress < 1) {
         window.requestAnimationFrame(step);

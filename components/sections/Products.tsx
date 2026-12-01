@@ -301,19 +301,19 @@ const portfolioProducts: ProductItem[] = [
     "actionHref": "/services/cloud-hosting"
   },
   {
-    "id": "ai-agents",
+    "id": "ai-chatbot",
     "category": "ai",
-    "title": "AI Agents & Copilots",
-    "icon": "cpu",
-    "description": "Autonomous AI agents and enterprise copilots that answer queries, trigger workflows, and automate repetitive tasks.",
+    "title": "AI Chatbot & Virtual Assistant",
+    "icon": "message-square",
+    "description": "24/7 Bangla and English conversational assistant connected directly to your ERP, orders, and customer support desk.",
     "checklist": [
-      "24/7 intelligent support & task automation",
-      "ERP, CRM & internal knowledge-base sync",
-      "Role-based guardrails & audit logging"
+      "Bangla & English natural language support",
+      "Live order, invoice & HR leave lookup",
+      "Smooth handoff to human support agents"
     ],
-    "techTags": ["AI Agents", "Copilots", "Automation"],
+    "techTags": ["AI Chatbot", "Virtual Assistant", "ERP Sync"],
     "actionLabel": "Explore Solution",
-    "actionHref": "/contact"
+    "actionHref": "/contact-sales?solution=ai-chatbot"
   },
   {
     "id": "intelligent-automation",
@@ -324,41 +324,11 @@ const portfolioProducts: ProductItem[] = [
     "checklist": [
       "Automated document & invoice extraction",
       "Smart approval routing & anomaly alerts",
-      "Seamless REST & webhook integration"
+      "Direct REST & webhook integration"
     ],
     "techTags": ["Workflow AI", "OCR", "Integration"],
     "actionLabel": "Explore Solution",
-    "actionHref": "/contact"
-  },
-  {
-    "id": "vision-nlp",
-    "category": "ai",
-    "title": "Computer Vision & NLP",
-    "icon": "message-square",
-    "description": "Image, video, and language understanding solutions for quality inspection, attendance verification, and document search.",
-    "checklist": [
-      "Real-time camera & OCR document processing",
-      "Bangla & English NLP chat understanding",
-      "High-accuracy model training & evaluation"
-    ],
-    "techTags": ["Computer Vision", "NLP", "Data Annotation"],
-    "actionLabel": "Explore Solution",
-    "actionHref": "/contact"
-  },
-  {
-    "id": "genai-mlops",
-    "category": "ai",
-    "title": "Generative AI & MLOps",
-    "icon": "layers",
-    "description": "Custom generative AI tools and production MLOps pipelines to deploy, monitor, and retrain models reliably.",
-    "checklist": [
-      "Custom enterprise LLM & RAG pipelines",
-      "Automated model monitoring & retraining",
-      "Private cloud or on-premise deployment"
-    ],
-    "techTags": ["Generative AI", "MLOps", "RAG"],
-    "actionLabel": "Explore Solution",
-    "actionHref": "/contact"
+    "actionHref": "/contact-sales?solution=ai-agents"
   }
 ];
 

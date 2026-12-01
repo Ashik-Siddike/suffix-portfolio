@@ -7,7 +7,7 @@ export default function ServiceHeroStage({ serviceName, mediaConfig }: { service
   const isTeam = serviceName.toLowerCase().includes("dedicated");
   return <div className={design.heroStage}>
     <div className={design.heroPhoto} data-service-float>
-      <Image src={mediaConfig.heroImage} alt={isTeam ? "Illustrative photograph of software engineers collaborating in a bright studio" : `${serviceName} illustration`} fill priority sizes="(max-width: 639px) 100vw, 50vw" />
+      <Image src={mediaConfig.heroImage} alt={isTeam ? "Illustrative photograph of   collaborating in a bright studio" : `${serviceName} illustration`} fill priority sizes="(max-width: 639px) 100vw, 50vw" />
     </div>
     <div className={design.heroNote}>
       <span>{isTeam ? "Built around your project" : "From requirements to delivery"}</span>

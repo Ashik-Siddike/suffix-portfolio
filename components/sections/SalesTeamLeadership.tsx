@@ -197,11 +197,6 @@ export default function SalesTeamLeadership() {
                   className="exec-portrait-img object-cover transition-transform duration-500 group-hover:scale-106"
                 />
                 <div className="exec-shimmer-sweep pointer-events-none absolute inset-0 bg-gradient-to-r from-transparent via-white/50 to-transparent skew-x-12" />
-
-                <span className="absolute bottom-2 left-2 inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full bg-slate-950/85 backdrop-blur-md text-[9px] font-bold text-white tracking-wider uppercase shadow-xs">
-                  <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse" />
-                  Active
-                </span>
               </div>
 
               {/* Information & Quick Actions */}

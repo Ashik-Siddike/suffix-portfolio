@@ -335,7 +335,7 @@ export const StaggerTestimonials: React.FC = () => {
       onMouseLeave={() => setIsHovered(false)}
       onTouchStart={() => setIsHovered(true)}
       onTouchEnd={() => setIsHovered(false)}
-      className="relative w-full overflow-hidden bg-gradient-to-b from-sky-50/40 via-white/60 to-sky-50/40 py-6 h-[430px] sm:h-[580px]"
+      className="relative w-full overflow-hidden bg-transparent py-6 h-[430px] sm:h-[580px]"
     >
       {testimonialsList.map((testimonial, index) => {
         const position =
@@ -385,14 +385,14 @@ export function StaggerTestimonialsSection() {
   return (
     <section
       id="testimonials"
-      className="relative py-16 md:py-24 overflow-hidden bg-gradient-to-b from-[#F8FAFC] via-[#F1F6FC] to-[#F8FAFC]"
+      className="relative py-16 md:py-24 overflow-hidden bg-gradient-to-b from-[#061c32] via-[#0a2947] to-[#061c32] text-white"
     >
       {/* Background Giant Watermark Outlined Text "SUFFIX IT" */}
       <div className="pointer-events-none absolute inset-x-0 top-6 flex justify-center overflow-hidden opacity-90 select-none z-0">
         <span
           className="text-[80px] sm:text-[120px] lg:text-[160px] font-black tracking-tighter text-transparent leading-none"
           style={{
-            WebkitTextStroke: "1.5px rgba(0, 104, 181, 0.12)",
+            WebkitTextStroke: "1.5px rgba(56, 189, 248, 0.16)",
           }}
         >
           SUFFIX IT
@@ -402,14 +402,14 @@ export function StaggerTestimonialsSection() {
       {/* Centered Section Header Container */}
       <div className="section-heading rv relative z-10 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 mb-8 text-center">
         <EyebrowTitle text="Client Testimonials" />
-        <h2 className="text-xl sm:text-2xl lg:text-[26px] font-semibold text-slate-700 tracking-tight leading-snug">
+        <h2 className="text-xl sm:text-2xl lg:text-[26px] font-semibold text-white tracking-tight leading-snug">
           Trusted by{" "}
-          <span className="text-[#0068B5] font-serif italic font-normal">
+          <span className="text-sky-300 font-serif italic font-normal">
             market leaders
           </span>{" "}
           across Bangladesh
         </h2>
-        <p className="mt-2 text-slate-600 text-sm sm:text-base max-w-2xl mx-auto font-normal">
+        <p className="mt-2 text-slate-300 text-sm sm:text-base max-w-2xl mx-auto font-normal">
           Hear how enterprise directors, CTOs, and operational leaders
           accelerate their digital infrastructure with Suffix IT.
         </p>

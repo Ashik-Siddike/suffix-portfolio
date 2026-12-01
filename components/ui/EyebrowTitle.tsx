@@ -25,7 +25,8 @@ export default function EyebrowTitle({ text, className = "" }: EyebrowTitleProps
       }}
       aria-label={text}
     >
-      <span className="inline-flex flex-wrap items-center justify-center" aria-hidden="true">
+      <span className="ey-reflect-sweep" aria-hidden="true" />
+      <span className="relative z-10 inline-flex flex-wrap items-center justify-center" aria-hidden="true">
         {chars.map((char, index) => (
           <motion.span
             key={`${char}-${index}`}

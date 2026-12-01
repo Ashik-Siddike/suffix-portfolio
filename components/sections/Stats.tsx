@@ -73,10 +73,6 @@ export default function Stats() {
           <h2 id="milestones-title" className={styles.heading}>
             Milestones we’ve achieved <span>over the years.</span>
           </h2>
-          <p className={styles.description}>
-            Since 2017, we’ve brought together people, products and practical
-            technology to help businesses grow. Here’s our journey in numbers.
-          </p>
         </div>
         <div className={`${styles.metrics} rv-stagger`}>
           {stats.map((stat, index) => {
@@ -103,7 +99,9 @@ export default function Stats() {
                   {stat.value}{stat.suffix}
                 </b>
                 <span className={styles.label}>{stat.label}</span>
-                <span className={styles.detail}>{stat.detail}</span>
+                {"detail" in stat && typeof stat.detail === "string" && (
+                  <span className={styles.detail}>{stat.detail}</span>
+                )}
               </div>
             );
           })}
