@@ -149,13 +149,13 @@ const SUFFIX_SOFTWARE_ITEMS: SpatialCardItem[] = [
     id: "smart-pos",
     title: "Smart Cloud POS",
     subtitle: "High-Speed Retail, Barcode & Billing",
-    image: "/assets/products/hero-pos-portrait.jpg",
+    image: "/assets/products/hex-pos.jpg",
     href: "/products/smart-pos",
     renderContent: () => (
       <div className="relative h-full w-full overflow-hidden bg-white group rounded-[14.5px]">
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
-          src="/assets/products/hero-pos-portrait.jpg"
+          src="/assets/products/hex-pos.jpg"
           alt="Smart Cloud POS"
           className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
           draggable={false}
@@ -189,13 +189,13 @@ const SUFFIX_SOFTWARE_ITEMS: SpatialCardItem[] = [
     id: "ecommerce-platform",
     title: "Headless E-Commerce",
     subtitle: "High-Volume B2B/B2C & Payment IPN",
-    image: "/assets/products/hero-ecommerce-portrait.jpg",
+    image: "/assets/products/hex-ecommerce.jpg",
     href: "/products/ecommerce",
     renderContent: () => (
       <div className="relative h-full w-full overflow-hidden bg-white group rounded-[14.5px]">
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
-          src="/assets/products/hero-ecommerce-portrait.jpg"
+          src="/assets/products/hex-ecommerce.jpg"
           alt="Headless E-Commerce"
           className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
           draggable={false}
@@ -312,12 +312,20 @@ const SUFFIX_SOFTWARE_ITEMS: SpatialCardItem[] = [
     image: "/assets/products/hero-ai-chatbot-vibe.jpg",
     href: "/contact-sales?solution=ai-chatbot",
     renderContent: () => (
-      <div className="relative h-full w-full overflow-hidden bg-white group rounded-[14.5px]">
+      <div className="relative h-full w-full overflow-hidden bg-[radial-gradient(circle_at_50%_32%,#f0f9ff_0%,#dbeafe_52%,#bfdbfe_100%)] group rounded-[14.5px]">
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute -top-10 -right-10 size-44 rounded-full bg-[#38bdf8]/30 blur-2xl"
+        />
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute bottom-12 -left-10 size-40 rounded-full bg-[#0072bc]/20 blur-2xl"
+        />
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
           src="/assets/products/hero-ai-chatbot-vibe.jpg"
           alt="AI Chatbot & Assistant"
-          className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
+          className="relative z-0 h-full w-full object-cover mix-blend-multiply transition-transform duration-700 group-hover:scale-105"
           draggable={false}
         />
         <div className="absolute top-2.5 left-2.5 z-10">
@@ -346,12 +354,20 @@ const SUFFIX_SOFTWARE_ITEMS: SpatialCardItem[] = [
     image: "/assets/products/hero-ai-bi-vibe.jpg",
     href: "/contact-sales?solution=ai-bi",
     renderContent: () => (
-      <div className="relative h-full w-full overflow-hidden bg-white group rounded-[14.5px]">
+      <div className="relative h-full w-full overflow-hidden bg-[radial-gradient(circle_at_50%_32%,#f0f9ff_0%,#e0e7ff_55%,#c7d2fe_100%)] group rounded-[14.5px]">
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute -top-10 -left-10 size-44 rounded-full bg-[#38bdf8]/30 blur-2xl"
+        />
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute bottom-12 -right-10 size-40 rounded-full bg-[#4f46e5]/20 blur-2xl"
+        />
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
           src="/assets/products/hero-ai-bi-vibe.jpg"
           alt="AI Business Intelligence"
-          className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
+          className="relative z-0 h-full w-full object-cover mix-blend-multiply transition-transform duration-700 group-hover:scale-105"
           draggable={false}
         />
         <div className="absolute top-2.5 left-2.5 z-10">
@@ -380,12 +396,20 @@ const SUFFIX_SOFTWARE_ITEMS: SpatialCardItem[] = [
     image: "/assets/products/hero-ai-agents-vibe.jpg",
     href: "/contact-sales?solution=ai-agents",
     renderContent: () => (
-      <div className="relative h-full w-full overflow-hidden bg-white group rounded-[14.5px]">
+      <div className="relative h-full w-full overflow-hidden bg-[radial-gradient(circle_at_50%_32%,#ecfeff_0%,#cffafe_50%,#bae6fd_100%)] group rounded-[14.5px]">
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute -top-10 -right-10 size-44 rounded-full bg-[#06b6d4]/25 blur-2xl"
+        />
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute bottom-12 -left-10 size-40 rounded-full bg-[#0072bc]/20 blur-2xl"
+        />
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
           src="/assets/products/hero-ai-agents-vibe.jpg"
           alt="AI Agent & Automation"
-          className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
+          className="relative z-0 h-full w-full object-cover mix-blend-multiply transition-transform duration-700 group-hover:scale-105"
           draggable={false}
         />
         <div className="absolute top-2.5 left-2.5 z-10">

@@ -157,7 +157,7 @@ export default function Footer() {
           </div>
         </div>
 
-        {/* Bottom Bar: Copyright & Floating Circular Back to Top */}
+        {/* Bottom Bar: Copyright */}
         <div className="ft-bottom-bar">
           <p className="ft-copyright">
             &copy; 2026 All Rights Reserved by{" "}
@@ -165,18 +165,19 @@ export default function Footer() {
               Suffix IT Limited
             </Link>
           </p>
-
-          <button
-            type="button"
-            onClick={handleScrollToTop}
-            className="ft-scroll-top cursor-pointer outline-none"
-            aria-label="Back to top"
-          >
-            <Icon name="arrow-up" size={16} />
-            <span>Back to top</span>
-          </button>
         </div>
       </div>
+
+      {/* Back to top aligned 20px from bottom & 10px left of fixed Book A Demo */}
+      <button
+        type="button"
+        onClick={handleScrollToTop}
+        className="ft-scroll-top cursor-pointer outline-none"
+        aria-label="Back to top"
+      >
+        <Icon name="arrow-up" size={16} />
+        <span>Back to top</span>
+      </button>
     </footer>
   );
 }
