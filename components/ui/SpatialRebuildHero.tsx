@@ -462,9 +462,9 @@ export default function SpatialRebuildHero() {
           shape="square"
           direction="diagonal"
           lineColor="#cfe6f8"
-          hoverColor="#0072bc"
-          hoverFillColor="#38bdf8"
-          fillOpacity={0.14}
+          hoverColor="#38bdf8"
+          hoverFillColor="#7dd3fc"
+          fillOpacity={0.18}
           cellSize={44}
           speed={0.35}
           glow={0.45}
@@ -487,6 +487,15 @@ export default function SpatialRebuildHero() {
           style={{ opacity: 0.55 }}
         >
           <BentCircuit className="w-full max-w-6xl h-auto" />
+        </div>
+
+        {/* Mirrored Bottom Circuit Traces framing below the Hero cards */}
+        <div
+          className="absolute inset-0 flex items-end justify-center translate-y-4 sm:translate-y-8 lg:translate-y-10 pointer-events-none transition-opacity duration-1000 ease-out"
+          style={{ opacity: 1 }}
+          aria-hidden="true"
+        >
+          <BentCircuit className="w-full max-w-6xl h-auto scale-y-[-1] scale-x-[-1]" />
         </div>
 
         <div
