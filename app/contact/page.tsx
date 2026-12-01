@@ -5,25 +5,16 @@ import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import SalesTeamLeadership from "@/components/sections/SalesTeamLeadership";
 import { site } from "@/lib/site";
+import SolutionSelector from "@/components/forms/SolutionSelector";
 import {
   MapPin,
-  Phone,
-  Mail,
-  Clock,
-  Sparkles,
-  ShieldCheck,
-  Zap,
   ArrowRight,
   CheckCircle2,
   Sun,
   Moon,
   Building2,
-  Award,
-  Globe2,
   ChevronDown,
-  Lock,
 } from "lucide-react";
-import Image from "next/image";
 import gsap from "gsap";
 
 export default function ContactPage() {
@@ -37,9 +28,7 @@ export default function ContactPage() {
   const badgeRef = useRef<HTMLDivElement>(null);
   const headingRef = useRef<HTMLHeadingElement>(null);
   const subtitleRef = useRef<HTMLParagraphElement>(null);
-  const slaContainerRef = useRef<HTMLDivElement>(null);
   const architectCardRef = useRef<HTMLDivElement>(null);
-  const architectImgRef = useRef<HTMLDivElement>(null);
 
   const formCardRef = useRef<HTMLDivElement>(null);
   const officeCardRef = useRef<HTMLDivElement>(null);
@@ -138,16 +127,6 @@ export default function ContactPage() {
           { x: -45, opacity: 0, scale: 0.96 },
           { x: 0, opacity: 1, scale: 1, duration: 0.75, ease: "power3.out" },
           0.45
-        );
-      }
-
-      // 7. Lead Architect Image Reveal (Zoom-out)
-      if (architectImgRef.current) {
-        tl.fromTo(
-          architectImgRef.current,
-          { scale: 1.3, opacity: 0.7 },
-          { scale: 1, opacity: 1, duration: 0.85, ease: "power2.out" },
-          0.5
         );
       }
 
@@ -255,7 +234,7 @@ export default function ContactPage() {
               </p>
 
               {/* SLA Highlights with clean entrance */}
-              <div ref={slaContainerRef} className="mt-6 space-y-2.5">
+              {/* <div ref={slaContainerRef} className="mt-6 space-y-2.5">
                 <div className="sla-item flex items-center gap-2.5 text-xs font-semibold text-slate-700">
                   <div className="size-6 rounded-lg bg-amber-50 text-amber-600 flex items-center justify-center shrink-0 border border-amber-200/60">
                     <Zap className="size-3.5" />
@@ -274,40 +253,11 @@ export default function ContactPage() {
                   </div>
                   <span>Flexible Fixed-Price or Dedicated Engineering Squad</span>
                 </div>
-              </div>
+              </div> */}
 
-              {/* Featured Lead Architect Mini-Profile Card with Animated Reveal */}
-              <div
-                ref={architectCardRef}
-                className="group mt-8 p-5 sm:p-5.5 rounded-2xl bg-white/95 backdrop-blur-md border border-slate-200/90 shadow-[0_8px_30px_rgba(0,104,181,0.06)] hover:border-[#0068B5] hover:shadow-[0_0_28px_rgba(0,104,181,0.22),inset_0_0_12px_rgba(0,104,181,0.05)] transition-all duration-300 flex items-center gap-4"
-              >
-                {/* Avatar with Smooth Zoom/De-blur Reveal */}
-                <div
-                  ref={architectImgRef}
-                  className="relative size-14 sm:size-16 rounded-full overflow-hidden shrink-0 ring-4 ring-[#0068B5]/20 group-hover:ring-[#0068B5]/40 transition-all shadow-xs"
-                >
-                  <Image
-                    src="/assets/images/executive-tanvir.jpg"
-                    alt="Lead Architect"
-                    fill
-                    unoptimized
-                    className="object-cover transition-transform duration-500 group-hover:scale-105"
-                  />
-                </div>
-                <div className="flex-1 min-w-0">
-                  <div className="flex items-center gap-1.5">
-                    <span className="text-[11px] font-extrabold uppercase tracking-wider text-[#0068B5]">
-                      On-Duty Architect
-                    </span>
-                    <span className="size-1.5 rounded-full bg-emerald-500 animate-ping" />
-                  </div>
-                  <h4 className="text-sm sm:text-base font-bold text-slate-900 group-hover:text-[#0068B5] transition-colors truncate">
-                    Engr. Tanvir Morshed
-                  </h4>
-                  <p className="text-xs text-slate-500 truncate mt-0.5">
-                    Directly reviews your RFP with senior architects.
-                  </p>
-                </div>
+              {/* Contact portraits are stacked beside the demo form. */}
+              <div ref={architectCardRef} className="mt-8">
+                <SalesTeamLeadership stacked showHeading={false} />
               </div>
 
               {/* Office Location Quick Card */}
@@ -421,26 +371,9 @@ export default function ContactPage() {
                         />
                       </div>
 
-                      {/* Project Type */}
-                      <div className="form-element">
-                        <label className="block text-xs font-bold text-slate-700 tracking-wide uppercase mb-1.5">
-                          Project Type <span className="text-[#0068B5] font-black">*</span>
-                        </label>
-                        <div className="relative group">
-                          <select
-                            required
-                            className="w-full h-12 rounded-xl border border-slate-200 bg-[#F8FAFC] pl-4 pr-10 text-sm font-medium text-slate-900 hover:border-slate-300 hover:bg-slate-50 focus:bg-white focus:border-[#0068B5] focus:ring-4 focus:ring-[#0068B5]/12 focus:shadow-[0_0_0_1px_#0068B5] focus:outline-none transition-all duration-200 appearance-none cursor-pointer"
-                          >
-                            <option value="ERP">Enterprise ERP &amp; Rupantar HCM</option>
-                            <option value="FieldForce">Field Force Management (FFMS)</option>
-                            <option value="CustomSoftware">Custom Software &amp; Web Platform</option>
-                            <option value="MobileApp">Mobile App (iOS / Android)</option>
-                            <option value="Consultation">Architecture &amp; Cloud Consultation</option>
-                          </select>
-                          <ChevronDown className="pointer-events-none absolute right-3.5 top-1/2 -translate-y-1/2 size-4 text-slate-400 group-focus-within:text-[#0068B5] group-focus-within:rotate-180 transition-all duration-200" />
-                        </div>
-                      </div>
                     </div>
+
+                    <SolutionSelector />
 
                     {/* Estimated Budget */}
                     <div className="form-element">
@@ -490,13 +423,6 @@ export default function ContactPage() {
                 )}
               </div>
             </div>
-          </div>
-
-          {/* ========================================================
-              SECTION 2: DIRECT SALES & LEADERSHIP TEAM CARDS
-             ======================================================== */}
-          <div className="mb-16 md:mb-24">
-            <SalesTeamLeadership />
           </div>
 
           {/* ========================================================

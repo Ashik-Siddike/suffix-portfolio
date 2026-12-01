@@ -15,7 +15,8 @@ import FieldForce from "@/components/sections/FieldForce";
 import Process from "@/components/sections/Process";
 import Models from "@/components/sections/Models";
 // import Why from "@/components/sections/Why";
-import Tech from "@/components/sections/Tech";
+// import Tech from "@/components/sections/Tech";
+import TechGravityShowcase from "@/components/sections/TechGravityShowcase";
 // import Testimonials3DSection from "@/components/ui/3d-testimonials";
 import { StaggerTestimonialsSection } from "@/components/ui/stagger-testimonials";
 import Contact from "@/components/sections/Contact";
@@ -61,8 +62,9 @@ export default function HomePage() {
         {/* 7. Ways to work with us (Four models, one trusted partner) */}
         <Models />
 
-        {/* 9. Technology We Use (Modern Stack Dual Marquee) */}
-        <Tech />
+        {/* 9. Technology We Use (Comment/Uncomment to switch between Tech & TechGravityShowcase) */}
+        {/* <Tech /> */}
+        <TechGravityShowcase />
 
         {/* <Why /> - Commented out as requested */}
 
@@ -73,7 +75,7 @@ export default function HomePage() {
         <StaggerTestimonialsSection />
 
         {/* 11. Contact Section moved to /contact page per meeting notes */}
-        <Contact />
+        {/* <Contact /> */}
       </main>
       <Footer />
       <a className="btn p fab" href="/contact">Book A Demo</a>

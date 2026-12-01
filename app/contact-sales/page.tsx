@@ -6,6 +6,8 @@ import Image from "next/image";
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import { site } from "@/lib/site";
+import SolutionSelector from "@/components/forms/SolutionSelector";
+import { findInquirySolution } from "@/lib/inquiry-catalog";
 import {
   Phone,
   Mail,
@@ -13,9 +15,6 @@ import {
   Copy,
   ArrowRight,
   CheckCircle2,
-  ShieldCheck,
-  Sparkles,
-  Lock,
   MapPin,
   Building2,
   ExternalLink,
@@ -46,21 +45,10 @@ const salesTeam = [
   },
 ];
 
-const solutionOptions: Record<string, string> = {
-  "ai-chatbot": "AI Chatbot & Virtual Assistant",
-  "ai-bi": "AI Business Intelligence (AI BI)",
-  "ai-call-center": "AI Call Center Software",
-  "ai-predictive": "AI Predictive Maintenance",
-  "ai-agents": "AI Agent & Workflow Automation",
-};
-
 function ContactSalesContent() {
   const searchParams = useSearchParams();
-  const initialSolution =
-    solutionOptions[searchParams.get("solution") ?? ""] ??
-    "AI Chatbot & Virtual Assistant";
-
-  const [selectedSolution, setSelectedSolution] = useState(initialSolution);
+  const initialSolution = searchParams.get("solution") ?? "";
+  const [selectedSolution, setSelectedSolution] = useState(findInquirySolution(initialSolution)?.label ?? "");
   const [submitted, setSubmitted] = useState(false);
   const [copiedKey, setCopiedKey] = useState<string | null>(null);
 
@@ -172,27 +160,10 @@ function ContactSalesContent() {
                         className="w-full rounded-xl border border-slate-200 bg-slate-50/60 px-4 py-3 text-sm text-slate-900 outline-none focus:border-[#0072bc] focus:bg-white focus:ring-4 focus:ring-[#0072bc]/10 transition-all"
                       />
                     </div>
-                    <div>
-                      <label className="block text-[11px] font-bold uppercase tracking-wider text-slate-600 mb-1.5">
-                        Solution Interest *
-                      </label>
-                      <select
-                        value={selectedSolution}
-                        onChange={(e) => setSelectedSolution(e.target.value)}
-                        className="w-full rounded-xl border border-slate-200 bg-slate-50/60 px-4 py-3 text-sm text-slate-900 outline-none focus:border-[#0072bc] focus:bg-white focus:ring-4 focus:ring-[#0072bc]/10 transition-all"
-                      >
-                        <option>AI Chatbot &amp; Virtual Assistant</option>
-                        <option>AI Business Intelligence (AI BI)</option>
-                        <option>AI Call Center Software</option>
-                        <option>AI Predictive Maintenance</option>
-                        <option>AI Agent &amp; Workflow Automation</option>
-                        <option>Rupantar ERP &amp; Rupantar HCM</option>
-                        <option>Field Force Management (FFMS)</option>
-                        <option>IoT &amp; Energy Monitoring</option>
-                        <option>Custom Software Development</option>
-                      </select>
-                    </div>
+
                   </div>
+
+                  <SolutionSelector initialSolution={initialSolution} onSelectionChange={setSelectedSolution} />
 
                   <div>
                     <label className="block text-[11px] font-bold uppercase tracking-wider text-slate-600 mb-1.5">

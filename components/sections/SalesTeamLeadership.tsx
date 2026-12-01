@@ -2,7 +2,7 @@
 
 import React, { useState, useEffect, useRef } from "react";
 import Image from "next/image";
-import { Phone, Mail, Check, Copy, Sparkles, UserCheck, Clock } from "lucide-react";
+import { Phone, Mail, Copy, UserCheck, Languages } from "lucide-react";
 import { site } from "@/lib/site";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
@@ -45,7 +45,10 @@ const executives: ExecutiveContact[] = [
   },
 ];
 
-export default function SalesTeamLeadership() {
+export default function SalesTeamLeadership({ stacked = false, showHeading = true }: {
+  stacked?: boolean;
+  showHeading?: boolean;
+}) {
   const [copiedId, setCopiedId] = useState<string | null>(null);
   const containerRef = useRef<HTMLDivElement>(null);
 
@@ -157,9 +160,9 @@ export default function SalesTeamLeadership() {
   }, []);
 
   return (
-    <div ref={containerRef} className="w-full mt-12 md:mt-16 overflow-hidden py-4">
+    <div ref={containerRef} className={stacked ? "w-full py-1" : "w-full mt-12 md:mt-16 overflow-hidden py-4"}>
       {/* Header */}
-      <div className="text-left mb-7 max-w-4xl">
+      {showHeading && <div className="text-left mb-7 max-w-4xl">
         <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-sky-50 border border-sky-200/80 text-[11px] font-bold tracking-widest text-[#0068B5] uppercase mb-2.5 shadow-2xs">
           <UserCheck className="size-3.5 text-[#0068B5]" />
           <span>Direct Leadership Channel</span>
@@ -170,30 +173,31 @@ export default function SalesTeamLeadership() {
         <p className="text-sm sm:text-base text-slate-500 mt-2 max-w-2xl leading-relaxed">
           Connect directly with our engineering and business heads for urgent enterprise RFPs, system audits, and technical demonstrations.
         </p>
-      </div>
+      </div>}
 
       {/* Cards Grid: Perfectly Proportioned */}
-      <div className="grid grid-cols-1 lg:grid-cols-2 gap-5 sm:gap-6 max-w-5xl">
+      <div className={stacked ? "grid grid-cols-1 gap-4" : "grid grid-cols-1 lg:grid-cols-2 gap-5 sm:gap-6 max-w-5xl"}>
         {executives.map((exec, idx) => {
           const isLeft = idx === 0;
+          const contactEmail = stacked ? site.email : exec.email;
           return (
             <div
               key={exec.id}
               className={`exec-card ${
                 isLeft ? "exec-card-left" : "exec-card-right"
-              } group relative flex flex-col sm:flex-row items-center sm:items-stretch gap-5 p-5 sm:p-6 rounded-2xl bg-gradient-to-br from-white via-white to-sky-50/30 border border-slate-200/80 shadow-[0_4px_20px_-4px_rgba(0,104,181,0.06),0_2px_6px_rgba(0,0,0,0.02)] transition-all duration-300 hover:border-sky-300 hover:shadow-[0_16px_36px_-10px_rgba(0,104,181,0.18)] hover:-translate-y-0.5 will-change-transform`}
+              } group relative flex ${stacked ? "flex-row items-stretch gap-3.5 p-4 sm:p-5" : "flex-col sm:flex-row items-center sm:items-stretch gap-5 p-5 sm:p-6"} rounded-2xl bg-gradient-to-br from-white via-white to-sky-50/30 border border-slate-200/80 shadow-[0_4px_20px_-4px_rgba(0,104,181,0.06),0_2px_6px_rgba(0,0,0,0.02)] transition-all duration-300 hover:border-sky-300 hover:shadow-[0_16px_36px_-10px_rgba(0,104,181,0.18)] hover:-translate-y-0.5 will-change-transform`}
             >
               {/* Top ambient hover accent line */}
               <div className="absolute top-0 inset-x-8 h-[2px] bg-gradient-to-r from-transparent via-[#0068B5] to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 rounded-full" />
 
               {/* Portrait thumbnail */}
-              <div className="exec-portrait-container relative w-32 h-36 sm:w-36 sm:h-auto min-h-[148px] rounded-2xl overflow-hidden bg-slate-100 shrink-0 border border-slate-200/90 shadow-xs ring-1 ring-slate-900/5 group-hover:ring-2 group-hover:ring-[#0068B5]/30 transition-all">
+              <div className={`exec-portrait-container relative ${stacked ? "w-20 sm:w-24 min-h-[130px]" : "w-32 h-36 sm:w-36 sm:h-auto min-h-[148px]"} rounded-2xl overflow-hidden bg-slate-100 shrink-0 border border-slate-200/90 shadow-xs ring-1 ring-slate-900/5 group-hover:ring-2 group-hover:ring-[#0068B5]/30 transition-all`}>
                 <Image
                   src={exec.image}
                   alt={exec.name}
                   fill
                   unoptimized
-                  sizes="(max-width: 640px) 128px, 144px"
+                  sizes={stacked ? "96px" : "(max-width: 640px) 128px, 144px"}
                   className="exec-portrait-img object-cover transition-transform duration-500 group-hover:scale-106"
                 />
                 <div className="exec-shimmer-sweep pointer-events-none absolute inset-0 bg-gradient-to-r from-transparent via-white/50 to-transparent skew-x-12" />
@@ -202,16 +206,19 @@ export default function SalesTeamLeadership() {
               {/* Information & Quick Actions */}
               <div className="flex-1 min-w-0 flex flex-col justify-between w-full text-left">
                 <div>
-                  <h4 className="text-lg sm:text-xl font-extrabold text-slate-900 group-hover:text-[#0068B5] transition-colors truncate">
+                  <h4 className={`${stacked ? "text-base sm:text-lg leading-snug" : "text-lg sm:text-xl truncate"} font-extrabold text-slate-900 group-hover:text-[#0068B5] transition-colors`}>
                     {exec.name}
                   </h4>
-                  <div className="inline-flex items-center gap-1.5 mt-1 px-2.5 py-0.5 rounded-md bg-sky-50 border border-sky-200/60 text-[#0068B5] text-[11px] font-bold uppercase tracking-wider">
+                  <div className="inline-flex items-center gap-1.5 mt-1 px-2.5 py-0.5 rounded-md bg-sky-50 border border-sky-200/60 text-[#0068B5] text-[10px] font-bold uppercase tracking-wide">
                     {exec.role}
                   </div>
-                  <p className="text-[11px] font-medium text-slate-500 mt-1.5 flex items-center gap-1.5">
+                  {stacked ? <p className="text-[11px] font-medium text-slate-500 mt-2 flex items-center gap-1.5">
+                    <Languages size={13} className="shrink-0 text-[#0068B5]" aria-hidden="true" />
+                    <span><span lang="bn">বাংলা</span> · English</span>
+                  </p> : <p className="text-[11px] font-medium text-slate-500 mt-1.5 flex items-center gap-1.5">
                     <span className="w-1.5 h-1.5 rounded-full bg-sky-400" />
                     <span>{exec.availability}</span>
-                  </p>
+                  </p>}
                 </div>
 
                 {/* Contact actions */}
@@ -244,17 +251,17 @@ export default function SalesTeamLeadership() {
                   {/* Email */}
                   <div className="flex items-center justify-between gap-2 p-2 rounded-xl bg-slate-50/90 border border-slate-200/70 transition-all hover:bg-white hover:border-sky-300 hover:shadow-2xs">
                     <a
-                      href={`mailto:${exec.email}`}
+                      href={`mailto:${contactEmail}`}
                       className="flex items-center gap-2.5 text-xs font-bold text-slate-800 hover:text-[#0068B5] truncate flex-1"
                     >
                       <div className="size-6 rounded-lg bg-sky-100 text-[#0068B5] flex items-center justify-center shrink-0">
                         <Mail className="size-3.5 text-[#0068B5]" />
                       </div>
-                      <span className="truncate">{exec.email}</span>
+                      <span className="truncate">{contactEmail}</span>
                     </a>
                     <button
                       type="button"
-                      onClick={() => handleCopy(exec.email, `${exec.id}-email`)}
+                      onClick={() => handleCopy(contactEmail, `${exec.id}-email`)}
                       className="inline-flex items-center justify-center h-7 px-2 rounded-lg bg-white border border-slate-200 text-slate-500 hover:text-[#0068B5] hover:border-[#0068B5] shrink-0 transition-all shadow-2xs cursor-pointer active:scale-95"
                       title="Copy Email"
                     >
