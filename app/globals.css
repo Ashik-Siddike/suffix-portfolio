@@ -665,7 +665,7 @@ section {
    justify-content: center;
    width: fit-content;
    padding: 8px 24px;
-   margin: 0 0 16px;
+   margin: 8px 0 16px;
    border: 1px solid rgba(0, 114, 188, .12);
    border-radius: 6px;
    background: linear-gradient(135deg, #061c32 0%, #0068B5 52%, #0ea5e9 100%);

@@ -209,7 +209,7 @@ export default function Models() {
         {/* Circular Reveal Layer */}
         <div
           ref={portalRef}
-          className="relative z-10 w-full h-full flex items-center justify-center bg-[#e2edf7] py-10 md:py-12 will-change-[clip-path]"
+          className="relative z-10 w-full h-full flex items-center justify-center bg-[#e2edf7] pt-14 pb-10 md:pt-16 md:pb-12 will-change-[clip-path]"
         >
           {/* Inner Content Container - Viewport Fitted, Balanced & Slightly More Spacious */}
           <div

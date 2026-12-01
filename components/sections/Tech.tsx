@@ -489,7 +489,7 @@ export default function Tech() {
 
   return (
     <section
-      className="tech-section sec-trans-section py-6 md:py-8 bg-white"
+      className="tech-section sec-trans-section pt-12 pb-6 md:pt-14 md:pb-8 bg-white"
       id="tech"
     >
       <div className="w max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
