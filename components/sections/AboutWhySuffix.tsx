@@ -1,55 +1,63 @@
-import Image from "next/image";
 import Link from "next/link";
 import { ArrowUpRight, Code2, Focus, Headphones, Layers3, MapPin, MessagesSquare } from "lucide-react";
 import { strengths } from "@/lib/about";
 import styles from "@/app/about/about.styles";
 
 const details = [
-  { category: "Engineering", icon: Code2, tone: "bg-[#063c60]", href: "/#services", link: "Explore our expertise" },
-  { category: "Your business, first", icon: Focus, tone: "bg-[#0072bc]", href: "/#products", link: "Explore our products" },
-  { category: "A clear way forward", icon: MessagesSquare, tone: "bg-[#07517f]", href: "/contact", link: "Discuss your requirements" },
-  { category: "Beyond delivery", icon: Headphones, tone: "bg-[#08557e]", href: "/contact", link: "Talk about support" },
-  { category: "Connected technology", icon: Layers3, tone: "bg-[#07517f]", href: "/#services", link: "Discover our services" },
-  { category: "Local roots. Wider outlook.", icon: MapPin, tone: "bg-[#063c60]", href: "/contact", link: "Meet your technology partner" },
+  { category: "Engineering", icon: Code2, iconBg: "from-[#0284c7] to-[#0072bc]", tintBg: "from-[#ffffff] via-[#f4f9ff] to-[#e7f2fd]", href: "/#services", link: "Explore our expertise" },
+  { category: "Your business, first", icon: Focus, iconBg: "from-[#0072bc] to-[#004e89]", tintBg: "from-[#ffffff] via-[#f2f8ff] to-[#e4effc]", href: "/#products", link: "Explore our products" },
+  { category: "A clear way forward", icon: MessagesSquare, iconBg: "from-[#0ea5e9] to-[#0284c7]", tintBg: "from-[#ffffff] via-[#f4faff] to-[#e5f4fd]", href: "/contact", link: "Discuss your requirements" },
+  { category: "Beyond delivery", icon: Headphones, iconBg: "from-[#0284c7] to-[#0369a1]", tintBg: "from-[#ffffff] via-[#f4f9ff] to-[#e7f2fd]", href: "/contact", link: "Talk about support" },
+  { category: "Connected technology", icon: Layers3, iconBg: "from-[#3b82f6] to-[#1d4ed8]", tintBg: "from-[#ffffff] via-[#f3f7ff] to-[#e5edfd]", href: "/#services", link: "Discover our services" },
+  { category: "Local roots. Wider outlook.", icon: MapPin, iconBg: "from-[#0ea5e9] to-[#0072bc]", tintBg: "from-[#ffffff] via-[#f4f9ff] to-[#e7f2fd]", href: "/contact", link: "Meet your technology partner" },
 ];
-
-// Fixed, scattered placements keep the layout stable across server and client renders.
-const cardImages: Record<number, string> = {
-  0: "/assets/services/custom-software.jpg",
-  2: "/assets/about/design-placeholder.jpg",
-  4: "/assets/services/cloud-hosting.jpg",
-};
 
 export default function AboutWhySuffix() {
   return (
-    <section id="why-suffix" className="bg-[#f7faff]" aria-labelledby="why-suffix-title">
+    <section id="why-suffix" className="bg-[#f4f9ff] border-y border-[#e2eef8]" aria-labelledby="why-suffix-title">
       <div className={styles.container}>
-        <div className="mb-6 grid gap-4 lg:mb-8 lg:grid-cols-[1.4fr_1fr] lg:items-end lg:gap-12" data-about-reveal="heading">
+        <div className="mb-8 grid gap-4 lg:mb-10 lg:grid-cols-[1.35fr_1fr] lg:items-end lg:gap-12" data-about-reveal="heading">
           <div>
-            <span className="inline-flex items-center gap-2.5 text-xs font-semibold text-[#0072bc]"><span className="size-1.5 rounded-full bg-[#0072bc]" />Why Suffix IT</span>
-            <h2 id="why-suffix-title" className="mt-5 max-w-[700px] text-[clamp(32px,4vw,56px)] font-medium leading-[1.1] tracking-[-1.7px] text-[#102a3b]">Built on expertise.<br />Driven by your needs.</h2>
+            <span className={styles.eyebrow}><i /> Why Suffix IT</span>
+            <h2 id="why-suffix-title" className="mt-4 max-w-[780px] !text-[36px] sm:!text-[46px] lg:!text-[58px] !font-bold !leading-[1.08] !tracking-[-1.8px] text-[#062b43]">Built on expertise.<br />Driven by <em>your needs.</em></h2>
           </div>
-          <p className="max-w-[420px] text-sm leading-[1.85] text-[#5b7286]">Software that fits your operations. Expertise across the systems you depend on. A team that stays involved as your business grows.</p>
+          <p className="max-w-[440px] text-sm md:text-[15.5px] leading-[1.8] text-[#526b80]">Software that fits your operations. Expertise across the systems you depend on. A team that stays involved as your business grows.</p>
         </div>
-        <div className="grid overflow-hidden rounded-[4px] sm:grid-cols-2 lg:grid-cols-3" data-about-stagger>
+        <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3" data-about-stagger>
           {strengths.map((item, index) => {
             const detail = details[index];
             const Icon = detail.icon;
             return (
-              <article key={item.title} className={`group relative isolate flex min-h-[240px] flex-col overflow-hidden p-5 text-white md:min-h-[370px] md:p-9 xl:p-10 ${detail.tone}`}>
-                {cardImages[index] && <div className="pointer-events-none absolute inset-0 -z-10" aria-hidden="true">
-                  <Image src={cardImages[index]} alt="" fill sizes="(max-width: 639px) 100vw, (max-width: 1023px) 50vw, 33vw" className="object-cover transition-transform duration-700 ease-out motion-safe:group-hover:scale-[1.04]" />
-                  <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(4,48,80,.72)_0%,rgba(4,40,68,.84)_50%,rgba(3,32,55,.94)_100%)]" />
-                </div>}
-                <div className="mb-5 md:mb-10 flex items-center justify-between gap-4">
-                  <span className="flex items-center gap-2 text-[11px] font-medium leading-relaxed text-[#e0f2ff]"><span className="size-1 shrink-0 rounded-full bg-[#8ed9ff]" />{detail.category}</span>
-                  <Icon size={23} strokeWidth={1.3} className="shrink-0 text-white/50 transition-colors duration-200 group-hover:text-[#8ed9ff]" aria-hidden="true" />
+              <article
+                key={item.title}
+                className={`group relative flex flex-col justify-between rounded-2xl border border-[#0072bc]/15 bg-gradient-to-br ${detail.tintBg} p-6 md:p-7 shadow-[0_14px_34px_-14px_rgba(0,114,188,0.14)] transition-all duration-300 hover:-translate-y-1.5 hover:border-[#0072bc]/40 hover:shadow-[0_24px_48px_-14px_rgba(0,114,188,0.22)]`}
+              >
+                <div>
+                  <div className="mb-5 flex items-center justify-between gap-4">
+                    <span className="inline-flex items-center gap-2 rounded-full border border-[#0072bc]/15 bg-white px-3 py-1 text-[11px] font-bold uppercase tracking-wider text-[#0072bc] shadow-2xs">
+                      <span className="size-1.5 shrink-0 rounded-full bg-[#0072bc]" />
+                      {detail.category}
+                    </span>
+                    <span className={`flex size-11 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br ${detail.iconBg} text-white shadow-md transition-transform duration-300 group-hover:scale-110 group-hover:-rotate-3`}>
+                      <Icon size={20} strokeWidth={1.8} aria-hidden="true" />
+                    </span>
+                  </div>
+                  <h3 className="text-[20px] md:text-[22px] font-bold leading-[1.28] tracking-[-0.4px] text-[#062b43] group-hover:text-[#004e89] transition-colors">
+                    {item.title}
+                  </h3>
+                  <p className="mt-3 mb-6 text-[13.5px] md:text-[14px] leading-[1.75] text-[#526b80]">
+                    {item.text}
+                  </p>
                 </div>
-                <h3 className="max-w-[310px] text-[21px] md:text-[25px] font-semibold leading-[1.23] tracking-[-.6px] xl:text-[28px]">{item.title}</h3>
-                <p className="mb-5 mt-3 md:mb-8 md:mt-5 max-w-[340px] text-[13px] leading-[1.75] md:leading-[1.85] text-[#e0eff9]">{item.text}</p>
-                <Link href={detail.href} className="mt-auto inline-flex min-h-10 w-fit items-center gap-3 text-[13px] font-medium text-white underline-offset-4 hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#8ed9ff]">
-                  {detail.link}<ArrowUpRight size={17} className="transition-transform duration-200 motion-safe:group-hover:translate-x-0.5 motion-safe:group-hover:-translate-y-0.5" aria-hidden="true" />
-                </Link>
+                <div className="pt-4 border-t border-[#0072bc]/10">
+                  <Link
+                    href={detail.href}
+                    className="inline-flex items-center gap-2 text-xs font-bold text-[#0072bc] transition-colors hover:text-[#004e89] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#0072bc]"
+                  >
+                    <span>{detail.link}</span>
+                    <ArrowUpRight size={15} className="transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" aria-hidden="true" />
+                  </Link>
+                </div>
               </article>
             );
           })}

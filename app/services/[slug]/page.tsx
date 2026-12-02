@@ -10,7 +10,6 @@ import ServiceDetailAboutNagorik from "@/components/services/detail/ServiceDetai
 import ServiceDetailTalentMatrixNagorik from "@/components/services/detail/ServiceDetailTalentMatrixNagorik";
 import ServiceDetailWhyChooseNagorik from "@/components/services/detail/ServiceDetailWhyChooseNagorik";
 import ServiceDetailTestimonialsNagorik from "@/components/services/detail/ServiceDetailTestimonialsNagorik";
-import ServiceDetailValueBentoNagorik from "@/components/services/detail/ServiceDetailValueBentoNagorik";
 import Tech from "@/components/sections/Tech";
 // import ServiceDetailEngagementNagorik from "@/components/services/detail/ServiceDetailEngagementNagorik";
 import ServiceDetailFAQNagorik from "@/components/services/detail/ServiceDetailFAQNagorik";
@@ -73,9 +72,6 @@ export default async function ServiceDetailPage({
 
       {/* 5. TESTIMONIALS & STATS BENTO: 4-card bento with reviews, 99.98% SLA card, ৳500M+ volume card */}
       <ServiceDetailTestimonialsNagorik />
-
-      {/* 6. VALUE BENTO GRID: 5-block layout with collaboration photo, code reviews, direct architect access, 2-week sprints */}
-      <ServiceDetailValueBentoNagorik />
 
       {/* 7. TECH WE USE: Modern stack dual marquee with colored tech logos (from Homepage) */}
       <Tech />

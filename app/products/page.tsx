@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import ServiceShell, { ServiceCTA } from "@/components/services/ServiceShell";
-import ProductHero from "@/components/products/ProductHero";
-import ProductStickyShowcase from "@/components/products/ProductStickyShowcase";
+// import ProductHero from "@/components/products/ProductHero";
+// import ProductStickyShowcase from "@/components/products/ProductStickyShowcase";
 import ProductExplorer from "@/components/products/ProductExplorer";
 import EnterpriseCustomizationBento from "@/components/products/EnterpriseCustomizationBento";
 
@@ -15,11 +15,11 @@ export const metadata: Metadata = {
 export default function ProductsPage() {
   return (
     <ServiceShell>
-      {/* 1. Dynamic Editorial Hero Section with WebGL Glass Stage */}
-      <ProductHero />
+      {/* 1. Dynamic Editorial Hero Section with WebGL Glass Stage — hidden as requested */}
+      {/* <ProductHero /> */}
 
-      {/* 2. Signature Sticky Steps Showcase (4 Flagship Systems with 3D Renders & Live Telemetry) */}
-      <ProductStickyShowcase />
+      {/* 2. Signature Sticky Steps Showcase — hidden as requested */}
+      {/* <ProductStickyShowcase /> */}
 
       {/* 3. Comprehensive Product Library with 3D Visual Cards, Instant Search and Category Filtering */}
       <ProductExplorer />

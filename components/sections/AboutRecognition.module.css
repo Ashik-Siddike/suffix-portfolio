@@ -1,5 +1,5 @@
 .section {
-  background: #edf5fa;
+  background: #ffffff;
 }
 
 .heading {
@@ -7,7 +7,7 @@
   grid-template-columns: 1.3fr 1fr;
   align-items: end;
   gap: 48px;
-  margin-bottom: 18px;
+  margin-bottom: 28px;
 }
 
 .eyebrow {
@@ -15,41 +15,43 @@
   align-items: center;
   gap: 10px;
   color: #0072bc;
-  font-size: 12px;
-  font-weight: 600;
+  font-size: 14px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
 }
 
 .eyebrow > span {
-  width: 6px;
-  height: 6px;
+  width: 7px;
+  height: 7px;
   border-radius: 50%;
   background: currentColor;
 }
 
 .heading h2 {
-  margin-top: 8px;
-  color: #102a3b;
-  font-size: clamp(28px, 3.2vw, 42px);
-  font-weight: 500;
+  margin-top: 12px;
+  color: #062b43;
+  font-size: clamp(38px, 4.8vw, 64px);
+  font-weight: 700;
   line-height: 1.08;
-  letter-spacing: -1.4px;
+  letter-spacing: -2px;
 }
 
 .heading > p {
-  max-width: 395px;
-  color: #5b7286;
-  font-size: 13px;
-  line-height: 1.65;
+  max-width: 420px;
+  color: #526b80;
+  font-size: 15px;
+  line-height: 1.75;
 }
 
 .paper {
   position: relative;
   isolation: isolate;
-  padding: 12px 18px;
-  border: 1px solid #d9e4ea;
-  border-radius: 12px;
+  padding: 20px 24px;
+  border: 1px solid #d2e3f0;
+  border-radius: 24px;
   background: #fcfdfb;
-  box-shadow: 0 4px 0 -1px #fcfdfb, 0 5px 0 -1px #d9e4ea, 0 24px 56px -36px #234f6d45;
+  box-shadow: 0 4px 0 -1px #fcfdfb, 0 5px 0 -1px #d9e4ea, 0 24px 56px -28px rgba(6, 43, 67, 0.22);
 }
 
 .paper::before {

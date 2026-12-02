@@ -6,7 +6,6 @@ import { useRouter } from "next/navigation";
 import {
   ArrowUpRight,
   Sparkles,
-  ExternalLink,
 } from "lucide-react";
 import ShapeGrid from "@/components/ui/ShapeGrid";
 import HeroCurves from "@/components/ui/HeroCurves";
@@ -37,19 +36,6 @@ const SUFFIX_SOFTWARE_ITEMS: SpatialCardItem[] = [
           className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
           draggable={false}
         />
-        {/* Top-left light theme badge */}
-        <div className="absolute top-2.5 left-2.5 z-10">
-          <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-white/95 border border-sky-200/90 text-[#0072bc] text-[10px] font-extrabold uppercase tracking-wider shadow-xs backdrop-blur-md">
-            <span className="size-1.5 rounded-full bg-sky-500 animate-pulse" />
-            Flagship ERP
-          </span>
-        </div>
-        {/* Top-right click affordance */}
-        <div className="absolute top-2.5 right-2.5 z-10 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-          <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-sky-500 text-white text-[10px] font-bold shadow-xs">
-            Open <ExternalLink size={10} />
-          </span>
-        </div>
         {/* Bottom light theme frosted scrim */}
         <div className="absolute inset-x-0 bottom-0 p-3.5 bg-gradient-to-t from-white via-white/95 to-transparent pt-8 text-slate-900 pointer-events-none">
           <div className="flex items-center justify-between">
@@ -80,17 +66,6 @@ const SUFFIX_SOFTWARE_ITEMS: SpatialCardItem[] = [
           className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
           draggable={false}
         />
-        <div className="absolute top-2.5 left-2.5 z-10">
-          <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-white/95 border border-sky-200/90 text-[#0072bc] text-[10px] font-extrabold uppercase tracking-wider shadow-xs backdrop-blur-md">
-            <span className="size-1.5 rounded-full bg-emerald-500 animate-pulse" />
-            Live Telemetry
-          </span>
-        </div>
-        <div className="absolute top-2.5 right-2.5 z-10 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-          <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-emerald-500 text-white text-[10px] font-bold shadow-xs">
-            Open <ExternalLink size={10} />
-          </span>
-        </div>
         <div className="absolute inset-x-0 bottom-0 p-3.5 bg-gradient-to-t from-white via-white/95 to-transparent pt-8 text-slate-900 pointer-events-none">
           <div className="flex items-center justify-between">
             <div className="text-[13px] font-black text-slate-900 tracking-tight leading-tight line-clamp-1">
@@ -120,17 +95,6 @@ const SUFFIX_SOFTWARE_ITEMS: SpatialCardItem[] = [
           className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
           draggable={false}
         />
-        <div className="absolute top-2.5 left-2.5 z-10">
-          <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-white/95 border border-sky-200/90 text-[#0072bc] text-[10px] font-extrabold uppercase tracking-wider shadow-xs backdrop-blur-md">
-            <span className="size-1.5 rounded-full bg-indigo-500 animate-pulse" />
-            HR Tech
-          </span>
-        </div>
-        <div className="absolute top-2.5 right-2.5 z-10 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-          <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-indigo-500 text-white text-[10px] font-bold shadow-xs">
-            Open <ExternalLink size={10} />
-          </span>
-        </div>
         <div className="absolute inset-x-0 bottom-0 p-3.5 bg-gradient-to-t from-white via-white/95 to-transparent pt-8 text-slate-900 pointer-events-none">
           <div className="flex items-center justify-between">
             <div className="text-[13px] font-black text-slate-900 tracking-tight leading-tight line-clamp-1">
@@ -160,17 +124,6 @@ const SUFFIX_SOFTWARE_ITEMS: SpatialCardItem[] = [
           className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
           draggable={false}
         />
-        <div className="absolute top-2.5 left-2.5 z-10">
-          <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-white/95 border border-sky-200/90 text-[#0072bc] text-[10px] font-extrabold uppercase tracking-wider shadow-xs backdrop-blur-md">
-            <span className="size-1.5 rounded-full bg-amber-500 animate-pulse" />
-            Retail POS
-          </span>
-        </div>
-        <div className="absolute top-2.5 right-2.5 z-10 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-          <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-amber-500 text-white text-[10px] font-bold shadow-xs">
-            Open <ExternalLink size={10} />
-          </span>
-        </div>
         <div className="absolute inset-x-0 bottom-0 p-3.5 bg-gradient-to-t from-white via-white/95 to-transparent pt-8 text-slate-900 pointer-events-none">
           <div className="flex items-center justify-between">
             <div className="text-[13px] font-black text-slate-900 tracking-tight leading-tight line-clamp-1">
@@ -200,17 +153,6 @@ const SUFFIX_SOFTWARE_ITEMS: SpatialCardItem[] = [
           className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
           draggable={false}
         />
-        <div className="absolute top-2.5 left-2.5 z-10">
-          <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-white/95 border border-sky-200/90 text-[#0072bc] text-[10px] font-extrabold uppercase tracking-wider shadow-xs backdrop-blur-md">
-            <span className="size-1.5 rounded-full bg-violet-500 animate-pulse" />
-            Digital Commerce
-          </span>
-        </div>
-        <div className="absolute top-2.5 right-2.5 z-10 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-          <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-violet-500 text-white text-[10px] font-bold shadow-xs">
-            Open <ExternalLink size={10} />
-          </span>
-        </div>
         <div className="absolute inset-x-0 bottom-0 p-3.5 bg-gradient-to-t from-white via-white/95 to-transparent pt-8 text-slate-900 pointer-events-none">
           <div className="flex items-center justify-between">
             <div className="text-[13px] font-black text-slate-900 tracking-tight leading-tight line-clamp-1">
@@ -240,17 +182,6 @@ const SUFFIX_SOFTWARE_ITEMS: SpatialCardItem[] = [
           className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
           draggable={false}
         />
-        <div className="absolute top-2.5 left-2.5 z-10">
-          <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-white/95 border border-sky-200/90 text-[#0072bc] text-[10px] font-extrabold uppercase tracking-wider shadow-xs backdrop-blur-md">
-            <span className="size-1.5 rounded-full bg-cyan-600 animate-pulse" />
-            FinTech Trust
-          </span>
-        </div>
-        <div className="absolute top-2.5 right-2.5 z-10 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-          <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-cyan-600 text-white text-[10px] font-bold shadow-xs">
-            Open <ExternalLink size={10} />
-          </span>
-        </div>
         <div className="absolute inset-x-0 bottom-0 p-3.5 bg-gradient-to-t from-white via-white/95 to-transparent pt-8 text-slate-900 pointer-events-none">
           <div className="flex items-center justify-between">
             <div className="text-[13px] font-black text-slate-900 tracking-tight leading-tight line-clamp-1">
@@ -280,17 +211,6 @@ const SUFFIX_SOFTWARE_ITEMS: SpatialCardItem[] = [
           className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
           draggable={false}
         />
-        <div className="absolute top-2.5 left-2.5 z-10">
-          <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-white/95 border border-sky-200/90 text-[#0072bc] text-[10px] font-extrabold uppercase tracking-wider shadow-xs backdrop-blur-md">
-            <span className="size-1.5 rounded-full bg-blue-600 animate-pulse" />
-            Telecom ICX
-          </span>
-        </div>
-        <div className="absolute top-2.5 right-2.5 z-10 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-          <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-blue-600 text-white text-[10px] font-bold shadow-xs">
-            Open <ExternalLink size={10} />
-          </span>
-        </div>
         <div className="absolute inset-x-0 bottom-0 p-3.5 bg-gradient-to-t from-white via-white/95 to-transparent pt-8 text-slate-900 pointer-events-none">
           <div className="flex items-center justify-between">
             <div className="text-[13px] font-black text-slate-900 tracking-tight leading-tight line-clamp-1">
@@ -328,11 +248,6 @@ const SUFFIX_SOFTWARE_ITEMS: SpatialCardItem[] = [
           className="relative z-0 h-full w-full object-cover mix-blend-multiply transition-transform duration-700 group-hover:scale-105"
           draggable={false}
         />
-        <div className="absolute top-2.5 left-2.5 z-10">
-          <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-white/95 border border-sky-200/90 text-[#0072bc] text-[10px] font-bold tracking-wide shadow-xs backdrop-blur-md">
-            Enterprise AI
-          </span>
-        </div>
         <div className="absolute inset-x-0 bottom-0 p-3.5 bg-gradient-to-t from-white via-white/95 to-transparent pt-8 text-slate-900 pointer-events-none">
           <div className="flex items-center justify-between">
             <div className="text-[13px] font-bold text-slate-900 tracking-tight leading-tight line-clamp-1">
@@ -370,11 +285,6 @@ const SUFFIX_SOFTWARE_ITEMS: SpatialCardItem[] = [
           className="relative z-0 h-full w-full object-cover mix-blend-multiply transition-transform duration-700 group-hover:scale-105"
           draggable={false}
         />
-        <div className="absolute top-2.5 left-2.5 z-10">
-          <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-white/95 border border-sky-200/90 text-[#0072bc] text-[10px] font-bold tracking-wide shadow-xs backdrop-blur-md">
-            AI Analytics
-          </span>
-        </div>
         <div className="absolute inset-x-0 bottom-0 p-3.5 bg-gradient-to-t from-white via-white/95 to-transparent pt-8 text-slate-900 pointer-events-none">
           <div className="flex items-center justify-between">
             <div className="text-[13px] font-bold text-slate-900 tracking-tight leading-tight line-clamp-1">
@@ -412,11 +322,6 @@ const SUFFIX_SOFTWARE_ITEMS: SpatialCardItem[] = [
           className="relative z-0 h-full w-full object-cover mix-blend-multiply transition-transform duration-700 group-hover:scale-105"
           draggable={false}
         />
-        <div className="absolute top-2.5 left-2.5 z-10">
-          <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-white/95 border border-sky-200/90 text-[#0072bc] text-[10px] font-bold tracking-wide shadow-xs backdrop-blur-md">
-            Workflow AI
-          </span>
-        </div>
         <div className="absolute inset-x-0 bottom-0 p-3.5 bg-gradient-to-t from-white via-white/95 to-transparent pt-8 text-slate-900 pointer-events-none">
           <div className="flex items-center justify-between">
             <div className="text-[13px] font-bold text-slate-900 tracking-tight leading-tight line-clamp-1">

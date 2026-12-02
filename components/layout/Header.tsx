@@ -90,6 +90,7 @@ function Navigation({ pathname }: { pathname: string }) {
       onPointerLeave={(event) => {
         if (event.pointerType === "mouse") setDesktopMenu(null);
       }}
+      onMouseLeave={() => setDesktopMenu(null)}
       onBlur={(event) => {
         if (!event.currentTarget.contains(event.relatedTarget)) setDesktopMenu(null);
       }}
@@ -100,7 +101,10 @@ function Navigation({ pathname }: { pathname: string }) {
         className="pointer-events-none absolute inset-x-0 top-0 h-[2px] bg-gradient-to-r from-transparent via-[#0072bc]/45 to-transparent"
       />
       <div className="mx-auto flex h-[60px] w-[calc(100%-32px)] max-w-[1320px] items-center justify-between gap-3 lg:h-[68px] lg:w-[calc(100%-40px)]">
-        <div className="w-[130px] shrink-0 transition-transform duration-200 hover:scale-[1.02] [&_img]:h-auto [&_img]:w-full xl:w-[148px]">
+        <div
+          onMouseEnter={() => setDesktopMenu(null)}
+          className="w-[130px] shrink-0 transition-transform duration-200 hover:scale-[1.02] [&_img]:h-auto [&_img]:w-full xl:w-[148px]"
+        >
           <Logo priority />
         </div>
         <nav
@@ -183,7 +187,10 @@ function Navigation({ pathname }: { pathname: string }) {
               })}
           </ul>
         </nav>
-        <div className="hidden shrink-0 items-center gap-2 lg:inline-flex">
+        <div
+          onMouseEnter={() => setDesktopMenu(null)}
+          className="hidden shrink-0 items-center gap-2 lg:inline-flex"
+        >
           <Link
             href="/contact-sales"
             onClick={navigate}
@@ -225,11 +232,11 @@ function Navigation({ pathname }: { pathname: string }) {
             key={item.id}
             id={"desktop-" + item.id}
             hidden={desktopMenu !== item.id}
-            className="absolute inset-x-0 top-full hidden px-6 pb-4 lg:block"
+            className="pointer-events-none absolute inset-x-0 top-full hidden px-6 pb-4 lg:block"
             style={desktopMenu !== item.id ? { display: "none" } : undefined}
           >
             <div
-              className={`site-nav-panel mx-auto grid max-h-[calc(100dvh-104px)] ${item.id === "iot" || item.id === "ai"
+              className={`site-nav-panel pointer-events-auto mx-auto grid max-h-[calc(100dvh-104px)] ${item.id === "iot" || item.id === "ai"
                 ? "max-w-[920px] grid-cols-[290px_1fr]"
                 : "max-w-[1180px] grid-cols-[250px_1fr]"
                 } overflow-y-auto overscroll-contain rounded-[26px] border border-solid border-[#0072bc]/18 bg-white shadow-[0_28px_70px_-18px_rgba(0,104,181,.32)]`}

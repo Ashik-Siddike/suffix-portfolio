@@ -805,7 +805,7 @@ const SpatialCardCarousel = React.forwardRef<
       if (dragStartRef.current) {
         const dx = e.clientX - dragStartRef.current.x;
         const dy = e.clientY - dragStartRef.current.y;
-        if (Math.hypot(dx, dy) > 8) {
+        if (Math.hypot(dx, dy) > 14) {
           didDragRef.current = true;
         }
       }
@@ -913,7 +913,7 @@ const SpatialCardCarousel = React.forwardRef<
 
         {/* 3D Orbital Stage with GPU-accelerated pointer tilt */}
         <motion.div
-          className="relative flex h-full w-full items-center justify-center overflow-visible"
+          className="pointer-events-none relative flex h-full w-full items-center justify-center overflow-visible"
           style={{
             transformStyle: "preserve-3d",
             rotateX: shouldReduceMotion ? 0 : stageRotateX,
@@ -1008,7 +1008,7 @@ const SpatialCardCarousel = React.forwardRef<
                   willChange: "transform, opacity",
                 }}
                 className={cn(
-                  "group absolute aspect-[4/5] w-[210px] cursor-pointer overflow-visible text-left transition-shadow duration-500 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0072bc] focus-visible:ring-offset-2 sm:w-[270px] md:w-[300px]"
+                  "pointer-events-auto group absolute aspect-[4/5] w-[210px] cursor-pointer overflow-visible text-left transition-shadow duration-500 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0072bc] focus-visible:ring-offset-2 sm:w-[270px] md:w-[300px]"
                 )}
               >
                 {/* Isolated ambient float so orbital spring transitions never stutter */}

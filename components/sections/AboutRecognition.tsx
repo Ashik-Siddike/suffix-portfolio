@@ -196,7 +196,7 @@ export default function AboutRecognition() {
         <div className={stampStyles.heading} data-about-reveal="heading">
           <div>
             <span className={stampStyles.eyebrow}><span />Standards &amp; industry connections</span>
-            <h2 id="recognition-title">Quality, security<br />and service.</h2>
+            <h2 id="recognition-title">Quality, security<br /><em>and service.</em></h2>
           </div>
           <p>Explore the management standards and industry connections featured by Suffix IT, bringing quality, information security and IT service management into focus.</p>
         </div>
