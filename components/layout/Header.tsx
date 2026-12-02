@@ -84,8 +84,8 @@ function Navigation({ pathname }: { pathname: string }) {
     <header
       ref={root}
       className={`site-header !z-50 transition-all duration-300 ${scrolled
-          ? "!border-[#0072bc]/18 !bg-white/88 backdrop-blur-xl shadow-[0_10px_34px_-12px_rgba(0,114,188,0.24)]"
-          : "!border-[#0072bc]/10 !bg-white/75 backdrop-blur-lg shadow-[0_4px_20px_-14px_rgba(0,114,188,0.16)]"
+        ? "!border-[#0072bc]/18 !bg-white/88 backdrop-blur-xl shadow-[0_10px_34px_-12px_rgba(0,114,188,0.24)]"
+        : "!border-[#0072bc]/10 !bg-white/75 backdrop-blur-lg shadow-[0_4px_20px_-14px_rgba(0,114,188,0.16)]"
         }`}
       onPointerLeave={(event) => {
         if (event.pointerType === "mouse") setDesktopMenu(null);
@@ -122,10 +122,10 @@ function Navigation({ pathname }: { pathname: string }) {
                   >
                     <div
                       className={`relative flex items-center rounded-full transition-all duration-200 ${isActive
-                          ? "text-white"
-                          : isMenuOpen
-                            ? "bg-white text-[#0072bc] shadow-xs"
-                            : "text-[#0f2942] hover:bg-white/95 hover:text-[#0072bc] hover:shadow-xs"
+                        ? "text-white"
+                        : isMenuOpen
+                          ? "bg-white text-[#0072bc] shadow-xs"
+                          : "text-[#0f2942] hover:bg-white/95 hover:text-[#0072bc] hover:shadow-xs"
                         }`}
                     >
                       {isActive && (
@@ -166,8 +166,8 @@ function Navigation({ pathname }: { pathname: string }) {
                             }
                           }}
                           className={`relative z-10 mr-1 flex size-5 items-center justify-center rounded-full transition-colors duration-200 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--br)] ${isActive
-                              ? "text-white/90 hover:bg-white/20"
-                              : "hover:bg-[#0072bc]/10"
+                            ? "text-white/90 hover:bg-white/20"
+                            : "hover:bg-[#0072bc]/10"
                             }`}
                         >
                           <ChevronDown
@@ -230,8 +230,8 @@ function Navigation({ pathname }: { pathname: string }) {
           >
             <div
               className={`site-nav-panel mx-auto grid max-h-[calc(100dvh-104px)] ${item.id === "iot" || item.id === "ai"
-                  ? "max-w-[920px] grid-cols-[290px_1fr]"
-                  : "max-w-[1180px] grid-cols-[250px_1fr]"
+                ? "max-w-[920px] grid-cols-[290px_1fr]"
+                : "max-w-[1180px] grid-cols-[250px_1fr]"
                 } overflow-y-auto overscroll-contain rounded-[26px] border border-solid border-[#0072bc]/18 bg-white shadow-[0_28px_70px_-18px_rgba(0,104,181,.32)]`}
             >
               {/* Left Column Preview Card */}
@@ -300,13 +300,14 @@ function Navigation({ pathname }: { pathname: string }) {
               {/* Right Column Links */}
               <nav
                 aria-label={item.label + " submenu"}
-                className={`bg-white ${
-                  item.id === "iot" || item.id === "ai"
-                    ? "grid grid-cols-1 sm:grid-cols-2 gap-3 self-center p-6"
+                className={`bg-white ${item.id === "iot" || item.id === "ai"
+                  ? "grid grid-cols-1 sm:grid-cols-2 gap-3 self-center p-6"
+                  : item.id === "services"
+                    ? "grid grid-cols-1 md:grid-cols-3 gap-x-5 gap-y-5 p-6"
                     : item.children?.some((c) => c.group)
-                    ? "grid grid-cols-1 md:grid-cols-2 gap-x-6 gap-y-5 p-6"
-                    : "grid grid-cols-3 gap-x-2 gap-y-1 p-5"
-                }`}
+                      ? "grid grid-cols-1 md:grid-cols-2 gap-x-6 gap-y-5 p-6"
+                      : "grid grid-cols-3 gap-x-2 gap-y-1 p-5"
+                  }`}
               >
                 {item.children?.some((c) => c.group) ? (
                   Array.from(new Set(item.children.map((c) => c.group).filter(Boolean))).map((groupName) => (
@@ -329,16 +330,14 @@ function Navigation({ pathname }: { pathname: string }) {
                                 onClick={navigate}
                                 data-menu-link
                                 aria-current={selected ? (child.href.includes("#") ? "location" : "page") : undefined}
-                                className={`group flex items-center gap-3 rounded-xl px-2.5 py-2 transition-all duration-200 outline-offset-2 hover:translate-x-0.5 hover:bg-[#f0f7fe] focus-visible:outline focus-visible:outline-2 focus-visible:outline-[var(--br)] ${
-                                  selected ? "bg-[#e8f3fc] text-[var(--br)]" : "text-[var(--ink)]"
-                                }`}
+                                className={`group flex items-center gap-3 rounded-xl px-2.5 py-2 transition-all duration-200 outline-offset-2 hover:translate-x-0.5 hover:bg-[#f0f7fe] focus-visible:outline focus-visible:outline-2 focus-visible:outline-[var(--br)] ${selected ? "bg-[#e8f3fc] text-[var(--br)]" : "text-[var(--ink)]"
+                                  }`}
                               >
                                 <span
-                                  className={`flex size-8 shrink-0 items-center justify-center rounded-[10px] transition-colors duration-200 ${
-                                    selected
-                                      ? "bg-[var(--br)] text-white"
-                                      : "bg-[#e8f3fc] text-[var(--br)] group-hover:bg-white group-hover:shadow-sm"
-                                  }`}
+                                  className={`flex size-8 shrink-0 items-center justify-center rounded-[10px] transition-colors duration-200 ${selected
+                                    ? "bg-[var(--br)] text-white"
+                                    : "bg-[#e8f3fc] text-[var(--br)] group-hover:bg-white group-hover:shadow-sm"
+                                    }`}
                                 >
                                   <Icon name={child.icon} size={16} />
                                 </span>
@@ -371,8 +370,8 @@ function Navigation({ pathname }: { pathname: string }) {
                       >
                         <span
                           className={`flex size-10 shrink-0 items-center justify-center rounded-[12px] transition-colors duration-200 ${selected
-                              ? "bg-[var(--br)] text-white"
-                              : "bg-[#e8f3fc] text-[var(--br)] group-hover:bg-white shadow-sm"
+                            ? "bg-[var(--br)] text-white"
+                            : "bg-[#e8f3fc] text-[var(--br)] group-hover:bg-white shadow-sm"
                             }`}
                         >
                           <Icon name={child.icon} size={18} />
@@ -451,48 +450,48 @@ function Navigation({ pathname }: { pathname: string }) {
                     >
                       {item.children.some((c) => c.group)
                         ? Array.from(new Set(item.children.map((c) => c.group).filter(Boolean))).map((groupName) => (
-                            <li key={groupName} className="mt-2 first:mt-0">
-                              <div className="px-3 py-1 text-[10px] font-extrabold uppercase tracking-[0.14em] text-[#0072bc]/80">
-                                {groupName}
-                              </div>
-                              <ul className="grid list-none gap-1 p-0">
-                                {item.children
-                                  ?.filter((c) => c.group === groupName)
-                                  .map((child) => (
-                                    <li key={child.href}>
-                                      <Link
-                                        href={child.href}
-                                        onClick={navigate}
-                                        aria-current={isChildActive(child, pathname, hash) ? "location" : undefined}
-                                        className={`flex min-h-11 items-center gap-3 rounded-xl px-3 py-2.5 text-xs leading-[1.5] focus-visible:outline focus-visible:outline-2 focus-visible:outline-[var(--br)] ${isChildActive(child, pathname, hash)
-                                            ? "bg-[#e8f3fc] font-semibold text-[var(--br)]"
-                                            : "text-[#17162a]/70"
-                                          }`}
-                                      >
-                                        <Icon name={child.icon} size={15} className="shrink-0 text-[var(--br)]" />
-                                        {child.label}
-                                      </Link>
-                                    </li>
-                                  ))}
-                              </ul>
-                            </li>
-                          ))
+                          <li key={groupName} className="mt-2 first:mt-0">
+                            <div className="px-3 py-1 text-[10px] font-extrabold uppercase tracking-[0.14em] text-[#0072bc]/80">
+                              {groupName}
+                            </div>
+                            <ul className="grid list-none gap-1 p-0">
+                              {item.children
+                                ?.filter((c) => c.group === groupName)
+                                .map((child) => (
+                                  <li key={child.href}>
+                                    <Link
+                                      href={child.href}
+                                      onClick={navigate}
+                                      aria-current={isChildActive(child, pathname, hash) ? "location" : undefined}
+                                      className={`flex min-h-11 items-center gap-3 rounded-xl px-3 py-2.5 text-xs leading-[1.5] focus-visible:outline focus-visible:outline-2 focus-visible:outline-[var(--br)] ${isChildActive(child, pathname, hash)
+                                        ? "bg-[#e8f3fc] font-semibold text-[var(--br)]"
+                                        : "text-[#17162a]/70"
+                                        }`}
+                                    >
+                                      <Icon name={child.icon} size={15} className="shrink-0 text-[var(--br)]" />
+                                      {child.label}
+                                    </Link>
+                                  </li>
+                                ))}
+                            </ul>
+                          </li>
+                        ))
                         : item.children.map((child) => (
-                            <li key={child.href}>
-                              <Link
-                                href={child.href}
-                                onClick={navigate}
-                                aria-current={isChildActive(child, pathname, hash) ? "location" : undefined}
-                                className={`flex min-h-11 items-center gap-3 rounded-xl px-3 py-2.5 text-xs leading-[1.5] focus-visible:outline focus-visible:outline-2 focus-visible:outline-[var(--br)] ${isChildActive(child, pathname, hash)
-                                    ? "bg-[#e8f3fc] font-semibold text-[var(--br)]"
-                                    : "text-[#17162a]/70"
-                                  }`}
-                              >
-                                <Icon name={child.icon} size={15} className="shrink-0 text-[var(--br)]" />
-                                {child.label}
-                              </Link>
-                            </li>
-                          ))}
+                          <li key={child.href}>
+                            <Link
+                              href={child.href}
+                              onClick={navigate}
+                              aria-current={isChildActive(child, pathname, hash) ? "location" : undefined}
+                              className={`flex min-h-11 items-center gap-3 rounded-xl px-3 py-2.5 text-xs leading-[1.5] focus-visible:outline focus-visible:outline-2 focus-visible:outline-[var(--br)] ${isChildActive(child, pathname, hash)
+                                ? "bg-[#e8f3fc] font-semibold text-[var(--br)]"
+                                : "text-[#17162a]/70"
+                                }`}
+                            >
+                              <Icon name={child.icon} size={15} className="shrink-0 text-[var(--br)]" />
+                              {child.label}
+                            </Link>
+                          </li>
+                        ))}
                     </ul>
                   )}
                 </li>

@@ -22,13 +22,63 @@ interface TechGroup {
 
 const techGroups: TechGroup[] = [
   {
+    id: "backend",
+    label: "Backend",
+    summary: "Enterprise-grade APIs, core ERP engines, and high-concurrency backend services.",
+    pills: [
+      {
+        id: "spring-boot",
+        name: "Spring Boot",
+        tag: "Java · Microservices",
+        icon: (
+          <svg viewBox="0 0 24 24" className="w-4 h-4 fill-[#6DB33F]">
+            <path d="M21.8 11.4c-.3-2.5-1.3-4.9-2.8-6.9-.3.7-.7 1.3-1.2 1.8C16.2 4.9 14.2 4 12 4 7.6 4 4 7.6 4 12c0 1.9.7 3.7 1.8 5.1-.1-.6-.1-1.3.1-1.9.8-2.9 3.7-4.8 6.6-4.3 2 .3 3.7 1.7 4.4 3.6.3-.9.4-1.9.2-2.9-.5-2.6-2.8-4.6-5.5-4.6-3.1 0-5.6 2.5-5.6 5.6 0 1.1.3 2.1.9 3 1.4 2.1 4 3.4 6.7 3.2 4.6-.4 8.2-4.3 8.2-7.4z" />
+          </svg>
+        ),
+      },
+      {
+        id: "laravel",
+        name: "Laravel",
+        tag: "ERP · Portals",
+        icon: (
+          // eslint-disable-next-line @next/next/no-img-element
+          <img
+            src="/assets/Tech-we-use/Laravel-Logo.wine.png"
+            alt="Laravel"
+            className="w-4.5 h-4.5 object-contain"
+          />
+        ),
+      },
+      {
+        id: "codeigniter",
+        name: "CodeIgniter",
+        tag: "PHP · Web APIs",
+        icon: (
+          <svg viewBox="0 0 24 24" className="w-4 h-4 fill-[#EE4323]">
+            <path d="M12.5 2C9.6 5.1 7.3 8.2 7.3 12.1c0 3.2 2.2 5.9 5.3 6.7-.9-.9-1.4-2.1-1.4-3.4 0-2 1.3-3.7 2.8-4.9.1 1.3.7 2.4 1.7 3.1.8.6 1.3 1.5 1.3 2.5 0 1.3-.7 2.4-1.8 3 3-.9 5.1-3.6 5.1-6.9 0-4.2-3.2-7.5-7.8-10.2z" />
+          </svg>
+        ),
+      },
+      {
+        id: "rabbitmq",
+        name: "RabbitMQ",
+        tag: "Event Broker",
+        icon: (
+          <svg viewBox="0 0 24 24" className="w-4 h-4 fill-[#FF6600]">
+            <path d="M19.5 10.5h-4V4.8a1.3 1.3 0 0 0-2.6 0v5.7h-2.8V4.8a1.3 1.3 0 0 0-2.6 0v5.7H4.5A1.5 1.5 0 0 0 3 12v7.5A1.5 1.5 0 0 0 4.5 21h15a1.5 1.5 0 0 0 1.5-1.5V12a1.5 1.5 0 0 0-1.5-1.5zm-2 7a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3z" />
+          </svg>
+        ),
+      },
+    ],
+  },
+  {
     id: "frontend",
-    label: "Frontend & UI",
-    summary: "Fast, accessible web portals, ERP dashboards, and client interfaces.",
+    label: "Frontend & UI/UX",
+    summary: "Fast, accessible web portals, ERP dashboards, and Figma-driven UI systems.",
     pills: [
       {
         id: "react",
-        name: "React 19",
+        name: "React.js",
         tag: "ERP · HCM",
         icon: (
           <svg viewBox="-11.5 -10.23174 23 20.46348" className="w-4 h-4">
@@ -80,125 +130,37 @@ const techGroups: TechGroup[] = [
           </svg>
         ),
       },
-    ],
-  },
-  {
-    id: "backend",
-    label: "Backend & APIs",
-    summary: "High-concurrency billing engines, payroll runs, and REST/gRPC APIs.",
-    pills: [
       {
-        id: "nodejs",
-        name: "Node.js",
-        tag: "FFMS · IoT",
-        icon: (
-          <svg viewBox="0 0 24 24" className="w-4 h-4 fill-[#5FA04E]">
-            <path d="M12 10.157c-.452 0-.825.132-1.121.396-.296.264-.444.627-.444 1.089 0 .445.148.802.444 1.07.296.268.669.402 1.121.402.453 0 .826-.134 1.12-.402.295-.268.442-.625.442-1.07 0-.462-.147-.825-.442-1.089-.294-.264-.667-.396-1.12-.396zm0-10.157L1.608 6v12L12 24l10.392-6V6L12 0z" />
-          </svg>
-        ),
-      },
-      {
-        id: "laravel",
-        name: "Laravel",
-        tag: "ERP · CRM",
-        icon: (
-          // eslint-disable-next-line @next/next/no-img-element
-          <img
-            src="/assets/Tech-we-use/Laravel-Logo.wine.png"
-            alt="Laravel"
-            className="w-4.5 h-4.5 object-contain"
-          />
-        ),
-      },
-      {
-        id: "dotnet",
-        name: ".NET Core",
-        tag: "Payroll · PF",
-        icon: (
-          <svg viewBox="0 0 24 24" className="w-4 h-4 fill-[#512BD4]">
-            <path d="M3.167 7.566v8.748h1.023v-6.325a8.98 8.98 0 0 0-.049-1.2h.038a2.91 2.91 0 0 0 .279.547l4.497 6.978h1.257V7.566H9.19v6.152a9.26 9.26 0 0 0 .062 1.286h-.023c-.055-.105-.173-.3-.356-.585L4.496 7.566zm9.315 0v8.748h4.65l.005-.96H13.53v-3.033h3.158V11.4h-3.158V8.492h3.388v-.926z" />
-          </svg>
-        ),
-      },
-      {
-        id: "python",
-        name: "Python",
-        tag: "AI · Analytics",
+        id: "figma",
+        name: "Figma",
+        tag: "UI/UX Design",
         icon: (
           <svg viewBox="0 0 24 24" className="w-4 h-4">
-            <path
-              fill="#3776AB"
-              d="M11.9 2c-2.6 0-2.4 1.1-2.4 1.1v2h4.9v.7H7.6S4.3 5.4 4.3 9.7s2.8 4.1 2.8 4.1h1.7v-2s-.1-2.8 2.7-2.8h4.7s2.6.1 2.6-2.5V3.9S19.2 2 11.9 2zm-1.6 1.2c.5 0 .9.4.9.9s-.4.9-.9.9-.9-.4-.9-.9.4-.9.9-.9z"
-            />
-            <path
-              fill="#FFD43B"
-              d="M12.1 22c2.6 0 2.4-1.1 2.4-1.1v-2H9.6v-.7h6.8s3.3.4 3.3-3.9-2.8-4.1-2.8-4.1h-1.7v2s.1 2.8-2.7 2.8H7.8s-2.6-.1-2.6 2.5v2.6S4.8 22 12.1 22zm1.6-1.2c-.5 0-.9-.4-.9-.9s.4-.9.9-.9.9.4.9.9-.4.9-.9.9z"
-            />
+            <path fill="#F24E1E" d="M8.5 2h3.5v6.5H8.5a3.25 3.25 0 0 1 0-6.5z" />
+            <path fill="#FF7262" d="M12 2h3.5a3.25 3.25 0 0 1 0 6.5H12V2z" />
+            <path fill="#A259FF" d="M8.5 8.5H12V15H8.5a3.25 3.25 0 0 1 0-6.5z" />
+            <path fill="#1ABCFE" d="M15.5 8.5a3.25 3.25 0 1 1 0 6.5 3.25 3.25 0 0 1 0-6.5z" />
+            <path fill="#0ACF83" d="M8.5 15H12v3.25a3.25 3.25 0 1 1-3.5-3.25z" />
           </svg>
         ),
       },
     ],
   },
   {
-    id: "mobile",
-    label: "Mobile & Offline",
-    summary: "Offline-first field force, biometric attendance, and smart retail apps.",
+    id: "databases",
+    label: "Databases",
+    summary: "ACID financial ledgers, high-volume relational stores, NoSQL, and Redis caching.",
     pills: [
       {
-        id: "flutter",
-        name: "Flutter",
-        tag: "FFMS · HCM",
+        id: "oracle",
+        name: "Oracle",
+        tag: "Enterprise DB",
         icon: (
-          // eslint-disable-next-line @next/next/no-img-element
-          <img
-            src="/assets/Tech-we-use/Flutter Logo - Colored - 833x1024 - zonalogo.com.png"
-            alt="Flutter"
-            className="w-4 h-4 object-contain"
-          />
-        ),
-      },
-      {
-        id: "kotlin",
-        name: "Kotlin",
-        tag: "Android · POS",
-        icon: (
-          <svg viewBox="0 0 24 24" className="w-4 h-4">
-            <linearGradient id="ktGrad" x1="0%" y1="100%" x2="100%" y2="0%">
-              <stop offset="0%" stopColor="#E44857" />
-              <stop offset="50%" stopColor="#C711E1" />
-              <stop offset="100%" stopColor="#7F52FF" />
-            </linearGradient>
-            <path fill="url(#ktGrad)" d="M22 22H2V2h20L12 12l10 10z" />
+          <svg viewBox="0 0 24 24" className="w-4 h-4 fill-[#F80000]">
+            <path d="M7.5 7A5 5 0 0 0 7.5 17h9a5 5 0 0 0 0-10h-9zm0 2.5h9a2.5 2.5 0 0 1 0 5h-9a2.5 2.5 0 0 1 0-5z" />
           </svg>
         ),
       },
-      {
-        id: "swift",
-        name: "iOS Swift",
-        tag: "iPhone · iPad",
-        icon: (
-          <svg viewBox="0 0 24 24" className="w-4 h-4 fill-[#F05138]">
-            <path d="M21.985 16.512c-.122.408-.298.803-.523 1.167-.893 1.448-2.616 2.138-4.267 1.841-.864-.155-1.64-.598-2.43-.967-2.634-1.227-5.84-1.368-8.606-.379-.556.198-1.106.453-1.691.477-.527.022-1.051-.182-1.454-.52-.402-.337-.68-.8-.808-1.31-.252-1.007.147-2.094.889-2.815.742-.722 1.797-1.106 2.833-1.175 1.375-.091 2.742.264 4.006.814-2.186-1.91-4.13-4.132-5.736-6.555-.181-.274-.353-.571-.391-.897-.038-.326.088-.682.369-.854.27-.166.625-.11.908.03 2.55 1.258 4.828 3.047 6.727 5.171-.918-1.674-1.694-3.428-2.315-5.235-.118-.344-.223-.719-.113-1.066.11-.347.493-.603.854-.549.28.042.502.253.681.472 2.405 2.948 4.212 6.382 5.291 10.045.286.973.504 1.985.468 2.999-.017.465-.09.929-.226 1.375z" />
-          </svg>
-        ),
-      },
-      {
-        id: "sqlite",
-        name: "SQLite",
-        tag: "Offline Sync",
-        icon: (
-          <svg viewBox="0 0 24 24" className="w-4 h-4 fill-[#003B57]">
-            <path d="M12 2C6.48 2 2 3.79 2 6v12c0 2.21 4.48 4 10 4s10-1.79 10-4V6c0-2.21-4.48-4-10-4zm0 2c4.42 0 8 1.12 8 2.5S16.42 9 12 9 4 7.88 4 6.5 7.58 4 12 4zM4 9.54c1.91.9 4.78 1.46 8 1.46s6.09-.56 8-1.46V12c0 1.38-3.58 2.5-8 2.5S4 13.38 4 12V9.54zm0 5.5c1.91.9 4.78 1.46 8 1.46s6.09-.56 8-1.46V18c0 1.38-3.58 2.5-8 2.5S4 19.38 4 18v-2.96z" />
-          </svg>
-        ),
-      },
-    ],
-  },
-  {
-    id: "data-cloud",
-    label: "Database & Cloud",
-    summary: "ACID financial ledgers, Redis caching, AWS clusters, and Docker.",
-    pills: [
       {
         id: "postgres",
         name: "PostgreSQL",
@@ -206,6 +168,16 @@ const techGroups: TechGroup[] = [
         icon: (
           <svg viewBox="0 0 24 24" className="w-4 h-4 fill-[#336791]">
             <path d="M17.5 2C15 2 13.2 3.3 12 4.6 10.8 3.3 9 2 6.5 2 3.5 2 2 4.6 2 7.5c0 3.7 2.2 7.8 4.4 9.6.8.7 1.8.8 2.6.2.7-.5 1.1-1.3 1.5-2.1.5.2 1 .3 1.5.3s1-.1 1.5-.3c.4.8.8 1.6 1.5 2.1.8.6 1.8.5 2.6-.2 2.2-1.8 4.4-5.9 4.4-9.6C22 4.6 20.5 2 17.5 2z" />
+          </svg>
+        ),
+      },
+      {
+        id: "sql-server",
+        name: "SQL Server",
+        tag: "MS SQL",
+        icon: (
+          <svg viewBox="0 0 24 24" className="w-4 h-4 fill-[#CC2927]">
+            <path d="M12 2C6.5 2 3 3.6 3 5.8v12.4C3 20.4 6.5 22 12 22s9-1.6 9-3.8V5.8C21 3.6 17.5 2 12 2zm0 2c4.2 0 7 1.1 7 1.8S16.2 7.6 12 7.6 5 6.5 5 5.8 7.8 4 12 4zm-7 5.3c1.8.8 4.3 1.3 7 1.3s5.2-.5 7-1.3v2.5c-1.8.8-4.3 1.3-7 1.3s-5.2-.5-7-1.3V9.3zm0 5.5c1.8.8 4.3 1.3 7 1.3s5.2-.5 7-1.3v2.5c0 .7-2.8 1.8-7 1.8s-7-1.1-7-1.8v-2.5z" />
           </svg>
         ),
       },
@@ -223,28 +195,32 @@ const techGroups: TechGroup[] = [
         ),
       },
       {
+        id: "mongodb",
+        name: "MongoDB",
+        tag: "NoSQL",
+        icon: (
+          <svg viewBox="0 0 24 24" className="w-4 h-4 fill-[#47A248]">
+            <path d="M12 2s-5 5.6-5 10.6c0 3.7 2.1 6.3 4.4 7.4v2h1.2v-2c2.3-1.1 4.4-3.7 4.4-7.4C17 7.6 12 2 12 2z" />
+          </svg>
+        ),
+      },
+      {
         id: "redis",
         name: "Redis",
-        tag: "OTP · Cache",
+        tag: "Cache · OTP",
         icon: (
           <svg viewBox="0 0 24 24" className="w-4 h-4 fill-[#DC382D]">
             <path d="M12 2L2 6.5 12 11l10-4.5L12 2zm0 7.5L2 14l10 4.5L22 14l-10-4.5zm0 5L2 19l10 4.5L22 19l-10-4.5z" />
           </svg>
         ),
       },
-      {
-        id: "aws",
-        name: "AWS Cloud",
-        tag: "Multi-AZ",
-        icon: (
-          // eslint-disable-next-line @next/next/no-img-element
-          <img
-            src="/assets/Tech-we-use/Amazon_Web_Services-Logo.wine.png"
-            alt="AWS"
-            className="w-4.5 h-4.5 object-contain"
-          />
-        ),
-      },
+    ],
+  },
+  {
+    id: "devops-cloud",
+    label: "DevOps & Cloud",
+    summary: "Containerized deployments, multi-cloud infrastructure, observability, and CI/CD pipelines.",
+    pills: [
       {
         id: "docker",
         name: "Docker",
@@ -255,51 +231,158 @@ const techGroups: TechGroup[] = [
           </svg>
         ),
       },
+      {
+        id: "kubernetes",
+        name: "Kubernetes",
+        tag: "Orchestration",
+        icon: (
+          <svg viewBox="0 0 24 24" className="w-4 h-4 fill-[#326CE5]">
+            <path d="M12 2L3.5 6.9v10.2L12 22l8.5-4.9V6.9L12 2zm0 3.2l5.6 3.2v6.4L12 18l-5.6-3.2V8.4L12 5.2zm0 2.6a4.2 4.2 0 1 0 0 8.4 4.2 4.2 0 0 0 0-8.4z" />
+          </svg>
+        ),
+      },
+      {
+        id: "aws",
+        name: "AWS",
+        tag: "Cloud",
+        icon: (
+          // eslint-disable-next-line @next/next/no-img-element
+          <img
+            src="/assets/Tech-we-use/Amazon_Web_Services-Logo.wine.png"
+            alt="AWS"
+            className="w-4.5 h-4.5 object-contain"
+          />
+        ),
+      },
+      {
+        id: "azure",
+        name: "Azure",
+        tag: "Cloud",
+        icon: (
+          <svg viewBox="0 0 24 24" className="w-4 h-4 fill-[#0078D4]">
+            <path d="M13.05 4.24L6.56 18.05 2 18l5.09-8.76 5.96-5zm1.13 1.48L10.9 14.9l6.3 3.1-5.2-12.28zM5.67 19l14.33-.01-4.8-2.55L5.67 19z" />
+          </svg>
+        ),
+      },
+      {
+        id: "gcp",
+        name: "GCP",
+        tag: "Cloud",
+        icon: (
+          <svg viewBox="0 0 24 24" className="w-4 h-4 fill-[#4285F4]">
+            <path d="M16.9 10.2A5.5 5.5 0 0 0 6.5 8.7 4.5 4.5 0 0 0 6 17.5h11a3.8 3.8 0 0 0-.1-7.3z" />
+          </svg>
+        ),
+      },
+      {
+        id: "ansible",
+        name: "Ansible",
+        tag: "Automation",
+        icon: (
+          <svg viewBox="0 0 24 24" className="w-4 h-4 fill-[#EE0000]">
+            <path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm4.2 14.8l-5.9-4.7-2 4.7H6.7l4.7-10.6h1.3l4.7 10.6h-1.2z" />
+          </svg>
+        ),
+      },
+      {
+        id: "jenkins",
+        name: "Jenkins",
+        tag: "CI/CD",
+        icon: (
+          <svg viewBox="0 0 24 24" className="w-4 h-4 fill-[#D24939]">
+            <path d="M12 2a6 6 0 0 0-6 6c0 2.1 1.1 3.9 2.7 5L6 21h12l-2.7-8A6 6 0 0 0 18 8a6 6 0 0 0-6-6zm0 3a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5z" />
+          </svg>
+        ),
+      },
+      {
+        id: "gitlab-cicd",
+        name: "GitLab CI/CD",
+        tag: "Pipelines",
+        icon: (
+          <svg viewBox="0 0 24 24" className="w-4 h-4 fill-[#FC6D26]">
+            <path d="M22.65 14.39L12 22.13 1.35 14.39a.84.84 0 0 1-.3-.94l1.22-3.78 2.44-7.51A.42.42 0 0 1 4.82 2a.43.43 0 0 1 .58 0 .42.42 0 0 1 .11.18l2.44 7.49h8.1l2.44-7.51A.42.42 0 0 1 18.6 2a.43.43 0 0 1 .58 0 .42.42 0 0 1 .11.18l2.44 7.51L23 13.45a.84.84 0 0 1-.35.94z" />
+          </svg>
+        ),
+      },
+      {
+        id: "grafana",
+        name: "Grafana",
+        tag: "Dashboards",
+        icon: (
+          <svg viewBox="0 0 24 24" className="w-4 h-4 fill-[#F46800]">
+            <path d="M12 3a9 9 0 1 0 9 9c0-.8-.1-1.6-.3-2.3l-2.3 1.1a6.5 6.5 0 1 1-3.1-4.5l1.3-2.2A8.9 8.9 0 0 0 12 3zm5.5 2.5a2 2 0 1 0 0 4 2 2 0 0 0 0-4z" />
+          </svg>
+        ),
+      },
+      {
+        id: "prometheus",
+        name: "Prometheus",
+        tag: "Metrics · Alerts",
+        icon: (
+          <svg viewBox="0 0 24 24" className="w-4 h-4 fill-[#E6522C]">
+            <path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm0 17.2a4.8 4.8 0 0 1-4.3-2.6h8.6A4.8 4.8 0 0 1 12 19.2zm-4.5-4.3c-.4-1.5.4-3.1 1.4-4.3.2 1.2.9 2 1.5 2.5-.2-1.8.4-3.7 1.6-5.2 1.2 1.5 1.8 3.4 1.6 5.2.6-.5 1.3-1.3 1.5-2.5 1 1.2 1.8 2.8 1.4 4.3H7.5z" />
+          </svg>
+        ),
+      },
     ],
   },
   {
-    id: "iot-ai",
-    label: "IoT, Telecom & AI",
-    summary: "Industrial telemetry, SIP/WebRTC voice, and applied AI workflows.",
+    id: "android",
+    label: "Android & Mobile",
+    summary: "Native Android, Jetpack Compose, and cross-platform Kotlin Multiplatform apps.",
     pills: [
       {
-        id: "mqtt",
-        name: "MQTT & Modbus",
-        tag: "Energy IoT",
+        id: "kotlin",
+        name: "Kotlin",
+        tag: "Android",
         icon: (
-          <svg viewBox="0 0 24 24" className="w-4 h-4 fill-[#660066]">
-            <path d="M3 20v-4a1 1 0 0 1 1 1v3H3zm5 0v-8a1 1 0 0 1 1 1v7H8zm5 0V8a1 1 0 0 1 1 1v11h-1zm5 0V4a1 1 0 0 1 1 1v15h-1z" />
+          <svg viewBox="0 0 24 24" className="w-4 h-4">
+            <linearGradient id="ktGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+              <stop offset="0%" stopColor="#E44857" />
+              <stop offset="50%" stopColor="#C711E1" />
+              <stop offset="100%" stopColor="#7F52FF" />
+            </linearGradient>
+            <path fill="url(#ktGrad)" d="M22 22H2V2h20L12 12l10 10z" />
           </svg>
         ),
       },
       {
-        id: "webrtc",
-        name: "WebRTC & SIP",
-        tag: "Call Center",
+        id: "java",
+        name: "Java",
+        tag: "Android · Core",
         icon: (
-          <svg viewBox="0 0 24 24" className="w-4 h-4 fill-[#333333]">
-            <circle cx="12" cy="12" r="3" fill="#0072bc" />
-            <path d="M12 4a8 8 0 0 1 8 8h-2a6 6 0 0 0-6-6V4zm0-3c6.075 0 11 4.925 11 11h-2a9 9 0 0 0-9-9V1z" fill="#38bdf8" />
+          <svg viewBox="0 0 24 24" className="w-4 h-4 fill-[#EA2D2E]">
+            <path d="M8.8 18.4s-.9.5.6.7c1.9.2 2.9.2 5-.2 0 0 .6.4 1.3.7-4.7 2-10.6-.1-6.9-1.2zm-.6-2.5s-1 .7.5.9c2 .2 3.6.2 6.4-.3 0 0 .4.4 1 .6-5.6 1.6-11.8.1-7.9-1.2zM13.5 11c1.1 1.3-.3 2.5-.3 2.5s2.9-1.5 1.6-3.4c-1.2-1.7-2.2-2.6 2.9-5.5 0 0-8 2-4.2 6.4z" />
           </svg>
         ),
       },
       {
-        id: "github",
-        name: "GitHub Actions",
-        tag: "CI/CD",
+        id: "android-sdk",
+        name: "Android SDK",
+        tag: "Native APIs",
         icon: (
-          <svg viewBox="0 0 24 24" className="w-4 h-4 fill-[#181717]">
-            <path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" />
+          <svg viewBox="0 0 24 24" className="w-4 h-4 fill-[#3DDC84]">
+            <path d="M17.6 9.48l1.84-3.18a.4.4 0 0 0-.15-.54.4.4 0 0 0-.54.15L16.9 9.13A11.3 11.3 0 0 0 12 8c-1.75 0-3.4.4-4.9 1.13L5.25 5.91a.4.4 0 0 0-.54-.15.4.4 0 0 0-.15.54L6.4 9.48A9.8 9.8 0 0 0 2 17h20a9.8 9.8 0 0 0-4.4-7.52zM8 14a1 1 0 1 1 0-2 1 1 0 0 1 0 2zm8 0a1 1 0 1 1 0-2 1 1 0 0 1 0 2z" />
           </svg>
         ),
       },
       {
-        id: "openai",
-        name: "LLM Pipelines",
-        tag: "AI Agents",
+        id: "jetpack-compose",
+        name: "Jetpack Compose",
+        tag: "Modern UI",
         icon: (
-          <svg viewBox="0 0 24 24" className="w-4 h-4 fill-[#0f172a]">
-            <path d="M22.282 9.821a5.985 5.985 0 0 0-.516-4.91 6.046 6.046 0 0 0-6.51-2.9A6.065 6.065 0 0 0 4.981 4.18a5.985 5.985 0 0 0-3.998 2.9 6.046 6.046 0 0 0 .743 7.097 5.98 5.98 0 0 0 .51 4.911 6.051 6.051 0 0 0 6.515 2.9A5.985 5.985 0 0 0 13.26 24a6.056 6.056 0 0 0 5.772-4.206 5.99 5.99 0 0 0 3.997-2.9 6.056 6.056 0 0 0-.747-7.073zM13.26 22.43a4.476 4.476 0 0 1-2.876-1.04l.141-.081 4.779-2.758a.795.795 0 0 0 .392-.681v-6.737l2.02 1.168a.071.071 0 0 1 .038.052v5.583a4.504 4.504 0 0 1-4.494 4.494zM3.6 18.304a4.47 4.47 0 0 1-.535-3.014l.142.085 4.783 2.759a.771.771 0 0 0 .78 0l5.843-3.369v2.332a.08.08 0 0 1-.033.062L9.74 19.95a4.5 4.5 0 0 1-6.14-1.646zM2.34 7.896a4.485 4.485 0 0 1 2.366-1.973V11.6a.766.766 0 0 0 .388.676l5.815 3.355-2.02 1.168a.076.076 0 0 1-.071 0l-4.83-2.786A4.504 4.504 0 0 1 2.34 7.896zm16.597 3.855l-5.833-3.387L15.119 7.2a.076.076 0 0 1 .071 0l4.83 2.791a4.494 4.494 0 0 1-.676 8.105v-5.678a.79.79 0 0 0-.407-.667zm2.01-3.023l-.141-.085-4.774-2.782a.776.776 0 0 0-.785 0L9.409 9.23V6.897a.066.066 0 0 1 .028-.061l4.83-2.787a4.5 4.5 0 0 1 6.68 4.66zm-12.64 4.135l-2.02-1.164a.08.08 0 0 1-.038-.057V6.075a4.5 4.5 0 0 1 7.375-3.453l-.142.08L8.704 5.46a.795.795 0 0 0-.393.681zm1.097-2.365l2.602-1.5 2.607 1.5v2.999l-2.597 1.5-2.607-1.5z" />
+          <svg viewBox="0 0 24 24" className="w-4 h-4 fill-[#4285F4]">
+            <path d="M12 2L4 6.5v11L12 22l8-4.5v-11L12 2zm0 3.4l5 2.8v5.6L12 16.6l-5-2.8V8.2L12 5.4z" />
+          </svg>
+        ),
+      },
+      {
+        id: "kmp",
+        name: "Kotlin Multiplatform",
+        tag: "Android & iOS",
+        icon: (
+          <svg viewBox="0 0 24 24" className="w-4 h-4 fill-[#7F52FF]">
+            <path d="M3 3h8.5L3 11.5V3zm0 11.5L14.5 3H21l-9 9 9 9H3v-6.5z" />
           </svg>
         ),
       },
@@ -735,12 +818,11 @@ export default function TechGravityShowcase() {
           </div>
         </div>
 
-        {/* Main 2-Column Layout: Left Stacked Vertical Categories + Loader | Right Physics Arena */}
-        <div className="grid gap-6 lg:grid-cols-[0.78fr_1.22fr] lg:items-center min-h-[270px] sm:min-h-[290px]">
-          {/* Left Column: Vertical Column Category Switcher + 3-Second Loader Underneath */}
-          <div className="flex flex-col gap-2.5 text-left pr-0 lg:pr-4 max-w-[360px] w-full mx-auto lg:mx-0">
-            {/* Vertical Column Category List (One above another with smooth sliding active pill) */}
-            <div className="flex flex-col gap-1.5">
+        {/* Main 2-Column Layout: Left Stacked Vertical Categories | Right Physics Arena */}
+        <div className="grid gap-6 lg:grid-cols-[0.76fr_1.24fr] lg:items-center min-h-[300px] sm:min-h-[330px]">
+          {/* Left Column: Vertical Column Category Switcher with Embedded Background Progress */}
+          <div className="flex flex-col gap-3 text-left pr-0 lg:pr-4 max-w-[380px] w-full mx-auto lg:mx-0">
+            <div className="flex flex-col gap-2">
               {techGroups.map((group, idx) => {
                 const isActive = idx === activeIndex;
                 return (
@@ -752,56 +834,56 @@ export default function TechGravityShowcase() {
                       setIsClickPaused(true);
                       setLoaderTick((t) => t + 1);
                     }}
-                    className={`group relative flex items-center justify-between rounded-xl px-4 py-2 text-left text-xs sm:text-[13px] font-bold transition-colors duration-200 cursor-pointer ${
+                    className={`group relative overflow-hidden flex items-center justify-between rounded-2xl px-5 py-2.5 text-left text-[14.5px] sm:text-[15.5px] font-bold tracking-tight transition-all duration-200 cursor-pointer ${
                       isActive
-                        ? "text-[#005a9e]"
-                        : "bg-white/12 text-white hover:bg-white/20 border border-white/20"
+                        ? "text-[#004e89] shadow-[0_14px_30px_-8px_rgba(0,28,68,0.38)]"
+                        : "bg-white/12 text-white/95 hover:bg-white/20 border border-white/20"
                     }`}
                   >
                     {isActive && (
-                      <motion.span
-                        layoutId="techActiveCategoryPill"
-                        transition={{ type: "spring", stiffness: 380, damping: 30 }}
-                        className="absolute inset-0 rounded-xl bg-white shadow-[0_10px_24px_-6px_rgba(0,35,80,0.3)]"
+                      <>
+                        <motion.span
+                          layoutId="techActiveCategoryPill"
+                          transition={{ type: "spring", stiffness: 380, damping: 30 }}
+                          className="absolute inset-0 rounded-2xl bg-white"
+                          aria-hidden="true"
+                        />
+                        {/* Animated Background Progress Fill inside Active Category */}
+                        <span
+                          key={`${activeIndex}-${loaderTick}-${isPaused ? "paused" : "run"}`}
+                          aria-hidden="true"
+                          className="absolute inset-0 z-[1] rounded-2xl bg-gradient-to-r from-[#bae6fd]/65 via-[#7dd3fc]/45 to-[#38bdf8]/35 origin-left pointer-events-none"
+                          style={{
+                            animation: isPaused
+                              ? "none"
+                              : `techBarFill ${CYCLE_MS}ms linear forwards`,
+                            transform: isPaused ? "scaleX(0)" : undefined,
+                          }}
+                        />
+                      </>
+                    )}
+                    <span className="relative z-10 flex items-center gap-2.5">
+                      <span
+                        className={`size-2 rounded-full transition-colors duration-200 ${
+                          isActive ? "bg-[#0072bc]" : "bg-sky-200/60 group-hover:bg-white"
+                        }`}
                         aria-hidden="true"
                       />
-                    )}
-                    <span className="relative z-10">{group.label}</span>
-                    <span
-                      className={`relative z-10 font-mono text-[10px] transition-colors duration-200 ${
-                        isActive ? "text-[#0072bc]" : "text-sky-200/80"
-                      }`}
-                    >
-                      0{idx + 1}
+                      <span>{group.label}</span>
                     </span>
+                    {isActive && isPaused && (
+                      <span className="relative z-10 text-[10px] font-bold uppercase tracking-wider text-[#0072bc]/80 bg-[#e8f3fc] px-2 py-0.5 rounded-full">
+                        Paused
+                      </span>
+                    )}
                   </button>
                 );
               })}
             </div>
 
-            {/* 3-Second Loader Directly Underneath the Category Stack */}
-            <div className="flex items-center gap-3 pt-1">
-              <div className="flex-1 h-1.5 rounded-full bg-white/20 overflow-hidden">
-                <div
-                  key={`${activeIndex}-${loaderTick}-${isPaused ? "paused" : "run"}`}
-                  className="h-full w-full rounded-full bg-white origin-left"
-                  style={{
-                    animation: isPaused
-                      ? "none"
-                      : `techBarFill ${CYCLE_MS}ms linear forwards`,
-                    transform: isPaused ? "scaleX(0)" : undefined,
-                  }}
-                />
-              </div>
-              <span className="text-[11px] font-mono font-bold text-sky-100 shrink-0">
-                0{activeIndex + 1} / 0{techGroups.length}
-                {isPaused ? " · Paused" : ""}
-              </span>
-            </div>
-
             {/* Slingshot Micro Hint */}
-            <div className="flex items-center gap-2 text-[11px] font-semibold text-sky-100/85">
-              <span className="grid size-4 place-items-center rounded-full bg-white/20 text-xs text-white">
+            <div className="flex items-center gap-2.5 pt-1 text-xs font-medium text-sky-100/90">
+              <span className="grid size-5 shrink-0 place-items-center rounded-full bg-white/20 text-xs text-white">
                 ✦
               </span>
               <span>Drag any pill over the text &amp; release to test the elastic slingshot!</span>
@@ -815,7 +897,7 @@ export default function TechGravityShowcase() {
               tabIndex={-1}
               onMouseEnter={() => setIsArenaHovered(true)}
               onMouseLeave={() => setIsArenaHovered(false)}
-              className="relative w-full min-h-[260px] sm:min-h-[280px] overflow-visible bg-transparent select-none outline-none"
+              className="relative w-full min-h-[300px] sm:min-h-[330px] overflow-visible bg-transparent select-none outline-none"
             >
               {/* Elastic Rubber Band SVG */}
               <svg
@@ -854,7 +936,7 @@ export default function TechGravityShowcase() {
                       }}
                       draggable={false}
                       onDragStart={(e) => e.preventDefault()}
-                      className={`pointer-events-auto absolute top-0 left-0 flex w-fit cursor-grab touch-none items-center whitespace-nowrap will-change-transform active:cursor-grabbing gap-2.5 rounded-full bg-white py-2 pr-3.5 pl-2.5 border border-white/90 select-none ${
+                      className={`pointer-events-auto absolute top-0 left-0 flex w-fit cursor-grab touch-none items-center whitespace-nowrap will-change-transform active:cursor-grabbing gap-2.5 rounded-full bg-white py-2 pr-4 pl-2.5 border border-white/95 select-none ${
                         isHeld
                           ? "z-50 scale-105 shadow-[0_16px_30px_rgba(0,114,188,0.38)]"
                           : "shadow-[0_6px_18px_rgba(0,35,80,0.16)]"
@@ -867,11 +949,8 @@ export default function TechGravityShowcase() {
                       <span className="grid size-7 shrink-0 place-items-center rounded-full bg-[#f0f7fe] p-1">
                         {pill.icon}
                       </span>
-                      <span className="text-xs sm:text-[13px] font-extrabold text-[#061c32]">
+                      <span className="text-[13px] sm:text-[14px] font-extrabold text-[#061c32] tracking-tight">
                         {pill.name}
-                      </span>
-                      <span className="text-[10px] font-mono font-bold text-slate-400">
-                        {pill.tag}
                       </span>
                     </li>
                   );

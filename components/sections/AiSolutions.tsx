@@ -45,9 +45,10 @@ export default function AiSolutions() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.25 }}
           transition={{ duration: 0.55, ease: easeOutSmooth }}
-          className="text-center mx-auto mb-8 sm:mb-10 flex flex-col items-center [&_.sh]:mb-0 [&_.sh_h2]:text-[28px] sm:[&_.sh_h2]:text-[34px] lg:[&_.sh_h2]:text-[40px] [&_.sh_h2]:font-bold [&_.sh_h2]:leading-[1.2]"
+          className="text-center mx-auto mb-8 sm:mb-10 flex flex-col items-center [&_.sh]:mb-0"
         >
           <SectionHeader
+            eyebrow="AI-Driven Software Engineering"
             text="Our engineers pair human expertise with AI to automate, optimize, and ship enterprise software faster."
           >
             AI-Driven <em>Development</em> Excellence

@@ -1695,9 +1695,12 @@ footer a:hover {
 }
 
 @keyframes ctaGlowPulse {
-   0%, 100% {
+
+   0%,
+   100% {
       box-shadow: 0 0 20px rgba(0, 114, 188, .5), 0 14px 30px -10px rgba(0, 114, 188, .7)
    }
+
    50% {
       box-shadow: 0 0 32px rgba(14, 165, 233, .78), 0 16px 36px -8px rgba(0, 114, 188, .85)
    }
@@ -1707,9 +1710,11 @@ footer a:hover {
    0% {
       left: -65%;
    }
+
    38% {
       left: 135%;
    }
+
    100% {
       left: 135%;
    }
@@ -1728,12 +1733,10 @@ footer a:hover {
    left: -65%;
    width: 46%;
    height: 140%;
-   background: linear-gradient(
-      90deg,
-      transparent 0%,
-      rgba(255, 255, 255, 0.48) 50%,
-      transparent 100%
-   );
+   background: linear-gradient(90deg,
+         transparent 0%,
+         rgba(255, 255, 255, 0.48) 50%,
+         transparent 100%);
    transform: skewX(-22deg);
    pointer-events: none;
    animation: demoSweepReflect 3.4s cubic-bezier(0.4, 0, 0.2, 1) infinite;
@@ -1741,12 +1744,10 @@ footer a:hover {
 
 .btn-demo-reflect:hover::after,
 .fab:hover::after {
-   background: linear-gradient(
-      90deg,
-      transparent 0%,
-      rgba(255, 255, 255, 0.68) 50%,
-      transparent 100%
-   );
+   background: linear-gradient(90deg,
+         transparent 0%,
+         rgba(255, 255, 255, 0.68) 50%,
+         transparent 100%);
    animation-duration: 1.5s;
 }
 
@@ -1762,12 +1763,10 @@ footer a:hover {
    left: -65%;
    width: 34%;
    height: 150%;
-   background: linear-gradient(
-      90deg,
-      transparent 0%,
-      rgba(255, 255, 255, 0.65) 50%,
-      transparent 100%
-   );
+   background: linear-gradient(90deg,
+         transparent 0%,
+         rgba(255, 255, 255, 0.65) 50%,
+         transparent 100%);
    transform: skewX(-22deg);
    pointer-events: none;
    animation: demoSweepReflect 4.2s cubic-bezier(0.4, 0, 0.2, 1) infinite;
@@ -4215,15 +4214,15 @@ h1 em {
 
 .ft-main-grid {
    display: grid;
-   grid-template-columns: 1.45fr 0.85fr 0.95fr 0.65fr 1.25fr;
-   gap: 28px;
+   grid-template-columns: 1.25fr 0.85fr 1.05fr 0.82fr 0.65fr 1.25fr;
+   gap: 22px;
    align-items: start
 }
 
-@media(max-width:1120px) {
+@media(max-width:1200px) {
    .ft-main-grid {
-      grid-template-columns: 1fr 1fr;
-      gap: 32px
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 28px
    }
 }
 
@@ -4232,13 +4231,16 @@ h1 em {
       grid-template-columns: 1fr 1fr;
       gap: 28px 20px
    }
+
    .ft-col-brand,
    .ft-col-badges {
       grid-column: 1 / -1
    }
+
    .cert-wrapper {
       max-width: 100%
    }
+
    .ft-bottom-bar {
       margin-top: 32px;
       padding-top: 20px
@@ -4317,7 +4319,7 @@ h1 em {
    letter-spacing: .06em;
    color: #fff;
    text-transform: uppercase;
-   margin-bottom: 22px
+   margin-bottom: 16px
 }
 
 .ft-contact-list {
@@ -4372,11 +4374,12 @@ h1 em {
    margin: 0;
    display: flex;
    flex-direction: column;
-   gap: 14px
+   gap: 8px
 }
 
 .ft-quick-links a {
-   font-size: 14px;
+   font-size: 13.5px;
+   line-height: 1.35;
    font-weight: 500;
    color: #a4c4d8;
    text-decoration: none;
@@ -4491,6 +4494,7 @@ h1 em {
       flex-direction: column;
       align-items: flex-start;
    }
+
    .ft-scroll-top {
       right: 174px;
       bottom: calc(20px + env(safe-area-inset-bottom, 0px));
@@ -4929,13 +4933,17 @@ section#hero {
    pointer-events: none;
    animation: ani 16s ease-in-out infinite;
 }
+
 /* Keep service and industry interactions calm for reduced-motion users. */
 @media (prefers-reduced-motion: reduce) {
-   .service-glass-section *, .industry-showcase * {
+
+   .service-glass-section *,
+   .industry-showcase * {
       animation: none !important;
       transition: none !important;
    }
-   .service-glass-section .group:hover > div {
+
+   .service-glass-section .group:hover>div {
       transform: none !important;
    }
 }
@@ -4964,25 +4972,26 @@ section#hero {
    left: -65%;
    width: 42%;
    height: 150%;
-   background: linear-gradient(
-      90deg,
-      transparent 0%,
-      rgba(255, 255, 255, 0.78) 50%,
-      transparent 100%
-   );
+   background: linear-gradient(90deg,
+         transparent 0%,
+         rgba(255, 255, 255, 0.78) 50%,
+         transparent 100%);
    transform: skewX(-22deg);
    pointer-events: none;
    animation: demoSweepReflect 3.6s cubic-bezier(0.4, 0, 0.2, 1) infinite;
 }
 
 @keyframes eyGlowPulse {
-   0%, 100% {
+
+   0%,
+   100% {
       box-shadow:
          5px 5px 0 rgba(0, 114, 188, .15),
          0 0 22px rgba(14, 165, 233, .28),
          0 10px 28px -10px rgba(0, 114, 188, .35);
       text-shadow: 0 0 14px rgba(14, 165, 233, .32);
    }
+
    50% {
       box-shadow:
          5px 5px 0 rgba(0, 114, 188, .22),
@@ -4997,7 +5006,7 @@ section#hero {
    animation: eyGlowPulse 2.8s ease-in-out infinite;
 }
 
-.section-heading > .ey.ey-animated {
+.section-heading>.ey.ey-animated {
    opacity: 1;
    transform: none;
    clip-path: none;
@@ -5005,7 +5014,7 @@ section#hero {
    transition: box-shadow 500ms ease, border-color 500ms ease, text-shadow 500ms ease;
 }
 
-.section-heading > .ey {
+.section-heading>.ey {
    opacity: 0;
    transform: translateY(20px) scale(0.9) perspective(600px) rotateX(16deg);
    clip-path: inset(0 100% 0 0);
@@ -5017,7 +5026,7 @@ section#hero {
       filter 540ms ease-out;
 }
 
-.section-heading > .ey::before {
+.section-heading>.ey::before {
    opacity: 0;
    transform: translate(12px, 8px) scale(0.4);
    transition:
@@ -5025,7 +5034,7 @@ section#hero {
       transform 560ms cubic-bezier(.34, 1.56, .64, 1) 220ms;
 }
 
-.section-heading > .ey::after {
+.section-heading>.ey::after {
    opacity: 0;
    transform: translate(-12px, -8px) scale(0.4);
    transition:
@@ -5033,22 +5042,22 @@ section#hero {
       transform 560ms cubic-bezier(.34, 1.56, .64, 1) 260ms;
 }
 
-.section-heading.in > .ey {
+.section-heading.in>.ey {
    opacity: 1;
    transform: translateY(0) scale(1) perspective(600px) rotateX(0deg);
    clip-path: inset(0 0% 0 0);
    filter: blur(0px);
 }
 
-.section-heading.in > .ey::before,
-.section-heading.in > .ey::after {
+.section-heading.in>.ey::before,
+.section-heading.in>.ey::after {
    opacity: 1;
    transform: translate(0, 0) scale(1);
 }
 
-.section-heading > h2,
-.section-heading > p:not(.ey),
-.section-heading > div {
+.section-heading>h2,
+.section-heading>p:not(.ey),
+.section-heading>div {
    opacity: 0;
    transform: translateY(16px);
    filter: blur(3px);
@@ -5058,27 +5067,45 @@ section#hero {
       filter 480ms ease-out;
 }
 
-.section-heading.in > h2,
-.section-heading.in > p:not(.ey),
-.section-heading.in > div {
+.section-heading.in>h2,
+.section-heading.in>p:not(.ey),
+.section-heading.in>div {
    opacity: 1;
    transform: translateY(0);
    filter: blur(0px);
 }
 
-.section-heading > h2 { transition-delay: 140ms; }
-.section-heading > p:not(.ey) { transition-delay: 240ms; }
+.section-heading>h2 {
+   transition-delay: 140ms;
+}
+
+.section-heading>p:not(.ey) {
+   transition-delay: 240ms;
+}
 
 #stats .rv-up {
    transform: translateY(14px);
    transition-duration: 550ms, 350ms;
 }
-#stats .rv-up.in { transform: translateY(0); }
+
+#stats .rv-up.in {
+   transform: translateY(0);
+}
 
 @media (prefers-reduced-motion: reduce) {
-   .rv, .rv-up, .rv-left, .rv-right, .rv-zoom, .rv-flip,
-   .section-heading > .ey, .section-heading > .ey::before, .section-heading > .ey::after,
-   .section-heading > h2, .section-heading > p:not(.ey), .section-heading > div,
+
+   .rv,
+   .rv-up,
+   .rv-left,
+   .rv-right,
+   .rv-zoom,
+   .rv-flip,
+   .section-heading>.ey,
+   .section-heading>.ey::before,
+   .section-heading>.ey::after,
+   .section-heading>h2,
+   .section-heading>p:not(.ey),
+   .section-heading>div,
    #stats .rv-up {
       opacity: 1 !important;
       transform: none !important;
@@ -5094,6 +5121,7 @@ section#hero {
    -ms-overflow-style: none;
    -webkit-overflow-scrolling: touch;
 }
+
 .no-scrollbar::-webkit-scrollbar {
    display: none;
 }

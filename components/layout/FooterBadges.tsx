@@ -74,11 +74,11 @@ const partnerRow: BadgeItem[] = [
     className: "img-fort",
   },
   {
-    src: "/assets/img/sophos.png",
-    alt: "Sophos",
-    width: 148,
-    height: 24,
-    className: "img-sophos",
+    src: "/assets/img/hpe.png",
+    alt: "Hewlett Packard Enterprise (HPE)",
+    width: 80,
+    height: 30,
+    className: "img-hpe",
   },
 ];
 

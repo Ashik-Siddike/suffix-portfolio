@@ -71,7 +71,7 @@ export default function Footer() {
                 </div>
               </div>
 
-              <div className="ft-contact-row">
+              <div className="ft-contact-row !items-center">
                 <div className="ft-icon-box">
                   <Icon name="mail" size={15} />
                 </div>
@@ -80,7 +80,7 @@ export default function Footer() {
                 </a>
               </div>
 
-              <div className="ft-contact-row">
+              <div className="ft-contact-row !items-center">
                 <div className="ft-icon-box">
                   <Icon name="phone" size={15} />
                 </div>
@@ -117,28 +117,63 @@ export default function Footer() {
             <h4 className="ft-title">PRODUCTS</h4>
             <ul className="ft-quick-links">
               <li><Link href="/products/rupantar-erp">Rupantar ERP</Link></li>
-              <li><Link href="/products/rupantar-hcm">Rupantar HCM</Link></li>
-              <li><Link href="/products/payroll-system">Payroll System</Link></li>
+              <li><Link href="/products/rupantar-hcm">HCM &amp; Payroll</Link></li>
               <li><Link href="/products/field-force">Field Force</Link></li>
-              <li><Link href="/products/smart-pos">Smart POS</Link></li>
-              <li><Link href="/products/interconnect-billing">Interconnect Billing</Link></li>
+              <li><Link href="/contact?solution=odms">Order &amp; Distributor</Link></li>
+              <li><Link href="/products/smart-pos">Smart POS &amp; Billing</Link></li>
+              <li><Link href="/contact?solution=call-center">Call Center</Link></li>
+              <li><Link href="/services/video-conferencing">Video Conferencing</Link></li>
+              <li className="pt-0.5">
+                <Link href="/products" className="!text-sky-300 hover:!text-white !font-semibold inline-flex items-center gap-1">
+                  View more products <span aria-hidden="true">&rarr;</span>
+                </Link>
+              </li>
             </ul>
           </div>
 
-          {/* Column 3: Services */}
+          {/* Column 3: AI Products & IoT Solution */}
+          <div className="ft-col ft-col-links">
+            <h4 className="ft-title">AI PRODUCTS</h4>
+            <ul className="ft-quick-links">
+              <li><Link href="/contact-sales?solution=ai-chatbot">AI Chatbot &amp; Virtual Assistant</Link></li>
+              <li><Link href="/contact-sales?solution=ai-bi">AI Business Intelligence (AI BI)</Link></li>
+              <li className="pt-0.5">
+                <Link href="/#ai-solutions" className="!text-sky-300 hover:!text-white !font-semibold inline-flex items-center gap-1">
+                  View more AI products <span aria-hidden="true">&rarr;</span>
+                </Link>
+              </li>
+            </ul>
+            <h4 className="ft-title mt-4">IOT SOLUTION</h4>
+            <ul className="ft-quick-links">
+              <li><Link href="/products/transformer-monitoring">Smart Transformer Monitoring</Link></li>
+              <li><Link href="/services/industrial-energy-monitoring">Industrial Energy Monitoring</Link></li>
+              <li className="pt-0.5">
+                <Link href="/services/iot-solutions" className="!text-sky-300 hover:!text-white !font-semibold inline-flex items-center gap-1">
+                  View more IoT services <span aria-hidden="true">&rarr;</span>
+                </Link>
+              </li>
+            </ul>
+          </div>
+
+          {/* Column 4: Services */}
           <div className="ft-col ft-col-links">
             <h4 className="ft-title">SERVICES</h4>
             <ul className="ft-quick-links">
               <li><Link href="/services/custom-software">Custom Software</Link></li>
-              <li><Link href="/services/web-ecommerce">Web &amp; E-commerce</Link></li>
+              <li><Link href="/services/mobile-apps">Mobile App Dev</Link></li>
               <li><Link href="/services/it-infrastructure">IT Infrastructure</Link></li>
-              <li><Link href="/services/it-ot-security">IT &amp; OT Security</Link></li>
+              <li><Link href="/services/storage-backup">Storage &amp; Backup</Link></li>
               <li><Link href="/services/system-integration">System Integration</Link></li>
-              <li><Link href="/services/industrial-energy-monitoring">Industrial Monitoring</Link></li>
+              <li><Link href="/services/dedicated-teams">BPO &amp; Staffing</Link></li>
+              <li className="pt-0.5">
+                <Link href="/services" className="!text-sky-300 hover:!text-white !font-semibold inline-flex items-center gap-1">
+                  View more services <span aria-hidden="true">&rarr;</span>
+                </Link>
+              </li>
             </ul>
           </div>
 
-          {/* Column 4: Quick Links */}
+          {/* Column 5: Company */}
           <div className="ft-col ft-col-links">
             <h4 className="ft-title">COMPANY</h4>
             <ul className="ft-quick-links">

@@ -21,7 +21,7 @@ export type InquirySolution = { id: string; label: string; category: InquiryCate
 const products: InquirySolution[] = homeProducts.map(product => ({
   id: product.id,
   label: product.title,
-  category: product.category === "consulting" ? "service-consulting" : product.category,
+  category: product.category,
   aliases: [product.actionHref.split("/").pop() ?? "", new URL(product.actionHref, "https://suffixit.com").searchParams.get("solution") ?? ""],
 }));
 

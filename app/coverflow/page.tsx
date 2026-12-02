@@ -9,11 +9,7 @@ const PRODUCT_COVERS: CoverFlowItem[] = [
     subtitle: "1,420 Reps Online • 99.2% GPS Geofence",
     src: "/assets/products/product-field-force-light.jpg",
   },
-  {
-    title: "Rupantar ERP Suite",
-    subtitle: "Central Inventory Sync • NBR VAT 9.1",
-    src: "/assets/products/product-erp-light.jpg",
-  },
+
   {
     title: "Enterprise HCM & Payroll",
     subtitle: "12,500+ Employees • Biometric Sync",

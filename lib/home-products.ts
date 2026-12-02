@@ -5,9 +5,9 @@ export const productTabs = [
   { id: "telecom", label: "Telecom", icon: "radio-tower" },
   { id: "sales", label: "Sales & Distribution", icon: "store" },
   { id: "ai", label: "AI-Products", icon: "sparkles" },
-  { id: "iot", label: "IoT Operations", icon: "cpu" },
+  { id: "iot", label: "IoT Solution", icon: "cpu" },
   { id: "digital", label: "Customised Solution", icon: "globe" },
-  { id: "consulting", label: "Consulting", icon: "target" },
+
 ] as const;
 
 export type FilterCategory = (typeof productTabs)[number]["id"];
@@ -28,7 +28,7 @@ export interface ProductItem {
 const portfolioProducts: ProductItem[] = [
   {
     "id": "erp-consulting",
-    "category": "consulting",
+    "category": "digital",
     "title": "ERP Consulting",
     "icon": "target",
     "description": "Plan ERP selection, configuration and rollout around your business processes and reporting needs.",
@@ -236,25 +236,6 @@ const portfolioProducts: ProductItem[] = [
     "actionHref": "/services/mobile-apps"
   },
   {
-    "id": "domain-hosting",
-    "category": "digital",
-    "title": "Domain & Hosting",
-    "icon": "cloud",
-    "description": "Support your online presence with domain services, hosting and infrastructure maintenance.",
-    "checklist": [
-      "Domain registration & management",
-      "Managed application hosting",
-      "Infrastructure monitoring & support"
-    ],
-    "techTags": [
-      "Domains",
-      "Hosting",
-      "Infrastructure"
-    ],
-    "actionLabel": "Explore Solution",
-    "actionHref": "/services/cloud-hosting"
-  },
-  {
     "id": "ai-chatbot",
     "category": "ai",
     "title": "AI Chatbot & Virtual Assistant",
@@ -338,7 +319,7 @@ export const homeProducts: ProductItem[] = [
       // 2. Rupantar ERP Suite
       {
         id: "erp",
-        category: "digital",
+        category: "enterprise",
         title: "Rupantar ERP Suite",
         icon: "layers",
         description:
@@ -407,11 +388,11 @@ export const homeProducts: ProductItem[] = [
         actionHref: "/products/ecommerce",
       },
 
-      // 6. Suffix Provident Fund
+      // 6. Provident Fund Management
       {
         id: "pf",
         category: "enterprise",
-        title: "Suffix Provident Fund",
+        title: "Provident Fund Management",
         icon: "landmark",
         description:
           "Statutory provident fund accounting: member ledgers, automated monthly interest accrual, loan against PF, and annual audit reports.",

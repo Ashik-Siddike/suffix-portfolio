@@ -18,7 +18,7 @@ const memberships = [
 const partnerships = [
   { name: "Cisco", image: "/assets/img/cisco.png", description: "Networking technology", category: "Partnership", detail: "" },
   { name: "Fortinet", image: "/assets/img/fortinet.png", description: "Cybersecurity technology", category: "Partnership", detail: "" },
-  { name: "Sophos", image: "/assets/img/sophos.png", description: "Cybersecurity technology", category: "Partnership", detail: "" },
+  { name: "HPE", image: "/assets/img/hpe.png", description: "Enterprise servers & cloud", category: "Partnership", detail: "" },
 ];
 const certifications = recognition.map((item, index) => ({
   name: item.title,
