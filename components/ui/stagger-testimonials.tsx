@@ -4,6 +4,7 @@ import React, { useState, useEffect, useCallback } from "react";
 import { ChevronLeft, ChevronRight, Star, Quote } from "lucide-react";
 import { cn } from "@/lib/utils";
 import EyebrowTitle from "@/components/ui/EyebrowTitle";
+import { TextHoverEffect } from "@/components/ui/TextHoverEffect";
 
 export const testimonials = [
   {
@@ -387,20 +388,13 @@ export function StaggerTestimonialsSection() {
       id="testimonials"
       className="relative py-16 md:py-24 overflow-hidden bg-gradient-to-b from-[#061c32] via-[#0a2947] to-[#061c32] text-white"
     >
-      {/* Background Giant Watermark Outlined Text "SUFFIX IT" */}
-      <div className="pointer-events-none absolute inset-x-0 top-6 flex justify-center overflow-hidden opacity-90 select-none z-0">
-        <span
-          className="text-[80px] sm:text-[120px] lg:text-[160px] font-black tracking-tighter text-transparent leading-none"
-          style={{
-            WebkitTextStroke: "1.5px rgba(56, 189, 248, 0.16)",
-          }}
-        >
-          SUFFIX IT
-        </span>
+      {/* Background Giant Interactive Cursor-Spotlight Outlined Text "SUFFIX IT" */}
+      <div className="absolute inset-x-0 top-2 sm:top-4 h-[140px] sm:h-[180px] lg:h-[210px] flex justify-center overflow-hidden select-none z-10 opacity-85">
+        <TextHoverEffect text="SUFFIX IT" className="max-w-5xl" />
       </div>
 
       {/* Centered Section Header Container */}
-      <div className="section-heading rv relative z-10 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 mb-8 text-center">
+      <div className="pointer-events-none section-heading rv relative z-20 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 mb-8 text-center">
         <EyebrowTitle text="Client Testimonials" />
         <h2 className="text-xl sm:text-2xl lg:text-[26px] font-semibold text-white tracking-tight leading-snug">
           Trusted by{" "}

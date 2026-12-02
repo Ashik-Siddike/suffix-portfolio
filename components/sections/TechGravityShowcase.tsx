@@ -2,6 +2,7 @@
 
 import React, { useEffect, useRef, useState } from "react";
 import Matter from "matter-js";
+import { motion, AnimatePresence } from "motion/react";
 import { RotateCcw, Sparkles } from "lucide-react";
 import EyebrowTitle from "@/components/ui/EyebrowTitle";
 
@@ -718,16 +719,27 @@ export default function TechGravityShowcase() {
               technology.
             </span>
           </h2>
-          <p className="mt-1.5 text-xs sm:text-sm text-white/90 font-normal max-w-xl">
-            {currentGroup.summary}
-          </p>
+          <div className="mt-1.5 min-h-[24px] flex items-center justify-center">
+            <AnimatePresence mode="wait">
+              <motion.p
+                key={currentGroup.id}
+                initial={{ opacity: 0, y: 6 }}
+                animate={{ opacity: 1, y: 0 }}
+                exit={{ opacity: 0, y: -6 }}
+                transition={{ duration: 0.24, ease: "easeOut" }}
+                className="text-xs sm:text-sm text-white/90 font-normal max-w-xl"
+              >
+                {currentGroup.summary}
+              </motion.p>
+            </AnimatePresence>
+          </div>
         </div>
 
         {/* Main 2-Column Layout: Left Stacked Vertical Categories + Loader | Right Physics Arena */}
         <div className="grid gap-6 lg:grid-cols-[0.78fr_1.22fr] lg:items-center min-h-[270px] sm:min-h-[290px]">
           {/* Left Column: Vertical Column Category Switcher + 3-Second Loader Underneath */}
           <div className="flex flex-col gap-2.5 text-left pr-0 lg:pr-4 max-w-[360px] w-full mx-auto lg:mx-0">
-            {/* Vertical Column Category List (One above another) */}
+            {/* Vertical Column Category List (One above another with smooth sliding active pill) */}
             <div className="flex flex-col gap-1.5">
               {techGroups.map((group, idx) => {
                 const isActive = idx === activeIndex;
@@ -740,15 +752,23 @@ export default function TechGravityShowcase() {
                       setIsClickPaused(true);
                       setLoaderTick((t) => t + 1);
                     }}
-                    className={`group flex items-center justify-between rounded-xl px-4 py-2 text-left text-xs sm:text-[13px] font-bold transition-all cursor-pointer ${
+                    className={`group relative flex items-center justify-between rounded-xl px-4 py-2 text-left text-xs sm:text-[13px] font-bold transition-colors duration-200 cursor-pointer ${
                       isActive
-                        ? "bg-white text-[#005a9e] shadow-[0_10px_24px_-6px_rgba(0,35,80,0.3)]"
-                        : "bg-white/12 text-white hover:bg-white/22 border border-white/20"
+                        ? "text-[#005a9e]"
+                        : "bg-white/12 text-white hover:bg-white/20 border border-white/20"
                     }`}
                   >
-                    <span>{group.label}</span>
+                    {isActive && (
+                      <motion.span
+                        layoutId="techActiveCategoryPill"
+                        transition={{ type: "spring", stiffness: 380, damping: 30 }}
+                        className="absolute inset-0 rounded-xl bg-white shadow-[0_10px_24px_-6px_rgba(0,35,80,0.3)]"
+                        aria-hidden="true"
+                      />
+                    )}
+                    <span className="relative z-10">{group.label}</span>
                     <span
-                      className={`font-mono text-[10px] ${
+                      className={`relative z-10 font-mono text-[10px] transition-colors duration-200 ${
                         isActive ? "text-[#0072bc]" : "text-sky-200/80"
                       }`}
                     >
