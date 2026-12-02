@@ -3,7 +3,7 @@
 import React, { useEffect, useRef, useState, useCallback, useMemo } from "react";
 import { motion } from "motion/react";
 import Icon from "@/components/ui/Icon";
-import EyebrowTitle from "@/components/ui/EyebrowTitle";
+import SectionHeader from "./SectionHeader";
 import styles from "./Products.module.css";
 import { homeProducts as allProducts, productTabs, type FilterCategory } from "@/lib/home-products";
 
@@ -136,15 +136,15 @@ export default function Products() {
     <section
       id="products"
       ref={containerRef}
-      className="relative bg-white scroll-mt-20"
+      className="relative bg-[#f8fbff] border-b border-[#e5eef8] scroll-mt-20"
       style={{ height: outerHeight }}
     >
       {/* Pinned Viewport Container on Desktop (when > 4 cards); Natural flow when <= 4 cards or Mobile */}
       <div
         className={
           isMobile || !needsHorizontalScroll
-            ? "relative w-full overflow-hidden flex flex-col justify-start gap-4 lg:gap-5 pt-[72px] sm:pt-[76px] lg:pt-[82px] pb-6 lg:pb-8"
-            : "sticky top-0 min-h-screen w-full overflow-hidden flex flex-col justify-start gap-4 lg:gap-5 pt-[72px] sm:pt-[76px] lg:pt-[82px] pb-4 sm:pb-5 lg:pb-6"
+            ? "relative w-full overflow-hidden flex flex-col justify-start gap-4 lg:gap-5 pt-12 md:pt-14 pb-8"
+            : "sticky top-0 min-h-screen w-full overflow-hidden flex flex-col justify-start gap-4 lg:gap-5 pt-12 md:pt-14 pb-6"
         }
       >
         {/* Ambient background glows */}
@@ -157,13 +157,10 @@ export default function Products() {
         <div className="w-full px-4 sm:px-8 lg:px-12 shrink-0">
           <div className="flex flex-col items-stretch justify-between gap-4 max-w-7xl mx-auto border-b border-[#e5eef8] pb-4">
             {/* Centered Header */}
-            <div className="section-heading rv text-center flex flex-col items-center">
-              <div className="flex items-center justify-center gap-2 mb-1.5">
-                <EyebrowTitle text="OUR PRODUCTS" />
-              </div>
-              <h2 className="text-xl sm:text-2xl lg:text-[26px] font-semibold tracking-tight text-slate-700">
-                Ready-made software
-              </h2>
+            <div className="[&_.sh]:mb-0">
+              <SectionHeader eyebrow="Our products">
+                Ready-made <em>software</em>
+              </SectionHeader>
             </div>
 
             <div className={styles.navigation}>
@@ -293,7 +290,7 @@ export default function Products() {
                   {/* Card Content Top */}
                   <div className="relative z-10">
                     {/* Header Row: Icon + Title */}
-                    <div className="flex items-center gap-3 mb-3.5">
+                    <div className="flex items-start gap-3 mb-3.5">
                       <div
                         className="w-9 h-9 xl:w-10 xl:h-10 rounded-xl text-white flex items-center justify-center shadow-md shrink-0 transition-transform duration-300 group-hover:scale-110 group-hover:-rotate-3"
                         style={{ background: `linear-gradient(135deg, ${shade.from}, ${shade.to})` }}
@@ -355,44 +352,6 @@ export default function Products() {
             })}
           </div>
         </div>
-
-        {/* ========================================================
-            BOTTOM BAR: INTERACTIVE TIMELINE SCRUBBER & SCROLL HINT
-           ======================================================== */}
-        {!isMobile && (
-          <div className="w-full px-4 sm:px-8 lg:px-12 shrink-0 min-h-[48px] flex items-center">
-            {needsHorizontalScroll ? (
-              <div className="w-full max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-3 pt-3 border-t border-[#e5eef8]">
-                {/* Progress Bar & Indicators */}
-                <div className="flex items-center gap-3 w-full sm:w-auto">
-                  <span className="text-xs font-mono font-black text-[#0072bc] min-w-[50px]">
-                    {String(totalCards ? activeCardIndex + 1 : 0).padStart(2, "0")} / {String(totalCards).padStart(2, "0")}
-                  </span>
-
-                  {/* Scrub Line */}
-                  <div className="w-48 sm:w-64 h-1.5 bg-[#e1edf9] rounded-full overflow-hidden shadow-inner">
-                    <div
-                      className="h-full bg-[#0072bc] transition-[width] duration-75 rounded-full"
-                      style={{ width: `${totalCards <= 1 ? (totalCards ? 100 : 0) : Math.max(8, horizontalRatio * 100)}%` }}
-                    />
-                  </div>
-
-                  <span className="text-[11px] text-[#838fa6] font-medium hidden md:inline truncate max-w-[200px]">
-                    {displayedProducts[activeCardIndex]?.title}
-                  </span>
-                </div>
-
-                {/* Scroll Direction / Status Hint */}
-                <div className="flex items-center gap-2 text-xs font-bold text-[#515978]">
-                  <span className="inline-flex items-center gap-1.5 text-[#0072bc] bg-[#f0f7fe] px-3 py-1 rounded-full border border-[#d2e4f7]">
-                    <span className="animate-pulse">⇄</span>
-                    <span>Scroll down to slide horizontally</span>
-                  </span>
-                </div>
-              </div>
-            ) : null}
-          </div>
-        )}
       </div>
     </section>
   );

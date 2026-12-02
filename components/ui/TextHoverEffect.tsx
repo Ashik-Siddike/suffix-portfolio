@@ -5,11 +5,15 @@ import React, { useRef, useState, useEffect } from "react";
 interface TextHoverEffectProps {
   text?: string;
   className?: string;
+  baseStroke?: string;
+  glowStroke?: string;
 }
 
 export function TextHoverEffect({
   text = "SUFFIX IT",
   className = "",
+  baseStroke = "rgba(255, 255, 255, 0.08)",
+  glowStroke = "#3cb4f0",
 }: TextHoverEffectProps) {
   const svgRef = useRef<SVGSVGElement>(null);
   const [cursor, setCursor] = useState<{ x: number; y: number } | null>(null);
@@ -86,7 +90,7 @@ export function TextHoverEffect({
           y="58%"
           textAnchor="middle"
           dominantBaseline="middle"
-          stroke="rgba(255, 255, 255, 0.08)"
+          stroke={baseStroke}
           strokeWidth="0.6"
           fill="transparent"
           className="ft-svg-base-text"
@@ -100,7 +104,7 @@ export function TextHoverEffect({
           y="58%"
           textAnchor="middle"
           dominantBaseline="middle"
-          stroke="#3cb4f0"
+          stroke={glowStroke}
           strokeWidth="0.85"
           fill="transparent"
           filter="url(#ftSubtleGlow)"

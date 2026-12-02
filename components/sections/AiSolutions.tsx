@@ -4,7 +4,7 @@ import React from "react";
 import Link from "next/link";
 import { motion } from "motion/react";
 import { ArrowRight } from "lucide-react";
-import EyebrowTitle from "@/components/ui/EyebrowTitle";
+import SectionHeader from "./SectionHeader";
 
 const aiMetrics = [
   {
@@ -35,7 +35,7 @@ export default function AiSolutions() {
   return (
     <section
       id="ai-solutions"
-      className="relative overflow-hidden bg-gradient-to-b from-[#eaf3fc] via-[#f3f8ff] to-[#e7f1fb] border-y border-[#d2e3f6] py-10 sm:py-14 scroll-mt-20"
+      className="relative overflow-hidden bg-gradient-to-b from-[#eaf3fc] via-[#f3f8ff] to-[#e7f1fb] border-y border-[#d2e3f6] py-12 md:py-14 scroll-mt-20"
       aria-label="AI-Driven Development"
     >
       <div className="w max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -45,20 +45,14 @@ export default function AiSolutions() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.25 }}
           transition={{ duration: 0.55, ease: easeOutSmooth }}
-          className="text-center max-w-2xl mx-auto mb-8 sm:mb-10 flex flex-col items-center"
+          className="text-center mx-auto mb-8 sm:mb-10 flex flex-col items-center [&_.sh]:mb-0 [&_.sh_h2]:text-[28px] sm:[&_.sh_h2]:text-[34px] lg:[&_.sh_h2]:text-[40px] [&_.sh_h2]:font-bold [&_.sh_h2]:leading-[1.2]"
         >
-          <EyebrowTitle text="AI Solutions" />
-          <h2 className="mt-2 text-2xl sm:text-3xl lg:text-[34px] font-black tracking-tight text-[#061c32] leading-[1.15]">
-            AI-Driven{" "}
-            <span className="font-serif italic font-normal text-[#0072bc]">
-              Development
-            </span>{" "}
-            Excellence
-          </h2>
-          <p className="mt-2 text-sm text-slate-600 leading-relaxed">
-            Our engineers pair human expertise with AI to automate, optimize, and ship enterprise software faster.
-          </p>
-          <div className="mt-4">
+          <SectionHeader
+            text="Our engineers pair human expertise with AI to automate, optimize, and ship enterprise software faster."
+          >
+            AI-Driven <em>Development</em> Excellence
+          </SectionHeader>
+          <div className="mt-5">
             <Link
               href="/contact-sales"
               className="btn-demo-reflect relative inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-[#004e89] via-[#0072bc] to-[#0284c7] px-6 py-2.5 text-xs sm:text-sm font-bold text-white shadow-[0_10px_24px_-6px_rgba(0,114,188,0.45)] hover:-translate-y-0.5 transition-all"

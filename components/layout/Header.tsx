@@ -300,42 +300,95 @@ function Navigation({ pathname }: { pathname: string }) {
               {/* Right Column Links */}
               <nav
                 aria-label={item.label + " submenu"}
-                className={`bg-white p-5 ${item.id === "iot" || item.id === "ai"
+                className={`bg-white ${
+                  item.id === "iot" || item.id === "ai"
                     ? "grid grid-cols-1 sm:grid-cols-2 gap-3 self-center p-6"
-                    : "grid grid-cols-3 gap-x-2 gap-y-1"
-                  }`}
+                    : item.children?.some((c) => c.group)
+                    ? "grid grid-cols-1 md:grid-cols-2 gap-x-6 gap-y-5 p-6"
+                    : "grid grid-cols-3 gap-x-2 gap-y-1 p-5"
+                }`}
               >
-                {item.children?.map((child) => {
-                  const selected = isChildActive(child, pathname, hash);
-                  return (
-                    <Link
-                      key={child.href}
-                      href={child.href}
-                      onClick={navigate}
-                      data-menu-link
-                      aria-current={selected ? (child.href.includes("#") ? "location" : "page") : undefined}
-                      className={`group flex items-start gap-3 rounded-[14px] px-3.5 py-4 transition-all duration-200 outline-offset-2 hover:-translate-y-0.5 hover:bg-[#f0f7fe] hover:shadow-[0_8px_20px_-10px_rgba(0,114,188,0.22)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-[var(--br)] ${selected ? "bg-[#e8f3fc] text-[var(--br)]" : "text-[var(--ink)]"
-                        }`}
-                    >
-                      <span
-                        className={`flex size-10 shrink-0 items-center justify-center rounded-[12px] transition-colors duration-200 ${selected
-                            ? "bg-[var(--br)] text-white"
-                            : "bg-[#e8f3fc] text-[var(--br)] group-hover:bg-white shadow-sm"
+                {item.children?.some((c) => c.group) ? (
+                  Array.from(new Set(item.children.map((c) => c.group).filter(Boolean))).map((groupName) => (
+                    <div key={groupName} className="min-w-0">
+                      <div className="flex items-center gap-2 px-2.5 pb-2 mb-1.5 border-b border-slate-100">
+                        <span className="size-1.5 rounded-full bg-[#0072bc]" aria-hidden="true" />
+                        <span className="text-[10.5px] font-extrabold uppercase tracking-[0.14em] text-[#0072bc]">
+                          {groupName}
+                        </span>
+                      </div>
+                      <div className="grid grid-cols-1 gap-0.5">
+                        {item.children
+                          ?.filter((c) => c.group === groupName)
+                          .map((child) => {
+                            const selected = isChildActive(child, pathname, hash);
+                            return (
+                              <Link
+                                key={child.href}
+                                href={child.href}
+                                onClick={navigate}
+                                data-menu-link
+                                aria-current={selected ? (child.href.includes("#") ? "location" : "page") : undefined}
+                                className={`group flex items-center gap-3 rounded-xl px-2.5 py-2 transition-all duration-200 outline-offset-2 hover:translate-x-0.5 hover:bg-[#f0f7fe] focus-visible:outline focus-visible:outline-2 focus-visible:outline-[var(--br)] ${
+                                  selected ? "bg-[#e8f3fc] text-[var(--br)]" : "text-[var(--ink)]"
+                                }`}
+                              >
+                                <span
+                                  className={`flex size-8 shrink-0 items-center justify-center rounded-[10px] transition-colors duration-200 ${
+                                    selected
+                                      ? "bg-[var(--br)] text-white"
+                                      : "bg-[#e8f3fc] text-[var(--br)] group-hover:bg-white group-hover:shadow-sm"
+                                  }`}
+                                >
+                                  <Icon name={child.icon} size={16} />
+                                </span>
+                                <span className="min-w-0">
+                                  <span className="block text-[13px] font-bold leading-[1.3] text-[#062b43] group-hover:text-[var(--br)] transition-colors">
+                                    {child.label}
+                                  </span>
+                                  <span className="mt-0.5 block text-[11px] leading-[1.35] text-[#17162a]/60 truncate">
+                                    {child.description}
+                                  </span>
+                                </span>
+                              </Link>
+                            );
+                          })}
+                      </div>
+                    </div>
+                  ))
+                ) : (
+                  item.children?.map((child) => {
+                    const selected = isChildActive(child, pathname, hash);
+                    return (
+                      <Link
+                        key={child.href}
+                        href={child.href}
+                        onClick={navigate}
+                        data-menu-link
+                        aria-current={selected ? (child.href.includes("#") ? "location" : "page") : undefined}
+                        className={`group flex items-start gap-3 rounded-[14px] px-3.5 py-4 transition-all duration-200 outline-offset-2 hover:-translate-y-0.5 hover:bg-[#f0f7fe] hover:shadow-[0_8px_20px_-10px_rgba(0,114,188,0.22)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-[var(--br)] ${selected ? "bg-[#e8f3fc] text-[var(--br)]" : "text-[var(--ink)]"
                           }`}
                       >
-                        <Icon name={child.icon} size={18} />
-                      </span>
-                      <span className="min-w-0">
-                        <span className="block text-[13px] font-bold leading-[1.4] text-[#062b43] group-hover:text-[var(--br)] transition-colors">
-                          {child.label}
+                        <span
+                          className={`flex size-10 shrink-0 items-center justify-center rounded-[12px] transition-colors duration-200 ${selected
+                              ? "bg-[var(--br)] text-white"
+                              : "bg-[#e8f3fc] text-[var(--br)] group-hover:bg-white shadow-sm"
+                            }`}
+                        >
+                          <Icon name={child.icon} size={18} />
                         </span>
-                        <span className="mt-1 block text-[11px] leading-[1.6] text-[#17162a]/60">
-                          {child.description}
+                        <span className="min-w-0">
+                          <span className="block text-[13px] font-bold leading-[1.4] text-[#062b43] group-hover:text-[var(--br)] transition-colors">
+                            {child.label}
+                          </span>
+                          <span className="mt-1 block text-[11px] leading-[1.6] text-[#17162a]/60">
+                            {child.description}
+                          </span>
                         </span>
-                      </span>
-                    </Link>
-                  );
-                })}
+                      </Link>
+                    );
+                  })
+                )}
               </nav>
             </div>
           </div>
@@ -396,22 +449,50 @@ function Navigation({ pathname }: { pathname: string }) {
                       style={mobileGroup !== item.id ? { display: "none" } : undefined}
                       className="my-2 ml-5 grid list-none gap-1 border-0 border-l border-solid border-[#0072bc]/15 pl-3"
                     >
-                      {item.children.map((child) => (
-                        <li key={child.href}>
-                          <Link
-                            href={child.href}
-                            onClick={navigate}
-                            aria-current={isChildActive(child, pathname, hash) ? "location" : undefined}
-                            className={`flex min-h-11 items-center gap-3 rounded-xl px-3 py-2.5 text-xs leading-[1.5] focus-visible:outline focus-visible:outline-2 focus-visible:outline-[var(--br)] ${isChildActive(child, pathname, hash)
-                                ? "bg-[#e8f3fc] font-semibold text-[var(--br)]"
-                                : "text-[#17162a]/70"
-                              }`}
-                          >
-                            <Icon name={child.icon} size={15} className="shrink-0 text-[var(--br)]" />
-                            {child.label}
-                          </Link>
-                        </li>
-                      ))}
+                      {item.children.some((c) => c.group)
+                        ? Array.from(new Set(item.children.map((c) => c.group).filter(Boolean))).map((groupName) => (
+                            <li key={groupName} className="mt-2 first:mt-0">
+                              <div className="px-3 py-1 text-[10px] font-extrabold uppercase tracking-[0.14em] text-[#0072bc]/80">
+                                {groupName}
+                              </div>
+                              <ul className="grid list-none gap-1 p-0">
+                                {item.children
+                                  ?.filter((c) => c.group === groupName)
+                                  .map((child) => (
+                                    <li key={child.href}>
+                                      <Link
+                                        href={child.href}
+                                        onClick={navigate}
+                                        aria-current={isChildActive(child, pathname, hash) ? "location" : undefined}
+                                        className={`flex min-h-11 items-center gap-3 rounded-xl px-3 py-2.5 text-xs leading-[1.5] focus-visible:outline focus-visible:outline-2 focus-visible:outline-[var(--br)] ${isChildActive(child, pathname, hash)
+                                            ? "bg-[#e8f3fc] font-semibold text-[var(--br)]"
+                                            : "text-[#17162a]/70"
+                                          }`}
+                                      >
+                                        <Icon name={child.icon} size={15} className="shrink-0 text-[var(--br)]" />
+                                        {child.label}
+                                      </Link>
+                                    </li>
+                                  ))}
+                              </ul>
+                            </li>
+                          ))
+                        : item.children.map((child) => (
+                            <li key={child.href}>
+                              <Link
+                                href={child.href}
+                                onClick={navigate}
+                                aria-current={isChildActive(child, pathname, hash) ? "location" : undefined}
+                                className={`flex min-h-11 items-center gap-3 rounded-xl px-3 py-2.5 text-xs leading-[1.5] focus-visible:outline focus-visible:outline-2 focus-visible:outline-[var(--br)] ${isChildActive(child, pathname, hash)
+                                    ? "bg-[#e8f3fc] font-semibold text-[var(--br)]"
+                                    : "text-[#17162a]/70"
+                                  }`}
+                              >
+                                <Icon name={child.icon} size={15} className="shrink-0 text-[var(--br)]" />
+                                {child.label}
+                              </Link>
+                            </li>
+                          ))}
                     </ul>
                   )}
                 </li>

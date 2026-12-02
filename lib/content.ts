@@ -48,7 +48,7 @@ export const stats = [
     label: "Dedicated Software Engineers",
   },
   {
-    value: 500,
+    value: 5000,
     suffix: " sq ft",
     label: "Office Space",
   },

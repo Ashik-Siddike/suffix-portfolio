@@ -3,7 +3,7 @@
 import React, { useEffect, useRef, useState } from "react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
-import EyebrowTitle from "@/components/ui/EyebrowTitle";
+import SectionHeader from "./SectionHeader";
 
 if (typeof window !== "undefined") {
   gsap.registerPlugin(ScrollTrigger);
@@ -211,21 +211,20 @@ export default function Models() {
         {/* Circular Reveal Layer */}
         <div
           ref={portalRef}
-          className="relative z-10 w-full h-full flex items-center justify-center bg-[#e2edf7] pt-14 pb-10 md:pt-16 md:pb-12 will-change-[clip-path]"
+          className="relative z-10 w-full h-full flex items-center justify-center bg-[#e2edf7] py-12 md:py-14 will-change-[clip-path]"
         >
           {/* Inner Content Container - Viewport Fitted, Balanced & Slightly More Spacious */}
           <div
             className="w-full max-w-6xl xl:max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col justify-center"
           >
             {/* Compact Section Header */}
-            <div className="section-heading rv mb-6 lg:mb-7 text-center shrink-0">
-              <EyebrowTitle text="WHY WORK WITH SUFFIX IT" />
-              <h2 className="text-xl sm:text-2xl lg:text-[26px] leading-snug font-semibold text-slate-700 tracking-tight">
-                Four models, <span className="font-serif italic font-normal text-[#0072bc]">one</span> trusted partner
-              </h2>
-              <p className="text-xs sm:text-sm text-slate-500 mt-1 max-w-xl mx-auto">
-                Pick the engagement that matches your stage and budget.
-              </p>
+            <div className="shrink-0 [&_.sh]:mb-6 lg:[&_.sh]:mb-7">
+              <SectionHeader
+                eyebrow="Why work with Suffix IT"
+                text="Pick the engagement that matches your stage and budget."
+              >
+                Four models, <em>one</em> trusted partner
+              </SectionHeader>
             </div>
 
             {/* 2-Column Content Grid */}

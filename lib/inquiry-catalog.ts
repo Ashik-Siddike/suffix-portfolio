@@ -8,7 +8,7 @@ export const inquiryCategories = [
   { id: "telecom", label: "Telecom & Communication", group: "Products & Solutions" },
   { id: "sales", label: "Sales & Distribution", group: "Products & Solutions" },
   { id: "iot", label: "IoT Operations / Solutions", group: "Products & Solutions" },
-  { id: "digital", label: "Digital & Customer Solutions", group: "Products & Solutions" },
+  { id: "digital", label: "Customised Solution", group: "Products & Solutions" },
   { id: "ai", label: "AI-related Products", group: "Products & Solutions" },
   { id: "service-software", label: "Software, Apps & Digital Services", group: "Services" },
   { id: "service-infrastructure", label: "Cloud, Infrastructure & IoT Services", group: "Services" },
@@ -21,7 +21,7 @@ export type InquirySolution = { id: string; label: string; category: InquiryCate
 const products: InquirySolution[] = homeProducts.map(product => ({
   id: product.id,
   label: product.title,
-  category: product.category,
+  category: product.category === "consulting" ? "service-consulting" : product.category,
   aliases: [product.actionHref.split("/").pop() ?? "", new URL(product.actionHref, "https://suffixit.com").searchParams.get("solution") ?? ""],
 }));
 

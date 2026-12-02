@@ -6,8 +6,8 @@ export const productTabs = [
   { id: "sales", label: "Sales & Distribution", icon: "store" },
   { id: "ai", label: "AI-Products", icon: "sparkles" },
   { id: "iot", label: "IoT Operations", icon: "cpu" },
-  { id: "digital", label: "Customer Solutions", icon: "globe" },
-
+  { id: "digital", label: "Customised Solution", icon: "globe" },
+  { id: "consulting", label: "Consulting", icon: "target" },
 ] as const;
 
 export type FilterCategory = (typeof productTabs)[number]["id"];
@@ -28,7 +28,7 @@ export interface ProductItem {
 const portfolioProducts: ProductItem[] = [
   {
     "id": "erp-consulting",
-    "category": "enterprise",
+    "category": "consulting",
     "title": "ERP Consulting",
     "icon": "target",
     "description": "Plan ERP selection, configuration and rollout around your business processes and reporting needs.",
@@ -104,7 +104,7 @@ const portfolioProducts: ProductItem[] = [
   },
   {
     "id": "consumer-survey",
-    "category": "telecom",
+    "category": "sales",
     "title": "Consumer Contact & Survey",
     "icon": "users",
     "description": "Organise customer outreach, collect survey responses and turn feedback into useful reports.",
@@ -126,11 +126,11 @@ const portfolioProducts: ProductItem[] = [
     "category": "telecom",
     "title": "Video Conferencing",
     "icon": "video",
-    "description": "Connect teams and customers through online meetings and browser-based collaboration.",
+    "description": "Connect teams and customers through online video meetings, room scheduling, and browser-based collaboration.",
     "checklist": [
-      "Online video meeting rooms",
-      "Screen sharing & collaboration",
-      "Team & customer communication"
+      "Online video meeting rooms & scheduling",
+      "Room availability & occupancy tracking",
+      "Screen sharing & team communication"
     ],
     "techTags": [
       "Video Meetings",
@@ -193,25 +193,6 @@ const portfolioProducts: ProductItem[] = [
       "Fleet Operations",
       "Telematics",
       "Maintenance"
-    ],
-    "actionLabel": "Discuss This Solution",
-    "actionHref": "/contact"
-  },
-  {
-    "id": "meeting-room",
-    "category": "iot",
-    "title": "Meeting Room Management",
-    "icon": "monitor",
-    "description": "Organise room availability, reservations and meeting schedules for shared office spaces.",
-    "checklist": [
-      "Room availability & booking",
-      "Meeting schedule management",
-      "Room usage & occupancy reporting"
-    ],
-    "techTags": [
-      "Room Booking",
-      "Scheduling",
-      "Occupancy"
     ],
     "actionLabel": "Discuss This Solution",
     "actionHref": "/contact"
@@ -319,21 +300,6 @@ const portfolioProducts: ProductItem[] = [
     "actionHref": "/contact-sales?solution=ai-call-center"
   },
   {
-    "id": "ai-predictive",
-    "category": "ai",
-    "title": "AI Predictive Maintenance",
-    "icon": "bolt",
-    "description": "Detect transformer, generator, and industrial equipment anomalies before costly downtime occurs.",
-    "checklist": [
-      "Telemetry analysis from MQTT & Modbus",
-      "Early alerts on thermal drift & load spikes",
-      "Automated maintenance ticket scheduling"
-    ],
-    "techTags": ["Predictive AI", "Telemetry", "IoT"],
-    "actionLabel": "Explore Solution",
-    "actionHref": "/contact-sales?solution=ai-predictive"
-  },
-  {
     "id": "ai-agents",
     "category": "ai",
     "title": "AI Agent & Workflow Automation",
@@ -372,7 +338,7 @@ export const homeProducts: ProductItem[] = [
       // 2. Rupantar ERP Suite
       {
         id: "erp",
-        category: "enterprise",
+        category: "digital",
         title: "Rupantar ERP Suite",
         icon: "layers",
         description:
@@ -426,7 +392,7 @@ export const homeProducts: ProductItem[] = [
       // 5. Suffix E-commerce
       {
         id: "ecom",
-        category: "sales",
+        category: "digital",
         title: "Suffix E-commerce",
         icon: "shopping-cart",
         description:

@@ -713,9 +713,9 @@ export default function TechGravityShowcase() {
           </div>
 
           <EyebrowTitle text="Technology stack" />
-          <h2 className="mt-1.5 text-2xl sm:text-3xl lg:text-[36px] font-black leading-[1.12] tracking-[-0.03em] text-white drop-shadow-[0_2px_10px_rgba(0,30,65,0.25)]">
+          <h2 className="text-[clamp(20px,2vw,26px)] font-semibold leading-[1.35] tracking-[-0.4px] text-white drop-shadow-[0_2px_10px_rgba(0,30,65,0.25)]">
             Built on proven{" "}
-            <span className="text-sky-200 font-serif italic font-normal">
+            <span className="text-[1.08em] text-sky-200 font-serif italic font-normal">
               technology.
             </span>
           </h2>

@@ -1,0 +1,70 @@
+SUFFIX IT WEBSITE — ORGANIZED REVISION NOTES (ROUND 2)
+=======================================================
+* Global Rule: Use REAL images (Ecomatrix for Energy Monitoring, Sabbir Bhai for Call Center). Do NOT use third-party brand images like ZKTeco.
+
+1. NAVBAR (Products & AI)
+- Group Navbar "Products" dropdown by category with category headers above each group.
+- Hide/remove "AI Predictive Maintenance" from AI.
+
+2. OUR PRODUCTS — CATEGORY MOVES, RENAMES & REMOVALS
+- Rename "Customer Solution" -> "Customised Solution".
+- Move ERP -> Customised Solution.
+- Move Suffix E-commerce -> Customised Solution.
+- Move ERP Consulting -> Consulting.
+- Move Consulting / Consumer Survey -> Customised Solution.
+- Move Telecom Contact Survey -> Sales.
+- Move Video Conferencing -> Telecom (and move useful points from Meeting Room into Video Conferencing).
+- Remove "Meeting Room Management" card (remove from IoT).
+- Remove "AI Predictive Maintenance" card.
+
+3. AI SOLUTIONS SECTION
+- Remove the "AI Solutions" eyebrow label/name; keep a clean subtitle there instead.
+
+4. FIELD FORCE / MONITORING / CALL CENTER SECTION
+- Rename "Monitoring" tab -> "Energy Monitoring".
+- Use real Ecomatrix image for Energy Monitoring.
+- Use real Call Center image (Sabbir Bhai) for Call Center.
+
+5. CLIENT testimonial SECTION
+- Make the Clients section background white eith gradient at bottom.
+
+6. REAL IMAGES / THIRD-PARTY CLEANUP
+- Remove any ZKTeco or third-party branded images across product cards/pages and replace with real Suffix IT images.
+
+7. CONTACT & CONTACT SALES FORMS (/contact & /contact-sales)
+- Add "Organization Name" input field to the form.
+- Remove "Estimated Budget" and fix the /contact form issues.
+- Use the exact same unified form on both /contact and /contact-sales.
+
+8. SPACING
+- Keep margin and padding consistent across all sections.
+
+AI-Driven Development Excellence section a title lagbe na
+
+
+erp jabe customise solution A
+customer solution hobe na coustomise solution hobe 
+erp consulting a ashbe 
+consulting consumer servay customise solution Aai predictiv mantainens bad dite hobe ai te 
+iot theke miting room bad 
+oi khan theke kichu point video conferencing a dite hobe 
+shob jaygar margin pading same hote hobe
+ai solution nam bad dite hobe oi khane subtitle thakbe 
+Meeting Room Management card ta bad dite hobe 
+AI Predictive Maintenance bad dite hobe 
+claint er background ta white hobe 
+ei khane organanai estimitade budzet bad contact pageer form a probleme acha 
+same form contact form er ta 2 jaygay dite hobe
+Meeting Room Management card ta bad dite hobe 
+AI Predictive Maintenance bad dite hobe 
+claint er background ta white hobe 
+ei khane organanai estimitade budzet bad contact pageer form a probleme acha 
+same form contact form er ta 2 jaygay dite hobe
+nav bar er moddhe products category onujaiyi 
+upore heder thakbe 
+custom a jabe erp 
+telecomer cintact survay jabe sels a jabe 
+suffix e comerrce jabe customs a
+ai pridictive hide 
+video co cinfarencing telecom a thakbe iot theke bad jabe oicard er potit gulo 
+ei khane enargy monitoring hobe 

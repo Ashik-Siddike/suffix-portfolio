@@ -386,24 +386,29 @@ export function StaggerTestimonialsSection() {
   return (
     <section
       id="testimonials"
-      className="relative py-16 md:py-24 overflow-hidden bg-gradient-to-b from-[#061c32] via-[#0a2947] to-[#061c32] text-white"
+      className="relative py-12 md:py-14 overflow-hidden bg-gradient-to-b from-[#ffffff] via-[#f8fbff] to-[#dfeefc] text-[#0f172a]"
     >
       {/* Background Giant Interactive Cursor-Spotlight Outlined Text "SUFFIX IT" */}
       <div className="absolute inset-x-0 top-2 sm:top-4 h-[140px] sm:h-[180px] lg:h-[210px] flex justify-center overflow-hidden select-none z-10 opacity-85">
-        <TextHoverEffect text="SUFFIX IT" className="max-w-5xl" />
+        <TextHoverEffect
+          text="SUFFIX IT"
+          className="max-w-5xl"
+          baseStroke="rgba(0, 114, 188, 0.1)"
+          glowStroke="#0072bc"
+        />
       </div>
 
       {/* Centered Section Header Container */}
       <div className="pointer-events-none section-heading rv relative z-20 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 mb-8 text-center">
         <EyebrowTitle text="Client Testimonials" />
-        <h2 className="text-xl sm:text-2xl lg:text-[26px] font-semibold text-white tracking-tight leading-snug">
+        <h2 className="text-[clamp(20px,2vw,26px)] font-semibold text-[#334155] tracking-[-0.4px] leading-[1.35]">
           Trusted by{" "}
-          <span className="text-sky-300 font-serif italic font-normal">
+          <span className="text-[1.08em] text-[#0072bc] font-serif italic font-normal">
             market leaders
           </span>{" "}
           across Bangladesh
         </h2>
-        <p className="mt-2 text-slate-300 text-sm sm:text-base max-w-2xl mx-auto font-normal">
+        <p className="mt-3.5 text-[#475569] text-[17px] max-w-2xl mx-auto font-normal">
           Hear how enterprise directors, CTOs, and operational leaders
           accelerate their digital infrastructure with Suffix IT.
         </p>

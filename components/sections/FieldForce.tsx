@@ -5,7 +5,7 @@ import { featureHeading } from "@/lib/content";
 export default function FieldForce() {
   const [a, b, c] = featureHeading.title;
   return (
-    <section className="ff py-6 md:py-8 lg:py-10 relative overflow-x-hidden" id="fieldforce">
+    <section className="ff py-12 md:py-14 relative overflow-x-hidden !bg-white" id="fieldforce">
       <div className="w max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <SectionHeader eyebrow={featureHeading.eyebrow}>
           {a}<em>{b}</em>{c}

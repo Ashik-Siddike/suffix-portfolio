@@ -5,15 +5,12 @@ import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import SalesTeamLeadership from "@/components/sections/SalesTeamLeadership";
 import { site } from "@/lib/site";
-import SolutionSelector from "@/components/forms/SolutionSelector";
+import UnifiedInquiryForm from "@/components/forms/UnifiedInquiryForm";
 import {
   MapPin,
-  ArrowRight,
-  CheckCircle2,
   Sun,
   Moon,
   Building2,
-  ChevronDown,
 } from "lucide-react";
 import gsap from "gsap";
 
@@ -298,129 +295,20 @@ export default function ContactPage() {
                 {/* Subtle Ambient Background Corner Light */}
                 <div className="pointer-events-none absolute -top-24 -right-24 w-60 h-60 bg-gradient-to-bl from-sky-400/15 via-transparent to-transparent rounded-full blur-2xl" />
 
-                {formSubmitted ? (
-                  <div className="py-12 text-center space-y-4">
-                    <div className="inline-flex size-16 items-center justify-center rounded-full bg-emerald-50 text-emerald-600 mb-2 ring-4 ring-emerald-100">
-                      <CheckCircle2 className="size-10" />
-                    </div>
-                    <h3 className="text-2xl font-bold text-slate-900">
-                      Message Received!
-                    </h3>
-                    <p className="text-sm text-slate-600 max-w-md mx-auto leading-relaxed">
-                      Thank you for reaching out to Suffix IT. Our solutions architect will review your project requirements and connect back within 2 business hours.
-                    </p>
-                    <button
-                      type="button"
-                      onClick={() => setFormSubmitted(false)}
-                      className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-xs font-bold text-slate-800 transition-colors cursor-pointer"
-                    >
-                      Submit Another Inquiry
-                    </button>
-                  </div>
-                ) : (
-                  <form onSubmit={handleSubmit} className="space-y-5">
-                    {/* Form Header */}
-                    <div className="form-element pb-3 border-b border-slate-100">
-                      <h3 className="text-xl sm:text-2xl font-black text-slate-900 tracking-tight">
-                        Project Inquiry &amp; Consultation
-                      </h3>
-                      <p className="text-xs sm:text-sm text-slate-500 mt-1">
-                        Fill in your details below and we will prepare a tailored demonstration.
-                      </p>
-                    </div>
+                <div className="mb-5 pb-3 border-b border-slate-100">
+                  <h3 className="text-xl sm:text-2xl font-black text-slate-900 tracking-tight">
+                    Project Inquiry &amp; Consultation
+                  </h3>
+                  <p className="text-xs sm:text-sm text-slate-500 mt-1">
+                    Fill in your details below and we will prepare a tailored demonstration.
+                  </p>
+                </div>
 
-                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                      {/* Full Name */}
-                      <div className="form-element">
-                        <label className="block text-xs font-bold text-slate-700 tracking-wide uppercase mb-1.5">
-                          Full Name <span className="text-[#0068B5] font-black">*</span>
-                        </label>
-                        <input
-                          type="text"
-                          required
-                          placeholder="e.g. Rafiqul Islam"
-                          className="w-full h-12 rounded-xl border border-slate-200 bg-[#F8FAFC] px-4 text-sm font-medium text-slate-900 placeholder:text-slate-400 hover:border-slate-300 hover:bg-slate-50 focus:bg-white focus:border-[#0068B5] focus:ring-4 focus:ring-[#0068B5]/12 focus:shadow-[0_0_0_1px_#0068B5] focus:outline-none transition-all duration-200"
-                        />
-                      </div>
-
-                      {/* Work Email */}
-                      <div className="form-element">
-                        <label className="block text-xs font-bold text-slate-700 tracking-wide uppercase mb-1.5">
-                          Work Email <span className="text-[#0068B5] font-black">*</span>
-                        </label>
-                        <input
-                          type="email"
-                          required
-                          placeholder="name@company.com"
-                          className="w-full h-12 rounded-xl border border-slate-200 bg-[#F8FAFC] px-4 text-sm font-medium text-slate-900 placeholder:text-slate-400 hover:border-slate-300 hover:bg-slate-50 focus:bg-white focus:border-[#0068B5] focus:ring-4 focus:ring-[#0068B5]/12 focus:shadow-[0_0_0_1px_#0068B5] focus:outline-none transition-all duration-200"
-                        />
-                      </div>
-                    </div>
-
-                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                      {/* Mobile / WhatsApp */}
-                      <div className="form-element">
-                        <label className="block text-xs font-bold text-slate-700 tracking-wide uppercase mb-1.5">
-                          Mobile / WhatsApp <span className="text-[#0068B5] font-black">*</span>
-                        </label>
-                        <input
-                          type="tel"
-                          required
-                          placeholder="+880 1700 000000"
-                          className="w-full h-12 rounded-xl border border-slate-200 bg-[#F8FAFC] px-4 text-sm font-medium text-slate-900 placeholder:text-slate-400 hover:border-slate-300 hover:bg-slate-50 focus:bg-white focus:border-[#0068B5] focus:ring-4 focus:ring-[#0068B5]/12 focus:shadow-[0_0_0_1px_#0068B5] focus:outline-none transition-all duration-200"
-                        />
-                      </div>
-
-                    </div>
-
-                    <SolutionSelector />
-
-                    {/* Estimated Budget */}
-                    <div className="form-element">
-                      <label className="block text-xs font-bold text-slate-700 tracking-wide uppercase mb-1.5">
-                        Estimated Budget
-                      </label>
-                      <div className="relative group">
-                        <select
-                          className="w-full h-12 rounded-xl border border-slate-200 bg-[#F8FAFC] pl-4 pr-10 text-sm font-medium text-slate-900 hover:border-slate-300 hover:bg-slate-50 focus:bg-white focus:border-[#0068B5] focus:ring-4 focus:ring-[#0068B5]/12 focus:shadow-[0_0_0_1px_#0068B5] focus:outline-none transition-all duration-200 appearance-none cursor-pointer"
-                        >
-                          <option value="under5k">BDT 100K – 500K (Standard License / Ready App)</option>
-                          <option value="5k-15k">BDT 500K – 1.5M (Mid Enterprise / Custom Module)</option>
-                          <option value="15k-50k">BDT 1.5M – 5M+ (Large Scale Multi-Branch ERP)</option>
-                          <option value="retainer">Monthly Dedicated Engineering Team</option>
-                        </select>
-                        <ChevronDown className="pointer-events-none absolute right-3.5 top-1/2 -translate-y-1/2 size-4 text-slate-400 group-focus-within:text-[#0068B5] group-focus-within:rotate-180 transition-all duration-200" />
-                      </div>
-                    </div>
-
-                    {/* Project Details */}
-                    <div className="form-element">
-                      <label className="block text-xs font-bold text-slate-700 tracking-wide uppercase mb-1.5">
-                        Project Details &amp; Operational Needs <span className="text-[#0068B5] font-black">*</span>
-                      </label>
-                      <textarea
-                        required
-                        rows={4}
-                        placeholder="Tell us about your organization, current workflow bottlenecks, user count, and target go-live date..."
-                        className="w-full rounded-2xl border border-slate-200 bg-[#F8FAFC] p-4 text-sm font-sans font-medium text-slate-900 placeholder:text-slate-400 hover:border-slate-300 hover:bg-slate-50 focus:bg-white focus:border-[#0068B5] focus:ring-4 focus:ring-[#0068B5]/12 focus:shadow-[0_0_0_1px_#0068B5] focus:outline-none transition-all duration-200 resize-none leading-relaxed"
-                      />
-                    </div>
-
-                    {/* Submit Button */}
-                    <div className="form-element pt-2">
-                      <button
-                        type="submit"
-                        className="group w-full h-[52px] inline-flex items-center justify-center gap-2.5 rounded-xl px-6 text-sm sm:text-base font-bold text-white shadow-lg shadow-[#0068B5]/25 transition-all duration-300 hover:shadow-xl hover:shadow-[#0068B5]/40 hover:-translate-y-0.5 active:translate-y-0 cursor-pointer"
-                        style={{
-                          background: "linear-gradient(135deg, #0068B5 0%, #005FA3 50%, #004477 100%)",
-                        }}
-                      >
-                        <span>Send Project Inquiry</span>
-                        <ArrowRight className="size-4.5 transition-transform duration-200 group-hover:translate-x-1" />
-                      </button>
-                    </div>
-                  </form>
-                )}
+                <UnifiedInquiryForm
+                  submitLabel="Send Project Inquiry"
+                  successTitle="Message Received!"
+                  successSubtitle="Thank you for reaching out to Suffix IT. Our solutions architect will review your project requirements and connect back shortly."
+                />
               </div>
             </div>
           </div>

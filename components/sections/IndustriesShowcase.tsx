@@ -242,7 +242,7 @@ export default function IndustriesShowcase() {
   return (
     <section
       id="industries"
-      className="relative overflow-hidden bg-white py-12 sm:py-16 scroll-mt-20"
+      className="relative overflow-hidden bg-[#eef5fc] border-y border-[#dce9f6] pt-7 pb-12 md:pt-8 md:pb-14 scroll-mt-20"
       aria-label="Industries we serve"
     >
       {/* Soft ambient background glow */}

@@ -121,8 +121,8 @@ const processCards: ProjectData[] = [
 
 export default function Process() {
   return (
-    <section id="process" className="py-2 md:py-14 lg:py-16 relative overflow-visible">
-      <div className="w">
+    <section id="process" className="py-12 md:py-14 relative overflow-visible bg-white">
+      <div className="w [&_.sh]:mb-8">
         <SectionHeader eyebrow="How we work">
           From idea to <em>launch</em>
         </SectionHeader>

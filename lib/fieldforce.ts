@@ -97,8 +97,8 @@ export const coreProducts: CoreProductConfig[] = [
   },
   {
     id: "industry-monitoring",
-    name: "Industry Analysis & Monitoring",
-    shortName: "Monitoring",
+    name: "Energy Monitoring",
+    shortName: "Energy Monitoring",
     domain: "monitor.suffixit.com",
     ctaLabel: "Request Monitoring demo →",
     ctaHref: "/products/transformer-monitoring",
