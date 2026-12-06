@@ -18,325 +18,107 @@ import {
 
 /* ─────────────────────────────────────────────────────────────
    SUFFIX IT ENTERPRISE PRODUCTS (Light Theme with Dedicated Routes)
-   10 items matching the 10 orbital slots (0 to 9) in 3D space
+   7 items: 1 focal center card + 6 surrounding orbital satellite cards
    ───────────────────────────────────────────────────────────── */
-const SUFFIX_SOFTWARE_ITEMS: SpatialCardItem[] = [
+interface HeroCardConfig {
+  id: string;
+  title: string;
+  subtitle: string;
+  image: string;
+  href: string;
+  aiBackgroundClass?: string;
+}
+
+const HERO_PRODUCT_CARDS: HeroCardConfig[] = [
   {
-    id: "rupantar-erp",
-    title: "Rupantar ERP",
-    subtitle: "Enterprise Operations & Supply Chain",
-    image: "/assets/products/hero-erp-portrait.jpg",
+    id: "enterprise-software",
+    title: "Enterprise Software",
+    subtitle: "Rupantar ERP & Custom Enterprise Systems",
+    image: "/assets/products/hero-erp-portrait-v2.png",
     href: "/products/rupantar-erp",
-    renderContent: () => (
-      <div className="relative h-full w-full overflow-hidden bg-white group rounded-[14.5px]">
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img
-          src="/assets/products/hero-erp-portrait.jpg"
-          alt="Rupantar ERP"
-          className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
-          draggable={false}
-        />
-        {/* Bottom light theme frosted scrim */}
-        <div className="absolute inset-x-0 bottom-0 p-3.5 bg-gradient-to-t from-white via-white/95 to-transparent pt-8 text-slate-900 pointer-events-none">
-          <div className="flex items-center justify-between">
-            <div className="text-[13px] font-black text-slate-900 tracking-tight leading-tight line-clamp-1">
-              Rupantar ERP
-            </div>
-            <ArrowUpRight size={13} className="text-[#0072bc] shrink-0 opacity-75 group-hover:opacity-100 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all" />
-          </div>
-          <div className="text-[11px] font-medium text-slate-600 line-clamp-1 mt-0.5">
-            Enterprise Operations &amp; Supply Chain
-          </div>
-        </div>
-      </div>
-    ),
   },
   {
-    id: "field-force-gps",
-    title: "Suffix Field Force",
-    subtitle: "Live GPS Telemetry & Sales Tracking",
-    image: "/assets/products/hero-field-force-portrait.jpg",
+    id: "field-force-ffms",
+    title: "Field Force Management (FFMS)",
+    subtitle: "Real-Time GPS & Sales Force Automation",
+    image: "/assets/products/hero-ffms-portrait-v2.png",
     href: "/products/field-force",
-    renderContent: () => (
-      <div className="relative h-full w-full overflow-hidden bg-white group rounded-[14.5px]">
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img
-          src="/assets/products/hero-field-force-portrait.jpg"
-          alt="Suffix Field Force"
-          className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
-          draggable={false}
-        />
-        <div className="absolute inset-x-0 bottom-0 p-3.5 bg-gradient-to-t from-white via-white/95 to-transparent pt-8 text-slate-900 pointer-events-none">
-          <div className="flex items-center justify-between">
-            <div className="text-[13px] font-black text-slate-900 tracking-tight leading-tight line-clamp-1">
-              Suffix Field Force
-            </div>
-            <ArrowUpRight size={13} className="text-[#0072bc] shrink-0 opacity-75 group-hover:opacity-100 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all" />
-          </div>
-          <div className="text-[11px] font-medium text-slate-600 line-clamp-1 mt-0.5">
-            Real-Time GPS &amp; Sales Force Automation
-          </div>
-        </div>
-      </div>
-    ),
   },
   {
     id: "hcm-payroll",
-    title: "HCM & Payroll Suite",
+    title: "HCM & Payroll",
     subtitle: "Automated Attendance, Tax & Salaries",
     image: "/assets/products/hero-hcm-portrait.jpg",
     href: "/products/rupantar-hcm",
-    renderContent: () => (
-      <div className="relative h-full w-full overflow-hidden bg-white group rounded-[14.5px]">
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img
-          src="/assets/products/hero-hcm-portrait.jpg"
-          alt="HCM & Payroll Suite"
-          className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
-          draggable={false}
-        />
-        <div className="absolute inset-x-0 bottom-0 p-3.5 bg-gradient-to-t from-white via-white/95 to-transparent pt-8 text-slate-900 pointer-events-none">
-          <div className="flex items-center justify-between">
-            <div className="text-[13px] font-black text-slate-900 tracking-tight leading-tight line-clamp-1">
-              HCM &amp; Payroll Suite
-            </div>
-            <ArrowUpRight size={13} className="text-[#0072bc] shrink-0 opacity-75 group-hover:opacity-100 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all" />
-          </div>
-          <div className="text-[11px] font-medium text-slate-600 line-clamp-1 mt-0.5">
-            Automated Attendance, Tax &amp; Salaries
-          </div>
-        </div>
-      </div>
-    ),
   },
   {
-    id: "smart-pos",
-    title: "Smart Cloud POS",
-    subtitle: "High-Speed Retail, Barcode & Billing",
-    image: "/assets/products/hex-pos.jpg",
+    id: "sales-distribution",
+    title: "Sales & Distribution",
+    subtitle: "Order & Distributor Management (ODMS)",
+    image: "/assets/products/hero-odms-portrait-v2.png",
+    href: "/contact?solution=odms",
+  },
+  {
+    id: "pos-billing",
+    title: "POS & Billing",
+    subtitle: "High-Speed Multi-Store Retail Engine",
+    image: "/assets/products/hero-pos-portrait-v2.png",
     href: "/products/smart-pos",
-    renderContent: () => (
-      <div className="relative h-full w-full overflow-hidden bg-white group rounded-[14.5px]">
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img
-          src="/assets/products/hex-pos.jpg"
-          alt="Smart Cloud POS"
-          className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
-          draggable={false}
-        />
-        <div className="absolute inset-x-0 bottom-0 p-3.5 bg-gradient-to-t from-white via-white/95 to-transparent pt-8 text-slate-900 pointer-events-none">
-          <div className="flex items-center justify-between">
-            <div className="text-[13px] font-black text-slate-900 tracking-tight leading-tight line-clamp-1">
-              Smart Cloud POS
-            </div>
-            <ArrowUpRight size={13} className="text-[#0072bc] shrink-0 opacity-75 group-hover:opacity-100 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all" />
-          </div>
-          <div className="text-[11px] font-medium text-slate-600 line-clamp-1 mt-0.5">
-            High-Speed Multi-Store Retail Engine
-          </div>
-        </div>
-      </div>
-    ),
-  },
-  {
-    id: "ecommerce-platform",
-    title: "Headless E-Commerce",
-    subtitle: "High-Volume B2B/B2C & Payment IPN",
-    image: "/assets/products/hex-ecommerce.jpg",
-    href: "/products/ecommerce",
-    renderContent: () => (
-      <div className="relative h-full w-full overflow-hidden bg-white group rounded-[14.5px]">
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img
-          src="/assets/products/hex-ecommerce.jpg"
-          alt="Headless E-Commerce"
-          className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
-          draggable={false}
-        />
-        <div className="absolute inset-x-0 bottom-0 p-3.5 bg-gradient-to-t from-white via-white/95 to-transparent pt-8 text-slate-900 pointer-events-none">
-          <div className="flex items-center justify-between">
-            <div className="text-[13px] font-black text-slate-900 tracking-tight leading-tight line-clamp-1">
-              Headless E-Commerce
-            </div>
-            <ArrowUpRight size={13} className="text-[#0072bc] shrink-0 opacity-75 group-hover:opacity-100 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all" />
-          </div>
-          <div className="text-[11px] font-medium text-slate-600 line-clamp-1 mt-0.5">
-            bKash, Nagad, Cards &amp; Fast Logistics
-          </div>
-        </div>
-      </div>
-    ),
-  },
-  {
-    id: "provident-fund",
-    title: "Suffix Provident Fund",
-    subtitle: "Statutory Trust Accounting & Loans",
-    image: "/assets/products/hero-provident-fund-portrait.jpg",
-    href: "/products/provident-fund",
-    renderContent: () => (
-      <div className="relative h-full w-full overflow-hidden bg-white group rounded-[14.5px]">
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img
-          src="/assets/products/hero-provident-fund-portrait.jpg"
-          alt="Suffix Provident Fund"
-          className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
-          draggable={false}
-        />
-        <div className="absolute inset-x-0 bottom-0 p-3.5 bg-gradient-to-t from-white via-white/95 to-transparent pt-8 text-slate-900 pointer-events-none">
-          <div className="flex items-center justify-between">
-            <div className="text-[13px] font-black text-slate-900 tracking-tight leading-tight line-clamp-1">
-              Suffix Provident Fund
-            </div>
-            <ArrowUpRight size={13} className="text-[#0072bc] shrink-0 opacity-75 group-hover:opacity-100 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all" />
-          </div>
-          <div className="text-[11px] font-medium text-slate-600 line-clamp-1 mt-0.5">
-            Statutory Trust Accounting &amp; Ledger
-          </div>
-        </div>
-      </div>
-    ),
-  },
-  {
-    id: "icx-billing",
-    title: "Telecom ICX Billing",
-    subtitle: "High-Throughput Carrier CDR Engine",
-    image: "/assets/products/hero-icx-billing-portrait.jpg",
-    href: "/products/interconnect-billing",
-    renderContent: () => (
-      <div className="relative h-full w-full overflow-hidden bg-white group rounded-[14.5px]">
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img
-          src="/assets/products/hero-icx-billing-portrait.jpg"
-          alt="Telecom ICX Billing"
-          className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
-          draggable={false}
-        />
-        <div className="absolute inset-x-0 bottom-0 p-3.5 bg-gradient-to-t from-white via-white/95 to-transparent pt-8 text-slate-900 pointer-events-none">
-          <div className="flex items-center justify-between">
-            <div className="text-[13px] font-black text-slate-900 tracking-tight leading-tight line-clamp-1">
-              Telecom ICX Billing
-            </div>
-            <ArrowUpRight size={13} className="text-[#0072bc] shrink-0 opacity-75 group-hover:opacity-100 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all" />
-          </div>
-          <div className="text-[11px] font-medium text-slate-600 line-clamp-1 mt-0.5">
-            50M+ Daily CDR Rating &amp; ANS Settlement
-          </div>
-        </div>
-      </div>
-    ),
   },
   {
     id: "ai-chatbot",
-    title: "AI Chatbot & Assistant",
+    title: "AI Chatbot & Virtual Assistant",
     subtitle: "24/7 Bangla & English Conversational AI",
-    image: "/assets/products/hero-ai-chatbot-vibe.jpg",
+    image: "/assets/products/hero-ai-chatbot-portrait-v2.png",
     href: "/contact-sales?solution=ai-chatbot",
-    renderContent: () => (
-      <div className="relative h-full w-full overflow-hidden bg-[radial-gradient(circle_at_50%_32%,#f0f9ff_0%,#dbeafe_52%,#bfdbfe_100%)] group rounded-[14.5px]">
-        <div
-          aria-hidden="true"
-          className="pointer-events-none absolute -top-10 -right-10 size-44 rounded-full bg-[#38bdf8]/30 blur-2xl"
-        />
-        <div
-          aria-hidden="true"
-          className="pointer-events-none absolute bottom-12 -left-10 size-40 rounded-full bg-[#0072bc]/20 blur-2xl"
-        />
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img
-          src="/assets/products/hero-ai-chatbot-vibe.jpg"
-          alt="AI Chatbot & Assistant"
-          className="relative z-0 h-full w-full object-cover mix-blend-multiply transition-transform duration-700 group-hover:scale-105"
-          draggable={false}
-        />
-        <div className="absolute inset-x-0 bottom-0 p-3.5 bg-gradient-to-t from-white via-white/95 to-transparent pt-8 text-slate-900 pointer-events-none">
-          <div className="flex items-center justify-between">
-            <div className="text-[13px] font-bold text-slate-900 tracking-tight leading-tight line-clamp-1">
-              AI Chatbot &amp; Assistant
-            </div>
-            <ArrowUpRight size={13} className="text-[#0072bc] shrink-0 opacity-75 group-hover:opacity-100 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all" />
-          </div>
-          <div className="text-[11px] font-medium text-slate-600 line-clamp-1 mt-0.5">
-            24/7 Bangla &amp; English Support
-          </div>
-        </div>
-      </div>
-    ),
   },
   {
     id: "ai-bi",
-    title: "AI Business Intelligence",
-    subtitle: "Automated Executive Insights & Forecasting",
-    image: "/assets/products/hero-ai-bi-vibe.jpg",
+    title: "AI Business Intelligence (AI BI)",
+    subtitle: "Predictive Forecasting & Executive KPIs",
+    image: "/assets/products/hero-ai-bi-portrait-v2.png",
     href: "/contact-sales?solution=ai-bi",
-    renderContent: () => (
-      <div className="relative h-full w-full overflow-hidden bg-[radial-gradient(circle_at_50%_32%,#f0f9ff_0%,#e0e7ff_55%,#c7d2fe_100%)] group rounded-[14.5px]">
-        <div
-          aria-hidden="true"
-          className="pointer-events-none absolute -top-10 -left-10 size-44 rounded-full bg-[#38bdf8]/30 blur-2xl"
-        />
-        <div
-          aria-hidden="true"
-          className="pointer-events-none absolute bottom-12 -right-10 size-40 rounded-full bg-[#4f46e5]/20 blur-2xl"
-        />
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img
-          src="/assets/products/hero-ai-bi-vibe.jpg"
-          alt="AI Business Intelligence"
-          className="relative z-0 h-full w-full object-cover mix-blend-multiply transition-transform duration-700 group-hover:scale-105"
-          draggable={false}
-        />
-        <div className="absolute inset-x-0 bottom-0 p-3.5 bg-gradient-to-t from-white via-white/95 to-transparent pt-8 text-slate-900 pointer-events-none">
-          <div className="flex items-center justify-between">
-            <div className="text-[13px] font-bold text-slate-900 tracking-tight leading-tight line-clamp-1">
-              AI Business Intelligence
-            </div>
-            <ArrowUpRight size={13} className="text-[#0072bc] shrink-0 opacity-75 group-hover:opacity-100 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all" />
-          </div>
-          <div className="text-[11px] font-medium text-slate-600 line-clamp-1 mt-0.5">
-            Predictive Forecasting &amp; KPIs
-          </div>
-        </div>
-      </div>
-    ),
-  },
-  {
-    id: "ai-agents",
-    title: "AI Agent & Automation",
-    subtitle: "Autonomous ERP & CRM Workflows",
-    image: "/assets/products/hero-ai-agents-vibe.jpg",
-    href: "/contact-sales?solution=ai-agents",
-    renderContent: () => (
-      <div className="relative h-full w-full overflow-hidden bg-[radial-gradient(circle_at_50%_32%,#ecfeff_0%,#cffafe_50%,#bae6fd_100%)] group rounded-[14.5px]">
-        <div
-          aria-hidden="true"
-          className="pointer-events-none absolute -top-10 -right-10 size-44 rounded-full bg-[#06b6d4]/25 blur-2xl"
-        />
-        <div
-          aria-hidden="true"
-          className="pointer-events-none absolute bottom-12 -left-10 size-40 rounded-full bg-[#0072bc]/20 blur-2xl"
-        />
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img
-          src="/assets/products/hero-ai-agents-vibe.jpg"
-          alt="AI Agent & Automation"
-          className="relative z-0 h-full w-full object-cover mix-blend-multiply transition-transform duration-700 group-hover:scale-105"
-          draggable={false}
-        />
-        <div className="absolute inset-x-0 bottom-0 p-3.5 bg-gradient-to-t from-white via-white/95 to-transparent pt-8 text-slate-900 pointer-events-none">
-          <div className="flex items-center justify-between">
-            <div className="text-[13px] font-bold text-slate-900 tracking-tight leading-tight line-clamp-1">
-              AI Agent &amp; Automation
-            </div>
-            <ArrowUpRight size={13} className="text-[#0072bc] shrink-0 opacity-75 group-hover:opacity-100 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all" />
-          </div>
-          <div className="text-[11px] font-medium text-slate-600 line-clamp-1 mt-0.5">
-            Autonomous Task Execution
-          </div>
-        </div>
-      </div>
-    ),
   },
 ];
+
+const SUFFIX_SOFTWARE_ITEMS: SpatialCardItem[] = HERO_PRODUCT_CARDS.map((card) => ({
+  id: card.id,
+  title: card.title,
+  subtitle: card.subtitle,
+  image: card.image,
+  href: card.href,
+  renderContent: () => (
+    <div
+      className={`relative h-full w-full overflow-hidden group rounded-[14.5px] ${
+        card.aiBackgroundClass ?? "bg-white"
+      }`}
+    >
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img
+        src={card.image}
+        alt={card.title}
+        className={`relative z-0 h-full w-full object-cover transition-transform duration-700 group-hover:scale-105 ${
+          card.aiBackgroundClass ? "mix-blend-multiply" : ""
+        }`}
+        draggable={false}
+      />
+      <div className="absolute inset-x-0 bottom-0 p-3.5 bg-gradient-to-t from-white via-white/95 to-transparent pt-8 text-slate-900 pointer-events-none">
+        <div className="flex items-center justify-between gap-1.5">
+          <div className="text-[13px] font-black text-slate-900 tracking-tight leading-tight line-clamp-1">
+            {card.title}
+          </div>
+          <ArrowUpRight
+            size={13}
+            className="text-[#0072bc] shrink-0 opacity-75 group-hover:opacity-100 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all"
+          />
+        </div>
+        <div className="text-[11px] font-medium text-slate-600 line-clamp-1 mt-0.5">
+          {card.subtitle}
+        </div>
+      </div>
+    </div>
+  ),
+}));
 
 export default function SpatialRebuildHero() {
   const router = useRouter();
@@ -449,8 +231,8 @@ export default function SpatialRebuildHero() {
             </h1>
 
             {/* Authoritative Subtitle */}
-            <p className="order-3 lg:order-none relative z-30 mt-2 mb-4 sm:mt-3 sm:mb-5 text-[12.5px] sm:text-[15.5px] leading-[1.7] text-[#1e293b] max-w-[500px] font-medium text-left">
-              Suffix IT builds enterprise AI assistants, business intelligence, ERP, automated HR &amp; payroll, fintech integrations, and mobile platforms for organizations across Bangladesh and beyond.
+            <p className="order-3 lg:order-none relative z-30 mt-2 mb-4 sm:mt-3 sm:mb-5 text-[12.5px] sm:text-[15.5px] leading-[1.7] text-[#1e293b] max-w-[500px] font-medium text-justify">
+              Suffix IT builds enterprise AI assistants, business intelligence, ERP, automated HR &amp; payroll, fintech integrations, and mobile platforms for forward-thinking organizations worldwide.
             </p>
 
             {/* Dual Action Buttons */}

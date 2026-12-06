@@ -1,0 +1,769 @@
+import type { Product } from "@/lib/products";
+
+export interface EcosystemItem {
+  title: string;
+  desc: string;
+}
+
+export interface ProductEcosystemConfig {
+  eyebrow: string;
+  heading: string;
+  highlight: string;
+  subtitle: string;
+  tab1Label: string;
+  tab1Items: EcosystemItem[];
+  tab2Label: string;
+  tab2Items: EcosystemItem[];
+  image: string;
+}
+
+export interface ProductWhyCardConfig {
+  title: string;
+  desc: string;
+  tag: string;
+  backTag: string;
+  backTitle: string;
+  backSub: string;
+  statusTag: string;
+}
+
+export interface ProductStepConfig {
+  step: string;
+  title: string;
+  desc: string;
+}
+
+export interface ProductFAQItem {
+  q: string;
+  a: string;
+}
+
+export interface ProductPillarItem {
+  title: string;
+  desc: string;
+  highlight: string;
+}
+
+export interface ProductProfile {
+  ecosystem: ProductEcosystemConfig;
+  whyChoose: ProductWhyCardConfig[];
+  steps: ProductStepConfig[];
+  faqs: ProductFAQItem[];
+  pillars?: ProductPillarItem[];
+  teamTags?: [string, string];
+  showVideoTeaser?: boolean;
+  showPortfolio?: boolean;
+}
+
+const erpProfile: ProductProfile = {
+  ecosystem: {
+    eyebrow: "Unified ERP Architecture",
+    heading: "One Core Ledger for",
+    highlight: "Finance & Operations",
+    subtitle:
+      "Connect multi-warehouse inventory, procurement approvals, sales invoicing, and double-entry general ledger into a single source of truth.",
+    tab1Label: "Operations & Supply Chain",
+    tab1Items: [
+      { title: "Multi-Warehouse Stock Control", desc: "Track real-time stock quantities, bin locations, FIFO/LIFO valuation, and inter-branch transfers." },
+      { title: "Procurement & Purchase Requisitions", desc: "Automate vendor quotations, purchase orders, GRN verification, and supplier bill matching." },
+      { title: "Sales Orders & Delivery Challans", desc: "Manage quotations, credit limits, dispatch notes, and automated customer invoicing." },
+      { title: "Production & Bill of Materials", desc: "Track raw material consumption, work-in-progress batches, and finished goods costing." },
+      { title: "Role-Based Approval Workflows", desc: "Enforce multi-tier authorization across requisitions, discounts, and purchase releases." },
+    ],
+    tab2Label: "Finance & Compliance",
+    tab2Items: [
+      { title: "Double-Entry General Ledger", desc: "Real-time journal auto-posting across companies, divisions, cost centers, and branches." },
+      { title: "Automated Tax & VAT Reconciliation", desc: "Built-in statutory tax ledgers, automated withholding calculations, and audit-ready returns." },
+      { title: "Accounts Payable & Receivable", desc: "Aging schedules, automated payment reminders, cheque management, and bank reconciliation." },
+      { title: "Fixed Asset & Depreciation Engine", desc: "Track asset capitalization, location transfers, maintenance logs, and scheduled depreciation." },
+      { title: "Executive P&L & Balance Sheets", desc: "Instant drill-down financial statements with multi-currency and consolidated group reporting." },
+    ],
+    image: "/assets/products/rupantar-erp-suite.jpg",
+  },
+  whyChoose: [
+    { title: "Real-Time Double-Entry GL", desc: "Every stock movement, invoice, and payment automatically posts balanced journal entries with zero manual re-entry.", tag: "Zero Reconciliation Lag", backTag: "Core Accounting", backTitle: "Automated Ledger Posting", backSub: "Eliminates month-end spreadsheet reconciliation across branches and cost centers.", statusTag: "100% Audit Trail" },
+    { title: "Multi-Company & Multi-Branch", desc: "Operate unlimited subsidiaries, warehouses, and retail branches from one centralized enterprise instance.", tag: "Consolidated View", backTag: "Enterprise Scale", backTitle: "Cross-Entity Governance", backSub: "Inter-company transfers and consolidated financial statements in real time.", statusTag: "Multi-Entity Ready" },
+    { title: "Procurement-to-Pay Automation", desc: "Three-way matching between Purchase Order, Goods Receipt Note (GRN), and Vendor Invoice prevents leakage.", tag: "3-Way PO Matching", backTag: "Spend Control", backTitle: "Leakage-Free Procurement", backSub: "Automated budget caps and multi-level approval chains before funds leave.", statusTag: "Zero Duplicate Bills" },
+    { title: "Statutory Tax & Audit Engine", desc: "Configurable tax slabs, automated VAT/GST ledgers, and immutable transaction logs for external auditors.", tag: "Audit Compliant", backTag: "Fiscal Governance", backTitle: "Built-In Tax & Compliance", backSub: "Generates clean statutory summaries and period-end tax certificates automatically.", statusTag: "Audit Ready" },
+    { title: "API-First Ecosystem Sync", desc: "Native connectors for HCM Payroll, Field Force (FFMS), Smart POS, and external banking or e-commerce APIs.", tag: "Open REST APIs", backTag: "Connected Stack", backTitle: "Seamless Integrations", backSub: "Webhook and REST pipelines keep every business tool synchronized in real time.", statusTag: "< 100ms Sync" },
+    { title: "Cloud or On-Premise Control", desc: "Deploy on managed high-availability cloud or inside your own corporate data center with full data sovereignty.", tag: "Flexible Deployment", backTag: "Infrastructure Choice", backTitle: "Cloud or Private Server", backSub: "Encrypted AES-256 storage, automated daily snapshots, and role-based access.", statusTag: "99.99% Uptime" },
+  ],
+  steps: [
+    { step: "01", title: "Process Discovery & Chart of Accounts", desc: "We map your company hierarchy, chart of accounts, warehouse rules, and approval matrices." },
+    { step: "02", title: "Master Data Migration", desc: "Clean import of opening balances, vendor/customer ledgers, SKU catalogs, and historical stock." },
+    { step: "03", title: "UAT & Department Training", desc: "Hands-on role-based training for finance, procurement, inventory, and sales operators." },
+    { step: "04", title: "Go-Live & Ongoing SLA Support", desc: "Parallel run verification followed by dedicated 24/7 engineering and functional support." },
+  ],
+  faqs: [
+    { q: "Which core modules are included in Rupantar ERP?", a: "Rupantar ERP includes General Ledger & Finance, Accounts Payable/Receivable, Inventory & Multi-Warehouse, Procurement, Sales & Invoicing, Fixed Assets, and optional HR & Payroll integration." },
+    { q: "Can we migrate our opening balances and SKU catalog from Excel or legacy software?", a: "Yes. Our implementation team validates, cleans, and imports your chart of accounts, opening trial balances, vendor/customer master lists, and warehouse stock without downtime." },
+    { q: "Does Rupantar ERP support multiple branches, companies, and currencies?", a: "Yes. You can manage unlimited legal entities, branches, and warehouses with consolidated reporting and multi-currency transaction support." },
+    { q: "How is user access and financial approval security enforced?", a: "Granular Role-Based Access Control (RBAC) restricts screen access, field visibility, and approval limits by department, while immutable audit trails log every edit." },
+    { q: "Is it available as both Cloud SaaS and On-Premise deployment?", a: "Yes. Choose managed cloud hosting with zero server maintenance or an on-premise enterprise license deployed on your own infrastructure." },
+  ],
+  showVideoTeaser: true,
+  showPortfolio: true,
+};
+
+const hcmProfile: ProductProfile = {
+  ecosystem: {
+    eyebrow: "Two Teams, One System",
+    heading: "Built for Both",
+    highlight: "HR & Finance",
+    subtitle:
+      "Streamline attendance, shift rosters, and employee self-service for HR while delivering audit-ready payroll and bank advice for Finance.",
+    tab1Label: "HR & Operations",
+    tab1Items: [
+      { title: "Biometric Attendance & Shift Rostering", desc: "Direct TCP/IP sync with biometric devices, automated late-in/early-out rules, and rotating shift schedules." },
+      { title: "Configurable Salary Components", desc: "Customize Basic, Housing, Medical, Overtime, and performance bonus formulas per grade." },
+      { title: "Employee Self-Service (ESS) Portal", desc: "Web and mobile app for staff to view attendance logs, apply for leave, and download digital payslips." },
+      { title: "Lifecycle & Revision History", desc: "Chronological records of onboarding, promotions, increments, transfers, and final settlements." },
+      { title: "Multi-Tier Leave & Overtime Approvals", desc: "Automated approval routing from line supervisors to department heads and HR." },
+    ],
+    tab2Label: "Finance & Compliance",
+    tab2Items: [
+      { title: "1-Click Electronic Bank Advice", desc: "Export standardized salary disbursement files compatible with major commercial banking portals." },
+      { title: "Automated Statutory Tax Engine", desc: "Configurable fiscal tax slabs, exemptions, monthly TDS deductions, and year-end tax certificates." },
+      { title: "Provident Fund & Gratuity Ledgers", desc: "Manage employee/employer PF contributions, loans, and automated profit distribution." },
+      { title: "Double-Entry ERP GL Sync", desc: "Auto-post salary expense, tax liabilities, and bank disbursement vouchers into Rupantar ERP." },
+      { title: "Immutable Payroll Audit Trails", desc: "Lock finalized pay runs with full change history and role-based sign-off logs." },
+    ],
+    image: "/assets/products/rupantar-hcm-dashboard.jpg",
+  },
+  whyChoose: [
+    { title: "Zero-Error Payroll Formula Engine", desc: "Handles complex gross-to-net calculations, pro-rata adjustments, and overtime multipliers with 100% precision.", tag: "Zero Formula Errors", backTag: "Payroll Engine", backTitle: "Sub-Second Batch Computation", backSub: "Processes 10,000+ employee salaries, attendance deductions, and tax slabs in seconds.", statusTag: "99.99% Accuracy" },
+    { title: "Real-Time Biometric Device Sync", desc: "Direct TCP/IP ingestion across factory gates and branch offices eliminates manual attendance uploads.", tag: "Live Timeclock Sync", backTag: "Hardware Hub", backTitle: "Zero-Proxy Attendance", backSub: "Supports ZKTeco, Realtime, Virdi, RFID, and mobile geo-fenced check-ins.", statusTag: "< 50ms Sync" },
+    { title: "Automated Statutory Tax & Compliance", desc: "Keeps monthly tax withholdings, exemptions, and annual tax statements compliant with fiscal regulations.", tag: "Tax Ready", backTag: "Fiscal Rules", backTitle: "Automated Tax Certificates", backSub: "Generates individual employee tax summaries and statutory return files automatically.", statusTag: "100% Compliant" },
+    { title: "1-Click Multi-Bank Disbursement", desc: "Generate encrypted salary transfer advice files for commercial banks with zero manual spreadsheet formatting.", tag: "Bank Advice Ready", backTag: "Disbursement", backTitle: "Instant Salary Export", backSub: "Pre-validated bank transfer formats reduce payroll processing time by 80%.", statusTag: "1-Click Export" },
+    { title: "Employee Self-Service Web & Mobile", desc: "Empower staff to check attendance, request leave, and download payslips without burdening HR.", tag: "ESS Portal", backTag: "Workforce UX", backTitle: "Paperless HR Operations", backSub: "Push notifications for leave approvals, shift changes, and monthly payslip releases.", statusTag: "Self-Service" },
+    { title: "Bank-Grade AES-256 Security", desc: "Compensation data, tax IDs, and bank accounts are encrypted at rest and protected by strict RBAC.", tag: "ISO 27001 Ready", backTag: "Data Protection", backTitle: "Zero-Trust Access", backSub: "Role-based visibility ensures sensitive salary records stay strictly confidential.", statusTag: "AES-256 Encrypted" },
+  ],
+  steps: [
+    { step: "01", title: "Policy & Salary Structure Setup", desc: "Configure pay grades, allowances, shift rules, leave policies, and tax slabs." },
+    { step: "02", title: "Biometric & Employee Data Import", desc: "Connect timeclocks and import clean employee master profiles and opening leave balances." },
+    { step: "03", title: "Parallel Payroll Verification", desc: "Run a test pay cycle alongside existing records to verify 100% mathematical parity." },
+    { step: "04", title: "Go-Live & ESS Rollout", desc: "Launch automated monthly pay runs, bank exports, and employee self-service portals." },
+  ],
+  faqs: [
+    { q: "Does it integrate with our existing biometric attendance machines?", a: "Yes. We support direct TCP/IP sync with ZKTeco, Realtime, Virdi, RFID terminals, as well as mobile GPS check-ins for field staff." },
+    { q: "Can we configure custom shift rosters, night allowances, and overtime rules?", a: "Yes. Unlimited rotating shifts, grace periods, weekend rules, and custom overtime multipliers are supported out of the box." },
+    { q: "How are monthly tax deductions and statutory reports handled?", a: "Our configurable tax engine calculates monthly TDS withholdings automatically and generates year-end tax summaries and employee certificates." },
+    { q: "Can employees access their own payslips and apply for leave?", a: "Yes. The Employee Self-Service (ESS) web and mobile portal lets staff view attendance, submit leave requests, and download digital payslips." },
+    { q: "Can we migrate historical employee data from Excel?", a: "Yes. Our onboarding engineers sanitize and import your existing employee profiles, balances, and salary structures with zero downtime." },
+  ],
+  showVideoTeaser: true,
+  showPortfolio: true,
+};
+
+const fieldForceProfile: ProductProfile = {
+  ecosystem: {
+    eyebrow: "Connected Field Operations",
+    heading: "Synchronizing",
+    highlight: "Field Reps & Sales Leaders",
+    subtitle:
+      "Equip field representatives with an offline-first mobile app while giving managers live GPS route visibility, beat compliance, and target analytics.",
+    tab1Label: "Field Representatives",
+    tab1Items: [
+      { title: "Geo-Fenced Check-In & Beat Plans", desc: "Verify outlet visits with GPS coordinates, timestamped photos, and daily route checklists." },
+      { title: "Offline SQLite Order Booking", desc: "Capture distributor and retailer orders even in zero-signal zones; auto-syncs once back online." },
+      { title: "Live Stock & Price Visibility", desc: "Check real-time warehouse availability, trade promotions, and customer credit limits on the spot." },
+      { title: "Expense & TA/DA Claims", desc: "Submit mileage, travel allowance, and receipt photos directly from the mobile app." },
+      { title: "Instant Target vs Achievement", desc: "Track daily, weekly, and monthly sales quotas and commission progress in real time." },
+    ],
+    tab2Label: "Sales & Operations Directors",
+    tab2Items: [
+      { title: "Live GPS Fleet & Route Replay", desc: "Monitor active field teams on an interactive map and review historical route paths." },
+      { title: "Beat Coverage & Strike-Rate KPIs", desc: "Identify unvisited outlets, productive call ratios, and territory coverage gaps instantly." },
+      { title: "Real-Time Order-to-ERP Sync", desc: "Push approved field orders straight into warehouse dispatch and invoicing with zero re-typing." },
+      { title: "Collection & Credit Control", desc: "Track cash/cheque collections in the field and enforce overdue credit holds automatically." },
+      { title: "Territory & Leaderboard Analytics", desc: "Compare regional performance by SKU, distributor, and representative." },
+    ],
+    image: "/assets/product-service/field-force-management.jpeg",
+  },
+  whyChoose: [
+    { title: "Offline-First SQLite Mobile Engine", desc: "Field reps never lose an order in low-connectivity rural or basement zones—data syncs automatically.", tag: "Zero Signal Loss", backTag: "Offline Sync", backTitle: "Resilient Local Storage", backSub: "Orders, visit logs, and survey photos queue safely offline and sync in order.", statusTag: "100% Offline Ready" },
+    { title: "Geo-Fenced Visit Verification", desc: "Eliminate fake check-ins with strict GPS radius validation and in-app camera capture.", tag: "Verified Visits", backTag: "GPS Telemetry", backTitle: "Authentic Field Proof", backSub: "Every check-in records exact coordinates, battery status, and outlet distance.", statusTag: "99.2% Accuracy" },
+    { title: "Instant Order-to-Warehouse Sync", desc: "Secondary and primary orders flow directly from the rep's phone into fulfillment queues.", tag: "Zero Manual Entry", backTag: "ERP Bridge", backTitle: "Automated Dispatch", backSub: "Cuts order-to-delivery cycle time by eliminating WhatsApp/paper order sheets.", statusTag: "Real-Time Sync" },
+    { title: "Dynamic Beat & Route Planning", desc: "Assign weekly beat schedules and optimize territory coverage across hundreds of reps.", tag: "Smart Routing", backTag: "Territory Control", backTitle: "Optimized Coverage", backSub: "Track planned vs actual visits per territory with instant gap alerts.", statusTag: "+35% Coverage" },
+    { title: "Live Target & Incentive Tracking", desc: "Transparent KPIs motivate field teams with live leaderboard rankings and SKU-wise targets.", tag: "KPI Leaderboards", backTag: "Sales Velocity", backTitle: "Performance Visibility", backSub: "Managers spot top performers and coaching opportunities in real time.", statusTag: "Live Dashboards" },
+    { title: "Battery-Optimized Background GPS", desc: "Smart motion-aware location pings preserve smartphone battery across full 10-hour shifts.", tag: "Low Battery Drain", backTag: "Mobile Engineering", backTitle: "All-Day Telemetry", backSub: "Adaptive polling intervals balance route accuracy with minimal power usage.", statusTag: "< 5% Battery/Hr" },
+  ],
+  steps: [
+    { step: "01", title: "Territory & Beat Mapping", desc: "Import your distributors, retail outlets, geo-coordinates, and territory hierarchy." },
+    { step: "02", title: "Catalog & Pricing Rules", desc: "Configure SKU catalogs, trade discounts, credit limits, and approval workflows." },
+    { step: "03", title: "Mobile App Onboarding", desc: "Deploy the Android/iOS app to field reps with quick hands-on route walkthroughs." },
+    { step: "04", title: "Live Telemetry & ERP Sync", desc: "Monitor real-time orders, collections, and GPS route analytics from Day 1." },
+  ],
+  faqs: [
+    { q: "Does the Field Force app work without mobile internet?", a: "Yes. Our offline-first SQLite engine lets reps book orders, log visits, and capture photos offline, then syncs automatically when connectivity returns." },
+    { q: "How do you prevent fake GPS check-ins?", a: "The app enforces geo-fenced radius checks around each outlet, detects mock-location apps, and supports live camera-only photo verification." },
+    { q: "Can field orders sync directly with our ERP or warehouse system?", a: "Yes. FFMS integrates natively with Rupantar ERP and exposes clean REST APIs/webhooks for third-party ERPs and distributor systems." },
+    { q: "Does continuous GPS tracking drain the field rep's phone battery?", a: "No. Our adaptive motion-aware telemetry adjusts ping frequency when stationary, keeping battery consumption minimal throughout the workday." },
+    { q: "Can we track field collections and TA/DA expenses?", a: "Yes. Reps can log cash/cheque collections against invoices and submit travel/expense claims with receipt photos for manager approval." },
+  ],
+  showVideoTeaser: true,
+  showPortfolio: false,
+};
+
+const ecommerceProfile: ProductProfile = {
+  ecosystem: {
+    eyebrow: "Omnichannel Commerce",
+    heading: "Built for Both",
+    highlight: "Storefront & Operations",
+    subtitle:
+      "Deliver lightning-fast shopping experiences to customers while keeping catalog, multi-warehouse stock, payments, and courier dispatch synchronized.",
+    tab1Label: "Storefront & Merchandising",
+    tab1Items: [
+      { title: "SEO-First Next.js Storefront", desc: "Sub-second page loads, clean URLs, rich product schema, and mobile-first checkout funnels." },
+      { title: "Dynamic Variants, Bundles & Promos", desc: "Manage sizes, colors, flash sales, coupon codes, gift cards, and tiered pricing." },
+      { title: "Faceted Search & Smart Filtering", desc: "Instant keyword search, category attributes, and stock-aware product sorting." },
+      { title: "Customer Accounts & Wishlists", desc: "Order tracking, saved addresses, reorder history, and loyalty reward points." },
+      { title: "Multi-Currency & Multi-Language", desc: "Sell across regional and international markets with localized pricing and tax rules." },
+    ],
+    tab2Label: "Fulfillment & Finance",
+    tab2Items: [
+      { title: "Real-Time Warehouse & POS Sync", desc: "Reserve stock the moment an order is placed to prevent overselling across channels." },
+      { title: "Multi-Gateway Payment Cascades", desc: "Stripe, SSLCommerz, cards, and mobile wallets with automatic failover routing." },
+      { title: "Courier & Shipping Automation", desc: "Auto-generate shipping labels, track parcel statuses, and manage COD reconciliation." },
+      { title: "Returns, Refunds & Credit Notes", desc: "Structured RMA workflows with automated inventory restocking and ledger updates." },
+      { title: "Order & Margin Analytics", desc: "Track conversion rates, AOV, abandoned carts, and SKU-level profitability." },
+    ],
+    image: "/assets/products/product-ecommerce-light.jpg",
+  },
+  whyChoose: [
+    { title: "Sub-Second Storefront Speed", desc: "Edge-cached pages and optimized media keep bounce rates low and conversion rates high.", tag: "95+ Core Web Vitals", backTag: "Performance", backTitle: "Instant Product Browsing", backSub: "Built on modern SSR/ISR architecture for zero-lag catalog navigation.", statusTag: "< 0.8s Load Time" },
+    { title: "Real-Time Inventory Lock", desc: "Synchronizes online carts with physical retail POS and central warehouses in real time.", tag: "Zero Overselling", backTag: "Omnichannel Sync", backTitle: "Unified Stock Pool", backSub: "Stock decrements within milliseconds across web, app, and store counters.", statusTag: "Live Stock Sync" },
+    { title: "Frictionless 1-Page Checkout", desc: "Guest checkout, saved addresses, and multi-gateway payment options reduce cart abandonment.", tag: "+38% Conversion", backTag: "Checkout UX", backTitle: "High-Converting Funnels", backSub: "Streamlined mobile checkout engineered for rapid repeat purchases.", statusTag: "Low Drop-Off" },
+    { title: "Flash-Sale Traffic Scalability", desc: "Handles massive seasonal traffic surges and concurrent checkouts without slowing down.", tag: "Auto-Scaling", backTag: "Cloud Elasticity", backTitle: "Zero-Crash Campaigns", backSub: "Distributed caching and queue buffering absorb sudden campaign spikes.", statusTag: "99.99% Uptime" },
+    { title: "Integrated Courier & COD Tracking", desc: "Automates dispatch booking, parcel tracking updates, and cash-on-delivery settlement.", tag: "Dispatch Ready", backTag: "Fulfillment", backTitle: "Automated Logistics", backSub: "Eliminates manual airway bill entry and speeds up order-to-ship times.", statusTag: "1-Click Dispatch" },
+    { title: "PCI-DSS Ready Security", desc: "Tokenized payments, HTTPS/TLS 1.3 encryption, and role-based admin audit logs.", tag: "Secure Checkout", backTag: "Trust & Safety", backTitle: "Protected Transactions", backSub: "Zero card data stored locally; full compliance with gateway security standards.", statusTag: "TLS 1.3 Encrypted" },
+  ],
+  steps: [
+    { step: "01", title: "Brand UX & Catalog Architecture", desc: "Design your storefront theme, category taxonomy, variant attributes, and SEO URLs." },
+    { step: "02", title: "Payment, Courier & ERP Setup", desc: "Connect payment gateways, shipping carriers, and warehouse/POS inventory feeds." },
+    { step: "03", title: "Load & Checkout Testing", desc: "Verify end-to-end order placement, promo rules, refunds, and mobile responsiveness." },
+    { step: "04", title: "Launch & Growth Optimization", desc: "Go live with analytics, search indexing, and ongoing performance monitoring." },
+  ],
+  faqs: [
+    { q: "Can you migrate our existing products and orders from WooCommerce or Shopify?", a: "Yes. We migrate SKUs, variants, customer accounts, order history, and preserve SEO rankings with 301 URL redirects." },
+    { q: "Which payment gateways and shipping providers are supported?", a: "We integrate Stripe, PayPal, SSLCommerz, mobile wallets, and major courier APIs with automated tracking and COD reconciliation." },
+    { q: "Can online stock sync automatically with our physical stores or ERP?", a: "Yes. Inventory updates in real time across your e-commerce storefront, Smart POS counters, and Rupantar ERP warehouses." },
+    { q: "Does it support multi-vendor marketplaces or B2B wholesale pricing?", a: "Yes. We support B2C storefronts, B2B tiered customer pricing, and multi-vendor seller portals." },
+    { q: "Do we own the storefront source code and customer data?", a: "Yes. You retain 100% ownership of your codebase, database, customer records, and domain." },
+  ],
+  showVideoTeaser: false,
+  showPortfolio: false,
+};
+
+const callCenterProfile: ProductProfile = {
+  ecosystem: {
+    eyebrow: "EzyComm Omnichannel Contact Center",
+    heading: "Built for Both",
+    highlight: "Agents & Supervisors",
+    subtitle:
+      "Unify inbound ACD/IVR call routing, outbound dialers, voice blast campaigns, and live SLA monitoring into one browser-based workspace.",
+    tab1Label: "Agents & Support Desk",
+    tab1Items: [
+      { title: "Unified Browser Softphone (WebRTC)", desc: "Handle inbound and outbound calls directly in the browser with zero bulky desktop installs." },
+      { title: "Caller Pop-Up & CRM History", desc: "Instantly view customer profile, past tickets, and call notes the moment a call connects." },
+      { title: "Smart Call Transfer & Conferencing", desc: "Warm/cold transfers, supervisor whisper/barge-in, and multi-party support calls." },
+      { title: "Integrated Ticketing & Dispositions", desc: "Log call outcomes, follow-up reminders, and support tickets in one click." },
+      { title: "Omnichannel Chat & SMS Follow-Up", desc: "Trigger automated confirmation SMS or WhatsApp messages right after call wrap-up." },
+    ],
+    tab2Label: "Supervisors & Campaign Leads",
+    tab2Items: [
+      { title: "Skills-Based ACD & Multi-Level IVR", desc: "Route callers to the right department or language queue using intelligent IVR menus." },
+      { title: "Outbound Auto-Dialer & Voice Blast", desc: "Run automated promotional or alert voice blast campaigns to thousands of contacts." },
+      { title: "Real-Time Queue & SLA Wallboard", desc: "Monitor live wait times, abandoned calls, agent availability, and average handle time." },
+      { title: "100% Call Recording & QA Scoring", desc: "Encrypted call recordings with searchable transcripts and supervisor quality evaluation." },
+      { title: "Custom Campaign & Agent Reports", desc: "Export hourly, daily, and campaign-wise productivity and resolution metrics." },
+    ],
+    image: "/assets/core product/Ezycomm Call Center Dashboard.png",
+  },
+  whyChoose: [
+    { title: "Intelligent ACD & Multi-Level IVR", desc: "Eliminates hold frustration by routing callers to skilled agents based on intent and priority.", tag: "Smart Call Routing", backTag: "Inbound Engine", backTitle: "Zero-Friction IVR", backSub: "Customizable voice menus, business-hour rules, and priority VIP queues.", statusTag: "< 2s Routing" },
+    { title: "Automated Voice Blast & Dialers", desc: "Broadcast pre-recorded alerts or run predictive/preview outbound campaigns at scale.", tag: "High-Volume Voice", backTag: "Outbound Engine", backTitle: "Campaign Automation", backSub: "Schedule thousands of concurrent voice calls with live answer detection.", statusTag: "10k+ Calls/Hr" },
+    { title: "WebRTC Browser Softphone", desc: "Agents work from office or remote locations using only a browser and headset.", tag: "Remote Ready", backTag: "Cloud Telephony", backTitle: "Zero Hardware Lock-In", backSub: "Supports SIP trunks, IP phones, and encrypted WebRTC browser audio.", statusTag: "HD Voice" },
+    { title: "Real-Time Supervisor Wallboards", desc: "Track live queue depth, agent status, and SLA breaches before customers drop off.", tag: "Live SLA Control", backTag: "Operations Hub", backTitle: "Whisper, Barge & Monitor", backSub: "Supervisors can listen live, whisper coaching tips, or join escalated calls.", statusTag: "Real-Time Wallboard" },
+    { title: "Encrypted Call Recording & QA", desc: "Every conversation is archived securely for compliance, training, and dispute resolution.", tag: "100% Call Logging", backTag: "Quality Assurance", backTitle: "Searchable Archives", backSub: "Filter recordings by agent, caller ID, disposition, date, or campaign.", statusTag: "AES-256 Archived" },
+    { title: "CRM, ERP & Ticketing Sync", desc: "Connect EzyComm directly with your CRM, ERP, or helpdesk via REST webhooks.", tag: "Open APIs", backTag: "Integrations", backTitle: "Instant Screen Pop", backSub: "Pull live order status or customer account balance during active calls.", statusTag: "200ms API Sync" },
+  ],
+  steps: [
+    { step: "01", title: "SIP Trunk & IVR Flow Design", desc: "Connect your telecom lines/SIP trunks and map multi-language IVR routing trees." },
+    { step: "02", title: "Agent Queues & CRM Integration", desc: "Configure skill groups, disposition codes, and webhook sync with your CRM/ERP." },
+    { step: "03", title: "Dialer & QA Calibration", desc: "Test inbound call quality, recording storage, and outbound voice blast schedules." },
+    { step: "04", title: "Go-Live & Wallboard Launch", desc: "Onboard agents with live supervisor dashboards and 24/7 telephony support." },
+  ],
+  faqs: [
+    { q: "Can EzyComm run on-premise or in the cloud?", a: "Yes. You can deploy EzyComm on our managed cloud or inside your own private data center with full control over call recordings." },
+    { q: "Does it support both inbound customer care and outbound voice blast?", a: "Yes. EzyComm combines inbound ACD/IVR queuing with outbound preview/auto-dialers and automated voice blast campaigns." },
+    { q: "Do agents need physical IP phones or can they use a browser?", a: "Both are supported. Agents can take calls directly via our built-in WebRTC browser softphone or connect hardware SIP/IP phones." },
+    { q: "Can we integrate call pop-ups with our existing CRM or ERP?", a: "Yes. Our REST APIs and webhooks trigger instant customer screen pops and push call logs/recordings back to your CRM or ERP." },
+    { q: "Are all calls recorded and searchable?", a: "Yes. 100% of inbound and outbound calls can be recorded, compressed, and searched by agent, caller number, date, or disposition." },
+  ],
+  showVideoTeaser: false,
+  showPortfolio: false,
+};
+
+const iotProfile: ProductProfile = {
+  ecosystem: {
+    eyebrow: "Industrial IoT & Telemetry",
+    heading: "Built for Both",
+    highlight: "Plant Engineers & Operations",
+    subtitle:
+      "Stream real-time sensor readings, thermal thresholds, and power quality metrics from remote substations and industrial equipment into one command view.",
+    tab1Label: "Plant & Maintenance Engineers",
+    tab1Items: [
+      { title: "Live Oil, Winding & Ambient Telemetry", desc: "Monitor transformer temperature, phase currents, and voltage stability in real time." },
+      { title: "Instant SMS & Push Fault Alerts", desc: "Receive immediate threshold breach warnings before thermal overload causes equipment failure." },
+      { title: "Modbus RTU, MQTT & SCADA Sync", desc: "Ingest data reliably from industrial PLCs, smart meters, and edge gateways." },
+      { title: "Historical Load & Fault Logs", desc: "Inspect time-series charts to diagnose recurring voltage dips or peak-hour overloads." },
+      { title: "Preventive Maintenance Scheduling", desc: "Trigger inspection work orders automatically based on operating hours or sensor anomalies." },
+    ],
+    tab2Label: "Operations & Facility Directors",
+    tab2Items: [
+      { title: "Multi-Site Substation Overview", desc: "View the health status of dozens of distributed transformers and plants on one map." },
+      { title: "Downtime Prevention & Asset Lifespan", desc: "Reduce unplanned outages and extend critical transformer life through early anomaly detection." },
+      { title: "Energy Efficiency & Loss Reporting", desc: "Analyze load balancing across phases and identify power factor penalties." },
+      { title: "Role-Based Alert Escalation", desc: "Escalate unacknowledged critical alarms automatically to senior engineering leads." },
+      { title: "Compliance & Audit Export", desc: "Download clean CSV/PDF telemetry logs for regulatory safety inspections." },
+    ],
+    image: "/assets/core product/Suffix-IT-Plant-Dashboard.jpg.jpeg",
+  },
+  whyChoose: [
+    { title: "24/7 Real-Time Edge Telemetry", desc: "Continuous sensor polling captures thermal, voltage, and load fluctuations every second.", tag: "Live Monitoring", backTag: "Edge Gateway", backTitle: "Sub-Second Data Stream", backSub: "Resilient MQTT and Modbus RTU pipelines keep dashboards updated around the clock.", statusTag: "24/7 Live Sync" },
+    { title: "Predictive Thermal & Load Alerts", desc: "Multi-stage warning and critical thresholds notify engineers before catastrophic faults occur.", tag: "Zero Surprise Outages", backTag: "Fault Prevention", backTitle: "Instant SMS & App Alarms", backSub: "Automated escalation ensures critical transformer warnings are never missed.", statusTag: "< 1s Alert" },
+    { title: "Industrial Protocol Compatibility", desc: "Works seamlessly with Modbus RTU/TCP, MQTT, OPC-UA, and existing SCADA hardware.", tag: "SCADA & Modbus", backTag: "Open Protocols", backTitle: "Hardware Agnostic", backSub: "Connects legacy substations and modern smart meters without replacing core machinery.", statusTag: "Protocol Ready" },
+    { title: "Offline Edge Buffering", desc: "Local edge memory stores readings during cellular drops and backfills once reconnected.", tag: "Zero Data Gaps", backTag: "Edge Resilience", backTitle: "Store & Forward", backSub: "Guarantees complete historical time-series integrity even in remote locations.", statusTag: "100% Data Integrity" },
+    { title: "Mobile & Command Center Access", desc: "Engineers inspect live gauges from smartphones in the field or control-room screens.", tag: "Web & Mobile", backTag: "Anywhere Access", backTitle: "Unified Telemetry UI", backSub: "Responsive dashboards designed for rapid fault triage on any device.", statusTag: "Cross-Platform" },
+    { title: "Encrypted OT/IT Security", desc: "TLS-encrypted device tunnels and isolated VLANs protect critical industrial infrastructure.", tag: "OT Security", backTag: "Zero-Trust IoT", backTitle: "Hardened Pipelines", backSub: "Role-based command permissions and signed firmware/gateway authentication.", statusTag: "TLS 1.3 Secured" },
+  ],
+  steps: [
+    { step: "01", title: "Site & Sensor Audit", desc: "Assess transformer/meter specs, CT/PT ratios, thermal probes, and cellular/LAN coverage." },
+    { step: "02", title: "Edge Gateway Installation", desc: "Mount industrial telemetry gateways with non-intrusive Modbus/sensor connections." },
+    { step: "03", title: "Threshold & Alert Calibration", desc: "Configure warning/critical temperature, voltage, and load limits with SMS/email recipients." },
+    { step: "04", title: "Control Room Go-Live", desc: "Monitor live multi-site health dashboards and historical trend analytics 24/7." },
+  ],
+  faqs: [
+    { q: "What parameters does Smart Transformer Monitoring track?", a: "It tracks oil and winding temperatures, 3-phase voltage/current, load percentage, power factor, oil level, and breaker status in real time." },
+    { q: "Can it integrate with our existing SCADA or PLC meters?", a: "Yes. Our edge gateways natively support Modbus RTU/TCP, MQTT, and OPC-UA protocols without disrupting existing SCADA systems." },
+    { q: "How are engineers notified during an overload or overheating event?", a: "The system dispatches instant SMS, email, and dashboard push alarms with escalation rules if an alert is not acknowledged." },
+    { q: "What happens if internet connectivity drops at a remote substation?", a: "The edge gateway buffers telemetry locally and automatically backfills the time-series database once the connection is restored." },
+    { q: "Can we monitor multiple factories or substations in one dashboard?", a: "Yes. Unlimited sites and assets can be grouped by region, plant, or feeder on a single unified map and telemetry console." },
+  ],
+  showVideoTeaser: false,
+  showPortfolio: false,
+};
+
+const smartPosProfile: ProductProfile = {
+  ecosystem: {
+    eyebrow: "High-Speed Retail Operations",
+    heading: "Built for Both",
+    highlight: "Cashiers & Store Owners",
+    subtitle:
+      "Deliver sub-second barcode billing at the counter while giving owners live multi-branch stock visibility, VAT invoicing, and margin analytics.",
+    tab1Label: "Counter & Store Staff",
+    tab1Items: [
+      { title: "0.4s Barcode Scan & Billing", desc: "Keyboard-driven and touchscreen checkout engineered for peak-hour retail queues." },
+      { title: "Offline-Capable Counter Mode", desc: "Keep billing even if store Wi-Fi drops; invoices sync automatically when online." },
+      { title: "Split Payments, Returns & Exchanges", desc: "Accept cash, cards, mobile wallets, and process instant receipt-linked exchanges." },
+      { title: "Customer Loyalty & Gift Vouchers", desc: "Track repeat shoppers, reward points, and promo discounts directly at checkout." },
+      { title: "Shift Opening & Cash Drawer Reconciliation", desc: "Close cashier shifts with blind cash counts and automated variance reports." },
+    ],
+    tab2Label: "Chain Owners & Finance",
+    tab2Items: [
+      { title: "Real-Time Multi-Outlet Stock Sync", desc: "Monitor stock levels across every retail branch and central warehouse live." },
+      { title: "Centralized Pricing & Promo Control", desc: "Push seasonal discounts, bundle offers, and price updates to all stores in one click." },
+      { title: "Automated Reorder & Transfer Requests", desc: "Prevent stockouts with low-stock alerts and inter-branch stock transfers." },
+      { title: "VAT & Tax Compliant Receipts", desc: "Generate compliant thermal/A4 invoices with automated tax breakdowns." },
+      { title: "ERP General Ledger Integration", desc: "Auto-post daily store sales, COGS, and tender settlements into Rupantar ERP." },
+    ],
+    image: "/assets/products/product-pos-light.jpg",
+  },
+  whyChoose: [
+    { title: "Sub-Second Counter Checkout", desc: "Instant barcode lookup and keyboard shortcuts eliminate long checkout lines during peak hours.", tag: "0.4s Billing", backTag: "Counter Speed", backTitle: "Rapid Retail Flow", backSub: "Supports USB/Bluetooth barcode scanners, thermal printers, and cash drawers.", statusTag: "Peak-Hour Ready" },
+    { title: "Offline Resilient Store Billing", desc: "Internet outages never halt store sales—local caching syncs invoices seamlessly later.", tag: "Offline Mode", backTag: "Reliability", backTitle: "Zero Lost Sales", backSub: "Local queue preserves every receipt number, tax calculation, and stock deduction.", statusTag: "100% Uptime" },
+    { title: "Multi-Branch Stock Visibility", desc: "Know exact SKU quantities across every outlet and warehouse from your phone or desk.", tag: "Live Inventory", backTag: "Chain Control", backTitle: "Inter-Store Transfers", backSub: "Rebalance slow and fast-moving stock between outlets effortlessly.", statusTag: "Real-Time Sync" },
+    { title: "Unified Online & Store Inventory", desc: "Connect physical POS counters with Suffix E-commerce so stock stays 100% accurate.", tag: "Omnichannel", backTag: "Unified Commerce", backTitle: "Zero Overselling", backSub: "In-store sales update online store availability within milliseconds.", statusTag: "ERP Linked" },
+    { title: "Shift Cash & Fraud Control", desc: "Track every void, discount override, and cash drawer open with role-based permissions.", tag: "Audit Control", backTag: "Loss Prevention", backTitle: "Cashier Accountability", backSub: "Blind shift closing reports highlight cash/card variances immediately.", statusTag: "Full Audit Log" },
+    { title: "Hardware Agnostic Setup", desc: "Runs on Windows/Linux POS terminals, tablets, or standard PCs with thermal printers.", tag: "Plug & Play", backTag: "Hardware", backTitle: "Zero Lock-In", backSub: "Compatible with Epson, Rongta, Zebra, and standard ESC/POS printers.", statusTag: "ESC/POS Ready" },
+  ],
+  steps: [
+    { step: "01", title: "SKU, Barcode & Tax Setup", desc: "Import your product catalog, barcodes, variant sizes, and tax rates." },
+    { step: "02", title: "Outlet & Hardware Pairing", desc: "Connect thermal receipt printers, barcode scanners, and cash drawers." },
+    { step: "03", title: "Cashier & Manager Training", desc: "Quick 1-hour hands-on onboarding for billing, returns, and shift closing." },
+    { step: "04", title: "Multi-Branch Go-Live", desc: "Monitor live branch sales, stock alerts, and ERP ledger postings." },
+  ],
+  faqs: [
+    { q: "Can Smart POS continue billing if our store internet goes down?", a: "Yes. The counter terminal caches catalog and pricing locally so you can keep printing receipts offline and auto-sync when internet returns." },
+    { q: "Does it work with standard barcode scanners and thermal printers?", a: "Yes. Any standard USB/Bluetooth barcode scanner, ESC/POS thermal printer, and cash drawer works out of the box." },
+    { q: "Can we manage multiple retail outlets from one dashboard?", a: "Yes. You can control pricing, promotions, stock transfers, and consolidated sales reports across unlimited branches." },
+    { q: "Does it integrate with Rupantar ERP and our online store?", a: "Yes. Store sales, inventory deductions, and daily accounting vouchers sync directly with Rupantar ERP and Suffix E-commerce." },
+  ],
+  showVideoTeaser: false,
+  showPortfolio: false,
+};
+
+const telecomIcxProfile: ProductProfile = {
+  ecosystem: {
+    eyebrow: "Carrier-Grade Telecom Mediation",
+    heading: "Engineered for",
+    highlight: "Network Ops & Settlement",
+    subtitle:
+      "Process tens of millions of daily Call Detail Records (CDRs) with sub-second rating accuracy, inter-carrier reconciliation, and regulatory compliance.",
+    tab1Label: "Network & Mediation Ops",
+    tab1Items: [
+      { title: "High-Throughput CDR Mediation", desc: "Ingest, deduplicate, and normalize raw switch CDRs across softswitches and gateways." },
+      { title: "Dynamic Tariff & Route Rating", desc: "Support time-of-day, destination prefix, carrier trunk, and tier-based rating matrices." },
+      { title: "Real-Time Switch & Trunk Alerts", desc: "Detect ASR/ACD drops, missing CDR files, and anomalous traffic spikes immediately." },
+      { title: "Multi-Switch Format Normalization", desc: "Parse binary, ASN.1, and CSV feeds from Huawei, ZTE, Dialogic, and open-source switches." },
+      { title: "Automated Traffic & QoS Analytics", desc: "Monitor minutes of use (MoU), concurrent channels, and trunk utilization live." },
+    ],
+    tab2Label: "Carrier Settlement & Finance",
+    tab2Items: [
+      { title: "Automated Inter-Carrier Invoicing", desc: "Generate accurate interconnect invoices and credit/debit notes per billing cycle." },
+      { title: "Dispute & Reconciliation Engine", desc: "Compare partner CDR statements against internal switch records to flag rate/volume variances." },
+      { title: "Revenue Sharing & Regulatory Reports", desc: "Compute multi-party revenue splits and export regulator-ready traffic summaries." },
+      { title: "Multi-Currency Rate Decks", desc: "Manage partner rate sheets with effective dates and automatic FX conversions." },
+      { title: "Audit-Ready Financial Ledgers", desc: "Sync billed interconnect receivables and payables directly into enterprise accounting." },
+    ],
+    image: "/assets/products/product-icx-billing-light.jpg",
+  },
+  whyChoose: [
+    { title: "50M+ Daily CDR Throughput", desc: "Parallel mediation pipelines process massive carrier call volumes without backlogs.", tag: "Carrier Scale", backTag: "High Throughput", backTitle: "Zero Mediation Lag", backSub: "Distributed workers parse, validate, and rate millions of CDRs per hour.", statusTag: "50M+ CDRs/Day" },
+    { title: "Sub-Second Tariff Accuracy", desc: "Prefix-tree rating engine handles complex international and domestic rate decks cleanly.", tag: "Zero Rating Leaks", backTag: "Rating Engine", backTitle: "Prefix-Level Precision", backSub: "Eliminates revenue leakage from outdated rate tables or rounding errors.", statusTag: "99.999% Precision" },
+    { title: "Automated Partner Reconciliation", desc: "Side-by-side CDR comparison pinpoints carrier billing discrepancies in minutes.", tag: "Dispute Control", backTag: "Settlement", backTitle: "Fast Dispute Resolution", backSub: "Automated variance reports protect carrier margins on every settlement cycle.", statusTag: "Zero Revenue Loss" },
+    { title: "Regulatory & Revenue Split Ready", desc: "Built-in compliance templates and automated multi-tier revenue-sharing calculations.", tag: "Compliance Ready", backTag: "Governance", backTitle: "Audit-Ready Summaries", backSub: "Generates regulator-compliant traffic and revenue reports in one click.", statusTag: "100% Compliant" },
+    { title: "Multi-Switch Agnostic", desc: "Adapts cleanly to diverse softswitch CDR formats without vendor lock-in.", tag: "Any Softswitch", backTag: "Mediation", backTitle: "Universal Parsers", backSub: "Supports real-time FTP/SFTP collectors and streaming switch interfaces.", statusTag: "Plug & Mediate" },
+    { title: "High-Availability Redundancy", desc: "Active-passive failover and encrypted database backups guarantee zero data loss.", tag: "Carrier SLA", backTag: "Infrastructure", backTitle: "Zero Dropped CDRs", backSub: "Immutable raw CDR archiving ensures full replayability at any time.", statusTag: "99.99% Uptime" },
+  ],
+  steps: [
+    { step: "01", title: "Switch & Trunk Mapping", desc: "Configure softswitch CDR collectors, trunk groups, and carrier partner profiles." },
+    { step: "02", title: "Rate Deck & Revenue Rules", desc: "Import domestic/international prefix rate sheets and revenue-sharing formulas." },
+    { step: "03", title: "Parallel CDR Verification", desc: "Validate rated minutes and settlement totals against live switch traffic." },
+    { step: "04", title: "Production Billing Go-Live", desc: "Automate daily mediation, QoS alerts, and monthly carrier invoicing." },
+  ],
+  faqs: [
+    { q: "What daily CDR volume can the Interconnect Billing engine handle?", a: "Our parallel mediation engine is architected to ingest, rate, and archive 50M+ CDRs per day with low latency." },
+    { q: "Which softswitches and CDR formats are supported?", a: "We support Huawei, ZTE, Dialogic, Asterisk/FreeSWITCH, and custom ASN.1, binary, or CSV/SFTP CDR feeds." },
+    { q: "How does partner reconciliation and dispute management work?", a: "You can upload partner invoice summaries or CDRs to automatically detect prefix, duration, or rate discrepancies." },
+    { q: "Can it automate multi-party revenue sharing and regulatory reporting?", a: "Yes. Complex revenue-sharing rules and regulator-compliant traffic summaries are generated automatically every billing cycle." },
+  ],
+  showVideoTeaser: false,
+  showPortfolio: false,
+};
+
+const hotelBookingProfile: ProductProfile = {
+  ecosystem: {
+    eyebrow: "Hospitality & Property Management",
+    heading: "Built for Both",
+    highlight: "Front Desk & Guests",
+    subtitle:
+      "Deliver effortless direct room bookings to guests while empowering front-desk, housekeeping, and revenue teams with live room availability.",
+    tab1Label: "Front Desk & Reservations",
+    tab1Items: [
+      { title: "Visual Room Availability Calendar", desc: "Drag-and-drop booking grid across room categories, floors, and check-in/out dates." },
+      { title: "Multi-Room & Group Reservations", desc: "Book multiple rooms, corporate blocks, and custom meal plans under one folio." },
+      { title: "Fast Check-In, Check-Out & Folios", desc: "Manage guest IDs, room upgrades, extra bed charges, and split folios effortlessly." },
+      { title: "Housekeeping & Maintenance Sync", desc: "Real-time room status updates (Clean, Dirty, Inspecting, Out-of-Order) from staff." },
+      { title: "Direct Website Booking Engine", desc: "Commission-free online reservations embedded right into your hotel website." },
+    ],
+    tab2Label: "Management & Revenue",
+    tab2Items: [
+      { title: "Seasonal & Dynamic Rate Plans", desc: "Configure weekday/weekend rates, seasonal packages, and promo codes." },
+      { title: "Restaurant, Spa & Minibar Billing", desc: "Post F&B and amenity charges directly to the guest's master room folio." },
+      { title: "Corporate & Travel Agent Billing", desc: "Manage agency commissions, corporate credit accounts, and monthly statements." },
+      { title: "Occupancy, ADR & RevPAR Analytics", desc: "Track daily revenue per available room, occupancy trends, and source channels." },
+      { title: "Accounting & Tax Compliance", desc: "Automated service charge, VAT, and daily night-audit revenue summaries." },
+    ],
+    image: "/assets/products/product-hotel-booking-light.jpg",
+  },
+  whyChoose: [
+    { title: "Commission-Free Direct Bookings", desc: "Convert website visitors into confirmed guests without paying third-party OTA commissions.", tag: "Direct Revenue", backTag: "Booking Engine", backTitle: "Instant Room Search", backSub: "Real-time room availability and instant confirmation emails for guests.", statusTag: "0% Commission" },
+    { title: "Unified Front-Desk & Housekeeping", desc: "Eliminate walkie-talkie confusion with live room readiness tracking.", tag: "Live Room Status", backTag: "Operations", backTitle: "Faster Room Turnaround", backSub: "Front desk sees clean rooms the moment housekeeping updates status.", statusTag: "Real-Time Sync" },
+    { title: "Multi-Room Group Folios", desc: "Manage corporate retreats, family bookings, and split payments on a single invoice.", tag: "Group Ready", backTag: "Billing", backTitle: "Flexible Guest Folios", backSub: "Consolidate room charges, dining, and airport transfers cleanly.", statusTag: "1-Click Folio" },
+    { title: "Night Audit in Minutes", desc: "Automated daily revenue, tax, and occupancy closing replaces hours of manual spreadsheets.", tag: "Fast Night Audit", backTag: "Finance", backTitle: "Automated Closing", backSub: "Posts room revenue, taxes, and receivables straight to accounting.", statusTag: "Zero Errors" },
+    { title: "Dynamic Seasonal Pricing", desc: "Maximize RevPAR with flexible weekend, holiday, and promo-code rate plans.", tag: "Revenue Control", backTag: "Yield", backTitle: "Smart Rate Plans", backSub: "Adjust room rates by season, occupancy, or corporate contract.", statusTag: "+22% RevPAR" },
+    { title: "Multi-Property Cloud Access", desc: "Manage boutique resorts or multi-city hotel chains from one secure cloud portal.", tag: "Cloud PMS", backTag: "Scalability", backTitle: "Anywhere Access", backSub: "Owners and general managers track live occupancy from any device.", statusTag: "99.9% Uptime" },
+  ],
+  steps: [
+    { step: "01", title: "Room Types & Rate Setup", desc: "Configure room categories, amenities, seasonal tariffs, and tax rules." },
+    { step: "02", title: "Website Booking Engine Link", desc: "Embed the live booking widget and payment gateway on your property website." },
+    { step: "03", title: "Front Desk & Staff Training", desc: "Train reception, housekeeping, and accounts teams on daily check-in/audit flows." },
+    { step: "04", title: "Go-Live & Direct Bookings", desc: "Start accepting direct online and walk-in reservations with live analytics." },
+  ],
+  faqs: [
+    { q: "Can guests book multiple rooms in a single online reservation?", a: "Yes. Our booking engine allows guests to select multiple rooms, guest counts, and add-on packages in one checkout." },
+    { q: "Does it include both online booking and front-desk PMS?", a: "Yes. Online reservations sync directly with your front-desk availability calendar, check-in/out desk, and housekeeping status." },
+    { q: "Can we post restaurant or spa bills to a guest's room?", a: "Yes. F&B, minibar, laundry, and event charges can be posted directly to the guest's active room folio." },
+    { q: "Does it support multi-property resorts or hotel groups?", a: "Yes. You can manage multiple properties, room inventories, and consolidated revenue reports from one dashboard." },
+  ],
+  showVideoTeaser: false,
+  showPortfolio: false,
+};
+
+const bulkSmsProfile: ProductProfile = {
+  ecosystem: {
+    eyebrow: "Omnichannel Messaging & WebRTC",
+    heading: "Built for Both",
+    highlight: "Developers & Comms Teams",
+    subtitle:
+      "Deliver sub-second OTPs and high-volume SMS campaigns alongside encrypted browser-based WebRTC video meetings.",
+    tab1Label: "Developers & Product Teams",
+    tab1Items: [
+      { title: "REST & SMPP High-Speed APIs", desc: "Trigger transactional OTPs, login alerts, and order updates in milliseconds." },
+      { title: "Live Delivery Receipts (DLR)", desc: "Track carrier-level delivery status, latency, and webhook callbacks in real time." },
+      { title: "Dynamic Sender ID & Masking", desc: "Route branded masking and non-masking SMS across direct operator connections." },
+      { title: "Encrypted WebRTC Video Rooms", desc: "Embed browser-based HD video rooms with zero third-party app downloads." },
+      { title: "Sandbox & API Key Governance", desc: "Manage per-application rate limits, IP allowlists, and token rotation." },
+    ],
+    tab2Label: "Marketing & Operations",
+    tab2Items: [
+      { title: "Segmented Bulk Campaign Builder", desc: "Upload contact lists, schedule campaigns, and personalize messages with merge tags." },
+      { title: "Unicode & Multi-Language Support", desc: "Send crisp promotional and transactional messages in English, Bangla, and Unicode." },
+      { title: "Scheduled Board & Client Meetings", desc: "Host branded virtual meetings with screen sharing, lobby controls, and chat." },
+      { title: "Campaign Cost & ROI Analytics", desc: "Monitor delivery rates, credit usage, and department-wise messaging spend." },
+      { title: "Opt-Out & Compliance Management", desc: "Automated DND filtering and subscriber opt-out list enforcement." },
+    ],
+    image: "/assets/products/product-sms-meeting-light.jpg",
+  },
+  whyChoose: [
+    { title: "500k/min SMS Throughput", desc: "Queue-buffered telco routes deliver OTPs and alerts without congestion during peak campaigns.", tag: "High Throughput", backTag: "Telco Routes", backTitle: "Sub-Second OTPs", backSub: "Priority transactional queues ensure 2FA codes arrive before timeouts.", statusTag: "< 1s Dispatch" },
+    { title: "Encrypted WebRTC Video Rooms", desc: "Host internal standups and client demos directly in the browser with end-to-end encryption.", tag: "Zero Downloads", backTag: "WebRTC", backTitle: "HD Video & Screen Share", backSub: "Low-latency peer-to-peer and SFU routing for crisp team collaboration.", statusTag: "1080p HD" },
+    { title: "Developer-Friendly REST APIs", desc: "Clean JSON endpoints and SDK snippets get your app sending OTPs in under 10 minutes.", tag: "Fast Integration", backTag: "API First", backTitle: "Webhook Callbacks", backSub: "Real-time DLR webhooks keep your app notified of every delivered message.", statusTag: "REST & SMPP" },
+    { title: "Branded Masking & Unicode", desc: "Send messages with your company name as Sender ID in both English and Unicode scripts.", tag: "Branded Sender", backTag: "Messaging", backTitle: "Multi-Language Ready", backSub: "Automatic character-count optimization for standard and Unicode SMS.", statusTag: "100% Unicode" },
+    { title: "Sovereign Meeting Privacy", desc: "Control meeting lobbies, host locks, and recording storage on your own private cloud.", tag: "Private Cloud", backTag: "Security", backTitle: "Protected Rooms", backSub: "No third-party data harvesting—meetings stay inside your enterprise perimeter.", statusTag: "E2E Encrypted" },
+    { title: "Real-Time Credit & DLR Logs", desc: "Full visibility into sent, delivered, and failed messages with downloadable audit logs.", tag: "Live Analytics", backTag: "Reporting", backTitle: "Transparent Billing", backSub: "Department-wise usage caps and automated low-balance alerts.", statusTag: "Live DLR" },
+  ],
+  steps: [
+    { step: "01", title: "Sender ID & Room Branding", desc: "Register your branded Sender IDs and configure your WebRTC meeting subdomain." },
+    { step: "02", title: "API Key or Campaign Upload", desc: "Integrate the REST/SMPP API into your apps or upload segmented contact lists." },
+    { step: "03", title: "DLR & Audio/Video Verification", desc: "Test OTP latency, delivery webhooks, and HD screen-sharing across browsers." },
+    { step: "04", title: "Go-Live & Scale", desc: "Send high-volume campaigns and host unlimited encrypted team meetings." },
+  ],
+  faqs: [
+    { q: "How fast are transactional OTPs delivered?", a: "Our priority transactional queue connects directly to carrier routes for sub-second dispatch and real-time delivery receipts." },
+    { q: "Do participants need to install an app for WebRTC video meetings?", a: "No. Meetings run directly in modern desktop and mobile browsers with zero downloads or plugins." },
+    { q: "Can we integrate Bulk SMS with our existing ERP or e-commerce store?", a: "Yes. Our REST API and SMPP gateway integrate easily with Rupantar ERP, e-commerce checkouts, and custom apps." },
+    { q: "Does it support Unicode / Bangla SMS and branded masking?", a: "Yes. Both branded masking Sender IDs and full Unicode messaging are supported out of the box." },
+  ],
+  showVideoTeaser: false,
+  showPortfolio: false,
+};
+
+const providentFundProfile: ProductProfile = {
+  ecosystem: {
+    eyebrow: "Statutory Trust & Fund Governance",
+    heading: "Built for Both",
+    highlight: "Trustees & Employees",
+    subtitle:
+      "Automate monthly employee/employer contributions, PF loan schedules, investment profit distribution, and transparent member statements.",
+    tab1Label: "Fund Trustees & Finance",
+    tab1Items: [
+      { title: "Configurable Chart of Accounts", desc: "Maintain separate, audit-ready trust ledgers independent from corporate operating accounts." },
+      { title: "Automated Contribution Posting", desc: "Sync monthly employee and employer PF deductions directly from payroll." },
+      { title: "PF Loan & Recovery Schedules", desc: "Manage loan eligibility rules, interest rates, and automated monthly payroll deductions." },
+      { title: "Investment & Profit Distribution", desc: "Track FDR/bond investments and distribute annual returns accurately across member balances." },
+      { title: "Forfeiture & Settlement Rules", desc: "Apply service-tenure-based employer contribution vesting and final exit settlements." },
+    ],
+    tab2Label: "Employees & HR",
+    tab2Items: [
+      { title: "Live Member Balance Portal", desc: "Employees check accumulated own, company, and profit balances anytime." },
+      { title: "Online PF Loan Applications", desc: "Submit loan requests digitally with instant eligibility checks and approval tracking." },
+      { title: "Annual Member PF Statements", desc: "Generate downloadable PDF fund certificates for every active and separated employee." },
+      { title: "Nominee & Beneficiary Records", desc: "Maintain verified nominee percentages and KYC documentation securely." },
+      { title: "Audit-Ready Exit Settlements", desc: "Calculate exact payable balances with zero manual spreadsheet errors on resignation." },
+    ],
+    image: "/assets/products/product-provident-fund-light.jpg",
+  },
+  whyChoose: [
+    { title: "Separate Trust Accounting", desc: "Dedicated double-entry ledger built specifically for registered Provident Fund trusts.", tag: "Trust Ledger", backTag: "Accounting", backTitle: "Audit-Ready Books", backSub: "Generates trial balances, income statements, and balance sheets for trustees.", statusTag: "100% Auditable" },
+    { title: "1-Click Payroll Synchronization", desc: "Imports monthly contributions and loan recoveries directly from Rupantar HCM or external payroll.", tag: "Payroll Sync", backTag: "Automation", backTitle: "Zero Manual Posting", backSub: "Eliminates monthly Excel copy-pasting across hundreds of member accounts.", statusTag: "Instant Sync" },
+    { title: "Automated Profit Distribution", desc: "Distribute annual investment yields proportionally based on weighted monthly member balances.", tag: "Fair Yield Math", backTag: "Investments", backTitle: "Accurate Profit Split", backSub: "Handles FDRs, treasury bonds, and complex pro-rata profit calculations.", statusTag: "Zero Errors" },
+    { title: "Tenure-Based Vesting Rules", desc: "Automatically applies company-specific service-year rules during final exit settlements.", tag: "Vesting Rules", backTag: "Settlements", backTitle: "Accurate Final Payouts", backSub: "Computes vested employer share and forfeiture amounts cleanly.", statusTag: "Policy Compliant" },
+    { title: "Complete Loan Lifecycle", desc: "Tracks loan caps, guarantor rules, interest schedules, and early loan payoffs.", tag: "PF Loans", backTag: "Member Lending", backTitle: "Automated Recovery", backSub: "Deductions flow straight back into monthly payroll until settled.", statusTag: "Auto-Tracked" },
+    { title: "Member Self-Service Statements", desc: "Employees view live balances and download annual PF statements without emailing HR.", tag: "Transparency", backTag: "Employee UX", backTitle: "Instant Statements", backSub: "Builds employee trust with clear, verifiable fund records.", statusTag: "24/7 Portal" },
+  ],
+  steps: [
+    { step: "01", title: "Trust Rules & Vesting Setup", desc: "Configure contribution percentages, loan eligibility, and tenure-based refund policies." },
+    { step: "02", title: "Opening Balance Migration", desc: "Import historical member balances, active loans, and trust investments." },
+    { step: "03", title: "Payroll & Accounting Link", desc: "Connect monthly payroll deduction feeds and trustee approval workflows." },
+    { step: "04", title: "Go-Live & Member Portal", desc: "Launch automated monthly postings and employee self-service statements." },
+  ],
+  faqs: [
+    { q: "Can the Provident Fund system run standalone or with our existing payroll?", a: "Both. It integrates natively with Rupantar HCM & Payroll and also imports Excel/CSV or API feeds from any external payroll system." },
+    { q: "How are annual investment profits distributed to members?", a: "The engine calculates weighted average member balances across the fiscal year and distributes investment returns proportionally in one click." },
+    { q: "Does it support tenure-based employer contribution vesting?", a: "Yes. You can define service-year slabs (e.g., 1-3 years, 3-5 years, 5+ years) for automatic settlement and forfeiture calculations." },
+    { q: "Can employees apply for PF loans and view balances online?", a: "Yes. Members can check their own/employer/profit balances, view loan schedules, and download annual statements." },
+  ],
+  showVideoTeaser: false,
+  showPortfolio: false,
+};
+
+const inventoryProfile: ProductProfile = {
+  ecosystem: {
+    eyebrow: "Multi-Warehouse & Requisition Control",
+    heading: "Built for Both",
+    highlight: "Warehouse & Procurement",
+    subtitle:
+      "Track stock quantities, batch expiry dates, internal requisitions, and inter-branch transfers with live barcode accuracy.",
+    tab1Label: "Warehouse & Store Teams",
+    tab1Items: [
+      { title: "Multi-Warehouse & Bin Tracking", desc: "Locate exact stock quantities across central hubs, factory stores, and regional depots." },
+      { title: "Barcode & Batch/Serial Scanning", desc: "Speed up Goods Receipt (GRN), picking, and physical cycle counts with handheld scanners." },
+      { title: "Inter-Branch Stock Transfers", desc: "Track in-transit inventory with challans, sender/receiver sign-off, and variance logs." },
+      { title: "Expiry & Shelf-Life Alerts", desc: "Enforce FEFO/FIFO picking and get early warnings before perishable stock expires." },
+      { title: "Physical Audit & Adjustments", desc: "Run blind cycle counts and approve write-offs with full audit trails." },
+    ],
+    tab2Label: "Procurement & Finance",
+    tab2Items: [
+      { title: "Internal Department Requisitions", desc: "Departments submit material requests online with budget and manager approval routing." },
+      { title: "Minimum Reorder & Safety Stock", desc: "Automated purchase alerts when SKUs dip below configurable reorder thresholds." },
+      { title: "FIFO / Weighted Average Valuation", desc: "Accurate real-time inventory valuation synced directly to your financial ledger." },
+      { title: "Supplier Performance & Lead Times", desc: "Track vendor delivery accuracy, short-deliveries, and unit cost trends." },
+      { title: "Dead-Stock & Slow-Mover Reports", desc: "Identify tied-up working capital and optimize warehouse holding costs." },
+    ],
+    image: "/assets/product-service/inventory-requisition-management.jpeg",
+  },
+  whyChoose: [
+    { title: "Zero Stock Discrepancy", desc: "Barcode-verified receiving, transfers, and cycle counts eliminate phantom inventory.", tag: "Live Accuracy", backTag: "Control", backTitle: "Every Unit Tracked", backSub: "Full movement history from GRN arrival to final issue or sale.", statusTag: "99.8% Accuracy" },
+    { title: "Digital Requisition Approvals", desc: "Replaces paper indent slips with structured department-to-store approval workflows.", tag: "Paperless Indents", backTag: "Workflows", backTitle: "Fast Fulfillment", backSub: "Managers approve material requests from web or mobile in seconds.", statusTag: "3x Faster Issue" },
+    { title: "Batch, Serial & Expiry Control", desc: "Full traceability for pharmaceuticals, FMCG, electronics, and industrial spare parts.", tag: "Batch & Serial", backTag: "Traceability", backTitle: "FIFO / FEFO Enforced", backSub: "Prevents expired stock losses and simplifies warranty/recall tracking.", statusTag: "Zero Expiry Loss" },
+    { title: "Automated Reorder Alerts", desc: "Dynamic min/max stock thresholds prevent production halts and retail stockouts.", tag: "Smart Reorder", backTag: "Planning", backTitle: "Proactive Purchasing", backSub: "Converts approved low-stock alerts straight into purchase requisitions.", statusTag: "Zero Stockouts" },
+    { title: "Multi-Unit & Conversion Support", desc: "Purchase in cartons/tons and issue in pieces/kg with automatic unit conversions.", tag: "Multi-UOM", backTag: "Flexibility", backTitle: "Seamless Conversions", backSub: "Handles complex packaging hierarchies without manual calculator errors.", statusTag: "Any UOM" },
+    { title: "Real-Time Valuation & ERP Sync", desc: "Posts inventory receipts, issues, and adjustments directly into General Ledger.", tag: "ERP Connected", backTag: "Finance", backTitle: "Live Stock Value", backSub: "Supports FIFO and Weighted Average costing out of the box.", statusTag: "Audit Ready" },
+  ],
+  steps: [
+    { step: "01", title: "Warehouse & SKU Structure", desc: "Define warehouses, racks/bins, product categories, and units of measure." },
+    { step: "02", title: "Opening Stock & Barcodes", desc: "Import opening stock balances, batch numbers, and print/map SKU barcodes." },
+    { step: "03", title: "Requisition & Approval Rules", desc: "Configure department budgets, approval chains, and reorder thresholds." },
+    { step: "04", title: "Go-Live & Cycle Counting", desc: "Track live stock movements, transfers, and automated valuation reports." },
+  ],
+  faqs: [
+    { q: "Can we track inventory across multiple warehouses and branches?", a: "Yes. You can manage unlimited warehouses, factory stores, and transit locations with real-time stock visibility." },
+    { q: "Does it support batch numbers, serial numbers, and expiry dates?", a: "Yes. Full batch/serial traceability and automated expiry alerts with FIFO/FEFO picking are built in." },
+    { q: "How do internal department requisitions work?", a: "Employees submit material requisitions online; managers approve based on role limits, and storekeepers issue stock against the approved indent." },
+    { q: "Can we use barcode scanners for receiving and stock counts?", a: "Yes. Standard USB/Bluetooth barcode scanners and mobile devices are supported for GRN, transfers, and cycle counts." },
+  ],
+  showVideoTeaser: false,
+  showPortfolio: false,
+};
+
+const odmsProfile: ProductProfile = {
+  ecosystem: {
+    eyebrow: "Primary & Secondary Distribution",
+    heading: "Built for Both",
+    highlight: "Brands & Distributors",
+    subtitle:
+      "Streamline primary distributor orders, credit limits, and promotional schemes while giving warehouse teams live dispatch visibility.",
+    tab1Label: "Distributors & Sales",
+    tab1Items: [
+      { title: "24/7 Distributor Order Portal", desc: "Dealers place primary replenishment orders and track approval status from web or mobile." },
+      { title: "Automated Trade Schemes & Bonuses", desc: "Apply quantity-slab discounts, free goods, and seasonal trade promos automatically." },
+      { title: "Live Credit Limit & Ledger Balance", desc: "Distributors view available credit, pending invoices, and payment receipts in real time." },
+      { title: "Delivery Challan & Shipment Tracking", desc: "Track dispatched trucks, partial deliveries, and electronic proof of delivery." },
+      { title: "Secondary Stock & Sell-Through", desc: "Monitor distributor warehouse stock alongside Field Force (FFMS) retailer orders." },
+    ],
+    tab2Label: "Supply Chain & Finance",
+    tab2Items: [
+      { title: "Automated Credit Hold Enforcement", desc: "Prevent risky dispatches by blocking orders that exceed credit caps or aging limits." },
+      { title: "Multi-Warehouse Allocation", desc: "Route dealer orders to the nearest regional depot based on real-time stock availability." },
+      { title: "Claims, Returns & Damage Credits", desc: "Manage expired or damaged goods claims with structured approval and credit notes." },
+      { title: "Territory & SKU Velocity Analytics", desc: "Identify fast-moving SKUs, inactive dealers, and regional demand spikes." },
+      { title: "Direct ERP General Ledger Sync", desc: "Auto-post dealer invoices, trade discounts, and collections into Rupantar ERP." },
+    ],
+    image: "/assets/product-service/order-distributor-management.jpeg",
+  },
+  whyChoose: [
+    { title: "Zero Manual Order Entry", desc: "Distributors submit orders directly online, eliminating phone/WhatsApp order errors.", tag: "Self-Service Portal", backTag: "Order Flow", backTitle: "Faster Order-to-Cash", backSub: "Orders flow straight into warehouse picking and invoicing queues.", statusTag: "3x Faster Dispatch" },
+    { title: "Automated Scheme & Slab Engine", desc: "Complex free-goods, bundle, and volume rebate rules calculate automatically at billing.", tag: "Zero Billing Disputes", backTag: "Promotions", backTitle: "Accurate Trade Promos", backSub: "Eliminates manual credit-note adjustments after campaign closings.", statusTag: "100% Accurate" },
+    { title: "Real-Time Credit Risk Control", desc: "Enforce per-dealer credit limits and overdue aging blocks before stock leaves the depot.", tag: "Credit Guardrails", backTag: "Finance", backTitle: "Protected Receivables", backSub: "Reduces bad-debt exposure across hundreds of regional dealers.", statusTag: "Auto Credit Check" },
+    { title: "Live Depot & Transit Visibility", desc: "Track every shipment from warehouse loading bay to distributor unloading confirmation.", tag: "Dispatch Tracking", backTag: "Logistics", backTitle: "Verified Deliveries", backSub: "Digital challans and POD logs resolve short-delivery claims fast.", statusTag: "Live Transit" },
+    { title: "Unified With Field Force (FFMS)", desc: "Connects primary distributor orders with secondary field sales in one ecosystem.", tag: "Primary + Secondary", backTag: "Connected Stack", backTitle: "360° Channel View", backSub: "See true retail pull alongside distributor inventory levels.", statusTag: "FFMS Synced" },
+    { title: "Territory & Dealer Scorecards", desc: "Benchmark distributor performance by target achievement, payment speed, and SKU mix.", tag: "Channel Analytics", backTag: "Insights", backTitle: "Data-Driven Growth", backSub: "Spot underperforming territories early and reward top partners.", statusTag: "Live KPIs" },
+  ],
+  steps: [
+    { step: "01", title: "Dealer Master & Credit Setup", desc: "Import distributor profiles, territories, credit limits, and opening ledgers." },
+    { step: "02", title: "SKU Catalog & Scheme Rules", desc: "Configure regional pricing tiers, volume slabs, and bonus item rules." },
+    { step: "03", title: "Depot & ERP Integration", desc: "Link regional warehouses, challan templates, and accounting vouchers." },
+    { step: "04", title: "Distributor Portal Launch", desc: "Onboard dealers to self-service ordering with live dispatch tracking." },
+  ],
+  faqs: [
+    { q: "Can distributors place orders themselves from mobile or web?", a: "Yes. Every distributor gets a secure self-service portal to place orders, check credit limits, and track deliveries 24/7." },
+    { q: "How are trade discounts, bonus goods, and credit limits handled?", a: "The scheme engine applies volume slabs and bonus items automatically, while credit checks enforce dealer caps at order submission." },
+    { q: "Does ODMS connect with Field Force (FFMS) and Rupantar ERP?", a: "Yes. Primary distributor orders, secondary field sales, warehouse dispatches, and accounting ledgers sync seamlessly." },
+  ],
+  showVideoTeaser: false,
+  showPortfolio: false,
+};
+
+const consumerSurveyProfile: ProductProfile = {
+  ecosystem: {
+    eyebrow: "Omnichannel Feedback & Field Research",
+    heading: "Built for Both",
+    highlight: "Field Teams & Analysts",
+    subtitle:
+      "Capture structured consumer feedback across mobile field apps, SMS links, and voice outreach—with instant regional analytics.",
+    tab1Label: "Field Surveyors & Outreach",
+    tab1Items: [
+      { title: "Dynamic Branching Questionnaires", desc: "Skip-logic forms adapt questions automatically based on previous consumer answers." },
+      { title: "Offline Mobile Survey Capture", desc: "Collect thousands of field responses without internet; syncs automatically when online." },
+      { title: "Geo-Tagged & Photo-Verified Entries", desc: "Attach GPS coordinates, timestamps, and store/product photos to every submission." },
+      { title: "SMS & Voice Survey Campaigns", desc: "Reach customers directly after purchases or service calls with short feedback links." },
+      { title: "Quota & Target Progress Tracking", desc: "Surveyors monitor daily interview quotas per demographic and region." },
+    ],
+    tab2Label: "Brand & Research Leaders",
+    tab2Items: [
+      { title: "Live NPS, CSAT & Sentiment Charts", desc: "Watch customer satisfaction scores update in real time as field responses arrive." },
+      { title: "Regional & Demographic Filtering", desc: "Slice feedback by territory, outlet type, age group, or product SKU instantly." },
+      { title: "Duplicate & Quality Validation", desc: "Flag rushed interviews, GPS mismatches, or incomplete entries automatically." },
+      { title: "Follow-Up Case Escalation", desc: "Route negative CSAT scores straight to customer care teams for rapid recovery." },
+      { title: "1-Click Excel, CSV & PDF Reports", desc: "Export clean, presentation-ready survey datasets for executive and agency reviews." },
+    ],
+    image: "/assets/product-service/consumer-contact-survey.jpeg",
+  },
+  whyChoose: [
+    { title: "Offline-Capable Field Surveys", desc: "Field researchers never lose responses in rural or low-signal zones.", tag: "Offline Sync", backTag: "Mobile App", backTitle: "Zero Lost Responses", backSub: "Local SQLite queue stores answers and photos safely until reconnected.", statusTag: "100% Offline Ready" },
+    { title: "Smart Skip-Logic Form Builder", desc: "Launch new multi-language surveys in minutes without writing code.", tag: "No-Code Builder", backTag: "Flexibility", backTitle: "Dynamic Questionnaires", backSub: "Supports ratings, multi-select, audio, photo, and conditional branching.", statusTag: "Multi-Language" },
+    { title: "GPS & Timestamp Verification", desc: "Ensure authentic field data collection with automatic location and duration checks.", tag: "Verified Data", backTag: "Quality Control", backTitle: "Zero Fake Entries", backSub: "Supervisors audit surveyor routes and interview durations in real time.", statusTag: "Geo-Verified" },
+    { title: "Omnichannel SMS & Voice Reach", desc: "Combine face-to-face mobile surveys with automated SMS and call-center outreach.", tag: "Multi-Channel", backTag: "Outreach", backTitle: "Higher Response Rates", backSub: "Reach consumers on the channel they respond to fastest.", statusTag: "SMS + Field + Voice" },
+    { title: "Real-Time NPS & CSAT Dashboards", desc: "Spot market trends and service gaps immediately instead of waiting weeks for spreadsheets.", tag: "Live Insights", backTag: "Analytics", backTitle: "Instant Dashboards", backSub: "Cross-tabulate responses by region, product, and campaign live.", statusTag: "Real-Time Charts" },
+    { title: "Automated Follow-Up Alerts", desc: "Turn unhappy customer feedback into immediate service recovery tickets.", tag: "CX Recovery", backTag: "Actionable CX", backTitle: "Close the Loop", backSub: "Notifies support leads whenever a detractor score is submitted.", statusTag: "Instant Alerts" },
+  ],
+  steps: [
+    { step: "01", title: "Questionnaire & Logic Design", desc: "Build your multi-language survey forms, skip logic, and demographic quotas." },
+    { step: "02", title: "Channel & Team Assignment", desc: "Assign field surveyor territories or configure SMS/voice outreach lists." },
+    { step: "03", title: "Pilot Test & Validation", desc: "Run a quick pilot batch to verify offline sync, GPS tags, and dashboard filters." },
+    { step: "04", title: "Live Collection & Reporting", desc: "Monitor live response quotas, quality audits, and executive NPS analytics." },
+  ],
+  faqs: [
+    { q: "Can field surveyors collect responses without an internet connection?", a: "Yes. The mobile survey app works completely offline and syncs responses and photos automatically once connectivity returns." },
+    { q: "How do you ensure field survey data is authentic?", a: "Every submission captures GPS coordinates, timestamps, and interview duration, helping supervisors flag anomalies." },
+    { q: "Can we send surveys via SMS or phone calls in addition to field apps?", a: "Yes. You can combine mobile field collection with automated SMS links and EzyComm voice surveys." },
+    { q: "Can we export raw responses for external BI tools?", a: "Yes. Clean datasets export to CSV, Excel, and JSON/REST APIs at any time." },
+  ],
+  showVideoTeaser: false,
+  showPortfolio: false,
+};
+
+const productProfiles: Record<string, ProductProfile> = {
+  "rupantar-erp": erpProfile,
+  "rupantar-hcm": hcmProfile,
+  "payroll-system": hcmProfile,
+  "provident-fund": providentFundProfile,
+  "rupantor-inventory": inventoryProfile,
+  "field-force": fieldForceProfile,
+  "smart-pos": smartPosProfile,
+  "odms": odmsProfile,
+  "consumer-survey": consumerSurveyProfile,
+  ecommerce: ecommerceProfile,
+  "hotel-booking": hotelBookingProfile,
+  "interconnect-billing": telecomIcxProfile,
+  "bulk-sms-meeting": bulkSmsProfile,
+  "call-center-software": callCenterProfile,
+  "transformer-monitoring": iotProfile,
+};
+
+export function getProductProfile(product: Product): ProductProfile {
+  return productProfiles[product.slug] ?? erpProfile;
+}

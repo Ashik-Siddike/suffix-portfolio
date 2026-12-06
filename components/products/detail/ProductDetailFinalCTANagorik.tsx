@@ -25,7 +25,7 @@ export default function ProductDetailFinalCTANagorik({
   return (
     <section
       ref={sectionRef}
-      className="relative py-10 sm:py-12 md:py-14 bg-[#f8fafc] border-b border-slate-200/70 overflow-hidden"
+      className="relative py-8 sm:py-10 md:py-12 bg-[#f8fafc] border-b border-slate-200/70 overflow-hidden"
     >
       {/* Background ambient accents */}
       <div
@@ -65,7 +65,7 @@ export default function ProductDetailFinalCTANagorik({
               </h2>
 
               <p className="mt-5 text-base sm:text-lg text-[#334155] leading-relaxed max-w-xl">
-                Eliminate calculation discrepancies, automate complex shifts, and guarantee 100% NBR statutory compliance with Bangladesh&apos;s most dependable workforce platform.
+                Eliminate calculation discrepancies, automate complex shifts, and guarantee 100% statutory compliance with a dependable global workforce platform.
               </p>
 
               {/* Checkpoints */}
@@ -76,7 +76,7 @@ export default function ProductDetailFinalCTANagorik({
                 </div>
                 <div className="flex items-center gap-2.5 text-sm font-semibold text-slate-700">
                   <CheckCircle2 size={16} className="text-emerald-500 shrink-0" />
-                  <span>Direct ZKTeco biometric sync &amp; BEFTN bank file advice</span>
+                  <span>Direct ZKTeco biometric sync &amp; electronic bank advice</span>
                 </div>
                 <div className="flex items-center gap-2.5 text-sm font-semibold text-slate-700">
                   <CheckCircle2 size={16} className="text-emerald-500 shrink-0" />

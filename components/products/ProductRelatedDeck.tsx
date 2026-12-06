@@ -9,7 +9,7 @@ export default function ProductRelatedDeck({
   products: Product[];
 }) {
   return (
-    <section className="relative !py-20 md:!py-24 bg-[#f8fbfe] border-b border-slate-100">
+    <section className="relative !py-8 sm:!py-10 md:!py-12 bg-[#f8fbfe] border-b border-slate-100">
       <div className="mx-auto max-w-[1280px] px-4 sm:px-6 lg:px-8">
         <div className="mb-10 flex flex-wrap items-end justify-between gap-6">
           <div>

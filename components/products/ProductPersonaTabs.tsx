@@ -15,7 +15,7 @@ export default function ProductPersonaTabs({
   const activePersona = personas[activeTab] || personas[0];
 
   return (
-    <section className="relative !py-20 md:!py-28 bg-white border-b border-slate-100">
+    <section className="relative !py-8 sm:!py-10 md:!py-12 bg-white border-b border-slate-100">
       <div className="mx-auto max-w-[1280px] px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
         <div className="mb-14 text-center max-w-2xl mx-auto">

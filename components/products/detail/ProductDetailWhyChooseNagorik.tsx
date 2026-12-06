@@ -17,6 +17,7 @@ import {
 } from "lucide-react";
 import { cn } from "@/lib/utils";
 import type { Product } from "@/lib/products";
+import type { ProductWhyCardConfig } from "@/lib/content/product-profiles";
 
 interface ProductFlipCardProps {
   index?: number;
@@ -165,8 +166,10 @@ function ProductWhyFlipCard({
 
 export default function ProductDetailWhyChooseNagorik({
   product,
+  whyChoose,
 }: {
   product: Product;
+  whyChoose?: ProductWhyCardConfig[];
 }) {
   const sectionRef = useRef<HTMLElement>(null);
   const { scrollYProgress } = useScroll({
@@ -175,7 +178,7 @@ export default function ProductDetailWhyChooseNagorik({
   });
 
   const bgY = useTransform(scrollYProgress, [0, 1], [-50, 50]);
-  const cards: ProductFlipCardProps[] = [
+  const defaultCards: ProductFlipCardProps[] = [
     {
       icon: <Calculator size={20} />,
       iconBg: "bg-sky-100 text-[#0072bc]",
@@ -196,14 +199,14 @@ export default function ProductDetailWhyChooseNagorik({
       iconBg: "bg-purple-100 text-purple-700",
       border: "border-purple-200",
       bg: "bg-[#faf5ff]",
-      title: "Automated NBR Tax Compliance",
-      desc: "Up-to-date with latest fiscal tax slabs, investment rebate credits, and automated generation of withholding Form 108A certificates.",
-      tag: "NBR Form 108A Ready",
+      title: "Automated Statutory Tax Compliance",
+      desc: "Up-to-date with latest fiscal tax slabs, investment rebate credits, and automated generation of annual withholding tax certificates.",
+      tag: "Tax Audit Ready",
       tagColor: "border-purple-200 text-purple-700",
       backImage: "/assets/products/hex-hcm.jpg",
       backTag: "Statutory Fiscal Rules",
       backTitle: "Automated Withholding Slabs",
-      backSub: "Dynamically applies NBR tax rebate schedules, fiscal investment exemptions, and individual employee tax deduction certificates.",
+      backSub: "Dynamically applies statutory tax rebate schedules, fiscal investment exemptions, and individual employee tax deduction certificates.",
       statusTag: "100% Tax Compliant",
     },
     {
@@ -212,7 +215,7 @@ export default function ProductDetailWhyChooseNagorik({
       border: "border-amber-200",
       bg: "bg-[#fffbeb]",
       title: "1-Click Multi-Bank BEFTN / NPSB",
-      desc: "Direct electronic bank advice formats compatible with all 60+ scheduled commercial banks in Bangladesh with zero manual data entry.",
+      desc: "Direct electronic bank advice formats compatible with major commercial and enterprise banking portals with zero manual data entry.",
       tag: "All 60+ Scheduled Banks",
       tagColor: "border-amber-200 text-amber-800",
       backImage: "/assets/products/hex-pos.jpg",
@@ -268,10 +271,25 @@ export default function ProductDetailWhyChooseNagorik({
     },
   ];
 
+  const cards: ProductFlipCardProps[] = defaultCards.map((base, idx) => {
+    const custom = whyChoose?.[idx];
+    if (!custom) return base;
+    return {
+      ...base,
+      title: custom.title,
+      desc: custom.desc,
+      tag: custom.tag,
+      backTag: custom.backTag,
+      backTitle: custom.backTitle,
+      backSub: custom.backSub,
+      statusTag: custom.statusTag,
+    };
+  });
+
   return (
     <section
       ref={sectionRef}
-      className="relative overflow-hidden py-10 sm:py-12 md:py-14 bg-gradient-to-b from-[#f0f7ff] via-white to-[#f8fbff] text-slate-900 border-b border-sky-100"
+      className="relative overflow-hidden py-8 sm:py-10 md:py-12 bg-gradient-to-b from-[#f0f7ff] via-white to-[#f8fbff] text-slate-900 border-b border-sky-100"
     >
       {/* Background ambient accents with Parallax */}
       <motion.div

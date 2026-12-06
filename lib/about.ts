@@ -1,7 +1,7 @@
 /** Content adapted from the public Suffix IT site. Provenance: docs/about-content-sources.md. */
 export const about = {
-  summary: "We’re Suffix IT Limited, a software and ICT solutions company in Dhaka. Since 2017, we’ve helped businesses turn their technology needs into practical solutions.",
-  story: "We develop custom applications, websites and e-commerce platforms alongside ready-made products for HR, payroll, ERP and field operations. Our expertise also covers cloud hosting, IT infrastructure and industrial IoT. From understanding a business requirement to maintaining the systems behind it, we bring software and technical services together for organisations in Bangladesh and beyond.",
+  summary: "We’re Suffix IT Limited, a global enterprise software and ICT solutions company. Since 2017, we’ve helped organizations turn their technology needs into practical, scalable solutions.",
+  story: "We develop custom applications, websites and e-commerce platforms alongside ready-made products for HR, payroll, ERP and field operations. Our expertise also covers enterprise AI, cloud hosting, IT infrastructure and industrial IoT. From understanding a business requirement to maintaining the systems behind it, we bring software and technical services together for organizations worldwide.",
   vision: "To become a globally recognised ICT solutions provider that responds to society’s needs and contributes positively to people’s lives.",
   mission: "To use our passion for technology to help clients succeed, create rewarding opportunities for our people and contribute to the wider community.",
   images: {
@@ -26,7 +26,7 @@ export const strengths = [
   { title: "A clear scope from the start", text: "Discovery and software consulting help turn business requirements into a defined scope, with time and budget in view.", icon: "clock" },
   { title: "Support after launch", text: "Application maintenance, system upgrades and technical support help keep your technology working as your needs change.", icon: "support" },
   { title: "Expertise beyond software", text: "Cloud services, networks, servers, storage, backup and industrial IoT support the wider systems your business depends on.", icon: "layers" },
-  { title: "Based in Dhaka. Built for more.", text: "We work with organisations in Bangladesh and beyond, bringing a local team and an international outlook to every engagement.", icon: "globe" },
+  { title: "Global outlook. Built to scale.", text: "We partner with enterprises worldwide, bringing dedicated engineering teams and international delivery standards to every engagement.", icon: "globe" },
 ];
 
 // Preview-only employee names and portraits. Replace name, image, title and description with supplied team details.
@@ -44,3 +44,54 @@ export const recognition = [
   { title: "ISO 27001:2022", description: "Information security", image: "/assets/img/iso-27001.png" },
   { title: "ISO 20000-1:2018", description: "IT service management", image: "/assets/img/iso-20000.png" },
 ];
+
+export const trustedStats = [
+  { value: "9+ Years", label: "Engineering Excellence", detail: "Delivering enterprise software & ICT solutions since 2017." },
+  { value: "50+", label: "Enterprise Deployments", detail: "Trusted by telecom carriers, conglomerates & public-sector bodies." },
+  { value: "99.9%", label: "Operational Uptime", detail: "Mission-critical ERP, billing & telemetry systems running 24/7." },
+  { value: "3 ISO", label: "Certified Standards", detail: "ISO 9001, ISO 27001 & ISO 20000-1 certified processes." },
+];
+
+export const fullSpectrumPillars = [
+  {
+    title: "Enterprise Software & ERP",
+    tag: "Rupantar Suite",
+    href: "/products",
+    icon: "layers",
+    text: "End-to-end Rupantar ERP, HCM & Payroll, Field Force (FFMS), and Smart POS engineered for multi-branch operations.",
+  },
+  {
+    title: "Enterprise AI & Automation",
+    tag: "AI Products",
+    href: "/ai",
+    icon: "sparkles",
+    text: "Bangla & English AI chatbots, predictive AI Business Intelligence, smart call center QA, and autonomous ERP workflow agents.",
+  },
+  {
+    title: "Web, Mobile & Telecom",
+    tag: "Digital & ICX",
+    href: "/services",
+    icon: "smartphone",
+    text: "High-speed web portals, e-commerce platforms, offline-first Android & iOS apps, and carrier-grade telecom billing systems.",
+  },
+  {
+    title: "Industrial IoT, Cloud & Security",
+    tag: "Edge · Cloud",
+    href: "/iot",
+    icon: "cpu",
+    text: "Smart transformer & energy telemetry, automated sensor networks, managed cloud hosting, and IT/OT cybersecurity defense.",
+  },
+] as const;
+
+export const ceoMessage = {
+  name: "Md. Akter-Uz-Zaman",
+  role: "Managing Director & CEO, Suffix IT Limited",
+  image: "/assets/about/executive-consultant.jpg",
+  quote:
+    "When we started Suffix IT in 2017, our vision was clear: build software and technology that solve real business challenges without unnecessary complexity. From enterprise ERP, mobile apps, and web platforms to AI automation and industrial IoT, our commitment remains unchanged—listen closely, engineer with integrity, and grow alongside our clients.",
+  highlights: [
+    "CSE Graduate & Enterprise Software Architect",
+    "Enterprise ERP, Telecom & ICT Pioneer",
+    "Leading Suffix IT Since 2017",
+  ],
+};

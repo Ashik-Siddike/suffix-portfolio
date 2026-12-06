@@ -10,7 +10,7 @@ export default function ProductDetailCTA({
   tagline?: string;
 }) {
   return (
-    <section className="relative overflow-hidden !py-20 md:!py-28 bg-gradient-to-r from-[#0072bc] via-[#0284c7] to-[#005a96] text-white">
+    <section className="relative overflow-hidden !py-8 sm:!py-10 md:!py-12 bg-gradient-to-r from-[#0072bc] via-[#0284c7] to-[#005a96] text-white">
       {/* Ambient background rings */}
       <div
         className="pointer-events-none absolute -right-20 -top-20 size-[500px] rounded-full border-[60px] border-white/10 blur-xl"

@@ -11,7 +11,7 @@ export default function ProductDeploymentModel({
   productName: string;
 }) {
   return (
-    <section className="relative !py-20 md:!py-28 bg-[#f4f8fb] border-b border-slate-200/60">
+    <section className="relative !py-8 sm:!py-10 md:!py-12 bg-[#f4f8fb] border-b border-slate-200/60">
       <div className="mx-auto max-w-[1280px] px-4 sm:px-6 lg:px-8">
         <div className="mb-14 text-center max-w-2xl mx-auto">
           <div className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#0072bc] mb-2.5">
@@ -46,7 +46,7 @@ export default function ProductDeploymentModel({
               <h3 className="text-2xl font-bold text-[#062033] tracking-tight">
                 Managed Cloud SaaS
               </h3>
-              <p className="mt-2 text-xs sm:text-sm text-[#17162a]/70 leading-relaxed">
+              <p className="mt-2 text-[13.5px] sm:text-[14.5px] text-[#1e293b] leading-relaxed font-medium">
                 Instant turnkey access with all maintenance, backups, and statutory compliance updates handled by Suffix IT.
               </p>
 
@@ -86,7 +86,7 @@ export default function ProductDeploymentModel({
               <h3 className="text-2xl font-bold text-[#062033] tracking-tight">
                 On-Premise Private Cloud
               </h3>
-              <p className="mt-2 text-xs sm:text-sm text-[#17162a]/70 leading-relaxed">
+              <p className="mt-2 text-[13.5px] sm:text-[14.5px] text-[#1e293b] leading-relaxed font-medium">
                 Deploy inside your corporate data center with full database access, air-gapped security, and zero external dependency.
               </p>
 

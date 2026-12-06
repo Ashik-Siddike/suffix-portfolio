@@ -10,6 +10,7 @@ export const inquiryCategories = [
   { id: "iot", label: "IoT Operations / Solutions", group: "Products & Solutions" },
   { id: "digital", label: "Customised Solution", group: "Products & Solutions" },
   { id: "ai", label: "AI-related Products", group: "Products & Solutions" },
+  { id: "others", label: "Others", group: "Products & Solutions" },
   { id: "service-software", label: "Software, Apps & Digital Services", group: "Services" },
   { id: "service-infrastructure", label: "Cloud, Infrastructure & IoT Services", group: "Services" },
   { id: "service-consulting", label: "ERP Consulting & Dedicated Teams", group: "Services" },
@@ -35,7 +36,8 @@ for (const product of productDetails) {
 
 // The AI menu also contains solutions which are not featured in the home cards.
 for (const item of navigation.find(item => item.id === "ai")?.children ?? []) {
-  const id = new URL(item.href, "https://suffixit.com").searchParams.get("solution");
+  const parsed = new URL(item.href, "https://suffixit.com");
+  const id = parsed.searchParams.get("solution") ?? parsed.pathname.split("/").pop();
   if (!id) continue;
   const existing = products.find(product => product.id === id || product.aliases.includes(id));
   if (existing) {
@@ -56,7 +58,16 @@ const services: InquirySolution[] = serviceDetails.map(service => ({
   aliases: [`service:${service.slug}`],
 }));
 
-export const inquirySolutions: InquirySolution[] = [...products, ...services];
+const otherSolutions: InquirySolution[] = [
+  {
+    id: "other-requirement",
+    label: "Other / Custom Requirement",
+    category: "others",
+    aliases: ["others", "other", "custom", "general"],
+  },
+];
+
+export const inquirySolutions: InquirySolution[] = [...products, ...services, ...otherSolutions];
 
 export function findInquirySolution(value?: string | null) {
   return value ? inquirySolutions.find(item => item.id === value || item.aliases.includes(value) || item.label === value) : undefined;

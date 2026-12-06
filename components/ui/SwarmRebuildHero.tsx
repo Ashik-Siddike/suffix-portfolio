@@ -33,11 +33,11 @@ export default function SwarmRebuildHero() {
       (typeof window !== "undefined" && sessionStorage.getItem("suffix_hero_intro_seen") === "true")
     ) {
       hasSeenHeroIntroSession = true;
-      setStage("active");
-      return () => {};
+      const raf = requestAnimationFrame(() => setStage("active"));
+      return () => cancelAnimationFrame(raf);
     }
 
-    setStage("loading");
+    const rafLoading = requestAnimationFrame(() => setStage("loading"));
     hasSeenHeroIntroSession = true;
     try {
       if (typeof window !== "undefined") {
@@ -58,6 +58,7 @@ export default function SwarmRebuildHero() {
     }, 1350);
 
     return () => {
+      cancelAnimationFrame(rafLoading);
       clearTimeout(tCascade);
       clearTimeout(tActive);
     };
@@ -324,7 +325,7 @@ export default function SwarmRebuildHero() {
                 Software Company
               </span>
               <span className="text-slate-300">|</span>
-              <span className="text-[#0072bc] font-semibold text-[11px]">Dhaka, Bangladesh</span>
+              <span className="text-[#0072bc] font-semibold text-[11px]">Global Enterprise</span>
             </div>
 
             {/* Monolithic Kinetic Headline with Two-Line Reserved Runway Typewriter */}
@@ -350,7 +351,7 @@ export default function SwarmRebuildHero() {
             <p className="mt-3.5 mb-5 text-sm sm:text-base leading-relaxed text-[#334155] max-w-[540px] font-normal">
               Suffix IT is a premier enterprise software and ICT solutions company. We architect, develop, and support
               high-concurrency ERP, automated HR &amp; payroll, fintech payment integrations, mobile applications, and
-              cloud microservices for leading corporations in Bangladesh and beyond.
+              cloud microservices for leading corporations worldwide.
             </p>
 
             {/* Dual Action Buttons (Zero Yellow - High Conversion) */}

@@ -256,6 +256,8 @@ export const Card = ({
                 <img
                   src={url}
                   alt={title}
+                  loading='lazy'
+                  decoding='async'
                   className='absolute inset-0 w-full h-full object-cover'
                 />
               )}

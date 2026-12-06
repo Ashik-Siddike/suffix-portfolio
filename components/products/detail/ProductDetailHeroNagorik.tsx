@@ -28,7 +28,7 @@ const getHeadlineTagline = (slug: string) => {
   if (slug.includes("payroll") || slug.includes("hcm")) {
     return {
       accent: "Zero-Error Payroll & Compliance.",
-      sub: "Automated salary structures, statutory NBR tax slabs, and electronic BEFTN disbursement.",
+      sub: "Automated salary structures, statutory tax slabs, and electronic bank disbursement.",
       statNumber: "10k+",
       statLabel: "Active Records / Run",
       statSub: "Computed in < 1.2s",
@@ -43,7 +43,7 @@ const getHeadlineTagline = (slug: string) => {
       statSub: "GPS-verified telemetry",
     };
   }
-  if (slug.includes("e-commerce")) {
+  if (slug.includes("e-commerce") || slug.includes("ecommerce")) {
     return {
       accent: "High-Velocity Digital Commerce.",
       sub: "Sub-second storefronts, real-time inventory sync, and instant payment gateways.",
@@ -73,10 +73,10 @@ const getHeadlineTagline = (slug: string) => {
   if (slug.includes("erp")) {
     return {
       accent: "Unified Multi-Entity Enterprise Core.",
-      sub: "Synchronized finance, supply chain, procurement approvals, and NBR VAT.",
+      sub: "Synchronized finance, supply chain, procurement approvals, and automated VAT & tax.",
       statNumber: "99.98%",
       statLabel: "Ledger Accuracy",
-      statSub: "NBR VAT & GL integrated",
+      statSub: "VAT, Tax & GL integrated",
     };
   }
   return {
@@ -129,8 +129,8 @@ export default function ProductDetailHeroNagorik({
   const featureItems = product.features?.length
     ? product.features
     : [
-        "100% NBR Tax Slabs Automated",
-        "BEFTN Electronic Bank Advice",
+        "100% Statutory Tax Slabs Automated",
+        "Electronic Bank Advice Export",
         "ZKTeco Biometric Timeclock Sync",
         "Immutable Audit Trail & Permissions",
       ];
@@ -268,7 +268,7 @@ export default function ProductDetailHeroNagorik({
               <div className="absolute bottom-3.5 left-3.5 right-3.5 sm:bottom-5 sm:left-5 sm:right-5 md:bottom-6 md:left-6 md:right-6 z-20 flex flex-col items-start">
                 <span className="inline-flex items-center gap-1.5 rounded-full bg-slate-950/75 border border-white/20 px-3 py-1 text-[11px] font-semibold text-sky-200 mb-1.5 sm:mb-2 shadow-md backdrop-blur-md">
                   <ShieldCheck size={13} className="text-sky-300" />
-                  <span>{mediaConfig.releaseBadge || "NBR Tax Slabs 2024-25 Compliant"}</span>
+                  <span>{mediaConfig.releaseBadge || "Statutory Tax & Audit Compliant"}</span>
                 </span>
                 <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-[38px] font-black tracking-tight text-white max-w-2xl leading-[1.1] drop-shadow-md">
                   {taglineInfo.accent}
@@ -334,7 +334,7 @@ export default function ProductDetailHeroNagorik({
               {/* Bottom Grounding Narrative */}
               <div className="mt-auto pt-4 border-t border-white/20 w-full hidden md:block">
                 <p className="text-xs leading-relaxed text-sky-50 font-medium">
-                  Built for Bangladesh Enterprise.
+                  Built for Modern Enterprise.
                   <br />
                   Engineered to Global Standards.
                 </p>

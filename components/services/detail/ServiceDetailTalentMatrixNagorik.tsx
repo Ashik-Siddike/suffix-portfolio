@@ -6,7 +6,7 @@ import { motion } from "motion/react";
 import { ArrowUpRight, CheckCircle2, Sparkles, Layers, Cpu } from "lucide-react";
 import type { Service } from "@/lib/services";
 
-interface TalentRole {
+export interface TalentRole {
   id: string;
   title: string;
   summary: string;
@@ -16,10 +16,12 @@ interface TalentRole {
 
 export default function ServiceDetailTalentMatrixNagorik({
   service,
+  customRoles,
 }: {
   service: Service;
+  customRoles?: TalentRole[];
 }) {
-  const roles: TalentRole[] = [
+  const defaultRoles: TalentRole[] = [
     {
       id: "headless-frontend",
       title: "Headless Front-End & Next.js Architects",
@@ -64,11 +66,13 @@ export default function ServiceDetailTalentMatrixNagorik({
     },
   ];
 
+  const roles = customRoles?.length ? customRoles : defaultRoles;
+
   const [activeIndex, setActiveIndex] = useState(0);
   const activeRole = roles[activeIndex];
 
   return (
-    <section id="talent-matrix" className="sec-trans-section relative !py-20 md:!py-28 bg-[#f8fbff] border-b border-sky-100 scroll-mt-12">
+    <section id="talent-matrix" className="sec-trans-section relative !py-8 sm:!py-10 md:!py-12 bg-[#f8fbff] border-b border-sky-100 scroll-mt-12">
       <div className="mx-auto max-w-[1240px] px-4 sm:px-6 lg:px-8">
         {/* Header */}
         <motion.div

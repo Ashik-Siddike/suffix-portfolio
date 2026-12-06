@@ -6,11 +6,14 @@ import Link from "next/link";
 import { motion, useScroll, useTransform } from "motion/react";
 import { ArrowUpRight, CheckCircle2, Sparkles, Workflow } from "lucide-react";
 import type { Product } from "@/lib/products";
+import type { ProductStepConfig } from "@/lib/content/product-profiles";
 
 export default function ProductDetailStepsNagorik({
   product,
+  customSteps,
 }: {
   product: Product;
+  customSteps?: ProductStepConfig[];
 }) {
   const sectionRef = useRef<HTMLElement>(null);
 
@@ -23,33 +26,37 @@ export default function ProductDetailStepsNagorik({
   const col1Y = useTransform(scrollYProgress, [0, 1], [35, -35]);
   const col2Y = useTransform(scrollYProgress, [0, 1], [-25, 30]);
 
-  const steps = [
+  const defaultSteps = [
     {
       num: "01",
-      title: "Data Audit & Master Profile Ingestion",
-      desc: "We extract and sanitize your existing employee records, department structures, salary history, and bank account details from Excel or legacy systems.",
+      title: "Discovery & System Architecture",
+      desc: "We map your existing operational workflows, user roles, and integration endpoints from spreadsheets or legacy software.",
     },
     {
       num: "02",
-      title: "Formula Configuration & Hardware Sync",
-      desc: "Our engineers configure allowances, overtime 2x multipliers, tax slabs, and connect directly with on-premise ZKTeco biometric timeclocks.",
+      title: "Configuration & Data Migration",
+      desc: "Our engineers configure business rules, permissions, and cleanly migrate your historical master data and opening balances.",
     },
     {
       num: "03",
-      title: "Parallel Shadow Run & Verification",
-      desc: "We run a shadow pay cycle alongside your current payroll to reconcile every single taka, verify bank advice files, and confirm audit trails.",
+      title: "UAT & Team Onboarding",
+      desc: "We run parallel verification tests with your operators and provide hands-on role-based training across departments.",
     },
     {
       num: "04",
-      title: "Live Production Launch & Handover",
-      desc: "Your team begins executing 1-click monthly pay runs, dispatching SMS/email payslips, and exporting BEFTN clearing advice with ongoing SLA support.",
+      title: "Live Production Launch & SLA",
+      desc: "Your team goes live with automated workflows, real-time dashboards, and ongoing enterprise SLA support.",
     },
   ];
+
+  const steps = customSteps?.length
+    ? customSteps.map((s) => ({ num: s.step, title: s.title, desc: s.desc }))
+    : defaultSteps;
 
   return (
     <section
       ref={sectionRef}
-      className="relative py-10 sm:py-12 md:py-14 bg-[#f8fafc] border-b border-slate-200/70 overflow-hidden"
+      className="relative py-8 sm:py-10 md:py-12 bg-[#f8fafc] border-b border-slate-200/70 overflow-hidden"
     >
       <div className="mx-auto max-w-[1240px] px-4 sm:px-6 lg:px-8">
         <motion.div

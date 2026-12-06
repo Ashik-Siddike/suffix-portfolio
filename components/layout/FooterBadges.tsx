@@ -142,7 +142,7 @@ export default function FooterBadges() {
       </div>
 
       {/* Category 3: Partnerships */}
-      <div className="rounded-xl border border-white/10 bg-white/[0.04] px-3.5 py-2.5 backdrop-blur-xs">
+      {/* <div className="rounded-xl border border-white/10 bg-white/[0.04] px-3.5 py-2.5 backdrop-blur-xs">
         <div className="mb-2 flex items-center gap-2">
           <span className="inline-block rounded-full  px-2.5 py-0.5 text-[9px] font-bold uppercase tracking-[0.12em] text-white shadow-xs">
             Partnerships
@@ -172,7 +172,7 @@ export default function FooterBadges() {
             </div>
           ))}
         </div>
-      </div>
+      </div> */}
     </div>
   );
 }

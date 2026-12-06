@@ -33,7 +33,7 @@ export const testimonials = [
   },
   {
     tempId: 4,
-    testimonial: "If I could give 11 stars, I'd give 12. Their Dhaka engineering team is exceptionally proactive.",
+    testimonial: "If I could give 11 stars, I'd give 12. Their dedicated engineering team is exceptionally proactive.",
     by: "Andre, Head of Engineering at Apex Systems",
     imgSrc: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=150&auto=format&fit=crop&q=80",
   },
@@ -232,7 +232,7 @@ const TestimonialCard: React.FC<TestimonialCardProps> = ({
             }}
             className="text-[15px] sm:text-[17px] font-semibold leading-relaxed tracking-normal line-clamp-4"
           >
-            "{testimonial.testimonial}"
+            &ldquo;{testimonial.testimonial}&rdquo;
           </p>
         </div>
 
@@ -406,7 +406,7 @@ export function StaggerTestimonialsSection() {
           <span className="text-[1.08em] text-[#0072bc] font-serif italic font-normal">
             market leaders
           </span>{" "}
-          across Bangladesh
+          worldwide
         </h2>
         <p className="mt-3.5 text-[#475569] text-[17px] max-w-2xl mx-auto font-normal">
           Hear how enterprise directors, CTOs, and operational leaders

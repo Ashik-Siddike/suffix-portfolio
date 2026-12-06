@@ -423,7 +423,7 @@ export default function Contact() {
                     </div>
 
                     {/* Foreground Content */}
-                    <div className="relative z-10 flex items-start gap-3.5">
+                    {/* <div className="relative z-10 flex items-start gap-3.5">
                       <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-sky-100 bg-white/95 text-[#0068B5] shadow-xs">
                         <MapPin className="h-5 w-5" />
                       </div>
@@ -447,7 +447,7 @@ export default function Contact() {
                           Sharoni, North Badda, Gulshan, Dhaka-1212
                         </p>
                       </div>
-                    </div>
+                    </div> */}
                   </div>
 
                   {/* Phone Item with Hover Glow & Click Copied Tooltip */}

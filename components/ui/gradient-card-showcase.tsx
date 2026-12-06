@@ -1,4 +1,5 @@
 import React from 'react';
+import Link from 'next/link';
 
 const cards = [
   {
@@ -54,12 +55,12 @@ export default function SkewCards() {
             <div className="relative z-20 left-0 p-[20px_40px] bg-[rgba(255,255,255,0.05)] backdrop-blur-[10px] shadow-lg rounded-lg text-white transition-all duration-500 group-hover:left-[-25px] group-hover:p-[60px_40px]">
               <h2 className="text-2xl mb-2">{title}</h2>
               <p className="text-lg leading-relaxed mb-2">{desc}</p>
-              <a
-                href="#"
+              <Link
+                href="/services"
                 className="inline-block text-lg font-bold text-black bg-white px-3 py-2 rounded hover:bg-[#ffcf4d] hover:border hover:border-[rgba(255,0,88,0.4)] hover:shadow-md"
               >
                 Read More
-              </a>
+              </Link>
             </div>
           </div>
         ))}

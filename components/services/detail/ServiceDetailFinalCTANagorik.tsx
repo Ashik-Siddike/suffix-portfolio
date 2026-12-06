@@ -13,7 +13,7 @@ export default function ServiceDetailFinalCTANagorik({
   service: Service;
 }) {
   return (
-    <section className="sec-trans-section relative !py-20 md:!py-28 bg-[#f8fafc] border-b border-slate-200/70 overflow-hidden">
+    <section className="sec-trans-section relative !py-8 sm:!py-10 md:!py-12 bg-[#f8fafc] border-b border-slate-200/70 overflow-hidden">
       {/* Background ambient accents */}
       <div
         className="pointer-events-none absolute -bottom-24 right-1/4 size-[400px] rounded-full bg-sky-200/20 blur-3xl -z-10"
@@ -52,7 +52,7 @@ export default function ServiceDetailFinalCTANagorik({
               </h2>
 
               <p className="mt-5 text-base sm:text-lg text-[#334155] leading-relaxed max-w-xl">
-                Eliminate checkout friction, automate multi-warehouse inventory, and guarantee sub-second page loads with Bangladesh&apos;s leading enterprise software team.
+                Eliminate checkout friction, automate multi-warehouse inventory, and guarantee sub-second page loads with an enterprise-grade engineering team.
               </p>
 
               {/* Checkpoints */}

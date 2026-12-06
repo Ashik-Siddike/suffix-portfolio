@@ -214,7 +214,7 @@ export default function Services() {
                     <h3 className="text-lg xl:text-[19px] font-extrabold tracking-tight text-[#17162a] mb-2.5 whitespace-nowrap">
                       {item.title}
                     </h3>
-                    <p className="text-[#515978] text-sm leading-relaxed mb-6 font-normal">
+                    <p className="text-[#28354a] text-[14.5px] sm:text-[15px] leading-[1.65] mb-6 font-medium">
                       {item.desc}
                     </p>
                   </div>

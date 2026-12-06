@@ -1053,7 +1053,9 @@ export function CoverFlow({
 
   const props = { items, n, controlled, index, onIndexChange, onSelect, autoplay, interval, loop, sway, wheel, seconds, showReflection };
   const P = React.useRef(props);
-  P.current = props;
+  React.useEffect(() => {
+    P.current = props;
+  });
 
   const st = React.useRef({
     pos: start, vel: 0, aim: start, aimVel: 0, target: start, emitted: start,
@@ -1254,9 +1256,29 @@ export function CoverFlow({
     st.current.pos = pos;
     paint(pos, seconds);
     const a = mod(Math.round(pos), n);
-    if (a !== active) setActive(a);
+    if (a !== active) {
+      const id = requestAnimationFrame(() => setActive(a));
+      return () => cancelAnimationFrame(id);
+    }
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [seconds, layout, paint, autoplay, interval, start]);
+
+  /* ---------- index requests ---------- */
+  const request = React.useCallback((t: number) => {
+    const s = st.current, pr = P.current;
+    if (!pr.n) return;
+    const tt = pr.loop ? t : clamp(t, 0, pr.n - 1);
+    s.target = tt;
+    const idx = mod(tt, pr.n);
+    s.autoAt = performance.now() + Math.max(0.4, pr.interval) * 1000;
+    if (idx !== s.emitted) {
+      s.emitted = idx;
+      pr.onIndexChange?.(idx);
+      if (!pr.controlled) setActive(idx);
+      else setTimeout(() => bump((v) => v + 1), 0);
+    }
+    s.kick();
+  }, []);
 
   /* ---------- the live engine ---------- */
   React.useEffect(() => {
@@ -1314,29 +1336,12 @@ export function CoverFlow({
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [layout, paint, seconds]);
 
-  /* ---------- index requests ---------- */
-  const request = React.useCallback((t: number) => {
-    const s = st.current, pr = P.current;
-    if (!pr.n) return;
-    const tt = pr.loop ? t : clamp(t, 0, pr.n - 1);
-    s.target = tt;
-    const idx = mod(tt, pr.n);
-    s.autoAt = performance.now() + Math.max(0.4, pr.interval) * 1000;
-    if (idx !== s.emitted) {
-      s.emitted = idx;
-      pr.onIndexChange?.(idx);
-      if (!pr.controlled) setActive(idx);
-      else setTimeout(() => bump((v) => v + 1), 0);
-    }
-    s.kick();
-  }, []);
-
   // controlled index: follow the prop along the shortest way round
   React.useEffect(() => {
     if (!controlled || !n) return;
     const s = st.current;
     const want = mod(Math.round(index as number), n);
-    setActive(want);
+    const id = requestAnimationFrame(() => setActive(want));
     if (mod(s.target, n) === want && s.emitted === want) return;
     const base = Math.round(s.pos);
     let d = want - mod(base, n);

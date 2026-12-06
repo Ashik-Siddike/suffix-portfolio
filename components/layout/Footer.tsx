@@ -92,7 +92,7 @@ export default function Footer() {
 
             <div className="ft-social-row">
               <a
-                href="https://facebook.com"
+                href="https://www.facebook.com/suffixworld/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="ft-social-sq"
@@ -101,7 +101,7 @@ export default function Footer() {
                 <Icon name="facebook" size={17} />
               </a>
               <a
-                href="https://linkedin.com"
+                href="https://www.linkedin.com/company/suffix-it-limited/mycompany/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="ft-social-sq"
@@ -119,9 +119,9 @@ export default function Footer() {
               <li><Link href="/products/rupantar-erp">Rupantar ERP</Link></li>
               <li><Link href="/products/rupantar-hcm">HCM &amp; Payroll</Link></li>
               <li><Link href="/products/field-force">Field Force</Link></li>
-              <li><Link href="/contact?solution=odms">Order &amp; Distributor</Link></li>
+              <li><Link href="/products/odms">Order &amp; Distributor</Link></li>
               <li><Link href="/products/smart-pos">Smart POS &amp; Billing</Link></li>
-              <li><Link href="/contact?solution=call-center">Call Center</Link></li>
+              <li><Link href="/products/call-center-software">EzyComm Call Center</Link></li>
               <li><Link href="/services/video-conferencing">Video Conferencing</Link></li>
               <li className="pt-0.5">
                 <Link href="/products" className="!text-sky-300 hover:!text-white !font-semibold inline-flex items-center gap-1">

@@ -5,9 +5,38 @@ import Image from "next/image";
 import { motion } from "motion/react";
 import { Star, Quote, Sparkles, CheckCircle2 } from "lucide-react";
 
-export default function ServiceDetailTestimonialsNagorik() {
+import type { Service } from "@/lib/services";
+
+export interface ServiceTestimonialProfile {
+  headline: string;
+  subheadline: string;
+  quote: string;
+  author: string;
+  role: string;
+  company: string;
+}
+
+export default function ServiceDetailTestimonialsNagorik({
+  service,
+  testimonial,
+}: {
+  service?: Service;
+  testimonial?: ServiceTestimonialProfile;
+}) {
+  const headline =
+    testimonial?.headline ??
+    "Trusted by Fast-Growing Brands & Global Enterprises";
+  const subheadline =
+    testimonial?.subheadline ??
+    `Real feedback from enterprise directors and technology officers who scale ${service?.name ?? "their operations"} with Suffix IT.`;
+  const quoteText =
+    testimonial?.quote ??
+    "Suffix IT delivered a resilient, well-documented architecture on schedule. Their engineering discipline and post-launch SLA support made the rollout seamless across our teams.";
+  const authorName = testimonial?.author ?? "Tariqul Hasan";
+  const authorRole = testimonial?.role ?? "VP of Technology & Operations";
+  const authorCompany = testimonial?.company ?? "Enterprise Client";
   return (
-    <section className="sec-trans-section relative !py-20 md:!py-28 bg-white border-b border-slate-100 overflow-hidden">
+    <section className="sec-trans-section relative !py-8 sm:!py-10 md:!py-12 bg-white border-b border-slate-100 overflow-hidden">
       <div className="mx-auto max-w-[1240px] px-4 sm:px-6 lg:px-8">
         {/* Header */}
         <motion.div
@@ -22,10 +51,10 @@ export default function ServiceDetailTestimonialsNagorik() {
             <span>Proven Enterprise Impact</span>
           </div>
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black text-[#0f172a] tracking-tight">
-            Trusted by Fast-Growing Brands &amp; Global Retailers
+            {headline}
           </h2>
           <p className="mt-3 text-sm sm:text-base text-[#475569]">
-            Real feedback from enterprise founders, retail directors, and technology officers who scale their digital revenue with Suffix IT.
+            {subheadline}
           </p>
         </motion.div>
 
@@ -49,7 +78,7 @@ export default function ServiceDetailTestimonialsNagorik() {
               </div>
 
               <p className="text-base sm:text-lg font-medium text-[#0f172a] leading-relaxed">
-                &ldquo;Suffix IT transformed our fragmented e-commerce setup into a unified headless flagship. During our Eid flash campaigns, we saw a 42% jump in mobile checkout completion with zero downtime.&rdquo;
+                &ldquo;{quoteText}&rdquo;
               </p>
             </div>
 
@@ -63,9 +92,9 @@ export default function ServiceDetailTestimonialsNagorik() {
                 />
               </div>
               <div>
-                <div className="text-sm font-bold text-[#0f172a]">Rafiqul Islam</div>
-                <div className="text-xs text-[#0072bc] font-semibold">Head of E-Commerce &amp; Digital Growth</div>
-                <div className="text-[11px] text-slate-500">Apex Brands • Dhaka</div>
+                <div className="text-sm font-bold text-[#0f172a]">{authorName}</div>
+                <div className="text-xs text-[#0072bc] font-semibold">{authorRole}</div>
+                <div className="text-[11px] text-slate-500">{authorCompany}</div>
               </div>
             </div>
           </motion.div>

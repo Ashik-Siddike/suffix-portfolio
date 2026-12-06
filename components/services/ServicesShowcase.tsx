@@ -139,7 +139,7 @@ function CorePracticeStackCard({
           {/* Left Column: Details & Capabilities */}
           <div className="w-full md:w-[48%] flex flex-col justify-between gap-3 py-0.5">
             <div>
-              <p className="text-[#515978] text-xs sm:text-sm leading-relaxed mb-2.5 sm:mb-3 font-normal">
+              <p className="text-[#28354a] text-[13.5px] sm:text-[14.5px] leading-[1.65] mb-2.5 sm:mb-3 font-medium">
                 {service.summary}
               </p>
 
@@ -165,7 +165,7 @@ function CorePracticeStackCard({
                         <span className="font-bold text-[#17162a] text-xs sm:text-sm leading-tight">
                           {item.title}
                         </span>
-                        <span className="text-[11px] sm:text-xs text-[#6a6980] font-normal leading-tight mt-0.5 line-clamp-1 sm:line-clamp-2">
+                        <span className="text-[12.5px] sm:text-[13px] text-[#334155] font-medium leading-snug mt-0.5 line-clamp-1 sm:line-clamp-2">
                           {item.desc}
                         </span>
                       </div>
@@ -286,7 +286,7 @@ export default function ServicesShowcase() {
          ───────────────────────────────────────────────────────────────────────────── */}
       <section
         id="core-practices"
-        className="relative w-full py-12 md:py-16 bg-[#f8fbfe] border-b border-[#e2edf6] overflow-x-clip"
+        className="relative w-full py-8 sm:py-10 md:py-12 bg-[#f8fbfe] border-b border-[#e2edf6] overflow-x-clip"
       >
         <div className={serviceContainer}>
           {/* Top Bar: Section Title & Mission-Critical Eyebrow */}
@@ -296,10 +296,6 @@ export default function ServicesShowcase() {
                 <span className="size-2 bg-[#0072bc] animate-pulse rounded-full" />
                 <span className="text-xs font-extrabold uppercase tracking-[0.16em] text-[#0072bc]">
                   PRACTICE AREAS &amp; CAPABILITIES
-                </span>
-                <span className="text-slate-300">/</span>
-                <span className="font-mono text-xs font-black text-[#062033]">
-                  05 Flagship Practices
                 </span>
               </div>
               <h2 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-[#062033] tracking-[-0.03em] leading-tight">
@@ -315,7 +311,7 @@ export default function ServicesShowcase() {
                 href="#specialized-practices"
                 className="hidden md:inline-flex items-center gap-1.5 bg-sky-50 hover:bg-sky-100 text-[#0072bc] border border-sky-200/90 px-3.5 py-1.5 font-bold text-xs rounded-full transition-colors"
               >
-                <span>Specialized Disciplines (06-14)</span>
+                <span>All Services</span>
                 <ChevronDown size={14} />
               </a>
             </div>

@@ -1,13 +1,13 @@
 "use client";
 
 import { useEffect, useId, useRef, useState } from "react";
-import { Check, ChevronDown, Search, ArrowUpRight, Layers, RadioTower, Store, Cpu, Globe, Sparkles, Code2, Cloud, Users, type LucideIcon } from "lucide-react";
+import { Check, ChevronDown, Search, ArrowUpRight, Layers, RadioTower, Store, Cpu, Globe, Sparkles, Code2, Cloud, Users, MoreHorizontal, type LucideIcon } from "lucide-react";
 import { findInquirySolution, inquiryCategories, inquirySolutions } from "@/lib/inquiry-catalog";
 import styles from "./SolutionSelector.module.css";
 
 const categoryIcons: Record<string, LucideIcon> = {
   enterprise: Layers, telecom: RadioTower, sales: Store, iot: Cpu, digital: Globe,
-  ai: Sparkles, "service-software": Code2, "service-infrastructure": Cloud, "service-consulting": Users,
+  ai: Sparkles, others: MoreHorizontal, "service-software": Code2, "service-infrastructure": Cloud, "service-consulting": Users,
 };
 
 export default function SolutionSelector({ initialSolution, onSelectionChange }: {
@@ -57,7 +57,18 @@ export default function SolutionSelector({ initialSolution, onSelectionChange }:
   const selectedCategory = inquiryCategories.find(item => item.id === category);
   const ActiveIcon = categoryIcons[category] ?? Layers;
   const changeCategory = (value: string) => {
-    setCategory(value); setSolution(""); setQuery(""); setHighlighted(0); setOpen(true);
+    setCategory(value);
+    setQuery("");
+    setHighlighted(0);
+    if (value === "others") {
+      setSolution("other-requirement");
+      setOpen(false);
+      onSelectionChange?.("Other / Custom Requirement");
+      input.current?.setCustomValidity("");
+      return;
+    }
+    setSolution("");
+    setOpen(true);
     onSelectionChange?.("");
   };
 

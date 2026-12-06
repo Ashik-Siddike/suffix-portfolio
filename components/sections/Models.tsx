@@ -256,7 +256,7 @@ export default function Models() {
                                 {item.subtitle}
                               </span>
                             </div>
-                            <p className="text-xs sm:text-[13px] text-slate-600 line-clamp-2 mt-1.5 leading-relaxed">
+                            <p className="text-[13.5px] sm:text-[14px] text-slate-700 font-medium line-clamp-2 mt-1.5 leading-relaxed">
                               {item.description}
                             </p>
                             {item.tags && item.tags.length > 0 && (
@@ -314,7 +314,7 @@ export default function Models() {
                               {item.subtitle}
                             </span>
                           </div>
-                          <p className="text-xs sm:text-[13px] text-slate-500 line-clamp-1 mt-0.5">
+                          <p className="text-[13px] sm:text-[13.5px] text-slate-700 font-medium line-clamp-1 mt-0.5">
                             {item.description}
                           </p>
                         </div>

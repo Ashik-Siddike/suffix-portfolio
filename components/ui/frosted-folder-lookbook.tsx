@@ -410,7 +410,9 @@ export function FrostedFolderLookbook({
   }, [L, paint])
 
   const onOpenChangeRef = React.useRef(onOpenChange)
-  onOpenChangeRef.current = onOpenChange
+  React.useEffect(() => {
+    onOpenChangeRef.current = onOpenChange
+  }, [onOpenChange])
   const hasAutoOpenedRef = React.useRef(false)
 
   const toggle = React.useCallback(
@@ -465,12 +467,15 @@ export function FrostedFolderLookbook({
     s.hover = 0
     kick()
   }
-  const onHover = (v: number) => (e: React.PointerEvent) => {
-    const s = m.current
-    if (e.pointerType !== "mouse" || s.reduced) return
-    s.hover = s.open ? 0 : v
-    kick()
-  }
+  const onHover = React.useCallback(
+    (v: number) => (e: React.PointerEvent) => {
+      const s = m.current
+      if (e.pointerType !== "mouse" || s.reduced) return
+      s.hover = s.open ? 0 : v
+      kick()
+    },
+    [kick],
+  )
 
   const fw = L ? L.fw : 0
   const fh = L ? L.fh : 0

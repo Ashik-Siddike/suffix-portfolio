@@ -123,7 +123,7 @@ function FlipBentoCard({
 
 export default function ServiceDetailValueBentoNagorik() {
   return (
-    <section id="why-suffix" className="sec-trans-section relative !py-12 md:!py-16 bg-[#f4f9ff] border-y border-sky-100 overflow-hidden">
+    <section id="why-suffix" className="sec-trans-section relative !py-8 sm:!py-10 md:!py-12 bg-[#f4f9ff] border-y border-sky-100 overflow-hidden">
       <div className="mx-auto max-w-[1240px] px-4 sm:px-6 lg:px-8">
         {/* Header */}
         <motion.div
@@ -133,10 +133,7 @@ export default function ServiceDetailValueBentoNagorik() {
           transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1] }}
           className="trans-value-header mb-12 text-center max-w-2xl mx-auto"
         >
-          <div className="inline-flex items-center gap-1.5 rounded-full border border-sky-200 bg-white px-3.5 py-1 text-xs font-bold text-[#0072bc] mb-3 shadow-xs">
-            <Sparkles size={12} className="text-[#0072bc]" />
-            <span>The Suffix IT Difference</span>
-          </div>
+
           <h2 className="!text-3xl sm:!text-4xl lg:!text-5xl !font-black text-[#0f172a] !tracking-tight !leading-[1.12]">
             Why Choose Suffix IT
           </h2>

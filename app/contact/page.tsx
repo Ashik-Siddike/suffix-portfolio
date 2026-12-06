@@ -7,7 +7,6 @@ import SalesTeamLeadership from "@/components/sections/SalesTeamLeadership";
 import { site } from "@/lib/site";
 import UnifiedInquiryForm from "@/components/forms/UnifiedInquiryForm";
 import {
-  MapPin,
   Sun,
   Moon,
   Building2,
@@ -15,7 +14,6 @@ import {
 import gsap from "gsap";
 
 export default function ContactPage() {
-  const [formSubmitted, setFormSubmitted] = useState(false);
   const [dhakaTime, setDhakaTime] = useState("");
   const [isDayTime, setIsDayTime] = useState(true);
 
@@ -159,18 +157,13 @@ export default function ContactPage() {
     return () => ctx.revert();
   }, []);
 
-  const handleSubmit = (e: React.FormEvent) => {
-    e.preventDefault();
-    setFormSubmitted(true);
-  };
-
   return (
     <>
       <Header />
       <main
         ref={pageContainerRef}
         id="main"
-        className="relative min-h-screen bg-[#F8FAFC] pt-8 pb-12 sm:pt-12 sm:pb-18 overflow-x-hidden"
+        className="relative min-h-screen bg-[#F8FAFC] pt-6 pb-8 sm:pt-8 sm:pb-10 md:pt-10 md:pb-12 overflow-x-hidden"
       >
         {/* ========================================================
             MODERN AMBIENT GEOMETRIC SHAPES & LIGHTING SYSTEM
@@ -223,12 +216,7 @@ export default function ContactPage() {
                 </span>
               </h1>
 
-              <p
-                ref={subtitleRef}
-                className="mt-4 text-slate-600 text-sm sm:text-base leading-relaxed font-normal"
-              >
-                Whether you need ready-made software like Field Force and ERP or custom enterprise development, our Dhaka engineering team is ready to analyze your requirements and deliver a detailed scoping blueprint within 24 hours.
-              </p>
+
 
               {/* SLA Highlights with clean entrance */}
               {/* <div ref={slaContainerRef} className="mt-6 space-y-2.5">
@@ -256,44 +244,19 @@ export default function ContactPage() {
               <div ref={architectCardRef} className="mt-8">
                 <SalesTeamLeadership stacked showHeading={false} />
               </div>
-
-              {/* Office Location Quick Card */}
-              <div className="mt-4 p-4 sm:p-5 rounded-2xl bg-white/95 backdrop-blur-md border border-slate-200/90 shadow-[0_8px_30px_rgba(0,104,181,0.05)] flex items-start gap-3.5">
-                <div className="size-10 rounded-xl bg-sky-50 border border-sky-100 text-[#0068B5] flex items-center justify-center shrink-0">
-                  <MapPin className="size-5" />
-                </div>
-                <div className="flex-1 min-w-0">
-                  <div className="flex items-center justify-between gap-2">
-                    <span className="text-[11px] font-extrabold uppercase tracking-wider text-[#0068B5]">
-                      Headquarters
-                    </span>
-                    <a
-                      href="https://maps.google.com/?q=Rupayan+Millennium+Square,+North+Badda,+Dhaka"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="text-[11px] font-bold text-[#0068B5] hover:underline shrink-0"
-                    >
-                      Open Map →
-                    </a>
-                  </div>
-                  <p className="text-xs text-slate-600 leading-relaxed mt-1">
-                    {site.address}
-                  </p>
-                </div>
-              </div>
             </div>
 
             {/* Right Column: High-End Enterprise Form Card (First on mobile for immediate access) */}
             <div className="order-first lg:order-none lg:col-span-7">
               <div
                 ref={formCardRef}
-                className="rounded-[30px] sm:rounded-[36px] bg-white border border-slate-200/90 shadow-[0_25px_60px_-15px_rgba(0,104,181,0.12),0_4px_16px_rgba(15,23,42,0.04)] p-7 sm:p-10 text-left transition-all duration-300 hover:border-slate-300 relative overflow-hidden"
+                className="rounded-[30px] sm:rounded-[36px] bg-white border border-slate-200/90 shadow-[0_25px_60px_-15px_rgba(0,104,181,0.12),0_4px_16px_rgba(15,23,42,0.04)] p-7 sm:p-10 text-left transition-all duration-300 hover:border-slate-300 relative"
               >
-                {/* Top Luxury Gradient Accent Bar */}
-                <div className="absolute top-0 inset-x-0 h-[3.5px] bg-gradient-to-r from-[#0068B5] via-[#38BDF8] to-[#0068B5]" />
-
-                {/* Subtle Ambient Background Corner Light */}
-                <div className="pointer-events-none absolute -top-24 -right-24 w-60 h-60 bg-gradient-to-bl from-sky-400/15 via-transparent to-transparent rounded-full blur-2xl" />
+                {/* Decorative Top Gradient Bar & Corner Light (clipped without clipping dropdowns) */}
+                <div className="pointer-events-none absolute inset-0 rounded-[30px] sm:rounded-[36px] overflow-hidden">
+                  <div className="absolute top-0 inset-x-0 h-[3.5px] bg-gradient-to-r from-[#0068B5] via-[#38BDF8] to-[#0068B5]" />
+                  <div className="absolute -top-24 -right-24 w-60 h-60 bg-gradient-to-bl from-sky-400/15 via-transparent to-transparent rounded-full blur-2xl" />
+                </div>
 
                 <div className="mb-5 pb-3 border-b border-slate-100">
                   <h3 className="text-xl sm:text-2xl font-black text-slate-900 tracking-tight">
@@ -348,7 +311,7 @@ export default function ContactPage() {
                     {dhakaTime || "--:--:--"}
                   </span>
                   <span className="rounded bg-sky-100 px-1.5 py-0.5 text-[10px] font-bold text-[#0068B5]">
-                    Dhaka (GMT+6)
+                    HQ Time (GMT+6)
                   </span>
                 </div>
 
@@ -386,10 +349,13 @@ export default function ContactPage() {
 
               <div>
                 <span className="text-xs font-bold uppercase tracking-wider text-slate-400">
-                  Official Communication
+                  Official &amp; Inquiry Email
                 </span>
-                <p className="mt-1.5 text-sm font-bold text-slate-900">
-                  <a href={`mailto:${site.email}`} className="hover:text-[#0068B5] transition-colors">
+                <p className="mt-1.5 text-sm font-bold text-slate-900 space-y-0.5">
+                  <a href={`mailto:${site.inquiryEmail}`} className="block hover:text-[#0068B5] transition-colors">
+                    {site.inquiryEmail}
+                  </a>
+                  <a href={`mailto:${site.email}`} className="block text-xs font-semibold text-slate-600 hover:text-[#0068B5] transition-colors">
                     {site.email}
                   </a>
                 </p>

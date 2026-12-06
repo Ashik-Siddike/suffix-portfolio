@@ -12,6 +12,19 @@ interface TimelineContentProps {
   children: React.ReactNode;
 }
 
+const motionTagMap = {
+  div: motion.div,
+  section: motion.section,
+  article: motion.article,
+  span: motion.span,
+  p: motion.p,
+  h1: motion.h1,
+  h2: motion.h2,
+  h3: motion.h3,
+  ul: motion.ul,
+  li: motion.li,
+} as const;
+
 export const TimelineContent: React.FC<TimelineContentProps> = ({
   as = 'div',
   animationNum = 0,
@@ -19,7 +32,10 @@ export const TimelineContent: React.FC<TimelineContentProps> = ({
   className,
   children,
 }) => {
-  const Component = motion.create(as);
+  const Component =
+    typeof as === 'string' && as in motionTagMap
+      ? motionTagMap[as as keyof typeof motionTagMap]
+      : motion.div;
 
   const defaultVariants: Variants = {
     visible: (i: number) => ({

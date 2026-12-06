@@ -81,7 +81,7 @@ export default function ProductDetailHero({
             </h1>
 
             {/* Tagline / Summary */}
-            <p className="mt-5 mb-7 max-w-[530px] text-base sm:text-[17px] leading-relaxed text-[#17162a]/75 font-normal">
+            <p className="mt-5 mb-7 max-w-[530px] text-base sm:text-[17px] leading-relaxed text-[#1e293b] font-medium">
               {product.summary}
             </p>
 

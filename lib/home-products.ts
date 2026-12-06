@@ -80,27 +80,27 @@ const portfolioProducts: ProductItem[] = [
       "Distributors",
       "Order Tracking"
     ],
-    "actionLabel": "Discuss This Solution",
-    "actionHref": "/contact"
+    "actionLabel": "Explore Solution",
+    "actionHref": "/products/odms"
   },
   {
     "id": "call-center",
     "category": "telecom",
-    "title": "Call Center, Voice Blast & SMS",
+    "title": "EzyComm Call Center & Voice",
     "icon": "phone",
-    "description": "Bring customer calls, voice campaigns and business messaging into a coordinated communication workflow.",
+    "description": "Omnichannel contact center software unifying inbound ACD/IVR routing, outbound dialers, voice blast, and SMS campaigns.",
     "checklist": [
-      "Call center workflow management",
-      "Voice & SMS campaign planning",
-      "Agent activity & campaign reports"
+      "Smart ACD & IVR call routing",
+      "Outbound dialer & voice blast",
+      "Agent SLA & campaign reporting"
     ],
     "techTags": [
+      "EzyComm",
       "Call Center",
-      "Voice Blast",
-      "SMS"
+      "Voice Blast"
     ],
-    "actionLabel": "Discuss This Solution",
-    "actionHref": "/contact"
+    "actionLabel": "Explore Product",
+    "actionHref": "/products/call-center-software"
   },
   {
     "id": "consumer-survey",
@@ -118,8 +118,8 @@ const portfolioProducts: ProductItem[] = [
       "Surveys",
       "Reports"
     ],
-    "actionLabel": "Discuss This Solution",
-    "actionHref": "/contact"
+    "actionLabel": "Explore Solution",
+    "actionHref": "/products/consumer-survey"
   },
   {
     "id": "video-conferencing",
@@ -327,7 +327,7 @@ export const homeProducts: ProductItem[] = [
         checklist: [
           "Real-time central inventory across all branches",
           "Procurement PO creation & 3-way matching",
-          "Automated NBR compliant VAT & Tax invoicing",
+          "Automated VAT & Tax compliance invoicing",
         ],
         techTags: ["Multi-Warehouse", "Sales & Billing", "Procurement PO", "General Ledger"],
         actionLabel: "View Product Details",
@@ -347,7 +347,7 @@ export const homeProducts: ProductItem[] = [
           "Provident fund & tax slab calculation",
           "Leave approval & shift roaster workflows",
         ],
-        techTags: ["Biometric Sync", "BEFTN Bank", "Tax Slabs", "Employee Portal"],
+        techTags: ["Biometric Sync", "Bank Advice", "Tax Slabs", "Employee Portal"],
         actionLabel: "View Product Details",
         actionHref: "/products/rupantar-hcm",
       },

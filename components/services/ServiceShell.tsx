@@ -7,11 +7,12 @@ import PageEffects from "@/components/animations/PageEffects";
 import ServiceMotion from "./ServiceMotion";
 import "@/app/services/service.css";
 import { serviceContainer, serviceHeading } from "./service-styles";
+import { site } from "@/lib/site";
 export { serviceContainer, serviceHeading, serviceButton } from "./service-styles";
 
 export function ServiceCTA({ title = "Let's build your next chapter.", text = "Tell us about the work behind your business. We'll help you explore a practical way forward." }: { title?: string; text?: string }) {
   return (
-    <section className="!py-16 md:!py-24">
+    <section className="!py-8 sm:!py-10 md:!py-12">
       <div className={serviceContainer}>
         <div className="relative isolate overflow-hidden rounded-[28px] bg-gradient-to-r from-[#005a96] via-[#0072bc] to-[#0284c7] p-8 text-white md:p-14 shadow-[0_25px_60px_-15px_rgba(0,114,188,0.35)]" data-service-reveal>
           <div className="pointer-events-none absolute -right-24 -top-32 -z-10 size-[500px] rounded-full border-[70px] border-solid border-white/10" aria-hidden="true" />
@@ -33,9 +34,9 @@ export function ServiceCTA({ title = "Let's build your next chapter.", text = "T
                 </span>
               </Link>
               <div className="flex items-center gap-4 text-xs font-medium text-white/80">
-                <span>Direct Hotline: <b className="text-white">+880 1713-456789</b></span>
+                <span>Direct Hotline: <b className="text-white">{site.phone}</b></span>
                 <span>•</span>
-                <span>Dhaka HQ</span>
+                <span>Global Delivery</span>
               </div>
             </div>
           </div>

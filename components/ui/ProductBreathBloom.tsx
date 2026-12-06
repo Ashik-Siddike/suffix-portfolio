@@ -42,7 +42,7 @@ export const BLOOM_PRODUCTS: BloomProductItem[] = [
   {
     id: "erp",
     name: "Rupantar ERP",
-    tag: "Multi-Warehouse & NBR VAT",
+    tag: "Multi-Warehouse & Finance",
     category: "Operations",
     image: "/assets/products/hex-erp.jpg",
     slug: "rupantar-erp",

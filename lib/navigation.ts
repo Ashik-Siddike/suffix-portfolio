@@ -18,12 +18,12 @@ export const navigation: NavigationItem[] = [
       { label: "Inventory & Requisition Management", href: "/products/rupantor-inventory", icon: "store", description: "Warehouses, stock and requisitions", group: "Enterprise Software" },
       { label: "Interconnect Billing (ICX)", href: "/products/interconnect-billing", icon: "radio-tower", description: "Telecom rating and billing workflows", group: "Telecom" },
       { label: "Bulk SMS & WebRTC Meeting", href: "/products/bulk-sms-meeting", icon: "message-square", description: "OTP gateway and encrypted meetings", group: "Telecom" },
-      { label: "Call Center, Voice Blast & SMS", href: "/contact?solution=call-center", icon: "phone", description: "Customer calls, voice and SMS campaigns", group: "Telecom" },
+      { label: "EzyComm Call Center & Voice", href: "/products/call-center-software", icon: "phone", description: "Omnichannel ACD, voice blast and SMS", group: "Telecom" },
       { label: "Video Conferencing", href: "/services/video-conferencing", icon: "video", description: "Online meeting rooms and collaboration", group: "Telecom" },
       { label: "Field Force Management (FFMS)", href: "/products/field-force", icon: "compass", description: "GPS tracking, visits and field orders", group: "Sales & Distribution" },
       { label: "Smart POS & Billing", href: "/products/smart-pos", icon: "receipt", description: "Retail checkout and stock visibility", group: "Sales & Distribution" },
-      { label: "Order & Distributor Management", href: "/contact?solution=odms", icon: "shopping-bag", description: "Distributor orders and fulfilment", group: "Sales & Distribution" },
-      { label: "Consumer Contact & Survey", href: "/contact?solution=consumer-survey", icon: "users", description: "Customer outreach and feedback reports", group: "Sales & Distribution" },
+      { label: "Order & Distributor Management", href: "/products/odms", icon: "shopping-bag", description: "Distributor orders and fulfilment", group: "Sales & Distribution" },
+      { label: "Consumer Contact & Survey", href: "/products/consumer-survey", icon: "users", description: "Customer outreach and feedback reports", group: "Sales & Distribution" },
       { label: "Suffix E-commerce", href: "/products/ecommerce", icon: "shopping-cart", description: "Products, customers and orders", group: "Customised Solution" },
       { label: "Hotel & Resort Booking Suite", href: "/products/hotel-booking", icon: "hotel", description: "Rooms, reservations and guests", group: "Customised Solution" },
       { label: "ERP Consulting", href: "/services/erp-consulting", icon: "target", description: "ERP selection, rollout and support", group: "Customised Solution" },
@@ -32,23 +32,23 @@ export const navigation: NavigationItem[] = [
     ],
   },
   {
-    id: "ai", label: "AI", href: "/#ai-solutions", sectionHash: "#ai-solutions",
+    id: "ai", label: "AI", href: "/ai", sectionHash: "#ai-solutions",
     description: "Enterprise AI assistants, predictive analytics, and intelligent workflow automation.",
     children: [
-      { label: "AI Chatbot & Virtual Assistant", href: "/contact-sales?solution=ai-chatbot", icon: "message-square", description: "24/7 Bangla & English conversational support" },
-      { label: "AI Business Intelligence (AI BI)", href: "/contact-sales?solution=ai-bi", icon: "cpu", description: "Automated executive insights & forecasting" },
-      { label: "AI Call Center Software", href: "/contact-sales?solution=ai-call-center", icon: "phone", description: "Smart voice routing, sentiment & QA" },
-      { label: "AI Agent & Workflow Automation", href: "/contact-sales?solution=ai-agents", icon: "bot", description: "Autonomous task execution across ERP & CRM" },
+      { label: "AI Chatbot & Virtual Assistant", href: "/ai/ai-chatbot", icon: "message-square", description: "24/7 Bangla & English conversational support" },
+      { label: "AI Business Intelligence (AI BI)", href: "/ai/ai-bi", icon: "cpu", description: "Automated executive insights & forecasting" },
+      { label: "AI Call Center Software", href: "/ai/ai-call-center", icon: "phone", description: "Smart voice routing, sentiment & QA" },
+      { label: "AI Agent & Workflow Automation", href: "/ai/ai-agents", icon: "bot", description: "Autonomous task execution across ERP & CRM" },
     ],
   },
   {
-    id: "iot", label: "IoT", href: "/services/iot-solutions", sectionHash: "#iot",
+    id: "iot", label: "IoT", href: "/iot", sectionHash: "#iot",
     description: "Connected industrial devices, remote telemetry and automated monitoring.",
     children: [
       { label: "Smart Transformer Monitoring", href: "/products/transformer-monitoring", icon: "monitor", description: "Real-time transformer telemetry & protection" },
       { label: "Industrial Energy Monitoring", href: "/services/industrial-energy-monitoring", icon: "bolt", description: "Power quality, load telemetry & billing" },
       { label: "Automation & IoT", href: "/services/iot-solutions", icon: "bot", description: "Smart hardware, sensors & telematics" },
-      { label: "Vehicle Management", href: "/contact?solution=vehicle-management", icon: "compass", description: "Fleet tracking, trip records & maintenance" },
+      { label: "Vehicle Management", href: "/iot/vehicle-management", icon: "compass", description: "Fleet tracking, trip records & maintenance" },
     ],
   },
   {
@@ -63,6 +63,7 @@ export const navigation: NavigationItem[] = [
       { label: "System Integration", href: "/services/system-integration", icon: "layers", description: "Connect applications and systems", group: "Enterprise & Industry" },
       { label: "AI & IoT Consultancy", href: "/contact-sales?solution=ai-iot-consultancy", icon: "cpu", description: "AI strategy, sensors and smart automation", group: "Enterprise & Industry" },
       { label: "BPO & Staffing", href: "/services/dedicated-teams", icon: "handshake", description: "Dedicated teams and managed operations", group: "Enterprise & Industry" },
+      { label: "Managed Call Center & Support", href: "/services/call-center-services", icon: "phone", description: "Inbound help desk, outbound & voice blast", group: "Enterprise & Industry" },
       { label: "Cloud & Hosting", href: "/services/cloud-hosting", icon: "cloud", description: "A home for your applications", group: "Cloud, Infrastructure & Security" },
       { label: "Storage & Backup", href: "/services/storage-backup", icon: "database", description: "Data protection and recovery planning", group: "Cloud, Infrastructure & Security" },
       { label: "IT Infrastructure", href: "/services/it-infrastructure", icon: "cloud", description: "Networks, servers and support", group: "Cloud, Infrastructure & Security" },
@@ -81,18 +82,31 @@ export function isNavigationActive(item: NavigationItem, pathname: string, hash:
   if (item.sectionHash && path === "/" && hash === item.sectionHash) return true;
   if (item.href.startsWith("/#")) return false;
 
-  // Give exact item/child matches priority so broader prefixes (e.g. /services, /products)
-  // never stay highlighted at the same time as IoT or AI routes.
-  const ownsExactChild = item.children?.some((c) => c.href.split("#")[0].split("?")[0] === path) ?? false;
-  if (ownsExactChild) return true;
+  // Top-level dedicated routes own their pages exclusively.
+  if (path === "/contact-sales" || path === "/contact" || path.startsWith("/about") || path.startsWith("/blog") || path.startsWith("/career")) {
+    return path === item.href || path.startsWith(item.href + "/");
+  }
 
-  const claimedByOther = navigation.some(
-    (other) =>
-      other.id !== item.id &&
-      (other.href.split("?")[0] === path ||
-        other.children?.some((c) => c.href.split("#")[0].split("?")[0] === path))
-  );
-  if (claimedByOther) return false;
+  // IoT owns /iot and its specific product/service pages exclusively over Services/Products.
+  const iotItem = navigation.find((n) => n.id === "iot");
+  const iotOwnsPath =
+    path === "/iot" ||
+    path.startsWith("/iot/") ||
+    (iotItem?.children?.some((c) => c.href.split("#")[0].split("?")[0] === path) ?? false);
+  if (iotOwnsPath) {
+    return item.id === "iot";
+  }
+
+  // Services, Products, and AI own their respective route prefixes exclusively.
+  if (path === "/ai" || path.startsWith("/ai/")) {
+    return item.id === "ai";
+  }
+  if (path === "/services" || path.startsWith("/services/")) {
+    return item.id === "services";
+  }
+  if (path === "/products" || path.startsWith("/products/")) {
+    return item.id === "products";
+  }
 
   return path === item.href || path.startsWith(item.href + "/");
 }

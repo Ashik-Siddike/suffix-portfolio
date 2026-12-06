@@ -69,6 +69,92 @@ const techGroups: TechGroup[] = [
           </svg>
         ),
       },
+      {
+        id: "nodejs",
+        name: "Node.js",
+        tag: "Runtime · APIs",
+        icon: (
+          <svg viewBox="0 0 24 24" className="w-4 h-4 fill-[#339933]">
+            <path d="M12 1.85c-.27 0-.55.07-.78.2l-7.44 4.3c-.48.28-.78.8-.78 1.36v8.58c0 .56.3 1.08.78 1.36l7.44 4.3c.48.28 1.08.28 1.56 0l7.44-4.3c.48-.28.78-.8.78-1.36V7.71c0-.56-.3-1.08-.78-1.36l-7.44-4.3c-.23-.13-.51-.2-.78-.2z" />
+          </svg>
+        ),
+      },
+      {
+        id: "nestjs",
+        name: "NestJS",
+        tag: "Enterprise API",
+        icon: (
+          <svg viewBox="0 0 24 24" className="w-4 h-4 fill-[#E0234E]">
+            <path d="M12 2C6.48 2 2 6.48 2 12c0 4.2 2.6 7.8 6.27 9.28-.26-.88-.42-1.88-.32-2.92.18-1.88 1.18-3.66 2.86-4.74-.82 1.72-.52 3.58.78 4.76.84.76 2.02 1.16 3.22 1.06 2.38-.2 4.18-2.24 4.18-4.72 0-2.84-2.36-5.22-5.44-5.74 1.6-.6 3.38-.42 4.82.46C16.82 5.42 14.54 2 12 2z" />
+          </svg>
+        ),
+      },
+      {
+        id: "python",
+        name: "Python",
+        tag: "FastAPI · AI",
+        icon: (
+          <svg viewBox="0 0 24 24" className="w-4 h-4">
+            <path fill="#3776AB" d="M11.9 2C7.8 2 8.1 3.8 8.1 3.8v1.9h3.9v.6H6.5S4 6 4 9.8s2.2 3.7 2.2 3.7h1.3v-1.8s-.1-2.2 2.2-2.2h3.8s2.1 0 2.1-2V4s.3-2-3.7-2zm-1.6 1.2a.7.7 0 1 1 0 1.4.7.7 0 0 1 0-1.4z" />
+            <path fill="#FFD43B" d="M12.1 22c4.1 0 3.8-1.8 3.8-1.8v-1.9H12v-.6h5.5s2.5.3 2.5-3.5-2.2-3.7-2.2-3.7h-1.3v1.8s.1 2.2-2.2 2.2h-3.8s-2.1 0-2.1 2v3.5s-.3 2 3.7 2zm1.6-1.2a.7.7 0 1 1 0-1.4.7.7 0 0 1 0 1.4z" />
+          </svg>
+        ),
+      },
+      {
+        id: "golang",
+        name: "Go",
+        tag: "Concurrency",
+        icon: (
+          <svg viewBox="0 0 24 24" className="w-4 h-4 fill-[#00ADD8]">
+            <path d="M2 9.5h6v1.8H4.2v1.6h3.2v1.8H4.2v1.8H8V18H2V9.5zm8.2 4.2c0-2.6 2-4.4 4.7-4.4 2.7 0 4.7 1.8 4.7 4.4s-2 4.4-4.7 4.4c-2.7 0-4.7-1.8-4.7-4.4zm6.9 0c0-1.4-.9-2.4-2.2-2.4s-2.2 1-2.2 2.4.9 2.4 2.2 2.4 2.2-1 2.2-2.4z" />
+          </svg>
+        ),
+      },
+      {
+        id: "graphql",
+        name: "GraphQL",
+        tag: "API Layer",
+        icon: (
+          <svg viewBox="0 0 24 24" className="w-4 h-4 fill-[#E10098]">
+            <path d="M12 2l8.66 5v10L12 22l-8.66-5V7L12 2zm0 2.3L5.34 8.15v7.7L12 19.7l6.66-3.85v-7.7L12 4.3z" />
+          </svg>
+        ),
+      },
+      {
+        id: "kafka",
+        name: "Apache Kafka",
+        tag: "Event Stream",
+        icon: (
+          <svg viewBox="0 0 24 24" className="w-4 h-4 fill-[#0f172a]">
+            <circle cx="12" cy="12" r="2.6" />
+            <circle cx="12" cy="4.5" r="2" />
+            <circle cx="12" cy="19.5" r="2" />
+            <circle cx="18.5" cy="8.2" r="2" />
+            <circle cx="18.5" cy="15.8" r="2" />
+            <path stroke="#0f172a" strokeWidth="1.4" d="M12 6.5v3m0 5v3m2.2-7.8l2.6-1.5m-2.6 5.6l2.6 1.5" />
+          </svg>
+        ),
+      },
+      {
+        id: "fastapi",
+        name: "FastAPI",
+        tag: "Python · AI APIs",
+        icon: (
+          <svg viewBox="0 0 24 24" className="w-4 h-4 fill-[#009688]">
+            <path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm-.5 15.5v-4.5H8.8l4.7-6.5v4.5h2.7l-4.7 6.5z" />
+          </svg>
+        ),
+      },
+      {
+        id: "dotnet",
+        name: "ASP.NET Core",
+        tag: "C# · Enterprise",
+        icon: (
+          <svg viewBox="0 0 24 24" className="w-4 h-4 fill-[#512BD4]">
+            <path d="M12 2L3 7v10l9 5 9-5V7l-9-5zm-2 13.5H7.5v-7H10v7zm6.5 0H14l-2-4.2v4.2h-2v-7h2.5l2 4.2V8.5h2v7z" />
+          </svg>
+        ),
+      },
     ],
   },
   {
@@ -144,6 +230,58 @@ const techGroups: TechGroup[] = [
           </svg>
         ),
       },
+      {
+        id: "vuejs",
+        name: "Vue.js",
+        tag: "Web Portals",
+        icon: (
+          <svg viewBox="0 0 24 24" className="w-4 h-4">
+            <path fill="#41B883" d="M2 4h4l6 10.4L18 4h4L12 21.3 2 4z" />
+            <path fill="#35495E" d="M6 4h3.6L12 8.2 14.4 4H18l-6 10.4L6 4z" />
+          </svg>
+        ),
+      },
+      {
+        id: "angular",
+        name: "Angular",
+        tag: "Enterprise UI",
+        icon: (
+          <svg viewBox="0 0 24 24" className="w-4 h-4 fill-[#DD0031]">
+            <path d="M12 2L3 5.2l1.4 12L12 22l7.6-4.8L21 5.2 12 2zm0 3.2l4.8 10.8h-1.8l-1-2.4H10l-1 2.4H7.2L12 5.2zm0 3.9l-1.3 3.1h2.6L12 9.1z" />
+          </svg>
+        ),
+      },
+      {
+        id: "gsap",
+        name: "GSAP",
+        tag: "Scroll Motion",
+        icon: (
+          <svg viewBox="0 0 24 24" className="w-4 h-4 fill-[#88CE02]">
+            <circle cx="12" cy="12" r="9.5" />
+            <path d="M12 6.5a5.5 5.5 0 1 0 5.1 7.5h-2.3a3.3 3.3 0 1 1-2.8-5.1c1 0 1.9.4 2.5 1.1l1.6-1.6A5.4 5.4 0 0 0 12 6.5z" fill="#fff" />
+          </svg>
+        ),
+      },
+      {
+        id: "framer-motion",
+        name: "Framer Motion",
+        tag: "3D & Physics",
+        icon: (
+          <svg viewBox="0 0 24 24" className="w-4 h-4 fill-[#0055FF]">
+            <path d="M4 3h16v6h-8L4 3zm0 6h8l8 6H4V9zm0 6h8v6l-8-6z" />
+          </svg>
+        ),
+      },
+      {
+        id: "vite",
+        name: "Vite",
+        tag: "Build Tooling",
+        icon: (
+          <svg viewBox="0 0 24 24" className="w-4 h-4 fill-[#646CFF]">
+            <path d="M21 4.2L12.5 21a.6.6 0 0 1-1 0L3 4.2a.6.6 0 0 1 .7-.8l8.3 2 8.3-2a.6.6 0 0 1 .7.8z" />
+          </svg>
+        ),
+      },
     ],
   },
   {
@@ -211,6 +349,47 @@ const techGroups: TechGroup[] = [
         icon: (
           <svg viewBox="0 0 24 24" className="w-4 h-4 fill-[#DC382D]">
             <path d="M12 2L2 6.5 12 11l10-4.5L12 2zm0 7.5L2 14l10 4.5L22 14l-10-4.5zm0 5L2 19l10 4.5L22 19l-10-4.5z" />
+          </svg>
+        ),
+      },
+      {
+        id: "timescaledb",
+        name: "TimescaleDB",
+        tag: "IoT Telemetry",
+        icon: (
+          <svg viewBox="0 0 24 24" className="w-4 h-4 fill-[#FDB515]">
+            <circle cx="12" cy="12" r="9.5" />
+            <path d="M12 7v5l3.5 2" stroke="#0f172a" strokeWidth="2" strokeLinecap="round" fill="none" />
+          </svg>
+        ),
+      },
+      {
+        id: "elasticsearch",
+        name: "Elasticsearch",
+        tag: "Fast Search",
+        icon: (
+          <svg viewBox="0 0 24 24" className="w-4 h-4 fill-[#005571]">
+            <path d="M10.5 3a7.5 7.5 0 1 0 4.9 13.2l4.2 4.2 1.4-1.4-4.2-4.2A7.5 7.5 0 0 0 10.5 3zm0 2.5a5 5 0 1 1 0 10 5 5 0 0 1 0-10z" />
+          </svg>
+        ),
+      },
+      {
+        id: "sqlite",
+        name: "SQLite",
+        tag: "Offline Edge DB",
+        icon: (
+          <svg viewBox="0 0 24 24" className="w-4 h-4 fill-[#003B57]">
+            <path d="M6 3h12a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zm2 5v2h8V8H8zm0 4v2h8v-2H8zm0 4v2h5v-2H8z" />
+          </svg>
+        ),
+      },
+      {
+        id: "mariadb",
+        name: "MariaDB",
+        tag: "Relational Core",
+        icon: (
+          <svg viewBox="0 0 24 24" className="w-4 h-4 fill-[#003545]">
+            <path d="M4 17c2-4 5-7 9-8 2-.5 4-2 5-4 0 3-1 6-3 8 1.5.5 3 0 5-1-1 3-3.5 5-7 5H4z" />
           </svg>
         ),
       },
@@ -324,12 +503,52 @@ const techGroups: TechGroup[] = [
           </svg>
         ),
       },
+      {
+        id: "terraform",
+        name: "Terraform",
+        tag: "IaC · Provision",
+        icon: (
+          <svg viewBox="0 0 24 24" className="w-4 h-4 fill-[#7B42BC]">
+            <path d="M8.5 3.5L14 6.7v6.4l-5.5-3.2V3.5zm6.5 3.7l5.5-3.2v6.4L15 13.6V7.2zM2 6.7L7.5 3.5v6.4L2 13.1V6.7zm6.5 7.4L14 17.3v6.4l-5.5-3.2v-6.4z" />
+          </svg>
+        ),
+      },
+      {
+        id: "nginx",
+        name: "Nginx",
+        tag: "Load Balancer",
+        icon: (
+          <svg viewBox="0 0 24 24" className="w-4 h-4 fill-[#009639]">
+            <path d="M12 2L3 7v10l9 5 9-5V7l-9-5zm4 14.5h-1.8l-4.4-6v6H8V7.5h1.8l4.4 6v-6H16v9z" />
+          </svg>
+        ),
+      },
+      {
+        id: "github-actions",
+        name: "GitHub Actions",
+        tag: "CI/CD Automation",
+        icon: (
+          <svg viewBox="0 0 24 24" className="w-4 h-4 fill-[#2088FF]">
+            <path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm-2 14.5v-9l6.5 4.5-6.5 4.5z" />
+          </svg>
+        ),
+      },
+      {
+        id: "linux",
+        name: "Linux",
+        tag: "Ubuntu · RHEL",
+        icon: (
+          <svg viewBox="0 0 24 24" className="w-4 h-4 fill-[#0f172a]">
+            <path d="M12 2c-2.5 0-4 2.2-4 5.2 0 1.4.3 2.7.1 3.8-.3 1.4-1.6 2.8-1.6 4.8 0 2.3 1.4 4.2 3.5 4.8v1.4h4v-1.4c2.1-.6 3.5-2.5 3.5-4.8 0-2-1.3-3.4-1.6-4.8-.2-1.1.1-2.4.1-3.8C16 4.2 14.5 2 12 2z" />
+          </svg>
+        ),
+      },
     ],
   },
   {
     id: "android",
-    label: "Android & Mobile",
-    summary: "Native Android, Jetpack Compose, and cross-platform Kotlin Multiplatform apps.",
+    label: "Mobile Apps",
+    summary: "Native Android & iOS, Flutter cross-platform, offline SQLite sync, and GPS telematics.",
     pills: [
       {
         id: "kotlin",
@@ -386,6 +605,200 @@ const techGroups: TechGroup[] = [
           </svg>
         ),
       },
+      {
+        id: "flutter",
+        name: "Flutter",
+        tag: "iOS & Android",
+        icon: (
+          <svg viewBox="0 0 24 24" className="w-4 h-4 fill-[#02569B]">
+            <path d="M14.3 2L4 12.3l3.1 3.1L20.5 2h-6.2zm0 9.4L8.8 16.9l3.1 3.1 8.6-8.6h-6.2zm-2.4 8.6l3.1 3.1h6.2l-6.2-6.2-3.1 3.1z" />
+          </svg>
+        ),
+      },
+      {
+        id: "swift",
+        name: "Swift",
+        tag: "Native iOS",
+        icon: (
+          <svg viewBox="0 0 24 24" className="w-4 h-4 fill-[#F05138]">
+            <path d="M20.2 16.4c.9-2.8-.2-6.5-2.8-9.3 1.2 2.4 1.2 4.8.2 6.5-2.3-1.8-5.6-4.8-8.1-7.6 1.7 2.8 4.1 5.6 6.4 7.8-2.6-1-5.8-3.1-8.4-5.7 2 3.1 5.1 5.9 8.2 7.4-2.5 1.1-5.9.8-8.7-1.1 2.4 3.4 7.5 4.8 11.2 2.9.9.6 1.8 1.4 2.5 2.3.1-1.2-.1-2.2-.5-3.2z" />
+          </svg>
+        ),
+      },
+      {
+        id: "react-native",
+        name: "React Native",
+        tag: "Cross-Platform",
+        icon: (
+          <svg viewBox="-11.5 -10.23174 23 20.46348" className="w-4 h-4">
+            <circle cx="0" cy="0" r="2.05" fill="#0072bc" />
+            <g stroke="#0072bc" strokeWidth="1.2" fill="none">
+              <ellipse rx="11" ry="4.2" />
+              <ellipse rx="11" ry="4.2" transform="rotate(60)" />
+              <ellipse rx="11" ry="4.2" transform="rotate(120)" />
+            </g>
+          </svg>
+        ),
+      },
+      {
+        id: "firebase",
+        name: "Firebase",
+        tag: "Push · Sync",
+        icon: (
+          <svg viewBox="0 0 24 24" className="w-4 h-4 fill-[#FFCA28]">
+            <path d="M4.5 18.5L7.2 3.8c.1-.5.8-.6 1-.2l3.1 5.8 3.2-3.1c.4-.4 1-.2 1.1.3l3.9 11.9-7.5 4.2-7.5-4.2z" />
+          </svg>
+        ),
+      },
+      {
+        id: "dart",
+        name: "Dart",
+        tag: "Flutter Core",
+        icon: (
+          <svg viewBox="0 0 24 24" className="w-4 h-4 fill-[#0175C2]">
+            <path d="M5.5 5.5L15 3l6 6v9.5L18.5 21H9l-6-6V8l2.5-2.5z" />
+          </svg>
+        ),
+      },
+    ],
+  },
+  {
+    id: "ai-iot-security",
+    label: "AI, IoT & Security",
+    summary: "Conversational LLMs, predictive BI models, industrial MQTT telemetry, and zero-trust defense.",
+    pills: [
+      {
+        id: "llm-ai",
+        name: "OpenAI / LLMs",
+        tag: "AI Assistants",
+        icon: (
+          <svg viewBox="0 0 24 24" className="w-4 h-4 fill-[#10A37F]">
+            <path d="M12 2a5 5 0 0 0-4.5 2.8A5 5 0 0 0 3 9.7a5 5 0 0 0 .7 5.5A5 5 0 0 0 7.5 22a5 5 0 0 0 4.5-1.4A5 5 0 0 0 16.5 22a5 5 0 0 0 3.8-6.8A5 5 0 0 0 21 9.7a5 5 0 0 0-4.5-4.9A5 5 0 0 0 12 2z" />
+          </svg>
+        ),
+      },
+      {
+        id: "langchain",
+        name: "LangChain",
+        tag: "AI Agents",
+        icon: (
+          <svg viewBox="0 0 24 24" className="w-4 h-4 fill-[#1C3C3C]">
+            <path d="M7.5 7a4.5 4.5 0 0 1 4.5 4.5v1a4.5 4.5 0 0 1-9 0v-1A4.5 4.5 0 0 1 7.5 7zm9 0a4.5 4.5 0 0 1 4.5 4.5v1a4.5 4.5 0 0 1-9 0v-1A4.5 4.5 0 0 1 16.5 7z" />
+          </svg>
+        ),
+      },
+      {
+        id: "tensorflow",
+        name: "TensorFlow",
+        tag: "Predictive ML",
+        icon: (
+          <svg viewBox="0 0 24 24" className="w-4 h-4 fill-[#FF6F00]">
+            <path d="M12 2L3.5 6.9v3.6l5-2.9v12.5l3.5 2V7.6l5 2.9V6.9L12 2zm3.5 9.6v3.3l3-1.7v-3.3l-3 1.7z" />
+          </svg>
+        ),
+      },
+      {
+        id: "mqtt",
+        name: "MQTT",
+        tag: "IoT Telemetry",
+        icon: (
+          <svg viewBox="0 0 24 24" className="w-4 h-4 fill-[#660066]">
+            <path d="M4 16a4 4 0 0 1 4 4H4v-4zm0-6a10 10 0 0 1 10 10h-2.5A7.5 7.5 0 0 0 4 12.5V10zm0-6a16 16 0 0 1 16 16h-2.5A13.5 13.5 0 0 0 4 6.5V4z" />
+          </svg>
+        ),
+      },
+      {
+        id: "modbus",
+        name: "Modbus RTU",
+        tag: "SCADA · Sensors",
+        icon: (
+          <svg viewBox="0 0 24 24" className="w-4 h-4 fill-[#0072bc]">
+            <path d="M4 6h16v3H4V6zm2 5h12v3H6v-3zm-2 5h16v3H4v-3z" />
+          </svg>
+        ),
+      },
+      {
+        id: "cloudflare",
+        name: "Cloudflare",
+        tag: "Zero-Trust WAF",
+        icon: (
+          <svg viewBox="0 0 24 24" className="w-4 h-4 fill-[#F38020]">
+            <path d="M17.5 10.5A4.5 4.5 0 0 0 9 9.2 3.8 3.8 0 0 0 4.5 13a3.5 3.5 0 0 0 .5 6.9h12.5a4 4 0 0 0 0-8z" />
+          </svg>
+        ),
+      },
+      {
+        id: "oauth-jwt",
+        name: "OAuth 2.0 / JWT",
+        tag: "RBAC Security",
+        icon: (
+          <svg viewBox="0 0 24 24" className="w-4 h-4 fill-[#0f172a]">
+            <path d="M12 2L4 5.5v6c0 5 3.4 9.6 8 10.5 4.6-.9 8-5.5 8-10.5v-6L12 2zm0 6a2.5 2.5 0 0 1 1.5 4.5V16h-3v-3.5A2.5 2.5 0 0 1 12 8z" />
+          </svg>
+        ),
+      },
+      {
+        id: "pytorch",
+        name: "PyTorch",
+        tag: "Deep Learning",
+        icon: (
+          <svg viewBox="0 0 24 24" className="w-4 h-4 fill-[#EE4C2C]">
+            <path d="M12 2l2.1 2.1-2.1 2.1V2zm5.7 3.7a8 8 0 1 1-11.4 0l1.8 1.8a5.5 5.5 0 1 0 7.8 0l1.8-1.8z" />
+          </svg>
+        ),
+      },
+      {
+        id: "rag-vector",
+        name: "RAG & Vector Search",
+        tag: "Enterprise AI",
+        icon: (
+          <svg viewBox="0 0 24 24" className="w-4 h-4 fill-[#0072bc]">
+            <path d="M10.5 3a7.5 7.5 0 1 0 4.7 13.3l4.2 4.2 1.4-1.4-4.2-4.2A7.5 7.5 0 0 0 10.5 3zm0 2.5a5 5 0 1 1 0 10 5 5 0 0 1 0-10z" />
+          </svg>
+        ),
+      },
+      {
+        id: "opencv",
+        name: "OpenCV",
+        tag: "Computer Vision",
+        icon: (
+          <svg viewBox="0 0 24 24" className="w-4 h-4 fill-[#5C3EE8]">
+            <circle cx="12" cy="6.5" r="3" />
+            <circle cx="6.8" cy="15.5" r="3" />
+            <circle cx="17.2" cy="15.5" r="3" />
+          </svg>
+        ),
+      },
+      {
+        id: "opc-ua",
+        name: "OPC-UA",
+        tag: "Industrial PLC",
+        icon: (
+          <svg viewBox="0 0 24 24" className="w-4 h-4 fill-[#0284c7]">
+            <path d="M3 7h6v10H3V7zm12 0h6v10h-6V7zm-6 4h6v2H9v-2z" />
+          </svg>
+        ),
+      },
+      {
+        id: "esp32-edge",
+        name: "ESP32 / Edge IoT",
+        tag: "Smart Sensors",
+        icon: (
+          <svg viewBox="0 0 24 24" className="w-4 h-4 fill-[#0f766e]">
+            <path d="M7 7h10v10H7V7zm-4 2h2v2H3V9zm0 4h2v2H3v-2zm16-4h2v2h-2V9zm0 4h2v2h-2v-2zM9 3h2v2H9V3zm4 0h2v2h-2V3zM9 19h2v2H9v-2zm4 0h2v2h-2v-2z" />
+          </svg>
+        ),
+      },
+      {
+        id: "tls-zero-trust",
+        name: "Zero-Trust / TLS 1.3",
+        tag: "End-to-End Crypto",
+        icon: (
+          <svg viewBox="0 0 24 24" className="w-4 h-4 fill-[#004e89]">
+            <path d="M12 2L4 5v6.5c0 5.2 3.4 9.9 8 10.5 4.6-.6 8-5.3 8-10.5V5l-8-3zm-1 13l-3-3 1.4-1.4L11 12.2l3.6-3.6L16 10l-5 5z" />
+          </svg>
+        ),
+      },
     ],
   },
 ];
@@ -419,7 +832,9 @@ export default function TechGravityShowcase() {
 
   const hasDroppedRef = useRef(false);
   const isZeroGRef = useRef(false);
-  isZeroGRef.current = isZeroG;
+  useEffect(() => {
+    isZeroGRef.current = isZeroG;
+  }, [isZeroG]);
 
   const currentGroup = techGroups[activeIndex];
 
@@ -776,11 +1191,10 @@ export default function TechGravityShowcase() {
             <button
               type="button"
               onClick={toggleZeroG}
-              className={`flex items-center gap-1.5 rounded-full px-3 py-1 text-xs font-bold tracking-tight shadow-md transition-all backdrop-blur-md cursor-pointer ${
-                isZeroG
-                  ? "bg-emerald-500 text-white shadow-emerald-500/40 ring-2 ring-emerald-300"
-                  : "bg-white/20 hover:bg-white/30 text-white border border-white/30"
-              }`}
+              className={`flex items-center gap-1.5 rounded-full px-3 py-1 text-xs font-bold tracking-tight shadow-md transition-all backdrop-blur-md cursor-pointer ${isZeroG
+                ? "bg-emerald-500 text-white shadow-emerald-500/40 ring-2 ring-emerald-300"
+                : "bg-white/20 hover:bg-white/30 text-white border border-white/30"
+                }`}
             >
               <Sparkles size={12} className={isZeroG ? "animate-spin" : ""} />
               <span>{isZeroG ? "Zero-G: ON" : "Zero-G"}</span>
@@ -834,11 +1248,10 @@ export default function TechGravityShowcase() {
                       setIsClickPaused(true);
                       setLoaderTick((t) => t + 1);
                     }}
-                    className={`group relative overflow-hidden flex items-center justify-between rounded-2xl px-5 py-2.5 text-left text-[14.5px] sm:text-[15.5px] font-bold tracking-tight transition-all duration-200 cursor-pointer ${
-                      isActive
-                        ? "text-[#004e89] shadow-[0_14px_30px_-8px_rgba(0,28,68,0.38)]"
-                        : "bg-white/12 text-white/95 hover:bg-white/20 border border-white/20"
-                    }`}
+                    className={`group relative overflow-hidden flex items-center justify-between rounded-2xl px-5 py-2.5 text-left text-[14.5px] sm:text-[15.5px] font-bold tracking-tight transition-all duration-200 cursor-pointer ${isActive
+                      ? "text-[#004e89] shadow-[0_14px_30px_-8px_rgba(0,28,68,0.38)]"
+                      : "bg-white/12 text-white/95 hover:bg-white/20 border border-white/20"
+                      }`}
                   >
                     {isActive && (
                       <>
@@ -864,9 +1277,8 @@ export default function TechGravityShowcase() {
                     )}
                     <span className="relative z-10 flex items-center gap-2.5">
                       <span
-                        className={`size-2 rounded-full transition-colors duration-200 ${
-                          isActive ? "bg-[#0072bc]" : "bg-sky-200/60 group-hover:bg-white"
-                        }`}
+                        className={`size-2 rounded-full transition-colors duration-200 ${isActive ? "bg-[#0072bc]" : "bg-sky-200/60 group-hover:bg-white"
+                          }`}
                         aria-hidden="true"
                       />
                       <span>{group.label}</span>
@@ -936,11 +1348,10 @@ export default function TechGravityShowcase() {
                       }}
                       draggable={false}
                       onDragStart={(e) => e.preventDefault()}
-                      className={`pointer-events-auto absolute top-0 left-0 flex w-fit cursor-grab touch-none items-center whitespace-nowrap will-change-transform active:cursor-grabbing gap-2.5 rounded-full bg-white py-2 pr-4 pl-2.5 border border-white/95 select-none ${
-                        isHeld
-                          ? "z-50 scale-105 shadow-[0_16px_30px_rgba(0,114,188,0.38)]"
-                          : "shadow-[0_6px_18px_rgba(0,35,80,0.16)]"
-                      }`}
+                      className={`pointer-events-auto absolute top-0 left-0 flex w-fit cursor-grab touch-none items-center whitespace-nowrap will-change-transform active:cursor-grabbing gap-2.5 rounded-full bg-white py-2 pr-4 pl-2.5 border border-white/95 select-none ${isHeld
+                        ? "z-50 scale-105 shadow-[0_16px_30px_rgba(0,114,188,0.38)]"
+                        : "shadow-[0_6px_18px_rgba(0,35,80,0.16)]"
+                        }`}
                       style={{
                         transformOrigin: "center center",
                         opacity: hasDropped ? 1 : 0,

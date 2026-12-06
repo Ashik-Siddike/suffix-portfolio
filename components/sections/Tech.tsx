@@ -497,7 +497,7 @@ export default function Tech() {
           <SectionHeader eyebrow="Technology stack">
             Built on <em>proven</em> technology
           </SectionHeader>
-          <p className="mt-1 text-xs sm:text-sm text-slate-500">
+          <p className="mt-1 text-[13px] sm:text-sm text-slate-700 font-medium">
             Click any closed diary below to bring it down and unfold its technology stack.
           </p>
         </div>
@@ -906,7 +906,7 @@ export function TechGridAlternative() {
                 <h3 className="text-base font-bold tracking-tight text-[#061c32] mb-2">
                   {cat.label}
                 </h3>
-                <p className="text-xs text-slate-600 leading-relaxed mb-4">
+                <p className="text-[13.5px] text-slate-700 leading-relaxed mb-4 font-medium">
                   {cat.summary}
                 </p>
               </div>

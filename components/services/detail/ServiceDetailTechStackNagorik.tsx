@@ -37,7 +37,7 @@ export default function ServiceDetailTechStackNagorik() {
   const marquee2 = [...line2, ...line2];
 
   return (
-    <section className="relative !py-20 md:!py-28 bg-white border-b border-slate-100 overflow-hidden">
+    <section className="relative !py-8 sm:!py-10 md:!py-12 bg-white border-b border-slate-100 overflow-hidden">
       <div className="mx-auto max-w-[1240px] px-4 sm:px-6 lg:px-8 text-center mb-14">
         <div className="inline-flex items-center gap-1.5 rounded-full border border-sky-200 bg-sky-50 px-3.5 py-1 text-xs font-bold text-[#0072bc] mb-3.5 shadow-xs">
           <Cpu size={13} className="text-[#0072bc]" />

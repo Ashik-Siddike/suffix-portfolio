@@ -1,4 +1,4 @@
-.fields { position: relative; display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 16px; }
+.fields { position: relative; z-index: 40; display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 16px; }
 .label { display: block; margin: 0 0 6px; color: #475569; font-size: 11px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; }
 .label span { color: #0072bc; }
 .categoryTrigger, .control { display: flex; align-items: center; position: relative; width: 100%; min-height: 50px; border: 1px solid rgb(0 114 188 / 22%); border-radius: 14px; background: linear-gradient(#eaf3fcf2,#f7fbfff2); box-shadow: inset 0 1px 0 #fff, 0 5px 16px -12px rgb(0 114 188 / 25%); transition: border-color 160ms, box-shadow 160ms; }
@@ -13,7 +13,7 @@
 .control > svg { position: absolute; right: 13px; pointer-events: none; color: #6285a2; }
 .solution { min-width: 0; }
 .validationSelect { position: absolute; width: 1px; height: 1px; opacity: 0; pointer-events: none; }
-.picker { position: absolute; top: calc(100% + 9px); left: 0; width: 100%; z-index: 45; display: grid; grid-template-columns: minmax(0,.8fr) minmax(0,1.2fr); overflow: hidden; border: 1px solid rgb(0 114 188 / 18%); border-radius: 22px; background: rgb(255 255 255 / 97%); box-shadow: inset 0 1px 0 #fff, 0 24px 55px -18px rgb(0 70 120 / 27%); backdrop-filter: blur(20px); animation: menuEnter 180ms cubic-bezier(.22,1,.36,1); }
+.picker { position: absolute; top: calc(100% + 9px); left: 0; width: 100%; z-index: 80; display: grid; grid-template-columns: minmax(0,.8fr) minmax(0,1.2fr); overflow: hidden; border: 1px solid rgb(0 114 188 / 18%); border-radius: 22px; background: rgb(255 255 255 / 97%); box-shadow: inset 0 1px 0 #fff, 0 24px 55px -18px rgb(0 70 120 / 27%); backdrop-filter: blur(20px); animation: menuEnter 180ms cubic-bezier(.22,1,.36,1); }
 .categories { padding: 12px 8px; max-height: 410px; overflow-y: auto; background: linear-gradient(145deg,#eaf4fc,#f7fbff); border-right: 1px solid #e0edf7; }
 .groupLabel { margin: 5px 10px 8px; color: #7390a8; font-size: 9px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; }
 .categories > div + div { margin-top: 14px; }

@@ -1,0 +1,295 @@
+import type { Service } from "@/lib/services";
+import type { ProductWhyCardConfig } from "./product-profiles";
+import type { TalentRole } from "@/components/services/detail/ServiceDetailTalentMatrixNagorik";
+import type { ServiceTestimonialProfile } from "@/components/services/detail/ServiceDetailTestimonialsNagorik";
+
+const softwareWhyChoose: ProductWhyCardConfig[] = [
+  {
+    title: "100% Source Code & IP Ownership",
+    desc: "You retain full ownership of all repositories, architecture diagrams, database schemas, and deployment scripts.",
+    tag: "Zero Vendor Lock-In",
+    backTag: "Full IP Rights",
+    backTitle: "Your Codebase, Your Control",
+    backSub: "Clean Git history, modular TypeScript/API architecture, and complete technical documentation.",
+    statusTag: "100% IP Ownership",
+  },
+  {
+    title: "API-First & Microservices Ready",
+    desc: "Clean REST/GraphQL endpoints connect seamlessly with your existing ERP, payment gateways, and mobile apps.",
+    tag: "Clean Integrations",
+    backTag: "Open Architecture",
+    backTitle: "Connected Enterprise Stack",
+    backSub: "Event-driven webhooks and documented OpenAPI specs ensure effortless third-party sync.",
+    statusTag: "< 30ms API Latency",
+  },
+  {
+    title: "Role-Based Access & Audit Trails",
+    desc: "Granular permissions, encrypted credentials, and immutable activity logs protect sensitive business workflows.",
+    tag: "Enterprise Security",
+    backTag: "Zero-Trust Ready",
+    backTitle: "Strict Access Governance",
+    backSub: "Every approval, export, and record change is logged with user identity and timestamp.",
+    statusTag: "ISO 27001 Aligned",
+  },
+  {
+    title: "Agile Sprints & Transparent QA",
+    desc: "Weekly sprint demos, automated test suites, and staging previews keep delivery predictable and defect-free.",
+    tag: "Predictable Delivery",
+    backTag: "Engineering Rigor",
+    backTitle: "Automated CI/CD & QA",
+    backSub: "End-to-end regression testing and zero-downtime staging-to-production pipelines.",
+    statusTag: "99.9% Release Quality",
+  },
+  {
+    title: "Scalable Cloud or On-Premise",
+    desc: "Containerized Docker/Kubernetes deployments scale horizontally under peak load or run in private servers.",
+    tag: "Cloud Native",
+    backTag: "Flexible Hosting",
+    backTitle: "Auto-Scaling Containers",
+    backSub: "Deploy on AWS, Azure, GCP, or private data centers without rewriting application code.",
+    statusTag: "99.98% Uptime",
+  },
+  {
+    title: "Dedicated Post-Launch SLA",
+    desc: "Ongoing maintenance, security patching, and feature evolution backed by responsive engineering support.",
+    tag: "Long-Term Support",
+    backTag: "Managed Care",
+    backTitle: "24/7 Production Monitoring",
+    backSub: "Proactive uptime alerts, performance tuning, and scheduled backup verification.",
+    statusTag: "Guaranteed SLA",
+  },
+];
+
+const cloudInfraWhyChoose: ProductWhyCardConfig[] = [
+  {
+    title: "Multi-AZ High Availability",
+    desc: "Redundant compute nodes, load balancers, and automated failover keep mission-critical apps online 24/7.",
+    tag: "99.98% Uptime SLA",
+    backTag: "Resilience",
+    backTitle: "Zero Single Point of Failure",
+    backSub: "Automated health checks reroute traffic instantaneously during node maintenance or faults.",
+    statusTag: "High Availability",
+  },
+  {
+    title: "Zero-Trust Security & Firewalls",
+    desc: "Next-gen WAF rules, TLS 1.3 encryption, VLAN segmentation, and continuous threat monitoring.",
+    tag: "Hardened Perimeter",
+    backTag: "IT & OT Defense",
+    backTitle: "Deep Packet & Access Control",
+    backSub: "Protects corporate networks, cloud workloads, and industrial OT environments from intrusions.",
+    statusTag: "Zero-Trust Ready",
+  },
+  {
+    title: "Automated Offsite Backups & DR",
+    desc: "Immutable encrypted snapshots with point-in-time recovery protect against accidental deletion or ransomware.",
+    tag: "Disaster Recovery",
+    backTag: "Data Continuity",
+    backTitle: "Verified Restore Drills",
+    backSub: "Automated daily database snapshots replicated across geographically isolated storage.",
+    statusTag: "Zero Data Loss",
+  },
+  {
+    title: "Proactive 24/7 Telemetry & Alerts",
+    desc: "Real-time CPU, memory, disk I/O, and network latency monitoring catches bottlenecks before users notice.",
+    tag: "Live Observability",
+    backTag: "NOC Monitoring",
+    backTitle: "Instant Incident Triage",
+    backSub: "Prometheus & Grafana dashboards with automated threshold alerts to on-call engineers.",
+    statusTag: "< 15m Response",
+  },
+  {
+    title: "Structured Networking & Fiber",
+    desc: "Enterprise switching, Wi-Fi 6 coverage, and clean server rack architecture built for high-density offices.",
+    tag: "Turnkey ICT",
+    backTag: "Infrastructure",
+    backTitle: "Certified Network Design",
+    backSub: "Clean cable management, redundant uplinks, and N+1 power/cooling readiness.",
+    statusTag: "10 Gbps Ready",
+  },
+  {
+    title: "Compliance & Audit Readiness",
+    desc: "Aligned with ISO 27001 and ISO 20000-1 IT service management standards for enterprise governance.",
+    tag: "ISO Aligned",
+    backTag: "Governance",
+    backTitle: "Documented Runbooks",
+    backSub: "Full asset inventories, access logs, and incident response procedures for auditors.",
+    statusTag: "Audit Ready",
+  },
+];
+
+const consultingBpoWhyChoose: ProductWhyCardConfig[] = [
+  {
+    title: "Domain-Expert Architects & Leads",
+    desc: "Work directly with senior ERP, telecom, AI, and operations specialists who understand enterprise workflows.",
+    tag: "Senior Led",
+    backTag: "Advisory",
+    backTitle: "Practical Blueprints",
+    backSub: "Actionable architecture and rollout plans tailored to your budget and operational timeline.",
+    statusTag: "9+ Years Experience",
+  },
+  {
+    title: "Dedicated Embedded Teams",
+    desc: "Scale your engineering or call center capacity within days using vetted full-time specialists.",
+    tag: "Rapid Onboarding",
+    backTag: "Team Extension",
+    backTitle: "Direct Workflow Sync",
+    backSub: "Teams join your daily standups, Git/Jira boards, or CRM queues seamlessly.",
+    statusTag: "48h Squad Match",
+  },
+  {
+    title: "24/7 Omnichannel Support Ops",
+    desc: "Trained inbound help desk, outbound campaign, and live chat agents backed by EzyComm analytics.",
+    tag: "Managed BPO",
+    backTag: "Customer Care",
+    backTitle: "SLA-Backed Resolution",
+    backSub: "Real-time call/chat QA, escalation workflows, and transparent CSAT reporting.",
+    statusTag: "24/7 Coverage",
+  },
+  {
+    title: "Seamless Legacy Migration",
+    desc: "Cleanly transition from fragmented spreadsheets or legacy systems without halting daily operations.",
+    tag: "Zero Downtime",
+    backTag: "Data Integrity",
+    backTitle: "Sanitized Data Cutover",
+    backSub: "Structured validation, parallel verification runs, and staff training before switchover.",
+    statusTag: "100% Data Parity",
+  },
+  {
+    title: "Transparent KPIs & Governance",
+    desc: "Weekly executive status reports, sprint velocity tracking, and clear SLA accountability.",
+    tag: "Full Visibility",
+    backTag: "Governance",
+    backTitle: "Measurable Outcomes",
+    backSub: "Clear milestones, burn-down metrics, and predictable monthly retainers.",
+    statusTag: "Weekly Reporting",
+  },
+  {
+    title: "Long-Term Partnership Mindset",
+    desc: "We stay involved post-launch with continuous optimization, staff training, and system upgrades.",
+    tag: "Trusted Partner",
+    backTag: "Lifecycle Care",
+    backTitle: "Built to Grow With You",
+    backSub: "Flexible engagement models that adapt as your transaction volume and team expand.",
+    statusTag: "Long-Term SLA",
+  },
+];
+
+export function getServiceWhyChoose(service: Service): ProductWhyCardConfig[] | undefined {
+  // web-ecommerce keeps its dedicated e-commerce flip cards inside ServiceDetailWhyChooseNagorik
+  if (service.slug === "web-ecommerce") return undefined;
+
+  if (["cloud", "backup", "iot"].includes(service.kind)) {
+    return cloudInfraWhyChoose;
+  }
+
+  if (["erp", "team"].includes(service.kind) || ["dedicated-teams", "call-center-services", "system-integration"].includes(service.slug)) {
+    return consultingBpoWhyChoose;
+  }
+
+  return softwareWhyChoose;
+}
+
+const cloudInfraRoles: TalentRole[] = [
+  {
+    id: "cloud-architects",
+    title: "Cloud & Multi-AZ Infrastructure Architects",
+    summary: "Designing resilient Kubernetes, AWS, and private-cloud topologies with automated failover and zero single points of failure.",
+    skills: ["AWS / Azure / GCP", "Docker & Kubernetes", "Terraform", "Nginx", "Load Balancing", "Multi-AZ"],
+    deliverable: "99.98% uptime SLA with automated cluster scaling.",
+  },
+  {
+    id: "security-engineers",
+    title: "Zero-Trust IT & OT Security Engineers",
+    summary: "Hardening corporate networks, SCADA/OT perimeters, and cloud workloads with next-gen firewalls, SIEM monitoring, and VAPT audits.",
+    skills: ["Fortinet / Palo Alto", "Zero-Trust WAF", "VLAN Segmentation", "Wazuh SIEM", "TLS 1.3", "VAPT"],
+    deliverable: "Continuous threat detection and audit-ready security posture.",
+  },
+  {
+    id: "backup-dr",
+    title: "Backup, Storage & Disaster Recovery Leads",
+    summary: "Implementing immutable 3-2-1 offsite backup pipelines and rapid point-in-time database restoration drills.",
+    skills: ["Veeam", "TrueNAS ZFS", "S3 Immutable Vaults", "PostgreSQL Replication", "RTO / RPO", "Encryption"],
+    deliverable: "15-minute recovery objective with zero ransomware exposure.",
+  },
+  {
+    id: "noc-observability",
+    title: "24/7 NOC & Observability Specialists",
+    summary: "Configuring Prometheus, Grafana, and automated alert escalation for servers, fiber links, and industrial edge gateways.",
+    skills: ["Prometheus", "Grafana", "Linux", "SNMP / Modbus", "Alertmanager", "Incident Runbooks"],
+    deliverable: "Proactive anomaly detection before end-users are impacted.",
+  },
+];
+
+const consultingBpoRoles: TalentRole[] = [
+  {
+    id: "erp-architects",
+    title: "Enterprise ERP & Process Consultants",
+    summary: "Mapping finance, procurement, inventory, and HR workflows into structured Rupantar ERP configurations and clean data migrations.",
+    skills: ["Rupantar ERP", "General Ledger", "Supply Chain", "Tax & Audit", "Data Migration", "UAT"],
+    deliverable: "Predictable ERP rollouts with full departmental adoption.",
+  },
+  {
+    id: "integration-leads",
+    title: "System Integration & API Engineers",
+    summary: "Connecting legacy databases, biometric hardware, banking portals, and third-party SaaS into one synchronized enterprise bus.",
+    skills: ["REST & GraphQL", "RabbitMQ / Kafka", "Webhook Sync", "SQL Bridges", "OAuth 2.0", "Legacy ETL"],
+    deliverable: "Real-time cross-system data consistency with zero manual re-entry.",
+  },
+  {
+    id: "bpo-ops",
+    title: "Managed Call Center & Support Leads",
+    summary: "Operating 24/7 inbound help desks, outbound telemarketing, live chat, and voice blast campaigns backed by EzyComm QA.",
+    skills: ["EzyComm ACD", "Inbound Support", "Outbound Campaigns", "Live Chat", "SLA Wallboards", "QA Audits"],
+    deliverable: "Sub-15-second pickup times and 100% recorded quality assurance.",
+  },
+  {
+    id: "dedicated-pods",
+    title: "Embedded Full-Stack & QA Engineering Pods",
+    summary: "Senior TypeScript, React, Node.js, Flutter, and QA specialists integrated directly into your daily sprint cadence.",
+    skills: ["Next.js", "React", "Flutter", "Node.js / NestJS", "PostgreSQL", "Automated QA"],
+    deliverable: "Rapid squad onboarding within 48 hours with 100% IP ownership.",
+  },
+];
+
+export function getServiceTalentRoles(service: Service): TalentRole[] | undefined {
+  if (service.slug === "web-ecommerce") return undefined;
+  if (["cloud", "backup", "iot"].includes(service.kind)) return cloudInfraRoles;
+  if (["erp", "team"].includes(service.kind) || ["dedicated-teams", "call-center-services", "system-integration"].includes(service.slug)) {
+    return consultingBpoRoles;
+  }
+  return undefined;
+}
+
+export function getServiceTestimonial(service: Service): ServiceTestimonialProfile | undefined {
+  if (service.slug === "web-ecommerce") {
+    return {
+      headline: "Trusted by Fast-Growing Brands & Global Retailers",
+      subheadline: "Real feedback from enterprise founders and digital directors who scale their online revenue with Suffix IT.",
+      quote: "Suffix IT transformed our fragmented e-commerce setup into a unified headless flagship. During our peak flash campaigns, we saw a 42% jump in mobile checkout completion with zero downtime.",
+      author: "Rafiqul Islam",
+      role: "Head of E-Commerce & Digital Growth",
+      company: "Apex Brands • Enterprise",
+    };
+  }
+  if (["cloud", "backup", "iot"].includes(service.kind)) {
+    return {
+      headline: "Trusted by Mission-Critical Infrastructure & Plant Teams",
+      subheadline: `How operations and IT security leaders rely on Suffix IT for ${service.name}.`,
+      quote: "Moving our core workloads and industrial monitoring onto Suffix IT's resilient architecture eliminated unplanned downtime and gave our engineers instant visibility across every site.",
+      author: "Mahmudul Hasan",
+      role: "Head of IT Infrastructure & Security",
+      company: "Enterprise Manufacturing Group",
+    };
+  }
+  if (["call-center-services", "dedicated-teams"].includes(service.slug)) {
+    return {
+      headline: "Trusted by High-Volume Support & Engineering Leaders",
+      subheadline: `How fast-growing organizations scale capacity and customer satisfaction with ${service.name}.`,
+      quote: "Suffix IT onboarded a dedicated team within days and integrated directly with our internal workflows. Their SLA discipline and transparent reporting exceeded our expectations.",
+      author: "Nusrat Chowdhury",
+      role: "Director of Customer Operations",
+      company: "Regional Telecom & Services Partner",
+    };
+  }
+  return undefined;
+}

@@ -67,10 +67,10 @@ const challengeMatrix: ChallengeItem[] = [
       "Legacy monolithic web storefronts take 3+ seconds to load on mobile, leaking qualified customers at the payment gateway.",
     solutionTitle: "Headless Next.js & 60fps Native Flutter Apps",
     solutionText:
-      "Sub-second product search, instant bKash/Nagad/Card gateway integration, and butter-smooth 60fps native checkout flows.",
+      "Sub-second product search, instant multi-currency Card/Wallet gateway integration, and butter-smooth 60fps native checkout flows.",
     outcomeMetric: "< 28ms",
     outcomeLabel: "p99 API search latency",
-    techTags: ["Headless Next.js", "Flutter Mobile", "bKash / Nagad", "Instant Cart"],
+    techTags: ["Headless Next.js", "Flutter Mobile", "Global Payments", "Instant Cart"],
     targetServiceHref: "/services/web-ecommerce",
   },
   {
@@ -136,13 +136,13 @@ const challengeMatrix: ChallengeItem[] = [
     iconBg: "bg-[#f4effc]",
     challengeTitle: "Manual Statutory Tax Filing & VAT Audit Penalties",
     symptom:
-      "Calculating Mushak 6.3 invoices by hand exposes finance teams to costly statutory fines and prolonged NBR audit scrutiny.",
-    solutionTitle: "Automated NBR VAT 9.1 & Mushak Reconciliation",
+      "Calculating multi-rate tax and VAT invoices by hand exposes finance teams to costly statutory fines and prolonged audit scrutiny.",
+    solutionTitle: "Automated VAT & Statutory Tax Reconciliation",
     solutionText:
-      "One-click Mushak 6.3 generation, automated sales and purchase VAT reconciliation, and certified statutory audit exports.",
+      "One-click tax invoice generation, automated sales and purchase VAT reconciliation, and certified statutory audit exports.",
     outcomeMetric: "100% Tax",
-    outcomeLabel: "Statutory NBR compliance verified",
-    techTags: ["NBR VAT 9.1", "Mushak 6.3 Auto", "Audit Trail", "Financial Ledger"],
+    outcomeLabel: "Statutory tax compliance verified",
+    techTags: ["Automated VAT", "Tax Reconciliation", "Audit Trail", "Financial Ledger"],
     targetServiceHref: "/services/erp-consulting",
   },
 ];
@@ -232,8 +232,8 @@ export default function ServicesChallengeMatrix() {
     });
   };
 
-  // Natural scroll height: 400vh gives ~60vh per card for calm, natural, comfortable browsing
-  const outerHeight = "400vh";
+  // Balanced scroll height for smooth browsing without scroll fatigue
+  const outerHeight = "240vh";
 
   return (
     <section

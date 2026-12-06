@@ -159,7 +159,7 @@ export default function Products() {
             {/* Centered Header */}
             <div className="[&_.sh]:mb-0">
               <SectionHeader eyebrow="Our products">
-                Ready-made <em>software</em>
+                <em></em>
               </SectionHeader>
             </div>
 
@@ -303,12 +303,12 @@ export default function Products() {
                     </div>
 
                     {/* Description */}
-                    <p className="text-[#515978] text-xs xl:text-[13px] leading-relaxed mb-4 font-normal">
+                    <p className="text-[#28354a] text-[13.5px] xl:text-[14.5px] leading-[1.65] mb-4 font-medium">
                       {prod.description}
                     </p>
 
                     {/* Checklist */}
-                    <div className="space-y-1.5 text-xs">
+                    <div className="space-y-1.5 text-[13px]">
                       {prod.checklist.map((pt) => (
                         <div key={pt} className="flex items-start gap-2 font-semibold text-[#17162a]">
                           <span

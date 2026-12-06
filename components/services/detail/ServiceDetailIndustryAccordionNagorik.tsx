@@ -102,7 +102,7 @@ export default function ServiceDetailIndustryAccordionNagorik() {
   ];
 
   return (
-    <section className="py-16 md:py-24 lg:py-28 relative bg-[#f8fbfe] overflow-hidden scroll-mt-20 border-b border-sky-100">
+    <section className="!py-8 sm:!py-10 md:!py-12 relative bg-[#f8fbfe] overflow-hidden scroll-mt-20 border-b border-sky-100">
       {/* Ambient soft background glow matching home page */}
       <div
         className="absolute top-1/4 left-1/2 -translate-x-1/2 w-[850px] h-[450px] bg-gradient-to-tr from-[#0072bc]/5 to-[#7c3aed]/5 rounded-full blur-3xl pointer-events-none"

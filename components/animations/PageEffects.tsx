@@ -1,16 +1,17 @@
 "use client";
 
 import { useEffect } from "react";
+import { usePathname } from "next/navigation";
 
 /**
  * Enhanced Page-wide kinetic scroll effects engine.
  * Observes all `.rv`, `.rv-up`, `.rv-left`, `.rv-right`, `.rv-zoom` elements.
- * Features:
- * - Directional entrances: Left, Right, Ascending, 3D Scaling with blur dissipation.
- * - Dynamic split-entrance for card grids (alternates left & right).
- * - Multi-counter easeOut animation.
+ * Includes route-change re-initialization, passive scroll fallback, and a safety timer
+ * so no section can remain stuck at opacity: 0 on slow devices or across browsers.
  */
 export default function PageEffects() {
+  const pathname = usePathname();
+
   useEffect(() => {
     const cleanups: Array<() => void> = [];
     const frames = new Set<number>();
@@ -23,7 +24,7 @@ export default function PageEffects() {
         hero.style.setProperty("--mx", e.clientX - r.left + "px");
         hero.style.setProperty("--my", e.clientY - r.top + "px");
       };
-      hero.addEventListener("pointermove", onMove);
+      hero.addEventListener("pointermove", onMove, { passive: true });
       cleanups.push(() => hero.removeEventListener("pointermove", onMove));
     }
 
@@ -38,8 +39,10 @@ export default function PageEffects() {
     document.addEventListener("pointermove", onCardMove, { passive: true });
     cleanups.push(() => document.removeEventListener("pointermove", onCardMove));
 
-    // 3. Counter Animation
+    // 3. Counter Animation (guarded against duplicate runs)
     const countUp = (el: HTMLElement) => {
+      if (el.dataset.peCounted === "1") return;
+      el.dataset.peCounted = "1";
       const to = Number(el.dataset.c);
       const suffix = el.dataset.n ?? "";
       const start = performance.now();
@@ -52,7 +55,6 @@ export default function PageEffects() {
     };
 
     // 4. Section Container Kinetic Scroll Observer
-    // REVEAL RULE: The reveal effect triggers ONLY when the top border of the section container reaches the center of the display (50% viewport).
     const revealSelector = ".rv, .rv-up, .rv-left, .rv-right, .rv-zoom, .rv-flip, .rv-stagger";
 
     const triggerSection = (container: HTMLElement) => {
@@ -65,12 +67,30 @@ export default function PageEffects() {
       container.querySelectorAll<HTMLElement>("[data-c]").forEach(countUp);
     };
 
-    // Find all major section containers across the website
     const allSections = document.querySelectorAll<HTMLElement>(
       "section, #hero, .st, main > div, footer, [id='why'], [id='contact']"
     );
 
-    // rootMargin: "0px 0px -15% 0px" defines early, cinematic intersection triggering as soon as the section approaches the viewport.
+    const revealVisibleInViewport = () => {
+      const thresholdY = window.innerHeight * 0.92;
+      allSections.forEach((sec) => {
+        if (!sec.classList.contains("in")) {
+          const rect = sec.getBoundingClientRect();
+          if (rect.top <= thresholdY) {
+            triggerSection(sec);
+          }
+        }
+      });
+      document.querySelectorAll<HTMLElement>(revealSelector).forEach((el) => {
+        if (!el.classList.contains("in")) {
+          const rect = el.getBoundingClientRect();
+          if (rect.top <= thresholdY) {
+            el.classList.add("in");
+          }
+        }
+      });
+    };
+
     const io = new IntersectionObserver(
       (entries) => {
         entries.forEach((entry) => {
@@ -82,29 +102,26 @@ export default function PageEffects() {
       },
       {
         threshold: 0,
-        rootMargin: "0px 0px -15% 0px",
+        rootMargin: "0px 0px -10% 0px",
       }
     );
 
-    // Observe each section container
     allSections.forEach((sec) => {
-      // Check if top border is already within visible threshold on initial load
       const rect = sec.getBoundingClientRect();
-      if (rect.top <= window.innerHeight * 0.85) {
+      if (rect.top <= window.innerHeight * 0.9) {
         triggerSection(sec);
       } else {
         io.observe(sec);
       }
     });
 
-    // Also observe any orphan reveal elements not wrapped in a standard section
     document.querySelectorAll<HTMLElement>(revealSelector).forEach((el) => {
       const parentSec = el.closest<HTMLElement>(
         "section, #hero, .st, main > div, footer"
       );
       if (!parentSec) {
         const rect = el.getBoundingClientRect();
-        if (rect.top <= window.innerHeight * 0.85) {
+        if (rect.top <= window.innerHeight * 0.9) {
           el.classList.add("in");
         } else {
           io.observe(el);
@@ -112,13 +129,30 @@ export default function PageEffects() {
       }
     });
 
+    // Passive scroll fallback for fast scrolling or browsers where IO skips a frame
+    window.addEventListener("scroll", revealVisibleInViewport, { passive: true });
+    window.addEventListener("resize", revealVisibleInViewport, { passive: true });
+    cleanups.push(() => {
+      window.removeEventListener("scroll", revealVisibleInViewport);
+      window.removeEventListener("resize", revealVisibleInViewport);
+    });
+
+    // Safety net: guarantee all sections/elements become visible even if IO fails on a device
+    const safetyTimer = window.setTimeout(() => {
+      allSections.forEach(triggerSection);
+      document.querySelectorAll<HTMLElement>(revealSelector).forEach((el) => {
+        el.classList.add("in");
+      });
+    }, 1400);
+    cleanups.push(() => window.clearTimeout(safetyTimer));
+
     cleanups.push(() => io.disconnect());
 
     return () => {
       cleanups.forEach((fn) => fn());
       frames.forEach(cancelAnimationFrame);
     };
-  }, []);
+  }, [pathname]);
 
   return null;
 }

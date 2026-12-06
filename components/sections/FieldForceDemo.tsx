@@ -32,7 +32,14 @@ export default function FieldForceDemo() {
   };
 
   useEffect(() => {
-    const id = setTimeout(() => setActive((i) => (i + 1) % featureTabs.length), 5200);
+    const id = setTimeout(() => {
+      if (active + 1 >= featureTabs.length) {
+        setProductIndex((p) => (p + 1) % coreProducts.length);
+        setActive(0);
+      } else {
+        setActive((i) => i + 1);
+      }
+    }, 5200);
     return () => clearTimeout(id);
   }, [active, featureTabs.length, productIndex]);
 

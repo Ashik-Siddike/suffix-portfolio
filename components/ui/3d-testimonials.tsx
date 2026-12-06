@@ -42,7 +42,7 @@ const testimonials: TestimonialItem[] = [
     id: "3",
     headline: "Great Flexibility & Support",
     review:
-      "The transition to Rupantar HCM streamlined our factory payroll of 3,500+ staff. The local engineering team in Dhaka is exceptionally proactive and responsive.",
+      "The transition to Rupantar HCM streamlined our factory payroll of 3,500+ staff. Their engineering team is exceptionally proactive and responsive.",
     name: "Tanvir Ahmed",
     role: "General Manager",
     company: "GPH Ispat",
@@ -185,7 +185,7 @@ export function Testimonials3DSection() {
           <span>Client Testimonials</span>
         </div>
         <h2 className="text-3xl sm:text-4xl lg:text-[44px] font-black text-slate-900 tracking-tight leading-tight">
-          Trusted by <span className="text-[#0068B5] font-serif italic font-normal">market leaders</span> across Bangladesh
+          Trusted by <span className="text-[#0068B5] font-serif italic font-normal">market leaders</span> worldwide
         </h2>
         <p className="mt-2 text-slate-600 text-sm sm:text-base max-w-2xl mx-auto font-normal">
           Hear how enterprise directors, CTOs, and operational leaders accelerate their digital infrastructure with Suffix IT.

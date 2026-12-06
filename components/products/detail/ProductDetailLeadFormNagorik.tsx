@@ -3,7 +3,6 @@
 import React, { useState, useRef } from "react";
 import { motion, useScroll, useTransform } from "motion/react";
 import {
-  Sparkles,
   CheckCircle2,
   Send,
   ShieldCheck,
@@ -14,7 +13,6 @@ import {
   Mail,
   Phone,
   FileText,
-  Headphones,
   Check,
 } from "lucide-react";
 
@@ -24,6 +22,8 @@ export default function ProductDetailLeadFormNagorik({
   productName: string;
 }) {
   const [submitted, setSubmitted] = useState(false);
+  const [submitting, setSubmitting] = useState(false);
+  const [error, setError] = useState<string | null>(null);
   const [formData, setFormData] = useState({
     name: "",
     company: "",
@@ -41,16 +41,38 @@ export default function ProductDetailLeadFormNagorik({
   const formY = useTransform(scrollYProgress, [0.1, 0.5, 0.9], [30, 0, -20]);
   const formScale = useTransform(scrollYProgress, [0.1, 0.5, 0.9], [0.96, 1, 0.98]);
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    setSubmitted(true);
+    setSubmitting(true);
+    setError(null);
+    try {
+      const res = await fetch("/api/contact", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          source: "product-detail-form",
+          solution: productName,
+          ...formData,
+        }),
+      });
+      const data = (await res.json()) as { error?: string };
+      if (!res.ok) {
+        setError(data.error || "Failed to send request. Please try again.");
+        return;
+      }
+      setSubmitted(true);
+    } catch {
+      setError("Network error. Please try again or email info@suffixit.com.");
+    } finally {
+      setSubmitting(false);
+    }
   };
 
   return (
     <section
       id="consultation-form"
       ref={sectionRef}
-      className="relative py-10 sm:py-12 md:py-14 bg-gradient-to-b from-[#f8fcff] via-[#f0f7fe] to-[#f8fcff] text-[#0f172a] overflow-hidden scroll-mt-12 border-b border-sky-100"
+      className="relative py-8 sm:py-10 md:py-12 bg-gradient-to-b from-[#f8fcff] via-[#f0f7fe] to-[#f8fcff] text-[#0f172a] overflow-hidden scroll-mt-12 border-b border-sky-100"
     >
       {/* Radiant ambient atmospheric lights */}
       <div
@@ -117,7 +139,7 @@ export default function ProductDetailLeadFormNagorik({
                 },
                 {
                   title: "Enterprise Grade Compliance & Scale",
-                  desc: "Proven production engines handling millions of daily records across Bangladesh and global markets.",
+                  desc: "Proven production engines handling millions of daily records across global enterprise markets.",
                 },
               ].map((item, i) => (
                 <div
@@ -155,7 +177,7 @@ export default function ProductDetailLeadFormNagorik({
                   </span>
                 </div>
                 <div className="mt-0.5 text-xs text-[#0072bc] font-semibold">
-                  solutions@suffixit.com • Corporate HQ, Dhaka
+                  info@suffixit.com • Global HQ
                 </div>
                 <div className="mt-1 flex items-center gap-2.5 text-[11px] text-slate-400 font-medium flex-wrap">
                   <span className="flex items-center gap-1">
@@ -192,7 +214,7 @@ export default function ProductDetailLeadFormNagorik({
                 </p>
                 <div className="mt-6 inline-flex items-center gap-2 rounded-xl bg-slate-50 px-4 py-2 text-xs font-semibold text-slate-600 border border-slate-200/80">
                   <ShieldCheck size={14} className="text-[#0072bc]" />
-                  <span>Confirmation logged to solutions@suffixit.com</span>
+                  <span>Confirmation logged to info@suffixit.com</span>
                 </div>
               </div>
             ) : (
@@ -219,7 +241,7 @@ export default function ProductDetailLeadFormNagorik({
                       required
                       value={formData.name}
                       onChange={(e) => setFormData({ ...formData, name: e.target.value })}
-                      placeholder="e.g. Tanvir Ahmed"
+                      placeholder="e.g. Alex Morgan"
                       className="w-full rounded-xl border border-slate-200/90 bg-[#f8fbff] px-4 py-2.5 text-xs text-slate-900 placeholder:text-slate-400 focus:bg-white focus:border-[#0072bc] focus:ring-4 focus:ring-sky-100 focus:outline-none transition-all"
                     />
                   </div>
@@ -266,7 +288,7 @@ export default function ProductDetailLeadFormNagorik({
                         required
                         value={formData.phone}
                         onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
-                        placeholder="+880 1711-XXXXXX"
+                        placeholder="+1 (555) 234-5678"
                         className="w-full rounded-xl border border-slate-200/90 bg-[#f8fbff] px-4 py-2.5 text-xs text-slate-900 placeholder:text-slate-400 focus:bg-white focus:border-[#0072bc] focus:ring-4 focus:ring-sky-100 focus:outline-none transition-all"
                       />
                     </div>
@@ -287,12 +309,19 @@ export default function ProductDetailLeadFormNagorik({
                     />
                   </div>
 
+                  {error ? (
+                    <p role="alert" className="text-xs font-semibold text-rose-600">
+                      {error}
+                    </p>
+                  ) : null}
+
                   {/* Submit Button */}
                   <button
                     type="submit"
-                    className="w-full group mt-3 flex items-center justify-center gap-2.5 rounded-xl bg-gradient-to-r from-[#0072bc] via-[#0284c7] to-[#0ea5e9] hover:from-[#005a96] hover:to-[#0284c7] py-3.5 text-xs sm:text-sm font-extrabold text-white shadow-lg shadow-[#0072bc]/25 hover:shadow-xl hover:-translate-y-0.5 active:translate-y-0 transition-all cursor-pointer"
+                    disabled={submitting}
+                    className="w-full group mt-3 flex items-center justify-center gap-2.5 rounded-xl bg-gradient-to-r from-[#0072bc] via-[#0284c7] to-[#0ea5e9] hover:from-[#005a96] hover:to-[#0284c7] py-3.5 text-xs sm:text-sm font-extrabold text-white shadow-lg shadow-[#0072bc]/25 hover:shadow-xl hover:-translate-y-0.5 active:translate-y-0 transition-all cursor-pointer disabled:opacity-60 disabled:cursor-not-allowed"
                   >
-                    <span>Request Strategy Session</span>
+                    <span>{submitting ? "Sending..." : "Request Strategy Session"}</span>
                     <Send size={15} className="group-hover:translate-x-1 transition-transform" />
                   </button>
 

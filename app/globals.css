@@ -2,6 +2,13 @@
 @tailwind components;
 @tailwind utilities;
 
+@layer base {
+   p {
+      text-align: justify;
+      text-justify: inter-word;
+   }
+}
+
 button {
    background-color: transparent;
    border-style: none;
@@ -15,7 +22,7 @@ button {
    --sky-500: #0ea5e9;
    --bg: #ffffff;
    --ink: #090d16;
-   --mute: #475569;
+   --mute: #334155;
    --line: #e2e8f0;
    --br: #0072bc;
    --br2: #3cb4f0;
@@ -34,7 +41,7 @@ button {
    --secondary: 214 32% 91%;
    --secondary-foreground: 243 31% 13%;
    --muted: 214 32% 94%;
-   --muted-foreground: 244 10% 46%;
+   --muted-foreground: 222 25% 32%;
    --accent: 214 32% 91%;
    --accent-foreground: 243 31% 13%;
    --destructive: 0 84.2% 60.2%;
@@ -64,7 +71,7 @@ html {
 }
 
 body {
-   font-family: var(--font-jakarta), 'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+   font-family: var(--font-poppins), 'Poppins', system-ui, -apple-system, 'Segoe UI', sans-serif;
    background: var(--bg);
    color: var(--ink);
    line-height: 1.6;
@@ -132,6 +139,7 @@ header {
    top: 0;
    z-index: 30;
    background: rgba(245, 249, 254, .82);
+   -webkit-backdrop-filter: blur(14px);
    backdrop-filter: blur(14px);
    border-bottom: 1px solid var(--line)
 }
@@ -1135,7 +1143,7 @@ h2 em {
    right: 22px;
    top: 16px;
    opacity: .25;
-   font: 800 38px var(--font-jakarta), 'Plus Jakarta Sans', sans-serif;
+   font: 800 38px var(--font-poppins), 'Poppins', sans-serif;
    letter-spacing: -1px;
    color: var(--br2)
 }
@@ -1865,6 +1873,7 @@ h1 em {
    top: 46px;
    width: 80%;
    background: rgba(255, 255, 255, .92);
+   -webkit-backdrop-filter: blur(12px);
    backdrop-filter: blur(12px);
    border: 1px solid #dfe9f6;
    border-radius: 20px;
@@ -1933,6 +1942,7 @@ h1 em {
 .kc {
    position: absolute;
    background: rgba(255, 255, 255, .92);
+   -webkit-backdrop-filter: blur(10px);
    backdrop-filter: blur(10px);
    border: 1px solid #e3ebf6;
    box-shadow: 0 26px 44px -26px rgba(0, 60, 120, .4);
@@ -2559,6 +2569,7 @@ h1 em {
    gap: 12px;
    padding: 8px 20px 8px 10px;
    background: rgba(255, 255, 255, 0.95);
+   -webkit-backdrop-filter: blur(10px);
    backdrop-filter: blur(10px);
    border: 1px solid #e1edf8;
    border-radius: 999px;
@@ -4188,7 +4199,7 @@ h1 em {
 
 .ft-svg-base-text,
 .ft-svg-spotlight-text {
-   font-family: var(--font-jakarta), 'Plus Jakarta Sans', system-ui, sans-serif;
+   font-family: var(--font-poppins), 'Poppins', system-ui, sans-serif;
    font-size: 62px;
    font-weight: 900;
    letter-spacing: .05em;
@@ -4464,6 +4475,7 @@ h1 em {
    border-radius: 999px;
    background: linear-gradient(135deg, rgba(255, 255, 255, .1) 0%, rgba(0, 114, 188, .28) 100%);
    border: 1.5px solid rgba(56, 189, 248, .42);
+   -webkit-backdrop-filter: blur(12px);
    backdrop-filter: blur(12px);
    color: #e0f2fe;
    font-size: 12.5px;

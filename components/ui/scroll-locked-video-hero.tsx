@@ -969,7 +969,7 @@ export default function MetroHero({
           {/* Executive Pill */}
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/90 backdrop-blur-md border border-white/95 text-xs font-extrabold text-[#0072bc] shadow-sm mb-5">
             <span className="w-2 h-2 rounded-full bg-[#0072bc] animate-ping" />
-            <span>Dhaka, Bangladesh · Global Enterprise Engineering</span>
+            <span>Global Enterprise Software &amp; ICT Engineering</span>
           </div>
 
           {/* Main Hero Headline */}
@@ -1181,7 +1181,7 @@ export default function MetroHero({
                 <div className="flex items-center gap-2 mb-3.5">
                   <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full text-[11px] font-extrabold bg-white/60 text-[#0072bc] border border-white/70 tracking-wide backdrop-blur-md shadow-xs">
                     <span className="w-2 h-2 rounded-full bg-[#0072bc] animate-ping" />
-                    Dhaka, Bangladesh · Global Standards
+                    Global Standards · Built to Scale
                   </span>
                 </div>
 

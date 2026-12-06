@@ -76,7 +76,7 @@ export default function AiSolutions() {
           >
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
-              src="/assets/products/ai-solutions-feature.jpg"
+              src="/assets/products/ai-solutions-feature-v2.png"
               alt="Suffix IT AI-Driven Engineering"
               className="absolute inset-0 h-full w-full object-cover object-center transition-transform duration-700 hover:scale-105"
             />

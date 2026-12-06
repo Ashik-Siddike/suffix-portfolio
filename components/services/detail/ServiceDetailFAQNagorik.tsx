@@ -18,39 +18,26 @@ export default function ServiceDetailFAQNagorik({
     setOpenIndex(openIndex === idx ? null : idx);
   };
 
-  const questions = [
-    {
-      q: "Can you migrate our existing store from WooCommerce or Magento without losing SEO rank or order history?",
-      a: "Yes. We execute zero-downtime, SEO-preserved data migrations. We map all legacy URLs with strict 301 redirects, sanitize customer passwords via secure cryptographic salts, and import historical order ledgers, SKU variants, and loyalty credits seamlessly.",
-    },
-    {
-      q: "How do you engineer for high-concurrency flash sales and traffic spikes?",
-      a: "We deploy headless architectures leveraging Next.js static generation, edge caching across Cloudflare CDN, distributed Redis queue buffering for cart checkouts, and automated horizontal auto-scaling on AWS ECS/Kubernetes. This ensures sub-second response times even under 50,000+ simultaneous shoppers.",
-    },
-    {
-      q: "Which payment gateways are supported natively, and how is failover handled?",
-      a: "We support direct API integrations with bKash, Nagad, Rocket, Upay, SSLCommerz, Shurjopay, and global gateways like Stripe and PayPal. We configure automatic fallback routing—if one provider experiences an API timeout, the checkout instantly prompts the alternative channel to prevent abandoned baskets.",
-    },
-    {
-      q: "Can your team synchronize inventory in real time with our physical store POS and ERP?",
-      a: "Absolutely. We build event-driven webhook bridges and REST/gRPC connectors for Rupantar ERP, SAP, Oracle, Microsoft Dynamics, and custom POS systems. When an item is scanned and sold at an offline outlet, digital stock levels decrement within 200 milliseconds.",
-    },
-    {
-      q: "Who owns the source code and intellectual property (IP)?",
-      a: "You retain 100% ownership of all source code, design systems, Docker containers, database schemas, and intellectual property. All Git repositories and cloud configurations are transferred entirely to your organization upon milestone signoff.",
-    },
-    {
-      q: "What post-launch warranties and SLA support do you provide?",
-      a: "Every fixed-scope project includes a 60-day full warranty covering bug remediation and minor adjustments. We also offer ongoing monthly SLA retainers with guaranteed 1-hour emergency response windows, weekly backups, and quarterly penetration audits.",
-    },
-    {
-      q: "How quickly can a dedicated e-commerce engineering squad deploy?",
-      a: "For staff augmentation and dedicated engineering pods, our pre-vetted engineers can onboard into your Git repos and join daily standups within 5 to 7 business days.",
-    },
-  ];
+  const questions =
+    service.questions && service.questions.length > 0
+      ? service.questions
+      : [
+          {
+            q: `What is included in Suffix IT's ${service.name} service?`,
+            a: service.summary,
+          },
+          {
+            q: "Can you integrate with our existing software and infrastructure?",
+            a: "Yes. We review your current applications, APIs, and security requirements during discovery to ensure seamless integration.",
+          },
+          {
+            q: "Who owns the source code and deliverables?",
+            a: "You retain 100% ownership of all custom source code, configurations, and documentation upon milestone sign-off.",
+          },
+        ];
 
   return (
-    <section className="sec-trans-section relative !py-20 md:!py-28 bg-[#f8fbff] border-b border-sky-100">
+    <section className="sec-trans-section relative !py-8 sm:!py-10 md:!py-12 bg-[#f8fbff] border-b border-sky-100">
       <div className="mx-auto max-w-[1240px] px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
         <motion.div

@@ -726,7 +726,10 @@ const SpatialCardCarousel = React.forwardRef<
     const stageRotateX = useTransform(smoothTiltX, [-0.5, 0.5], [5, -5]);
 
     useEffect(() => {
-      setActiveIndex(((initialIndex % total) + total) % total);
+      const id = requestAnimationFrame(() => {
+        setActiveIndex(((initialIndex % total) + total) % total);
+      });
+      return () => cancelAnimationFrame(id);
     }, [initialIndex, total]);
 
     useEffect(() => {

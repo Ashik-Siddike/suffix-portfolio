@@ -8,7 +8,7 @@ import Tech from "@/components/sections/Tech";
 export const metadata: Metadata = {
   title: "Enterprise IT & Software Engineering Services | Suffix IT Limited",
   description:
-    "Explore Suffix IT's 14 core enterprise practices: custom software, ERP consulting, cloud hosting, IoT telematics, mobile apps, and cybersecurity in Dhaka, Bangladesh.",
+    "Explore Suffix IT's core enterprise practices: custom software, ERP consulting, cloud hosting, IoT telematics, mobile apps, and cybersecurity for global enterprises.",
   alternates: { canonical: "/services" },
 };
 

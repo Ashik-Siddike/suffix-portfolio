@@ -303,7 +303,9 @@ export default function BreathBloom({
 
   // Everything the loop reads lives in refs, so new props never restart it.
   const live = React.useRef({ p, interactive, onPinChange })
-  live.current = { p, interactive, onPinChange }
+  React.useEffect(() => {
+    live.current = { p, interactive, onPinChange }
+  }, [p, interactive, onPinChange])
   const pointer = React.useRef({ px: 0.5, py: 0.5, active: false })
   const pinned = React.useRef<BloomPose | null>(null)
   const pose = React.useRef<BloomPose>({ ...p.keyframes[0] })

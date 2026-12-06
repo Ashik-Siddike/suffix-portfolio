@@ -202,7 +202,7 @@ const cellX = (c: number) => c * COLP;
 const cellY = (c: number, r: number) => r * ROWP + (isOdd(c) ? ODD : 0);
 const mod = (a: number, n: number) => ((a % n) + n) % n;
 
-let uidSeed = 0;
+const uidSeed = 0;
 
 const useIsomorphicLayoutEffect =
   typeof window !== "undefined" ? React.useLayoutEffect : React.useEffect;
@@ -262,7 +262,10 @@ export default function ProductGlassWall({
   const effectiveInterval = isPaused ? 0 : interval;
 
   React.useEffect(() => {
-    setNoise(noiseTile());
+    const id = requestAnimationFrame(() => {
+      setNoise(noiseTile());
+    });
+    return () => cancelAnimationFrame(id);
   }, []);
 
   // Suffix IT Premium Brand Colors
@@ -296,7 +299,9 @@ export default function ProductGlassWall({
     cellKey: "",
   });
   const props = React.useRef({ interval: effectiveInterval, speed: 1, products });
-  props.current = { interval: effectiveInterval, speed: 1, products };
+  React.useEffect(() => {
+    props.current = { interval: effectiveInterval, speed: 1, products };
+  }, [effectiveInterval, products]);
 
   const s = size.h / STAGE_H;
   const wr = size.w / s;

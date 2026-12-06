@@ -72,7 +72,9 @@ export default function HeroTypewriter({
         }, typingSpeed);
       } else {
         // Completed typing word, trigger pause
-        setIsPaused(true);
+        timeoutId = setTimeout(() => {
+          setIsPaused(true);
+        }, 0);
       }
     }
 

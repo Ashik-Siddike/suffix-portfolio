@@ -4,7 +4,13 @@ import type { ServiceTone } from "./service-palette";
 export type Product = {
   slug: string;
   name: string;
-  category: "ERP & people" | "Field & retail" | "Communication" | "Connected systems";
+  category:
+    | "ERP & people"
+    | "Field & retail"
+    | "Communication"
+    | "Connected systems"
+    | "AI & Automation"
+    | "Industrial IoT";
   kind: ServiceKind;
   tone: ServiceTone;
   summary: string;
@@ -22,7 +28,7 @@ export const productDetails: Product[] = [
     category: "Field & retail",
     kind: "mobile",
     tone: "blue",
-    image: "/assets/products/flagship-field-force.jpg",
+    image: "/assets/product-service/field-force-management.jpeg",
     badge: "GPS Telemetry",
     version: "v2.8 Enterprise",
     highlightMetric: { label: "Field Tracking", value: "Live GPS" },
@@ -40,7 +46,7 @@ export const productDetails: Product[] = [
     version: "v3.4 Cloud",
     highlightMetric: { label: "Timeclock Sync", value: "Realtime" },
     summary: "Keep workforce attendance, ZKTeco biometric timeclocks, statutory taxes and automated payroll organized in one unified platform.",
-    features: ["Biometric hardware sync", "Custom leave workflows", "Statutory tax engine", "BEFTN bank advice export"],
+    features: ["Biometric hardware sync", "Custom leave workflows", "Statutory tax engine", "Electronic bank advice export"],
   },
   {
     slug: "rupantar-erp",
@@ -52,8 +58,8 @@ export const productDetails: Product[] = [
     badge: "Core Enterprise",
     version: "v4.2 Multi-GL",
     highlightMetric: { label: "Accounting", value: "Double-Entry" },
-    summary: "Connect multi-warehouse inventory, procurement, NBR-compliant VAT billing and double-entry finance across operations.",
-    features: ["Multi-warehouse inventory", "NBR automated VAT & tax", "Double-entry general ledger", "Granular audit trail"],
+    summary: "Connect multi-warehouse inventory, procurement, automated VAT/tax billing and double-entry finance across operations.",
+    features: ["Multi-warehouse inventory", "Automated VAT & tax engine", "Double-entry general ledger", "Granular audit trail"],
   },
   {
     slug: "provident-fund",
@@ -61,7 +67,7 @@ export const productDetails: Product[] = [
     category: "ERP & people",
     kind: "software",
     tone: "sky",
-    image: "/assets/products/card-provident-fund.jpg",
+    image: "/assets/product-service/provident-fund-management.jpeg",
     badge: "Trust & Pension",
     version: "v2.1 Statutory",
     highlightMetric: { label: "Statutory Rule", value: "100% Auto" },
@@ -78,8 +84,8 @@ export const productDetails: Product[] = [
     badge: "Omnichannel Web",
     version: "v3.0 Next.js",
     highlightMetric: { label: "Speed Index", value: "< 0.8s" },
-    summary: "High-converting online storefront with real-time ERP inventory sync, localized payments (bKash/Nagad/Cards) and dynamic checkout.",
-    features: ["Real-time catalog & stock", "bKash, Nagad & Cards gateway", "Automated courier dispatch", "Customer loyalty engine"],
+    summary: "High-converting online storefront with real-time ERP inventory sync, global payment gateways (Cards, Wallets & Transfers) and dynamic checkout.",
+    features: ["Real-time catalog & stock", "Multi-currency payment gateways", "Automated courier dispatch", "Customer loyalty engine"],
   },
   {
     slug: "smart-pos",
@@ -87,7 +93,7 @@ export const productDetails: Product[] = [
     category: "Field & retail",
     kind: "software",
     tone: "blue",
-    image: "/assets/products/flagship-smart-pos.jpg",
+    image: "/assets/product-service/smart-pos-retail-billing.jpeg",
     badge: "High-Speed Counter",
     version: "v2.6 Touch",
     highlightMetric: { label: "Barcode Lookup", value: "< 50ms" },
@@ -100,7 +106,7 @@ export const productDetails: Product[] = [
     category: "Field & retail",
     kind: "web",
     tone: "lavender",
-    image: "/assets/products/card-hotel-booking.jpg",
+    image: "/assets/product-service/hotel-booking-system.jpeg",
     badge: "Hospitality PMS",
     version: "v2.0 Realtime",
     highlightMetric: { label: "Reservation Uptime", value: "99.9%" },
@@ -113,7 +119,7 @@ export const productDetails: Product[] = [
     category: "Communication",
     kind: "cloud",
     tone: "sky",
-    image: "/assets/products/product-icx-billing-light.jpg",
+    image: "/assets/product-service/interconnect-telecom-billing.jpeg",
     badge: "CDR Rating Engine",
     version: "v3.5 High-Load",
     highlightMetric: { label: "Processing Speed", value: "10M CDR/hr" },
@@ -126,7 +132,7 @@ export const productDetails: Product[] = [
     category: "Communication",
     kind: "team",
     tone: "blue",
-    image: "/assets/products/card-bulk-sms-meeting.jpg",
+    image: "/assets/product-service/bulk-sms-web-meeting.jpeg",
     badge: "Omnichannel Comms",
     version: "v2.4 API",
     highlightMetric: { label: "SMS Throughput", value: "500k/min" },
@@ -141,10 +147,10 @@ export const productDetails: Product[] = [
     tone: "lavender",
     image: "/assets/products/card-payroll-system.jpg",
     badge: "Salary & Tax",
-    version: "v3.1 BEFTN",
+    version: "v3.1 Enterprise",
     highlightMetric: { label: "Disbursement", value: "1-Click" },
     summary: "Manage complex salary formulas, attendance deductions, overtime calculations, tax certificates and multi-bank electronic transfers.",
-    features: ["Configurable earnings & allowances", "Automated income tax slabs", "BEFTN / NPSB bank advice", "Employee digital payslip portal"],
+    features: ["Configurable earnings & allowances", "Automated income tax slabs", "Electronic bank advice export", "Employee digital payslip portal"],
   },
   {
     slug: "rupantor-inventory",
@@ -152,7 +158,7 @@ export const productDetails: Product[] = [
     category: "Field & retail",
     kind: "erp",
     tone: "mint",
-    image: "/assets/products/card-rupantor-inventory.jpg",
+    image: "/assets/product-service/inventory-requisition-management.jpeg",
     badge: "Batch & Barcode",
     version: "v3.0 Realtime",
     highlightMetric: { label: "Discrepancy", value: "0 Loss" },
@@ -165,12 +171,51 @@ export const productDetails: Product[] = [
     category: "Connected systems",
     kind: "iot",
     tone: "sky",
-    image: "/assets/products/card-transformer-monitoring.jpg",
+    image: "/assets/product-service/transformer-monitoring-system.jpeg",
     badge: "Industrial IoT",
     version: "v2.2 Edge",
     highlightMetric: { label: "Thermal Alarms", value: "24/7 Live" },
     summary: "Industrial telemetry solution collecting oil temperature, load distribution, and power quality with automated threshold SMS alerts.",
     features: ["Real-time sensor telemetry", "Thermal overload prediction", "Instant SMS/Email alerts", "SCADA & Modbus RTU integration"],
+  },
+  {
+    slug: "call-center-software",
+    name: "EzyComm Call Center & Voice",
+    category: "Communication",
+    kind: "software",
+    tone: "blue",
+    image: "/assets/core product/Ezycomm Call Center Dashboard.png",
+    badge: "EzyComm · Omnichannel",
+    version: "v3.2 Voice",
+    highlightMetric: { label: "Routing", value: "Smart ACD" },
+    summary: "Omnichannel contact center software unifying inbound ACD/IVR call routing, outbound dialers, voice blast campaigns, and live agent analytics.",
+    features: ["Smart ACD & IVR routing", "Outbound dialer & voice blast", "Live agent SLA & QA dashboards", "CRM & ticketing integration"],
+  },
+  {
+    slug: "odms",
+    name: "Order & Distributor Management",
+    category: "Field & retail",
+    kind: "software",
+    tone: "mint",
+    image: "/assets/product-service/order-distributor-management.jpeg",
+    badge: "ODMS · Fulfillment",
+    version: "v2.9 Sync",
+    highlightMetric: { label: "Distribution", value: "Live Sync" },
+    summary: "Coordinate primary and secondary distributor orders, credit limits, promotional schemes, and delivery fulfillment across your entire distribution network.",
+    features: ["Distributor order portal", "Credit limit & scheme engine", "Dispatch & challan tracking", "Territory sales analytics"],
+  },
+  {
+    slug: "consumer-survey",
+    name: "Consumer Contact & Survey",
+    category: "Field & retail",
+    kind: "software",
+    tone: "lavender",
+    image: "/assets/product-service/consumer-contact-survey.jpeg",
+    badge: "Outreach · Insights",
+    version: "v2.1 Forms",
+    highlightMetric: { label: "Feedback", value: "Real-Time" },
+    summary: "Organise omnichannel customer outreach, capture offline and online survey responses, and turn field feedback into actionable executive reports.",
+    features: ["Dynamic survey builder", "Offline field response capture", "NPS & CSAT scoring", "Regional sentiment analytics"],
   },
 ];
 

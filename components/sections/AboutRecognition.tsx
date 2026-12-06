@@ -15,11 +15,6 @@ const memberships = [
   { name: "BASIS", image: "/assets/img/basis.png", description: "Software & IT industry", category: "Membership", detail: "" },
   { name: "BACCO", image: "/assets/img/bacco.png", description: "Contact center & outsourcing", category: "Membership", detail: "" },
 ];
-const partnerships = [
-  { name: "Cisco", image: "/assets/img/cisco.png", description: "Networking technology", category: "Partnership", detail: "" },
-  { name: "Fortinet", image: "/assets/img/fortinet.png", description: "Cybersecurity technology", category: "Partnership", detail: "" },
-  { name: "HPE", image: "/assets/img/hpe.png", description: "Enterprise servers & cloud", category: "Partnership", detail: "" },
-];
 const certifications = recognition.map((item, index) => ({
   name: item.title,
   image: item.image,
@@ -30,9 +25,8 @@ const certifications = recognition.map((item, index) => ({
 const groups = [
   { label: "Certifications", items: certifications, gridClass: "grid-cols-3", offset: 0, isStandard: true },
   { label: "Memberships", items: memberships, gridClass: "grid-cols-2 max-w-[680px] mx-auto", offset: 3, isStandard: false },
-  { label: "Partnerships", items: partnerships, gridClass: "grid-cols-3", offset: 5, isStandard: false },
 ];
-const angles = [-4, 3, -3, 4, 3, -4, 4, -3];
+const angles = [-4, 3, -3, 4, 3];
 const easeOut = "cubic-bezier(0.23, 1, 0.32, 1)";
 
 export default function AboutRecognition() {

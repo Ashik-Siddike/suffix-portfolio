@@ -4,6 +4,7 @@ import React, { useState, useEffect, useRef } from "react";
 import Image from "next/image";
 import { Phone, Mail, Copy, UserCheck, Languages } from "lucide-react";
 import { site } from "@/lib/site";
+import ContactQRCode from "@/components/ui/ContactQRCode";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 
@@ -30,7 +31,7 @@ const executives: ExecutiveContact[] = [
     phone: site.phone,
     phoneHref: site.phoneHref,
     email: "sales@suffixit.com",
-    image: "/assets/images/executive-tanvir.jpg",
+    image: "/assets/about/executive-consultant.jpg",
     availability: "Available for Scoping Calls",
   },
   {
@@ -170,7 +171,7 @@ export default function SalesTeamLeadership({ stacked = false, showHeading = tru
         <h3 className="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">
           Speak Directly With Our Sales &amp; Architecture Leadership
         </h3>
-        <p className="text-sm sm:text-base text-slate-500 mt-2 max-w-2xl leading-relaxed">
+        <p className="text-sm sm:text-base text-slate-700 font-medium mt-2 max-w-2xl leading-relaxed">
           Connect directly with our engineering and business heads for urgent enterprise RFPs, system audits, and technical demonstrations.
         </p>
       </div>}
@@ -183,9 +184,8 @@ export default function SalesTeamLeadership({ stacked = false, showHeading = tru
           return (
             <div
               key={exec.id}
-              className={`exec-card ${
-                isLeft ? "exec-card-left" : "exec-card-right"
-              } group relative flex ${stacked ? "flex-row items-stretch gap-3.5 p-4 sm:p-5" : "flex-col sm:flex-row items-center sm:items-stretch gap-5 p-5 sm:p-6"} rounded-2xl bg-gradient-to-br from-white via-white to-sky-50/30 border border-slate-200/80 shadow-[0_4px_20px_-4px_rgba(0,104,181,0.06),0_2px_6px_rgba(0,0,0,0.02)] transition-all duration-300 hover:border-sky-300 hover:shadow-[0_16px_36px_-10px_rgba(0,104,181,0.18)] hover:-translate-y-0.5 will-change-transform`}
+              className={`exec-card ${isLeft ? "exec-card-left" : "exec-card-right"
+                } group relative flex ${stacked ? "flex-row items-stretch gap-3.5 p-4 sm:p-5" : "flex-col sm:flex-row items-center sm:items-stretch gap-5 p-5 sm:p-6"} rounded-2xl bg-gradient-to-br from-white via-white to-sky-50/30 border border-slate-200/80 shadow-[0_4px_20px_-4px_rgba(0,104,181,0.06),0_2px_6px_rgba(0,0,0,0.02)] transition-all duration-300 hover:border-sky-300 hover:shadow-[0_16px_36px_-10px_rgba(0,104,181,0.18)] hover:-translate-y-0.5 will-change-transform`}
             >
               {/* Top ambient hover accent line */}
               <div className="absolute top-0 inset-x-8 h-[2px] bg-gradient-to-r from-transparent via-[#0068B5] to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 rounded-full" />
@@ -205,20 +205,29 @@ export default function SalesTeamLeadership({ stacked = false, showHeading = tru
 
               {/* Information & Quick Actions */}
               <div className="flex-1 min-w-0 flex flex-col justify-between w-full text-left">
-                <div>
-                  <h4 className={`${stacked ? "text-base sm:text-lg leading-snug" : "text-lg sm:text-xl truncate"} font-extrabold text-slate-900 group-hover:text-[#0068B5] transition-colors`}>
-                    {exec.name}
-                  </h4>
-                  <div className="inline-flex items-center gap-1.5 mt-1 px-2.5 py-0.5 rounded-md bg-sky-50 border border-sky-200/60 text-[#0068B5] text-[10px] font-bold uppercase tracking-wide">
-                    {exec.role}
+                <div className="flex items-start justify-between gap-2.5">
+                  <div className="min-w-0">
+                    <h4 className={`${stacked ? "text-base sm:text-lg leading-snug" : "text-lg sm:text-xl truncate"} font-extrabold text-slate-900 group-hover:text-[#0068B5] transition-colors`}>
+                      {exec.name}
+                    </h4>
+                    <div className="inline-flex items-center gap-1.5 mt-1 px-2.5 py-0.5 rounded-md bg-sky-50 border border-sky-200/60 text-[#0068B5] text-[10px] font-bold uppercase tracking-wide">
+                      {exec.role}
+                    </div>
+                    {stacked ? <p className="text-[11px] font-medium text-slate-500 mt-2 flex items-center gap-1.5">
+                      <Languages size={13} className="shrink-0 text-[#0068B5]" aria-hidden="true" />
+                      <span><span lang="bn">বাংলা</span> · English</span>
+                    </p> : <p className="text-[11px] font-medium text-slate-500 mt-1.5 flex items-center gap-1.5">
+                      <span className="w-1.5 h-1.5 rounded-full bg-sky-400" />
+                      <span>{exec.availability}</span>
+                    </p>}
                   </div>
-                  {stacked ? <p className="text-[11px] font-medium text-slate-500 mt-2 flex items-center gap-1.5">
-                    <Languages size={13} className="shrink-0 text-[#0068B5]" aria-hidden="true" />
-                    <span><span lang="bn">বাংলা</span> · English</span>
-                  </p> : <p className="text-[11px] font-medium text-slate-500 mt-1.5 flex items-center gap-1.5">
-                    <span className="w-1.5 h-1.5 rounded-full bg-sky-400" />
-                    <span>{exec.availability}</span>
-                  </p>}
+                  <ContactQRCode
+                    name={exec.name}
+                    role={exec.role}
+                    phone={exec.phone}
+                    email={contactEmail}
+                    size={stacked ? 50 : 56}
+                  />
                 </div>
 
                 {/* Contact actions */}

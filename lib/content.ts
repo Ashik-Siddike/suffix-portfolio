@@ -38,9 +38,9 @@ export const mobileMenu: Link[] = [
 
 export const stats = [
   {
-    value: 2017,
-    suffix: "",
-    label: "Journey Since",
+    value: Math.max(1, new Date().getFullYear() - 2017),
+    suffix: "+",
+    label: "Years of Experience",
   },
   {
     value: 50,
@@ -53,7 +53,7 @@ export const stats = [
     label: "Office Space",
   },
   {
-    value: 10,
+    value: 15,
     suffix: "+",
     label: "Ready-Made Products",
   },
@@ -72,7 +72,7 @@ export const stats = [
 export const whyPoints = [
   "Ready products and fully custom development under one roof",
   "Web, mobile, cloud hosting, storage and backup in one place",
-  "A local team that understands how businesses in Bangladesh work",
+  "An engineering team that understands how modern enterprises operate",
   "Clear communication and long-term support after launch",
 ];
 
@@ -130,7 +130,7 @@ export const steps = [
 ];
 
 export const faqs = [
-  { q: "What does Suffix IT do?", a: "Suffix IT is a software and ICT solution company in Dhaka. We build ready products such as Field Force, Rupantar HCM and ERP, and develop custom web and mobile software." },
+  { q: "What does Suffix IT do?", a: "Suffix IT is a global software, AI, and ICT solutions company. We build ready-made products such as Field Force, Rupantar HCM and ERP, and develop custom web, mobile, and IoT software." },
   { q: "Can I try Field Force before buying?", a: "Yes. Request a demo and our team will show you the web dashboard and mobile app with your own use case." },
   { q: "Do you build custom software?", a: "Yes. We build websites, mobile apps and business systems from scratch, or extend the products you already use." },
   { q: "Do you offer hosting and support after launch?", a: "Yes. We provide domain, cloud hosting, storage, backup and ongoing maintenance." },
@@ -149,8 +149,8 @@ export const footerColumns: { title: string; links: Link[] }[] = [
 ];
 
 export const socials = [
-  { glyph: "facebook", label: "Facebook", href: "https://facebook.com" },
-  { glyph: "linkedin", label: "LinkedIn", href: "https://linkedin.com" },
+  { glyph: "facebook", label: "Facebook", href: "https://www.facebook.com/suffixworld/" },
+  { glyph: "linkedin", label: "LinkedIn", href: "https://www.linkedin.com/company/suffix-it-limited/mycompany/" },
   { glyph: "youtube", label: "YouTube", href: "https://youtube.com" },
 ];
 

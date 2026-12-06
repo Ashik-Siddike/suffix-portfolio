@@ -8,8 +8,12 @@ import type { Product } from "@/lib/products";
 
 export default function ProductDetailAboutNagorik({
   product,
+  aboutText,
+  stageImage,
 }: {
   product: Product;
+  aboutText?: string;
+  stageImage?: string;
 }) {
   const [videoOpen, setVideoOpen] = useState(false);
   const sectionRef = useRef<HTMLElement>(null);
@@ -28,7 +32,7 @@ export default function ProductDetailAboutNagorik({
   return (
     <section
       ref={sectionRef}
-      className="relative py-10 sm:py-12 md:py-14 bg-white border-b border-slate-100 overflow-hidden"
+      className="relative py-8 sm:py-10 md:py-12 bg-white border-b border-slate-100 overflow-hidden"
     >
       <div className="mx-auto max-w-[1240px] px-4 sm:px-6 lg:px-8">
         {/* Top Header with Staggered Viewport Reveal */}
@@ -47,7 +51,7 @@ export default function ProductDetailAboutNagorik({
               About {product.name}
             </h2>
             <p className="mt-3 text-base text-[#475569] leading-relaxed">
-              Empowering organizations to optimize workforce administration, eliminate payroll discrepancies, and make informed financial decisions with 100% statutory compliance.
+              {aboutText ?? product.summary}
             </p>
           </motion.div>
 
@@ -70,7 +74,7 @@ export default function ProductDetailAboutNagorik({
           className="relative aspect-[21/9] sm:aspect-[21/8] w-full overflow-hidden rounded-[28px] border border-slate-200/90 bg-slate-900 shadow-2xl shadow-sky-950/10 will-change-transform"
         >
           <Image
-            src="/assets/about/collaboration-placeholder.jpg"
+            src={stageImage ?? product.image ?? "/assets/about/collaboration-placeholder.jpg"}
             alt={`${product.name} operations stage`}
             fill
             className="object-cover opacity-75 transition-transform duration-700 hover:scale-105"

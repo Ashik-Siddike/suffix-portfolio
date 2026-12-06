@@ -236,7 +236,7 @@ export default function ProductStickyShowcase() {
   return (
     <section
       id="flagship-showcase"
-      className="relative w-full border-t border-[#0072bc]/10 !py-16 md:!py-24"
+      className="relative w-full border-t border-[#0072bc]/10 !py-8 sm:!py-10 md:!py-12"
       style={{ backgroundColor: "#f9fbfe" }}
       aria-label="Interactive Platform Showcase"
     >

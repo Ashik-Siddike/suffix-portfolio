@@ -3,7 +3,7 @@
 import React, { useRef } from "react";
 import Image from "next/image";
 import Link from "next/link";
-import { motion, useScroll, useTransform } from "motion/react";
+import { motion, useScroll, useTransform, type MotionValue } from "motion/react";
 import { ArrowUpRight, CheckCircle2, Sparkles } from "lucide-react";
 import type { Product } from "@/lib/products";
 import { servicePalette } from "@/lib/service-palette";
@@ -33,7 +33,7 @@ function PortfolioStackedCard({
   card: PortfolioCardItem;
   index: number;
   total: number;
-  containerProgress: any;
+  containerProgress: MotionValue<number>;
 }) {
   const cardRef = useRef<HTMLDivElement>(null);
 
@@ -189,7 +189,7 @@ export default function ProductDetailPortfolioNagorik({
       pill: "bg-white text-[#0072bc] border border-[#0072bc]/20",
       tag: "RMG & Manufacturing",
       title: "PredictaPay – Multi-Shift RMG & Manufacturing",
-      desc: "Automated biometric shift reconciliations, overtime calculations, and NBR tax withholdings for 5,000+ factory workers across 6 staggered shifts.",
+      desc: "Automated biometric shift reconciliations, overtime calculations, and statutory tax withholdings for 5,000+ factory workers across 6 staggered shifts.",
       stat1: { val: "5,000+", label: "Workers Synced" },
       stat2: { val: "-42%", label: "Cycle Time Drop" },
       stat3: { val: "100%", label: "Biometric Auto-Sync" },
@@ -204,7 +204,7 @@ export default function ProductDetailPortfolioNagorik({
       pill: "bg-white text-[#7c3aed] border border-[#7c3aed]/20",
       tag: "Banking & Fintech",
       title: "BankDisburse – Commercial Bank & Telco Scale",
-      desc: "High-throughput BEFTN and NPSB clearing engine generating 1-click encrypted salary advice files for distributed corporate branches.",
+      desc: "High-throughput electronic clearing engine generating 1-click encrypted salary advice files for distributed corporate branches.",
       stat1: { val: "10,000+", label: "Active Profiles" },
       stat2: { val: "Sub-Minute", label: "GL Posting" },
       stat3: { val: "60+", label: "Scheduled Banks" },
@@ -236,14 +236,14 @@ export default function ProductDetailPortfolioNagorik({
       title: "RetailLedger – National Retail Chain Suite",
       desc: "Synchronizes 120+ retail store outlet cashiers with central corporate accounts, automating provident fund ledgers and annual tax deduction certificates.",
       stat1: { val: "120+", label: "Outlets Connected" },
-      stat2: { val: "100%", label: "NBR Form 108A" },
+      stat2: { val: "100%", label: "Annual Tax Filing" },
       stat3: { val: "Real-Time", label: "Store-to-HQ Sync" },
       image: "/assets/products/flagship-smart-pos.jpg",
     },
   ];
 
   return (
-    <section ref={containerRef} className="relative py-10 sm:py-12 md:py-14 bg-white border-b border-slate-100">
+    <section ref={containerRef} className="relative py-8 sm:py-10 md:py-12 bg-white border-b border-slate-100">
       <div className="mx-auto max-w-[1240px] px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
         <motion.div

@@ -20,7 +20,7 @@ export const SUFFIX_STORIES_DATA: CarouselItem[] = [
     id: "enterprise-erp",
     stat: "99.8% On-Time Ledger Close",
     quote:
-      "Rupantar ERP unified multi-warehouse inventory and statutory NBR VAT compliance across our 12 manufacturing plants.",
+      "Rupantar ERP unified multi-warehouse inventory and automated statutory VAT compliance across our 12 manufacturing plants.",
     author: "Farhana Ahmed",
     role: "Chief Financial Officer at Fair Group",
     defaultImage: "/assets/stories/story-enterprise-erp.jpg",

@@ -7,12 +7,22 @@ import { CheckCircle2, ShieldCheck, Zap, Sparkles } from "lucide-react";
 import type { Product } from "@/lib/products";
 import type { ProductMediaConfig } from "../productDataMap";
 
+export interface PillarItem {
+  title: string;
+  desc: string;
+  highlight: string;
+}
+
 export default function ProductDetailPillarsNagorik({
   product,
   mediaConfig,
+  customPillars,
+  pillarsSubtitle,
 }: {
   product: Product;
   mediaConfig: ProductMediaConfig;
+  customPillars?: PillarItem[];
+  pillarsSubtitle?: string;
 }) {
   const sectionRef = useRef<HTMLElement>(null);
   const [tilt, setTilt] = useState({ x: 0, y: 0 });
@@ -37,28 +47,30 @@ export default function ProductDetailPillarsNagorik({
     setTilt({ x: 0, y: 0 });
   }, []);
 
-  const pillars = [
+  const defaultPillars: PillarItem[] = [
     {
-      title: "End-to-End Payroll & Attendance Automation",
-      desc: "Connect ZKTeco biometric timeclocks directly to automated deduction and overtime rule matrices.",
-      highlight: "ZKTeco Native Direct Sync",
+      title: "Unified Workflow & Real-Time Sync",
+      desc: "Connect teams, approvals, and operational records into one synchronized platform with zero manual handoffs.",
+      highlight: "Real-Time Operations",
     },
     {
-      title: "Statutory Tax Engine & NBR Compliance",
-      desc: "Automated TDS calculations based on latest NBR fiscal year tax slabs, rebates, and employee declarations.",
-      highlight: "100% Tax Slabs Automated",
+      title: "Built-In Compliance & Audit Trails",
+      desc: "Role-based permissions, automated validation rules, and immutable activity logs keep every record audit-ready.",
+      highlight: "100% Audit Trail",
     },
     {
-      title: "1-Click BEFTN & Multi-Bank Electronic Advice",
-      desc: "Generate standard clearing files matching City Bank, EBL, BRAC, Dutch-Bangla, and all 60+ scheduled banks.",
-      highlight: "All 60+ Scheduled Banks",
+      title: "Scalable API & Cloud Architecture",
+      desc: "Deploy on high-availability cloud or private on-premise servers with open REST APIs for seamless integration.",
+      highlight: "Cloud or On-Premise",
     },
   ];
+
+  const pillars = customPillars?.length ? customPillars : defaultPillars;
 
   return (
     <section
       ref={sectionRef}
-      className="relative py-10 sm:py-12 md:py-14 bg-[#f8fafc] border-b border-slate-200/70 overflow-hidden"
+      className="relative py-8 sm:py-10 md:py-12 bg-[#f8fafc] border-b border-slate-200/70 overflow-hidden"
     >
       <div className="mx-auto max-w-[1240px] px-4 sm:px-6 lg:px-8">
         <div className="grid items-center gap-12 lg:grid-cols-[1.1fr_1fr] lg:gap-16">
@@ -83,7 +95,7 @@ export default function ProductDetailPillarsNagorik({
               </h2>
 
               <p className="mt-5 text-base text-[#475569] leading-relaxed max-w-xl">
-                Scalable workforce infrastructure designed to handle complex departmental structures, shift rotations, and bank disbursements with zero spreadsheet formulas.
+                {pillarsSubtitle ?? product.summary}
               </p>
             </div>
 

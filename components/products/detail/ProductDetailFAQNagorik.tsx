@@ -29,7 +29,7 @@ export default function ProductDetailFAQNagorik({
   const defaultQuestions: FAQItem[] = [
     {
       q: `What modules and workflows are included in ${product.name}?`,
-      a: `The platform core includes employee master profiles, biometric clock reconciliation, multi-tier shift rostering, statutory tax deduction engine (NBR compliant), Provident Fund & gratuity ledgers, and direct electronic bank advice generation. During setup, our implementation engineers tailor formulas, permissions, and system workflows to match your exact business rules.`,
+      a: `The platform core includes employee master profiles, biometric clock reconciliation, multi-tier shift rostering, configurable statutory tax deduction engine, Provident Fund & gratuity ledgers, and direct electronic bank advice generation. During setup, our implementation engineers tailor formulas, permissions, and system workflows to match your exact business rules.`,
     },
     {
       q: "Can we migrate our existing historical data from Excel or other legacy software?",
@@ -37,11 +37,11 @@ export default function ProductDetailFAQNagorik({
     },
     {
       q: "Does this integrate with our biometric timeclocks and electronic bank portals?",
-      a: "Absolutely. We support native TCP/IP direct sync with ZKTeco, Realtime, Virdi, and RFID devices. For payroll disbursement, our automated engine generates BEFTN / NPSB-compliant files for City Bank, EBL, BRAC Bank, Dutch-Bangla, and all 60+ scheduled banks in Bangladesh.",
+      a: "Absolutely. We support native TCP/IP direct sync with ZKTeco, Realtime, Virdi, and RFID devices. For payroll disbursement, our automated engine generates standardized electronic bank advice files compatible with major commercial and international banking portals.",
     },
     {
-      q: "How are statutory taxes, Provident Fund (PF), and NBR regulations maintained?",
-      a: "The statutory calculation engine is automatically updated whenever the National Board of Revenue (NBR) publishes revised fiscal tax slabs or exemptions. It calculates monthly TDS withholdings, year-end Form 108A summaries, and individual employee tax deduction certificates automatically.",
+      q: "How are statutory taxes and Provident Fund (PF) regulations maintained?",
+      a: "The statutory calculation engine is automatically updated whenever fiscal tax slabs or regulatory exemptions change. It calculates monthly withholding taxes, year-end summary statements, and individual employee tax deduction certificates automatically.",
     },
     {
       q: "How does pricing and software deployment work?",
@@ -62,7 +62,7 @@ export default function ProductDetailFAQNagorik({
   return (
     <section
       ref={sectionRef}
-      className="relative py-10 sm:py-12 md:py-14 bg-[#f8fafc] border-b border-slate-200/70 overflow-hidden"
+      className="relative py-8 sm:py-10 md:py-12 bg-[#f8fafc] border-b border-slate-200/70 overflow-x-clip"
     >
       <div className="mx-auto max-w-[1240px] px-4 sm:px-6 lg:px-8">
         {/* Section Header */}

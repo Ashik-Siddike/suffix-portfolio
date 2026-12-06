@@ -39,7 +39,7 @@ export default async function BlogDetailPage({
 
   return (
     <ServiceShell>
-      <article className="py-12 md:py-20 bg-gradient-to-b from-[#f4f9ff] via-white to-white">
+      <article className="py-8 sm:py-10 md:py-12 bg-gradient-to-b from-[#f4f9ff] via-white to-white">
         <div className={serviceContainer}>
           <div className="mx-auto max-w-3xl">
             <Link

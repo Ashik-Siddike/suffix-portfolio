@@ -146,7 +146,7 @@ export default function ServiceDetailEngagementNagorik() {
   ];
 
   return (
-    <section className="sec-trans-section relative !py-24 md:!py-32 bg-gradient-to-b from-[#f8fbff] via-[#edf5fc] to-[#f8fbff] border-b border-sky-100 overflow-hidden">
+    <section className="sec-trans-section relative !py-8 sm:!py-10 md:!py-12 bg-gradient-to-b from-[#f8fbff] via-[#edf5fc] to-[#f8fbff] border-b border-sky-100 overflow-hidden">
       {/* Soft Ambient Background Orbs */}
       <div
         className="pointer-events-none absolute -top-32 left-1/4 size-[550px] rounded-full bg-sky-200/30 blur-[130px]"

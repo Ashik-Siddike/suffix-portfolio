@@ -3,6 +3,15 @@ import type { NextConfig } from "next";
 const nextConfig: NextConfig = {
   reactStrictMode: true,
   poweredByHeader: false,
+  compress: true,
+  allowedDevOrigins: [
+    "localhost",
+    "127.0.0.1",
+    "192.168.*",
+    "10.*",
+    "172.16.*",
+    "*.local",
+  ],
   experimental: {
     agentUpgrade: "security",
   },

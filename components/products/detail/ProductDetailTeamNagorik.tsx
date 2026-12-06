@@ -6,8 +6,12 @@ import { Users, Cpu, ShieldCheck, CheckCircle2, Sparkles } from "lucide-react";
 
 export default function ProductDetailTeamNagorik({
   productName,
+  techTags,
+  domainSummary,
 }: {
   productName: string;
+  techTags?: [string, string];
+  domainSummary?: string;
 }) {
   const sectionRef = useRef<HTMLElement>(null);
   const { scrollYProgress } = useScroll({
@@ -21,7 +25,7 @@ export default function ProductDetailTeamNagorik({
   return (
     <section
       ref={sectionRef}
-      className="relative py-10 sm:py-12 md:py-14 bg-[#f8fbff] text-slate-900 border-b border-sky-100 overflow-hidden"
+      className="relative py-8 sm:py-10 md:py-12 bg-[#f8fbff] text-slate-900 border-b border-sky-100 overflow-hidden"
     >
       {/* Subtle ambient light with Parallax */}
       <div
@@ -71,8 +75,8 @@ export default function ProductDetailTeamNagorik({
               Specialized in high-throughput enterprise engines, hardware device interfacing, and robust multi-branch database replication. We ensure your platforms withstand high-concurrency peak demands with zero downtime.
             </p>
             <div className="mt-6 flex flex-wrap gap-2 pt-4 border-t border-slate-100 text-xs font-semibold text-slate-600">
-              <span className="rounded-full bg-slate-100 px-3 py-1">Biometric Protocol Engineering</span>
-              <span className="rounded-full bg-slate-100 px-3 py-1">BEFTN Bank Integration</span>
+              <span className="rounded-full bg-slate-100 px-3 py-1">{techTags?.[0] ?? "Enterprise Architecture"}</span>
+              <span className="rounded-full bg-slate-100 px-3 py-1">{techTags?.[1] ?? "API & System Integration"}</span>
             </div>
           </motion.div>
 
@@ -93,10 +97,11 @@ export default function ProductDetailTeamNagorik({
               Business Analysts &amp; Statutory Compliance Advisors
             </h3>
             <p className="mt-3 text-xs sm:text-sm text-[#475569] leading-relaxed">
-              Our consultants deeply understand Bangladesh labor laws, NBR tax schedules, provident fund governance, and auditable accounting standards—translating complex compliance requirements directly into software rules.
+              {domainSummary ??
+                `Our implementation specialists align ${productName} around your exact operational workflows, role permissions, and compliance requirements—ensuring smooth onboarding and responsive SLA support.`}
             </p>
             <div className="mt-6 flex flex-wrap gap-2 pt-4 border-t border-slate-100 text-xs font-semibold text-slate-600">
-              <span className="rounded-full bg-slate-100 px-3 py-1">NBR 2024-25 Tax Slabs</span>
+              <span className="rounded-full bg-slate-100 px-3 py-1">Statutory Tax Slabs</span>
               <span className="rounded-full bg-slate-100 px-3 py-1">Labor Law Audit Ready</span>
             </div>
           </motion.div>

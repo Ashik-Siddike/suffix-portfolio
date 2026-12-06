@@ -110,12 +110,6 @@ export default function ServicesHero() {
         aria-hidden="true"
       />
 
-      {/* Technical Watermark Telemetry Coordinates Banner */}
-      <div className="pointer-events-none absolute top-3 left-0 right-0 -z-10 hidden lg:flex items-center justify-between px-10 text-[10px] font-mono tracking-widest text-[#0072bc]/30 uppercase select-none">
-        <span>SUFFIX IT ENGINEERING LABS // ENTERPRISE PRACTICES &amp; INFRASTRUCTURE</span>
-        <span>LAT 23.8103° N · LON 90.4125° E · DHAKA, BANGLADESH · 14 DISCIPLINES</span>
-      </div>
-
       <div className={serviceContainer}>
         <div className="grid items-center gap-5 sm:gap-8 lg:grid-cols-[1.08fr_0.92fr] lg:gap-10 xl:gap-12">
           {/* ────────────────────────────────────────────────────────
@@ -124,7 +118,7 @@ export default function ServicesHero() {
           <div className="contents lg:block lg:z-10">
             <div className="order-1 lg:order-none z-10 text-center lg:text-left">
               {/* Top Eyebrow Badge with Pulsing Green Indicator */}
-              <div className="mb-3 inline-flex items-center gap-2 rounded-full border border-[#0072bc35] bg-white/80 px-3.5 py-1 shadow-xs backdrop-blur-md">
+              {/* <div className="mb-3 inline-flex items-center gap-2 rounded-full border border-[#0072bc35] bg-white/80 px-3.5 py-1 shadow-xs backdrop-blur-md">
                 <span className="relative flex size-2">
                   <span className="absolute inline-flex size-full animate-ping rounded-full bg-emerald-500 opacity-75" />
                   <span className="relative inline-flex size-2 rounded-full bg-emerald-600" />
@@ -132,7 +126,7 @@ export default function ServicesHero() {
                 <span className="text-[10.5px] font-extrabold tracking-wider uppercase text-[#0072bc]">
                   Enterprise Software &amp; IT Engineering Capabilities
                 </span>
-              </div>
+              </div> */}
 
               {/* Cinematic Main Headline */}
               <h1 className="text-[26px] sm:text-[clamp(28px,3.4vw,46px)] font-black leading-[1.12] tracking-[-1px] sm:tracking-[-1.5px] text-[#05263d] md:tracking-[-2px]">
@@ -147,7 +141,7 @@ export default function ServicesHero() {
             <div className="order-3 lg:order-none z-10 text-center lg:text-left">
               {/* Authoritative Lead Description */}
               <p className="mt-1 sm:mt-3.5 max-w-[510px] mx-auto lg:mx-0 text-[13px] sm:text-[14px] leading-[1.68] text-[#425d74]">
-                From custom enterprise web platforms and 60fps native mobile apps to zero-trust defensive cybersecurity, resilient cloud storage, and ERP business transformation—we engineer dependable software and IT infrastructure for Bangladesh&apos;s leading institutions and global enterprises.
+                From custom enterprise web platforms and 60fps native mobile apps to zero-trust defensive cybersecurity, resilient cloud storage, and ERP business transformation—we engineer dependable software and IT infrastructure for leading institutions and global enterprises.
               </p>
 
               {/* High-Converting Action CTAs */}
@@ -172,7 +166,7 @@ export default function ServicesHero() {
               </div>
 
               {/* Enterprise Engineering Guarantees Trust Strip (Ultra-Clean Luxury Design) */}
-              <div className="mt-6 sm:mt-7 border-t border-[#dce8f5] pt-4 sm:pt-5">
+              {/* <div className="mt-6 sm:mt-7 border-t border-[#dce8f5] pt-4 sm:pt-5">
                 <div className="flex flex-wrap items-center justify-center lg:justify-start gap-x-5 gap-y-2 text-[11px] sm:text-xs font-semibold text-[#486379]">
                   <div className="flex items-center gap-2">
                     <CheckCircle2 size={14} className="text-emerald-500 shrink-0" />
@@ -194,7 +188,7 @@ export default function ServicesHero() {
                     <span>99.98% High Availability SLA</span>
                   </div>
                 </div>
-              </div>
+              </div> */}
             </div>
           </div>
 

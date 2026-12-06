@@ -30,7 +30,7 @@ import { site } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Careers & Open Positions | Suffix IT Limited",
   description:
-    "Join Suffix IT Limited in Dhaka, Bangladesh. Explore open engineering, mobile development, ERP consulting, and cloud roles.",
+    "Join Suffix IT Limited. Explore open engineering, mobile development, ERP consulting, and cloud roles across our global delivery teams.",
   alternates: { canonical: "/career" },
 };
 
@@ -39,7 +39,7 @@ const openRoles = [
     title: "Senior Full-Stack Engineer (Next.js & Node.js)",
     department: "Software Engineering",
     type: "Full-time",
-    location: "Dhaka (Hybrid)",
+    location: "Hybrid / Remote",
     experience: "4+ years",
     description:
       "Architect high-throughput enterprise web applications, ERP dashboards, and microservices for large-scale operations.",
@@ -49,7 +49,7 @@ const openRoles = [
     title: "Senior Flutter / Mobile App Developer",
     department: "Mobile Engineering",
     type: "Full-time",
-    location: "Dhaka (Hybrid)",
+    location: "Hybrid / Remote",
     experience: "3+ years",
     description:
       "Build butter-smooth 60fps cross-platform mobile apps for field force management, GPS telemetry, and retail POS.",
@@ -59,7 +59,7 @@ const openRoles = [
     title: "DevOps & Cloud Infrastructure Engineer",
     department: "Cloud Architecture",
     type: "Full-time",
-    location: "Dhaka (On-site / Hybrid)",
+    location: "On-site / Hybrid",
     experience: "3+ years",
     description:
       "Manage AWS/GCP multi-AZ clusters, automated Kubernetes deployments, CI/CD pipelines, and 24/7 SRE telemetry.",
@@ -69,10 +69,10 @@ const openRoles = [
     title: "ERP & Business Systems Consultant",
     department: "Enterprise Consulting",
     type: "Full-time",
-    location: "Dhaka",
+    location: "Hybrid / Global",
     experience: "3+ years",
     description:
-      "Work directly with enterprise clients to audit supply chain workflows, general ledger accounts, and NBR VAT compliance.",
+      "Work directly with enterprise clients to audit supply chain workflows, general ledger accounts, and statutory VAT & tax compliance.",
     skills: ["ERP Systems", "Supply Chain", "Financial Accounting", "VAT/Tax Audit"],
   },
 ];
@@ -115,7 +115,7 @@ export default function CareerPage() {
     <ServiceShell>
       {/* 1. Hero Section */}
       <section
-        className="relative overflow-hidden border-b border-[#0072bc]/10 !pt-16 !pb-10 md:!pt-24 md:!pb-20"
+        className="relative overflow-hidden border-b border-[#0072bc]/10 !pt-8 !pb-8 sm:!pt-10 sm:!pb-10 md:!pt-12 md:!pb-12"
         style={{ backgroundColor: servicePalette.blue }}
       >
         <div
@@ -148,7 +148,7 @@ export default function CareerPage() {
 
             <p className="mx-auto mt-4 sm:mt-6 max-w-[620px] text-[13.5px] sm:text-[15px] leading-[1.75] sm:leading-[1.85] text-[#17162a]/75 md:text-base">
               Put your technical craft, curiosity, and product mindset to work on mission-critical business
-              applications, high-impact IoT hardware, and digital infrastructure across Bangladesh and beyond.
+              applications, high-impact IoT hardware, and digital infrastructure for enterprises worldwide.
             </p>
 
             <div className="mt-6 sm:mt-8 flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center justify-center gap-3 sm:gap-4">
@@ -169,7 +169,7 @@ export default function CareerPage() {
       </section>
 
       {/* 2. Perks & Culture */}
-      <section className="bg-white !py-20 md:!py-28 border-b border-[#e2eaf4]">
+      <section className="bg-white !py-8 sm:!py-10 md:!py-12 border-b border-[#e2eaf4]">
         <div className={serviceContainer}>
           <div className="mb-14 text-center max-w-[700px] mx-auto">
             <span className="text-xs font-bold uppercase tracking-wider text-[var(--br)]">
@@ -207,7 +207,7 @@ export default function CareerPage() {
       </section>
 
       {/* 3. Open Roles */}
-      <section id="openings" className="bg-[#f8fbfe] !py-20 md:!py-28 border-b border-[#e2eaf4]">
+      <section id="openings" className="bg-[#f8fbfe] !py-8 sm:!py-10 md:!py-12 border-b border-[#e2eaf4]">
         <div className={serviceContainer}>
           <div className="mb-12 flex flex-col justify-between gap-6 md:flex-row md:items-end">
             <div>

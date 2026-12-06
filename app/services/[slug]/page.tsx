@@ -1,6 +1,11 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { getService, serviceDetails } from "@/lib/services";
+import {
+  getServiceTalentRoles,
+  getServiceTestimonial,
+  getServiceWhyChoose,
+} from "@/lib/content/service-profiles";
 import ServiceShell from "@/components/services/ServiceShell";
 import { getServiceMedia } from "@/components/services/serviceDataMap";
 
@@ -54,6 +59,9 @@ export default async function ServiceDetailPage({
   if (!service) notFound();
 
   const mediaConfig = getServiceMedia(slug);
+  const whyChoose = getServiceWhyChoose(service);
+  const customRoles = getServiceTalentRoles(service);
+  const testimonial = getServiceTestimonial(service);
   const related = serviceDetails.filter((item) => item.slug !== slug).slice(0, 3);
 
   return (
@@ -65,13 +73,13 @@ export default async function ServiceDetailPage({
       <ServiceDetailAboutNagorik service={service} mediaConfig={mediaConfig} />
 
       {/* 3. TALENT & CAPABILITY MATRIX: Interactive role selector + dynamic tech stack preview card */}
-      <ServiceDetailTalentMatrixNagorik service={service} />
+      <ServiceDetailTalentMatrixNagorik service={service} customRoles={customRoles} />
 
       {/* 4. WHY CHOOSE SUFFIX IT: 6 glowing cards in Suffix IT theme palette */}
-      <ServiceDetailWhyChooseNagorik service={service} />
+      <ServiceDetailWhyChooseNagorik service={service} whyChoose={whyChoose} />
 
-      {/* 5. TESTIMONIALS & STATS BENTO: 4-card bento with reviews, 99.98% SLA card, ৳500M+ volume card */}
-      <ServiceDetailTestimonialsNagorik />
+      {/* 5. TESTIMONIALS & STATS BENTO */}
+      <ServiceDetailTestimonialsNagorik service={service} testimonial={testimonial} />
 
       {/* 7. TECH WE USE: Modern stack dual marquee with colored tech logos (from Homepage) */}
       <Tech />

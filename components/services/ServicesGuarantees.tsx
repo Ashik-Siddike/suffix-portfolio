@@ -44,9 +44,9 @@ const guarantees: GuaranteePillar[] = [
     title: "ISO 27001 Security & Tax Compliance",
     tagline: "Bank-Grade Protection",
     description:
-      "Engineered under strict ISO 27001 information security governance. Automatic statutory compliance with NBR VAT 9.1, Mushak 6.3 auto-reconciliation, and AES-256 at-rest encryption.",
+      "Engineered under strict ISO 27001 information security governance. Automatic statutory compliance with configurable VAT/tax auto-reconciliation and AES-256 at-rest encryption.",
     badge: "ISO 27001 Certified",
-    points: ["Automated NBR VAT 9.1 filing", "AES-256 database encryption", "Routine penetration audits"],
+    points: ["Automated VAT & tax filing", "AES-256 database encryption", "Routine penetration audits"],
   },
   {
     icon: Headset,
@@ -63,7 +63,7 @@ const guarantees: GuaranteePillar[] = [
 
 export default function ServicesGuarantees() {
   return (
-    <section className="relative overflow-hidden bg-gradient-to-b from-[#fbfdff] via-[#f5f9fc] to-white py-20 md:py-28 border-b border-[#e5eef7]">
+    <section className="relative overflow-hidden bg-gradient-to-b from-[#fbfdff] via-[#f5f9fc] to-white py-8 sm:py-10 md:py-12 border-b border-[#e5eef7]">
       <div className={serviceContainer}>
         {/* Header */}
         <div className="max-w-[740px]">

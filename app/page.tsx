@@ -1,27 +1,25 @@
+import dynamic from "next/dynamic";
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import ScrollProgress from "@/components/animations/ScrollProgress";
-import PageEffects from "@/components/animations/PageEffects";
 import JsonLd from "@/components/layout/JsonLd";
 import Hero, { VideoHero, SpatialHero, EditorialHero } from "@/components/sections/Hero";
 import Stats from "@/components/sections/Stats";
 import Clients from "@/components/sections/Clients";
+import Partnerships from "@/components/sections/Partnerships";
 import Products from "@/components/sections/Products";
-// import Industries from "@/components/sections/Industries";
-import IndustriesShowcase from "@/components/sections/IndustriesShowcase";
 import Services from "@/components/sections/Services";
 import AiSolutions from "@/components/sections/AiSolutions";
 import FieldForce from "@/components/sections/FieldForce";
-import Process from "@/components/sections/Process";
-import Models from "@/components/sections/Models";
-// import Why from "@/components/sections/Why";
-// import Tech from "@/components/sections/Tech";
-import TechGravityShowcase from "@/components/sections/TechGravityShowcase";
-// import Testimonials3DSection from "@/components/ui/3d-testimonials";
-import { StaggerTestimonialsSection } from "@/components/ui/stagger-testimonials";
-import Contact from "@/components/sections/Contact";
-// import ConnectedStoriesSection from "@/components/sections/ConnectedStories";
-// import Contact from "@/components/sections/Contact";
+
+// Code-split heavy below-the-fold interactive sections (keeps SSR HTML & visual design identical)
+const IndustriesShowcase = dynamic(() => import("@/components/sections/IndustriesShowcase"));
+const Process = dynamic(() => import("@/components/sections/Process"));
+const Models = dynamic(() => import("@/components/sections/Models"));
+const TechGravityShowcase = dynamic(() => import("@/components/sections/TechGravityShowcase"));
+const StaggerTestimonialsSection = dynamic(() =>
+  import("@/components/ui/stagger-testimonials").then((m) => m.StaggerTestimonialsSection)
+);
 
 export default function HomePage() {
   return (
@@ -39,6 +37,9 @@ export default function HomePage() {
 
         {/* 2. Client Logos Section */}
         <Clients />
+
+        {/* 2.5 Technology Partnerships Section */}
+        <Partnerships />
 
         {/* 3. Products Section ("Our Products") */}
         <Products />
@@ -78,8 +79,6 @@ export default function HomePage() {
         {/* <Contact /> */}
       </main>
       <Footer />
-      <a className="btn p fab" href="/contact">Book A Demo</a>
-      <PageEffects />
       <JsonLd />
     </>
   );

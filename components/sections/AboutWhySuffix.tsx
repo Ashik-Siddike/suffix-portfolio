@@ -45,7 +45,7 @@ export default function AboutWhySuffix() {
                   <h3 className="text-[20px] md:text-[22px] font-bold leading-[1.28] tracking-[-0.4px] text-[#062b43] group-hover:text-[#004e89] transition-colors">
                     {item.title}
                   </h3>
-                  <p className="mt-3 mb-6 text-[13.5px] md:text-[14px] leading-[1.75] text-[#526b80]">
+                  <p className="mt-3 mb-6 text-[14.5px] md:text-[15px] leading-[1.75] text-[#28354a] font-medium">
                     {item.text}
                   </p>
                 </div>

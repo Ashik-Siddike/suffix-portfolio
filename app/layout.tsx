@@ -1,14 +1,17 @@
 import type { Metadata, Viewport } from "next";
+import Link from "next/link";
+import { Poppins } from "next/font/google";
 import localFont from "next/font/local";
 import "./globals.css";
 import { site, siteUrl } from "@/lib/site";
 import RouteScrollReset from "@/components/animations/RouteScrollReset";
+import PageEffects from "@/components/animations/PageEffects";
 
-// Self-hosted copies of the original Google Fonts (Plus Jakarta Sans 400-800, Instrument Serif italic).
-const jakarta = localFont({
-  src: "./fonts/plus-jakarta-sans-latin-wght-normal.woff2",
-  weight: "200 800",
-  variable: "--font-jakarta",
+// Poppins from Google Fonts + self-hosted Instrument Serif italic.
+const poppins = Poppins({
+  subsets: ["latin"],
+  weight: ["300", "400", "500", "600", "700", "800", "900"],
+  variable: "--font-poppins",
   display: "swap",
 });
 const serif = localFont({
@@ -52,8 +55,15 @@ export const viewport: Viewport = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={`${jakarta.variable} ${serif.variable}`}>
-      <body suppressHydrationWarning><RouteScrollReset />{children}</body>
+    <html lang="en" className={`${poppins.variable} ${serif.variable}`}>
+      <body suppressHydrationWarning>
+        <RouteScrollReset />
+        <PageEffects />
+        {children}
+        <Link className="btn p fab" href="/contact">
+          Book A Demo
+        </Link>
+      </body>
     </html>
   );
 }

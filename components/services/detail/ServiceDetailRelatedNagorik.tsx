@@ -13,7 +13,7 @@ export default function ServiceDetailRelatedNagorik({
   services: Service[];
 }) {
   return (
-    <section className="sec-trans-section relative !py-20 md:!py-28 bg-white border-b border-slate-100 overflow-hidden">
+    <section className="sec-trans-section relative !py-8 sm:!py-10 md:!py-12 bg-white border-b border-slate-100 overflow-hidden">
       <div className="mx-auto max-w-[1240px] px-4 sm:px-6 lg:px-8">
         {/* Header - Side Sweep Entry */}
         <motion.div

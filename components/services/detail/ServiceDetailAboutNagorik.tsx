@@ -15,7 +15,7 @@ export default function ServiceDetailAboutNagorik({
   mediaConfig: ServiceMediaConfig;
 }) {
   return (
-    <section className="sec-trans-section relative !py-20 md:!py-28 bg-white border-b border-slate-100 overflow-hidden">
+    <section className="sec-trans-section relative !py-8 sm:!py-10 md:!py-12 bg-white border-b border-slate-100 overflow-hidden">
       <div className="mx-auto max-w-[1240px] px-4 sm:px-6 lg:px-8">
         {/* Top Header */}
         <div className="trans-about-header relative mb-14 flex items-end justify-between">
@@ -30,7 +30,7 @@ export default function ServiceDetailAboutNagorik({
               What is {service.name}?
             </h2>
             <p className="mt-3 text-base text-[#475569] leading-relaxed">
-              Transforming conventional online stores into high-conversion digital flagships engineered for speed, reliability, and enterprise scale.
+              {service.introduction || service.summary}
             </p>
           </motion.div>
 
@@ -60,7 +60,7 @@ export default function ServiceDetailAboutNagorik({
             {/* Bottom-left pill badge */}
             <div className="absolute bottom-4 left-4 rounded-full bg-white/95 px-4 py-1.5 text-xs font-bold text-slate-800 shadow-md backdrop-blur-md border border-white/40 flex items-center gap-2">
               <Zap size={14} className="text-[#0072bc]" />
-              <span>Headless Architecture &amp; PWA Ready</span>
+              <span>{mediaConfig.categoryTag}</span>
             </div>
           </motion.div>
 

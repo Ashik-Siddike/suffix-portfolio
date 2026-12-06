@@ -18,6 +18,7 @@ import {
 } from "lucide-react";
 import { cn } from "@/lib/utils";
 import type { Service } from "@/lib/services";
+import type { ProductWhyCardConfig } from "@/lib/content/product-profiles";
 
 interface FlipCardProps {
   index?: number;
@@ -166,10 +167,12 @@ function WhyFlipCard({
 
 export default function ServiceDetailWhyChooseNagorik({
   service,
+  whyChoose,
 }: {
   service: Service;
+  whyChoose?: ProductWhyCardConfig[];
 }) {
-  const cards: FlipCardProps[] = [
+  const defaultCards: FlipCardProps[] = [
     {
       icon: <Gauge size={20} />,
       iconBg: "bg-sky-100 text-[#0072bc]",
@@ -262,8 +265,23 @@ export default function ServiceDetailWhyChooseNagorik({
     },
   ];
 
+  const cards: FlipCardProps[] = defaultCards.map((base, idx) => {
+    const custom = whyChoose?.[idx];
+    if (!custom) return base;
+    return {
+      ...base,
+      title: custom.title,
+      desc: custom.desc,
+      tag: custom.tag,
+      backTag: custom.backTag,
+      backTitle: custom.backTitle,
+      backSub: custom.backSub,
+      statusTag: custom.statusTag,
+    };
+  });
+
   return (
-    <section className="sec-trans-section relative overflow-hidden !py-24 md:!py-32 bg-gradient-to-b from-[#f0f7ff] via-white to-[#f8fbff] text-slate-900 border-b border-sky-100">
+    <section className="sec-trans-section relative overflow-hidden !py-8 sm:!py-10 md:!py-12 bg-gradient-to-b from-[#f0f7ff] via-white to-[#f8fbff] text-slate-900 border-b border-sky-100">
       {/* Background ambient accents */}
       <div
         className="pointer-events-none absolute -top-40 right-10 size-[600px] rounded-full bg-gradient-to-br from-[#0072bc]/15 via-sky-200/20 to-transparent blur-[120px]"

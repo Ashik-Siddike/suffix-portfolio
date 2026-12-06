@@ -86,7 +86,7 @@ export default function TextRevealFAQs({
     {
       id: 'faq-1',
       question: 'What does Suffix IT do?',
-      answer: 'Suffix IT is a software and ICT solution company in Dhaka. We build ready products such as Field Force, Rupantar HCM and ERP, and develop custom web and mobile software.',
+      answer: 'Suffix IT is a global software, AI, and ICT solutions company. We build ready products such as Field Force, Rupantar HCM and ERP, and develop custom web and mobile software.',
     },
     {
       id: 'faq-2',

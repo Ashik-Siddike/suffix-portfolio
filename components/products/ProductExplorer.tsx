@@ -58,23 +58,7 @@ const productCategories: ExplorerCategory[] = [
     items: [
       { product: bySlug("interconnect-billing") },
       { product: bySlug("bulk-sms-meeting") },
-      {
-        href: "/contact?solution=call-center",
-        product: {
-          slug: "call-center",
-          name: "Call Center, Voice Blast & SMS",
-          category: "Communication",
-          kind: "software",
-          tone: "blue",
-          image: "/assets/core product/Ezycomm Call Center Dashboard.png",
-          badge: "EzyComm · Omnichannel",
-          version: "v3.2 Voice",
-          highlightMetric: { label: "Routing", value: "Smart ACD" },
-          summary:
-            "Bring customer calls, voice campaigns, and business messaging into a coordinated communication workflow.",
-          features: ["Call center workflow management", "Voice & SMS campaign planning", "Agent activity & campaign reports"],
-        },
-      },
+      { product: bySlug("call-center-software") },
       {
         href: "/services/video-conferencing",
         product: {
@@ -83,7 +67,7 @@ const productCategories: ExplorerCategory[] = [
           category: "Communication",
           kind: "software",
           tone: "sky",
-          image: "/assets/services/service-dedicated-teams-collaboration.jpg",
+          image: "/assets/product-service/video-conferencing.jpeg",
           badge: "WebRTC · HD Rooms",
           version: "v2.4 Cloud",
           highlightMetric: { label: "Meetings", value: "Encrypted" },
@@ -102,40 +86,8 @@ const productCategories: ExplorerCategory[] = [
     items: [
       { product: bySlug("field-force") },
       { product: bySlug("smart-pos") },
-      {
-        href: "/contact?solution=odms",
-        product: {
-          slug: "odms",
-          name: "Order & Distributor Management",
-          category: "Field & retail",
-          kind: "software",
-          tone: "mint",
-          image: "/assets/services/why-pos-erp-sync.jpg",
-          badge: "ODMS · Fulfillment",
-          version: "v2.9 Sync",
-          highlightMetric: { label: "Distribution", value: "Live Sync" },
-          summary:
-            "Coordinate distributor orders, fulfilment, and sales visibility across your entire distribution network.",
-          features: ["Distributor order management", "Delivery & fulfilment tracking", "Sales & stock reporting"],
-        },
-      },
-      {
-        href: "/contact?solution=consumer-survey",
-        product: {
-          slug: "consumer-survey",
-          name: "Consumer Contact & Survey",
-          category: "Field & retail",
-          kind: "software",
-          tone: "lavender",
-          image: "/assets/products/ai-call-center-real.jpg",
-          badge: "Outreach · Insights",
-          version: "v2.1 Forms",
-          highlightMetric: { label: "Feedback", value: "Real-Time" },
-          summary:
-            "Organise customer outreach, collect survey responses, and turn field feedback into actionable executive reports.",
-          features: ["Customer contact management", "Survey forms & response capture", "Feedback analysis & reporting"],
-        },
-      },
+      { product: bySlug("odms") },
+      { product: bySlug("consumer-survey") },
     ],
   },
   {
@@ -171,7 +123,7 @@ const productCategories: ExplorerCategory[] = [
           category: "ERP & people",
           kind: "software",
           tone: "blue",
-          image: "/assets/services/core-custom-software.jpg",
+          image: "/assets/product-service/custom-applications.jpeg",
           badge: "Tailored Systems",
           version: "Bespoke",
           highlightMetric: { label: "Architecture", value: "Clean API" },
@@ -188,7 +140,7 @@ const productCategories: ExplorerCategory[] = [
           category: "ERP & people",
           kind: "software",
           tone: "mint",
-          image: "/assets/services/core-mobile-apps.jpg",
+          image: "/assets/product-service/android-ios-apps.jpeg",
           badge: "Native · KMP",
           version: "Android & iOS",
           highlightMetric: { label: "Offline", value: "SQLite Sync" },
@@ -205,7 +157,7 @@ export default function ProductExplorer() {
   return (
     <section
       id="product-library"
-      className="relative overflow-hidden border-y border-[#0072bc]/10 !py-20 md:!py-28"
+      className="relative overflow-hidden border-y border-[#0072bc]/10 !py-8 sm:!py-10 md:!py-12"
       style={{
         backgroundColor: "#f5f9fe",
         backgroundImage:
@@ -257,7 +209,7 @@ export default function ProductExplorer() {
           </div>
 
           <div className="flex flex-col gap-4 lg:ml-auto lg:items-end">
-            <p className="max-w-[480px] text-sm leading-[1.85] text-[#17162a]/75 lg:text-right">
+            <p className="max-w-[480px] text-[14.5px] sm:text-[15px] leading-[1.8] text-[#1e293b] font-medium text-justify">
               Every platform in the Suffix IT suite features production-grade web, mobile, and API
               foundations—organized across Enterprise Software, Telecom, Sales &amp; Distribution, and Customised Solutions.
             </p>
@@ -275,7 +227,7 @@ export default function ProductExplorer() {
                     {cat.icon}
                     <span>{cat.title}</span>
                   </div>
-                  <p className="text-xs sm:text-sm text-[#475569]">{cat.subtitle}</p>
+                  <p className="text-[13.5px] sm:text-[14.5px] text-[#334155] font-medium">{cat.subtitle}</p>
                 </div>
                 <span className="inline-flex w-fit items-center rounded-full bg-[#e8f3fc] px-3 py-1 text-[11px] font-bold text-[#0072bc]">
                   {cat.items.length} {cat.items.length === 1 ? "Solution" : "Solutions"}

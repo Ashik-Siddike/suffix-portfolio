@@ -6,22 +6,30 @@ import Image from "next/image";
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import { site } from "@/lib/site";
-import SolutionSelector from "@/components/forms/SolutionSelector";
 import UnifiedInquiryForm from "@/components/forms/UnifiedInquiryForm";
-import { findInquirySolution } from "@/lib/inquiry-catalog";
+import ContactQRCode from "@/components/ui/ContactQRCode";
 import {
   Phone,
   Mail,
   Check,
   Copy,
-  ArrowRight,
-  CheckCircle2,
-  MapPin,
   Building2,
   ExternalLink,
 } from "lucide-react";
 
 const salesTeam = [
+  {
+    id: "sales-support",
+    name: "Suffix IT Official Desk",
+    role: "Corporate Inquiry & Support",
+    specialty: "Official Company Line · Demos, Pricing & RFPs",
+    phone: site.phone,
+    phoneHref: site.phoneHref,
+    email: site.inquiryEmail,
+    image: "/assets/about/suffix-it-corporate-day.webp",
+    imagePosition: "object-center",
+    status: "Available for Sales Calls",
+  },
   {
     id: "sales-1",
     name: "Engr. Tanvir Morshed",
@@ -30,7 +38,8 @@ const salesTeam = [
     phone: site.phone,
     phoneHref: site.phoneHref,
     email: "sales@suffixit.com",
-    image: "/assets/images/executive-tanvir.jpg",
+    image: "/assets/about/executive-consultant.jpg",
+    imagePosition: "object-top",
     status: "Available for Sales Calls",
   },
   {
@@ -42,6 +51,7 @@ const salesTeam = [
     phoneHref: site.phoneHref,
     email: site.email,
     image: "/assets/images/executive-rafsanul.jpg",
+    imagePosition: "object-top",
     status: "Technical Scoping & Demos",
   },
 ];
@@ -49,8 +59,6 @@ const salesTeam = [
 function ContactSalesContent() {
   const searchParams = useSearchParams();
   const initialSolution = searchParams.get("solution") ?? "";
-  const [selectedSolution, setSelectedSolution] = useState(findInquirySolution(initialSolution)?.label ?? "");
-  const [submitted, setSubmitted] = useState(false);
   const [copiedKey, setCopiedKey] = useState<string | null>(null);
 
   const handleCopy = (value: string, key: string) => {
@@ -63,7 +71,7 @@ function ContactSalesContent() {
     <div className="min-h-screen bg-white flex flex-col">
       <Header />
 
-      <main className="relative flex-1 bg-[#f8fbff] pt-8 pb-14 sm:pt-12 sm:pb-20 overflow-x-hidden">
+      <main className="relative flex-1 bg-[#f8fbff] pt-6 pb-8 sm:pt-8 sm:pb-10 md:pt-10 md:pb-12 overflow-x-hidden">
         <div
           className="pointer-events-none absolute inset-0 z-0 opacity-35"
           style={{
@@ -118,20 +126,31 @@ function ContactSalesContent() {
                         alt={person.name}
                         fill
                         sizes="112px"
-                        className="object-cover object-top transition-transform duration-500 group-hover:scale-105"
+                        className={`object-cover ${person.imagePosition} transition-transform duration-500 group-hover:scale-105`}
                       />
                     </div>
 
                     <div className="min-w-0 flex-1">
-                      <h3 className="text-lg font-extrabold text-[#061c32] leading-snug">
-                        {person.name}
-                      </h3>
-                      <p className="text-xs font-bold text-[#0072bc] mt-0.5">
-                        {person.role}
-                      </p>
-                      <p className="text-[11px] text-slate-600 mt-1">
-                        {person.specialty}
-                      </p>
+                      <div className="flex items-start justify-between gap-2.5">
+                        <div className="min-w-0">
+                          <h3 className="text-lg font-extrabold text-[#061c32] leading-snug">
+                            {person.name}
+                          </h3>
+                          <p className="text-xs font-bold text-[#0072bc] mt-0.5">
+                            {person.role}
+                          </p>
+                          <p className="text-[11px] text-slate-600 mt-1">
+                            {person.specialty}
+                          </p>
+                        </div>
+                        <ContactQRCode
+                          name={person.name}
+                          role={person.role}
+                          phone={person.phone}
+                          email={person.email}
+                          size={54}
+                        />
+                      </div>
 
                       <div className="mt-3 space-y-1.5">
                         <div className="flex items-center justify-between gap-2 rounded-xl bg-white/90 border border-slate-200/80 px-3 py-1.5 text-xs">
@@ -182,28 +201,6 @@ function ContactSalesContent() {
                   </div>
                 </div>
               ))}
-
-              {/* Office Quick Info */}
-              <div className="rounded-2xl border border-[#0072bc]/15 bg-white p-5 shadow-xs flex items-start gap-3.5 text-xs text-slate-600">
-                <div className="size-10 rounded-xl bg-sky-50 border border-sky-100 text-[#0072bc] flex items-center justify-center shrink-0">
-                  <MapPin className="size-5" />
-                </div>
-                <div className="flex-1 min-w-0">
-                  <div className="flex items-center justify-between gap-2">
-                    <span className="font-extrabold text-sm text-[#061c32]">{site.name}</span>
-                    <a
-                      href="https://maps.google.com/?q=Rupayan+Millennium+Square,+North+Badda,+Dhaka"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="inline-flex items-center gap-1 text-[11px] font-bold text-[#0072bc] hover:underline shrink-0"
-                    >
-                      <span>Directions</span>
-                      <ExternalLink className="size-3" />
-                    </a>
-                  </div>
-                  <p className="mt-1 leading-relaxed text-slate-600">{site.address}</p>
-                </div>
-              </div>
             </div>
           </div>
 
@@ -256,10 +253,13 @@ function ContactSalesContent() {
               </div>
               <div>
                 <span className="text-xs font-bold uppercase tracking-wider text-slate-400">
-                  Official Email
+                  Official &amp; Inquiry Email
                 </span>
-                <p className="mt-1.5 text-sm font-bold text-slate-900">
-                  <a href={`mailto:${site.email}`} className="hover:text-[#0072bc] transition-colors">
+                <p className="mt-1.5 text-sm font-bold text-slate-900 space-y-0.5">
+                  <a href={`mailto:${site.inquiryEmail}`} className="block hover:text-[#0072bc] transition-colors">
+                    {site.inquiryEmail}
+                  </a>
+                  <a href={`mailto:${site.email}`} className="block text-xs font-semibold text-slate-600 hover:text-[#0072bc] transition-colors">
                     {site.email}
                   </a>
                 </p>

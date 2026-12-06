@@ -54,7 +54,7 @@ export default function ProductDarkBreakout({
   ];
 
   return (
-    <section className="relative overflow-hidden !py-24 md:!py-32 bg-[#061424] text-white">
+    <section className="relative overflow-hidden !py-8 sm:!py-10 md:!py-12 bg-[#061424] text-white">
       {/* High-tech luminous ambient gradients */}
       <div
         className="pointer-events-none absolute -top-40 right-10 size-[600px] rounded-full bg-gradient-to-br from-[#0072bc]/25 via-[#38bdf8]/15 to-transparent blur-[120px]"

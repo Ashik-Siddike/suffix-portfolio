@@ -197,20 +197,24 @@ export function AssistantWall({
   const uid = "aw" + reactId
   const [noise, setNoise] = React.useState<string>("")
   React.useEffect(() => {
-    setNoise(noiseTile())
+    const id = requestAnimationFrame(() => setNoise(noiseTile()))
+    return () => cancelAnimationFrame(id)
   }, [])
   const [badgePx, setBadgePx] = React.useState(BADGE_PX)
   React.useEffect(() => {
     if (!badge || typeof document === "undefined") return
-    try {
-      const g = document.createElement("canvas").getContext("2d")
-      if (!g) return
-      g.font = `300 ${BADGE_PX}px "SF Pro Rounded", ui-rounded, "Arial Rounded MT Bold", "Varela Round", ${font}`
-      const w = g.measureText(badge).width + badge.length * 0.25
-      setBadgePx(w > BADGE_MAX_W ? (BADGE_PX * BADGE_MAX_W) / w : BADGE_PX)
-    } catch {
-      /* keep the default size */
-    }
+    const id = requestAnimationFrame(() => {
+      try {
+        const g = document.createElement("canvas").getContext("2d")
+        if (!g) return
+        g.font = `300 ${BADGE_PX}px "SF Pro Rounded", ui-rounded, "Arial Rounded MT Bold", "Varela Round", ${font}`
+        const w = g.measureText(badge).width + badge.length * 0.25
+        setBadgePx(w > BADGE_MAX_W ? (BADGE_PX * BADGE_MAX_W) / w : BADGE_PX)
+      } catch {
+        /* keep the default size */
+      }
+    })
+    return () => cancelAnimationFrame(id)
   }, [badge, font])
 
   type CardEls = { root: HTMLDivElement; inner: HTMLDivElement; glass: HTMLDivElement | null; blur: SVGFEGaussianBlurElement | null; rim: SVGStopElement[][]; last: string }
@@ -228,7 +232,9 @@ export function AssistantWall({
     cellKey: "",
   })
   const props = React.useRef({ interval, speed, reduced, onSelect, messages })
-  props.current = { interval, speed, reduced, onSelect, messages }
+  React.useEffect(() => {
+    props.current = { interval, speed, reduced, onSelect, messages }
+  }, [interval, speed, reduced, onSelect, messages])
 
   const s = size.h / STAGE_H
   const wr = size.w / s // stage width in stage px
@@ -388,7 +394,9 @@ export function AssistantWall({
   }, [neededCells, wr, uid])
 
   const frameRef = React.useRef(frame)
-  frameRef.current = frame
+  React.useEffect(() => {
+    frameRef.current = frame
+  }, [frame])
 
   // animation loop with offscreen / hidden-tab pause (a still wall under reduced motion)
   React.useEffect(() => {

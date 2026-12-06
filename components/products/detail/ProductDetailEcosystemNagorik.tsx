@@ -5,13 +5,16 @@ import Image from "next/image";
 import { motion, AnimatePresence, useScroll, useTransform } from "motion/react";
 import { Users, DollarSign, Clock, ShieldCheck, FileText, CheckCircle2, Sparkles } from "lucide-react";
 import type { Product } from "@/lib/products";
+import type { ProductEcosystemConfig } from "@/lib/content/product-profiles";
 
 export default function ProductDetailEcosystemNagorik({
   product,
+  ecosystem,
 }: {
   product: Product;
+  ecosystem?: ProductEcosystemConfig;
 }) {
-  const [activeTab, setActiveTab] = useState<"hr" | "finance">("hr");
+  const [activeTab, setActiveTab] = useState<"tab1" | "tab2">("tab1");
   const sectionRef = useRef<HTMLElement>(null);
 
   const { scrollYProgress } = useScroll({
@@ -47,12 +50,12 @@ export default function ProductDetailEcosystemNagorik({
 
   const financeItems = [
     {
-      title: "1-Click BEFTN / NPSB Bank Advice",
-      desc: "Export salary disbursement routing files accepted by all 60+ scheduled commercial banks in Bangladesh.",
+      title: "1-Click Electronic Bank Advice",
+      desc: "Export standardized salary disbursement routing files accepted by major commercial and enterprise banks.",
     },
     {
-      title: "Statutory NBR Tax Engine & Form 108A",
-      desc: "Automated tax slab calculations with female/male thresholds, investment tax credits, and annual return summaries.",
+      title: "Statutory Tax Engine & Annual Certificates",
+      desc: "Automated multi-slab tax calculations, investment tax credits, and annual return summaries.",
     },
     {
       title: "Provident Fund & Gratuity Trust Ledgers",
@@ -68,12 +71,17 @@ export default function ProductDetailEcosystemNagorik({
     },
   ];
 
-  const currentItems = activeTab === "hr" ? hrItems : financeItems;
+  const tab1Label = ecosystem?.tab1Label ?? "HR & Operations Perspective";
+  const tab2Label = ecosystem?.tab2Label ?? "Finance & Auditor Perspective";
+  const tab1Items = ecosystem?.tab1Items ?? hrItems;
+  const tab2Items = ecosystem?.tab2Items ?? financeItems;
+  const currentItems = activeTab === "tab1" ? tab1Items : tab2Items;
+  const ecosystemImage = ecosystem?.image ?? "/assets/about/culture-placeholder.jpg";
 
   return (
     <section
       ref={sectionRef}
-      className="relative py-10 sm:py-12 md:py-14 bg-white border-b border-slate-100 overflow-hidden"
+      className="relative py-8 sm:py-10 md:py-12 bg-white border-b border-slate-100 overflow-hidden"
     >
       <div className="mx-auto max-w-[1240px] px-4 sm:px-6 lg:px-8">
         {/* Header */}
@@ -86,36 +94,36 @@ export default function ProductDetailEcosystemNagorik({
         >
           <div className="inline-flex items-center gap-1.5 rounded-full bg-sky-50 border border-sky-200 px-3.5 py-1 text-xs font-bold text-[#0072bc] mb-3 shadow-2xs">
             <Sparkles size={12} className="text-[#0072bc]" />
-            <span>Dual-Department Architecture</span>
+            <span>{ecosystem?.eyebrow ?? "Dual-Department Architecture"}</span>
           </div>
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black text-[#0f172a] tracking-tight">
-            Our {product.name} Ecosystem
+            {ecosystem ? `${ecosystem.heading} ${ecosystem.highlight}` : `Our ${product.name} Ecosystem`}
           </h2>
           <p className="mt-3 text-sm sm:text-base text-[#475569] leading-relaxed">
-            The Future of Business Runs on Automated Precision. Select perspective to review tailored workflows.
+            {ecosystem?.subtitle ?? "The Future of Business Runs on Automated Precision. Select perspective to review tailored workflows."}
           </p>
 
           {/* Perspective Switcher */}
           <div className="mt-6 inline-flex items-center rounded-full bg-slate-100 p-1.5 border border-slate-200/90 shadow-inner">
             <button
-              onClick={() => setActiveTab("hr")}
-              className={`relative flex items-center gap-2 rounded-full px-6 py-2.5 text-xs sm:text-sm font-bold transition-all duration-300 cursor-pointer ${activeTab === "hr"
+              onClick={() => setActiveTab("tab1")}
+              className={`relative flex items-center gap-2 rounded-full px-6 py-2.5 text-xs sm:text-sm font-bold transition-all duration-300 cursor-pointer ${activeTab === "tab1"
                   ? "bg-[#0072bc] text-white shadow-md shadow-[#0072bc]/25"
                   : "text-slate-600 hover:text-[#0072bc]"
                 }`}
             >
               <Users size={15} />
-              <span>HR &amp; Operations Perspective</span>
+              <span>{tab1Label}</span>
             </button>
             <button
-              onClick={() => setActiveTab("finance")}
-              className={`relative flex items-center gap-2 rounded-full px-6 py-2.5 text-xs sm:text-sm font-bold transition-all duration-300 cursor-pointer ${activeTab === "finance"
+              onClick={() => setActiveTab("tab2")}
+              className={`relative flex items-center gap-2 rounded-full px-6 py-2.5 text-xs sm:text-sm font-bold transition-all duration-300 cursor-pointer ${activeTab === "tab2"
                   ? "bg-[#0072bc] text-white shadow-md shadow-[#0072bc]/25"
                   : "text-slate-600 hover:text-[#0072bc]"
                 }`}
             >
               <DollarSign size={15} />
-              <span>Finance &amp; Auditor Perspective</span>
+              <span>{tab2Label}</span>
             </button>
           </div>
         </motion.div>
@@ -180,8 +188,8 @@ export default function ProductDetailEcosystemNagorik({
             className="relative aspect-[4/3] w-full overflow-hidden rounded-[26px] border border-slate-200/90 shadow-2xl shadow-sky-950/15 will-change-transform"
           >
             <Image
-              src="/assets/about/culture-placeholder.jpg"
-              alt="Business collaboration"
+              src={ecosystemImage}
+              alt={`${product.name} workflow preview`}
               fill
               className="object-cover transition-transform duration-700 hover:scale-105"
               sizes="(max-width: 768px) 100vw, 50vw"

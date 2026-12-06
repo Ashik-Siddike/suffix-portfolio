@@ -114,6 +114,50 @@ const content: Record<string, ProductContent> = {
       { title: "Mobile & desktop access", text: "Access monitoring information from a mobile device or computer." },
     ],
   },
+  "smart-pos": {
+    lead: "Fast counter checkout synchronized with multi-branch inventory and finance.",
+    audience: ["Retail chains", "Supermarkets & boutiques", "Multi-branch stores"],
+    modules: [
+      { title: "Barcode & Touch Billing", text: "Sub-second item scanning, keyboard shortcuts, and thermal/A4 invoice printing." },
+      { title: "Offline Counter Resilience", text: "Continue billing during internet drops with automatic background synchronization." },
+      { title: "Multi-Outlet Stock Sync", text: "Real-time stock deduction across retail branches, online store, and central warehouse." },
+      { title: "Promotions, Loyalty & Returns", text: "Centralized discount campaigns, gift vouchers, and receipt-linked exchanges." },
+      { title: "Shift & Cash Reconciliation", text: "Blind shift closing, split tender tracking, and automated ERP journal posting." },
+    ],
+  },
+  "call-center-software": {
+    lead: "Omnichannel contact center software built for inbound care and outbound campaigns.",
+    audience: ["Customer support teams", "Sales & telemarketing", "Enterprise contact centers"],
+    modules: [
+      { title: "Smart ACD & Multi-Level IVR", text: "Skill-based call routing, custom IVR menus, and priority VIP queues." },
+      { title: "WebRTC Browser Softphone", text: "Take and place HD calls directly in the browser with no desktop installation." },
+      { title: "Outbound Dialer & Voice Blast", text: "Preview/auto-dialers and scheduled bulk voice campaigns with live tracking." },
+      { title: "CRM Screen-Pop & Ticketing", text: "Instant caller history pop-ups, call dispositions, and integrated support tickets." },
+      { title: "Call Recording & Live Wallboards", text: "Encrypted call archives, supervisor whisper/barge-in, and real-time SLA metrics." },
+    ],
+  },
+  "odms": {
+    lead: "Connect primary orders, distributor credit limits, and warehouse dispatch in real time.",
+    audience: ["FMCG & manufacturing brands", "Regional distributors", "Supply chain teams"],
+    modules: [
+      { title: "Distributor Self-Service Portal", text: "Dealers place primary orders, check stock availability, and track shipments 24/7." },
+      { title: "Trade Schemes & Bonus Slabs", text: "Automate quantity slabs, free goods, and seasonal trade discounts without manual billing errors." },
+      { title: "Credit Limit & Aging Control", text: "Enforce dealer credit caps and overdue invoice holds automatically at order entry." },
+      { title: "Dispatch, Challan & Transit Tracking", text: "Generate delivery challans, partial shipments, and proof-of-delivery confirmations." },
+      { title: "Secondary Sales & Stock Visibility", text: "Track distributor-to-retailer sell-through alongside Field Force (FFMS) orders." },
+    ],
+  },
+  "consumer-survey": {
+    lead: "Capture structured customer feedback across SMS, voice, and field teams in real time.",
+    audience: ["Brand & market research teams", "Customer experience leads", "Field survey operations"],
+    modules: [
+      { title: "Dynamic Multi-Logic Survey Builder", text: "Create branching questionnaires with ratings, photos, and geo-tagged responses." },
+      { title: "Offline Mobile Field Capture", text: "Surveyors collect consumer responses in remote areas with automatic background sync." },
+      { title: "Omnichannel SMS & Voice Outreach", text: "Trigger automated post-purchase SMS links or IVR feedback surveys." },
+      { title: "NPS, CSAT & Sentiment Dashboards", text: "Track real-time satisfaction scores segmented by region, product, and campaign." },
+      { title: "Clean CSV & Executive Reporting", text: "Export validated response datasets and visual campaign summaries in one click." },
+    ],
+  },
 };
 export function getProductContent(product: Product): ProductContent {
   return content[product.slug] ?? {

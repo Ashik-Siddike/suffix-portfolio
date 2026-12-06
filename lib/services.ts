@@ -18,17 +18,38 @@ const additionalServiceDefinitions: { slug: string; name: string; icon: string; 
   { slug: "it-infrastructure", name: "IT Infrastructure", icon: "cloud", kind: "cloud", tone: "sky", headline: ["A practical foundation", "for everyday operations."], summary: "Plan networks, servers and the IT environment behind your applications and business operations.", areas: ["Infrastructure assessment", "Network & server planning", "Deployment requirements", "Maintenance & support"] },
   { slug: "it-ot-security", name: "IT & OT Security Solutions", icon: "shield-check", kind: "backup", tone: "blue", headline: ["Understand your environment.", "Plan its protection."], summary: "Discuss information and operational technology security needs in the context of your infrastructure and workflows.", areas: ["Environment review", "Access & network requirements", "Protection requirements", "Monitoring & response planning"] },
   { slug: "industrial-energy-monitoring", name: "Industrial Energy Monitoring", icon: "cpu", kind: "iot", tone: "mint", headline: ["Bring energy use", "into a clearer view."], summary: "Explore connected monitoring around the energy information your industrial operations need.", areas: ["Meter & device requirements", "Energy data requirements", "Monitoring views", "Alerts & reporting"] },
+  { slug: "call-center-services", name: "Managed Call Center & Support", icon: "phone", kind: "team", tone: "blue", headline: ["Every customer call,", "handled with care."], summary: "Dedicated inbound help desk, outbound telemarketing, automated voice blast campaigns, and 24/7 live chat support teams.", areas: ["Inbound help desk & query handling", "Outbound telemarketing & lead gen", "Automated voice blast campaigns", "24/7 live chat & SLA reporting"] },
 ];
+const additionalServiceQuestions: Record<string, { q: string; a: string }[]> = {
+  "call-center-services": [
+    { q: "What channels are covered under Managed Call Center & Support?", a: "We operate inbound phone help desks, outbound telemarketing/retention campaigns, automated voice blast alerts, and 24/7 live chat support." },
+    { q: "How do you track agent quality and SLA compliance?", a: "Every call and chat is logged in EzyComm with 100% call recording, live supervisor wallboards, pickup-time alerts, and weekly CSAT/FCR reports." },
+    { q: "Can your agents work inside our existing CRM or ticketing portal?", a: "Yes. Our agents can operate directly inside your CRM/helpdesk or use EzyComm connected via REST APIs." },
+  ],
+  "it-ot-security": [
+    { q: "How do you protect industrial OT networks alongside corporate IT?", a: "We enforce strict VLAN micro-segmentation, next-gen firewall policies, and encrypted VPN tunnels so SCADA/PLC networks remain isolated from public IT traffic." },
+    { q: "Do you perform vulnerability assessments and penetration testing (VAPT)?", a: "Yes. We conduct comprehensive VAPT audits, patch hardening, and continuous SIEM threat monitoring aligned with ISO 27001." },
+  ],
+  "industrial-energy-monitoring": [
+    { q: "Which meters and industrial protocols are supported?", a: "We support Modbus RTU/TCP, MQTT, OPC-UA, and standard digital energy meters across factories, gensets, and substations." },
+    { q: "Can it generate automated tenant or department energy bills?", a: "Yes. Sub-meter consumption, peak-hour demand, and power factor data flow into automated billing and cost-center reports." },
+  ],
+  "system-integration": [
+    { q: "Can you integrate legacy databases or biometric hardware with modern cloud apps?", a: "Yes. We build fault-tolerant REST/GraphQL APIs, webhook bridges, and message queues connecting legacy ERPs, hardware devices, and cloud SaaS." },
+    { q: "How do you guarantee zero data loss during sync failures?", a: "We use transactional queues with idempotent retries, dead-letter alerts, and full reconciliation audit logs." },
+  ],
+};
+
 const additionalServices: Service[] = additionalServiceDefinitions.map(item => ({
   ...item,
-  introduction: "Start with the people, environment and workflows involved. We review your requirements together and shape a practical scope before moving into implementation.",
+  introduction: item.summary,
   outcome: "The right solution starts with understanding your requirements.",
   benefits: ["Define the operational requirements", "Review the available technical approach", "Agree the delivery and support scope"],
   capabilities: item.areas.map(title => ({ title, text: "We review " + title.toLowerCase() + " with your team and define the relevant work within the agreed project scope.", deliverables: ["Requirements review", "A practical approach", "Agreed next steps"] })),
-  questions: [
-    { q: "What does this service cover?", a: item.summary + " The exact scope is agreed after reviewing your requirements." },
-    { q: "Can this work with our existing environment?", a: "We review your current tools, infrastructure and access requirements before confirming suitable options." },
-    { q: "How do we get started?", a: "Share your requirements and the challenge you want to address. We will discuss the information needed to prepare a practical proposal." },
+  questions: additionalServiceQuestions[item.slug] ?? [
+    { q: `What does ${item.name} cover?`, a: item.summary + " The exact architecture and deliverables are tailored to your operational scope." },
+    { q: "Can this integrate with our existing software and infrastructure?", a: "Yes. We assess your current applications, APIs, and security rules during discovery to ensure seamless compatibility." },
+    { q: "What post-launch support and SLA options are available?", a: "We provide flexible monthly SLA retainers covering 24/7 monitoring, security patching, and dedicated engineering support." },
   ],
 }));
 

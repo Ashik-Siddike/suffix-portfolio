@@ -20,7 +20,7 @@ export default function BlogPage() {
     <ServiceShell>
       {/* Hero */}
       <section
-        className="relative overflow-hidden border-b border-[#0072bc]/10 !pt-16 !pb-10 md:!pt-24 md:!pb-16"
+        className="relative overflow-hidden border-b border-[#0072bc]/10 !pt-8 !pb-8 sm:!pt-10 sm:!pb-10 md:!pt-12 md:!pb-12"
         style={{ backgroundColor: servicePalette.blue }}
       >
         <div className={serviceContainer}>
@@ -43,7 +43,7 @@ export default function BlogPage() {
       </section>
 
       {/* Featured + Grid */}
-      <section className="py-12 md:py-16 bg-[#f8fbfe]">
+      <section className="py-8 sm:py-10 md:py-12 bg-[#f8fbfe]">
         <div className={serviceContainer}>
           {/* Featured Post */}
           {featured && (

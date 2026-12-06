@@ -79,6 +79,7 @@ function Navigation({ pathname }: { pathname: string }) {
   };
   const current = (item: NavigationItem) => isNavigationActive(item, pathname, hash);
   const currentAttribute = (item: NavigationItem) => current(item) ? (item.href === pathname && !hash ? "page" as const : "location" as const) : undefined;
+  const isContactUsPage = (pathname.replace(/\/$/, "") || "/") === "/contact-sales";
 
   return (
     <header
@@ -194,14 +195,24 @@ function Navigation({ pathname }: { pathname: string }) {
           <Link
             href="/contact-sales"
             onClick={navigate}
-            className="btn-demo-reflect relative inline-flex min-h-[42px] shrink-0 items-center gap-1.5 rounded-full border-[1.5px] border-[#0072bc]/35 bg-[#f0f7fe]/95 px-4 py-2 text-[13.5px] xl:text-[14px] font-extrabold text-[#005a96] shadow-[inset_0_1px_0_rgba(255,255,255,0.9),0_4px_14px_-4px_rgba(0,114,188,0.22)] transition-all duration-200 hover:border-[#0072bc] hover:bg-[#0072bc] hover:text-white hover:-translate-y-0.5 whitespace-nowrap focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[var(--br)]"
+            aria-current={isContactUsPage ? "page" : undefined}
+            className={`btn-demo-reflect relative inline-flex min-h-[42px] shrink-0 items-center gap-1.5 rounded-full px-4 py-2 text-[13.5px] xl:text-[14px] font-extrabold transition-all duration-200 hover:-translate-y-0.5 whitespace-nowrap focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[var(--br)] ${
+              isContactUsPage
+                ? "bg-gradient-to-r from-[#004e89] via-[#0072bc] to-[#0284c7] text-white ring-1 ring-inset ring-white/25 shadow-[inset_0_1px_0_rgba(255,255,255,0.4),0_8px_22px_-4px_rgba(0,114,188,0.5)] hover:shadow-[inset_0_1px_0_rgba(255,255,255,0.5),0_12px_28px_-4px_rgba(0,114,188,0.75)]"
+                : "border-[1.5px] border-[#0072bc]/35 bg-[#f0f7fe]/95 text-[#005a96] shadow-[inset_0_1px_0_rgba(255,255,255,0.9),0_4px_14px_-4px_rgba(0,114,188,0.22)] hover:border-[#0072bc] hover:bg-[#0072bc] hover:text-white"
+            }`}
           >
-            <span>Contact Sales</span>
+            <span>Contact Us</span>
           </Link>
           <Link
             href="/contact"
             onClick={navigate}
-            className="btn-demo-reflect relative inline-flex min-h-[42px] shrink-0 items-center gap-1.5 rounded-full bg-gradient-to-r from-[#004e89] via-[#0072bc] to-[#0284c7] px-4 xl:px-5 py-2 text-[13.5px] xl:text-[14px] font-extrabold text-white ring-1 ring-inset ring-white/25 shadow-[inset_0_1px_0_rgba(255,255,255,0.4),0_8px_22px_-4px_rgba(0,114,188,0.5)] transition-all duration-200 hover:shadow-[inset_0_1px_0_rgba(255,255,255,0.5),0_12px_28px_-4px_rgba(0,114,188,0.75)] hover:-translate-y-0.5 whitespace-nowrap focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[var(--br)]"
+            aria-current={pathname === "/contact" ? "page" : undefined}
+            className={`btn-demo-reflect relative inline-flex min-h-[42px] shrink-0 items-center gap-1.5 rounded-full px-4 xl:px-5 py-2 text-[13.5px] xl:text-[14px] font-extrabold transition-all duration-200 hover:-translate-y-0.5 whitespace-nowrap focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[var(--br)] ${
+              isContactUsPage
+                ? "border-[1.5px] border-[#0072bc]/35 bg-[#f0f7fe]/95 text-[#005a96] shadow-[inset_0_1px_0_rgba(255,255,255,0.9),0_4px_14px_-4px_rgba(0,114,188,0.22)] hover:border-[#0072bc] hover:bg-[#0072bc] hover:text-white"
+                : "bg-gradient-to-r from-[#004e89] via-[#0072bc] to-[#0284c7] text-white ring-1 ring-inset ring-white/25 shadow-[inset_0_1px_0_rgba(255,255,255,0.4),0_8px_22px_-4px_rgba(0,114,188,0.5)] hover:shadow-[inset_0_1px_0_rgba(255,255,255,0.5),0_12px_28px_-4px_rgba(0,114,188,0.75)]"
+            }`}
           >
             <span>Book A Demo</span>
             <ArrowUpRight size={14} />
@@ -508,14 +519,24 @@ function Navigation({ pathname }: { pathname: string }) {
               <Link
                 href="/contact-sales"
                 onClick={navigate}
-                className="btn-demo-reflect relative flex min-h-12 items-center justify-center rounded-full border-[1.5px] border-[#0072bc]/35 bg-[#f0f7fe] px-4 py-3 text-sm font-extrabold text-[#005a96]"
+                aria-current={isContactUsPage ? "page" : undefined}
+                className={`btn-demo-reflect relative flex min-h-12 items-center justify-center rounded-full px-4 py-3 text-sm font-extrabold ${
+                  isContactUsPage
+                    ? "bg-gradient-to-r from-[#0072bc] to-[#0284c7] text-white shadow-[inset_0_1px_0_rgba(255,255,255,0.38),0_0_22px_rgba(0,114,188,0.45)] hover:!text-white"
+                    : "border-[1.5px] border-[#0072bc]/35 bg-[#f0f7fe] text-[#005a96]"
+                }`}
               >
-                Contact Sales
+                Contact Us
               </Link>
               <Link
                 href="/contact"
                 onClick={navigate}
-                className="btn-demo-reflect relative flex min-h-12 items-center justify-between rounded-full bg-gradient-to-r from-[#0072bc] to-[#0284c7] px-5 py-3 text-sm font-extrabold text-white shadow-[inset_0_1px_0_rgba(255,255,255,0.38),0_0_22px_rgba(0,114,188,0.45)] hover:!text-white"
+                aria-current={pathname === "/contact" ? "page" : undefined}
+                className={`btn-demo-reflect relative flex min-h-12 items-center justify-between rounded-full px-5 py-3 text-sm font-extrabold ${
+                  isContactUsPage
+                    ? "border-[1.5px] border-[#0072bc]/35 bg-[#f0f7fe] text-[#005a96]"
+                    : "bg-gradient-to-r from-[#0072bc] to-[#0284c7] text-white shadow-[inset_0_1px_0_rgba(255,255,255,0.38),0_0_22px_rgba(0,114,188,0.45)] hover:!text-white"
+                }`}
               >
                 Book A Demo
                 <ArrowUpRight size={18} />
