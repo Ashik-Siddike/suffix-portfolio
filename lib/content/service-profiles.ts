@@ -296,6 +296,84 @@ const serviceProfileOverrides: Record<string, ServiceProfileOverride> = {
       company: "Multi-Brand Retail & B2B Commerce Group",
     },
   },
+  "erp-consulting": {
+    seo: {
+      title: "ERP Consulting & Implementation Partner in Bangladesh | BPR, VAT & Migration — Suffix IT",
+      description:
+        "Suffix IT Limited delivers enterprise ERP consulting, Business Process Re-Engineering (BPR), data cleansing, Bangladesh NBR VAT/Mushak localization, and phased ERP implementation in Dhaka for manufacturing, RMG, and trading groups.",
+      keywords: [
+        "ERP consulting company in Bangladesh",
+        "ERP implementation partner Dhaka",
+        "business process reengineering BPR ERP Bangladesh",
+        "RMG and manufacturing ERP consultants Dhaka",
+        "ERP data migration and cleansing services BD",
+        "NBR VAT Mushak ERP localization Bangladesh",
+        "stalled ERP rescue and audit consultants BD",
+        "Odoo SAP Rupantar ERP advisory Bangladesh",
+        "ERP change management and UAT consulting Dhaka",
+        "Suffix IT ERP consulting",
+      ],
+      serviceType: "ERP Consulting & Implementation",
+      areaServed: ["Bangladesh", "Global"],
+    },
+    aboutCard: {
+      badge: "BPR-First ERP Delivery",
+      heading: "Fix Broken Departmental Handovers Before Writing a Single Line of ERP Configuration.",
+      description:
+        "Over half of ERP rollouts stall because teams rush into software without cleaning master data, re-engineering workflows, or planning Bangladesh NBR Mushak and Bonded Warehouse compliance. Suffix IT pairs senior functional consultants with local hypercare so your teams drop parallel Excel sheets for good.",
+      highlights: [
+        "As-Is / To-Be BPR & phased roadmaps that deliver quick Phase-1 ROI in 4–8 weeks",
+        "Pre-cutover master-data cleansing & parallel Trial Balance parity checks",
+        "Native Bangladesh NBR VAT (Mushak-6.3/6.1/9.1), VDS/TDS & B2B LC localization",
+      ],
+    },
+    faqSubtitle:
+      "Clear answers on preventing ERP failure, phased rollouts, data cleansing, NBR Mushak localization, and staff adoption.",
+    talentRoles: [
+      {
+        id: "bpr-erp-consultants",
+        title: "Principal ERP & BPR Functional Consultants",
+        summary:
+          "Mapping As-Is departmental bottlenecks across finance, commercial, procurement, and factory floors into standardized To-Be ERP blueprints and SOPs.",
+        skills: ["As-Is / To-Be BPR", "Fit-Gap Analysis", "Multi-Company CoA", "RMG & Manufacturing", "Phased Roadmaps", "TCO Advisory"],
+        deliverable: "Signed functional blueprint preventing costly mid-project scope resets.",
+      },
+      {
+        id: "vat-finance-specialists",
+        title: "NBR VAT (Mushak) & Finance Localization Leads",
+        summary:
+          "Configuring double-entry ledgers, cost centers, Mushak-6.1/6.2/6.3/9.1 registers, VDS/TDS rules, and Bonded Warehouse reconciliation for 100% statutory compliance.",
+        skills: ["NBR VAT 2012", "Mushak-6.3 / 9.1", "VDS & TDS", "B2B LC Accounting", "Bonded Warehouse", "Cost-Center GL"],
+        deliverable: "Audit-ready statutory registers with zero duplicate manual books.",
+      },
+      {
+        id: "data-migration-architects",
+        title: "ERP Data Cleansing & Integration Architects",
+        summary:
+          "Sanitizing legacy SKU masters, BOMs, dealer ledgers, and opening inventory balances while connecting biometric, POS, and banking feeds seamlessly.",
+        skills: ["Master Data Cleansing", "ETL Validation", "Opening Balance Cutover", "REST API Bridges", "Parallel Runs", "SQL Auditing"],
+        deliverable: "100% Trial Balance and physical-stock parity on Go-Live day.",
+      },
+      {
+        id: "uat-change-leads",
+        title: "Exception UAT, Training & Hypercare Leads",
+        summary:
+          "Running real-world exception UAT simulations, bilingual Bangla/English role workshops, and 3–6 month Dhaka hypercare through early month-end closings.",
+        skills: ["Exception UAT", "Bangla/EN Training", "Change Management", "Role SOP Manuals", "Month-End Hypercare", "SLA Support"],
+        deliverable: "95%+ departmental user adoption with zero parallel Excel fallback.",
+      },
+    ],
+    testimonial: {
+      headline: "Trusted by CFOs, Factory Directors & Group MDs",
+      subheadline:
+        "How manufacturing and distribution conglomerates achieve predictable, high-adoption ERP rollouts with Suffix IT.",
+      quote:
+        "We had previously abandoned an ERP project after a year of broken inventory numbers. Suffix IT started by cleaning our SKU and opening ledger data, mapped our real Mushak and factory approval flows, and got all four sister concerns live in phases without halting a single shipment.",
+      author: "Kamrul Hasan",
+      role: "Chief Financial Officer",
+      company: "Diversified Manufacturing & Trading Group, Dhaka",
+    },
+  },
 };
 
 export function getServiceProfile(service: Service): ServiceProfileOverride {
