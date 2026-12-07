@@ -920,6 +920,84 @@ const serviceProfileOverrides: Record<string, ServiceProfileOverride> = {
       company: "Export-Oriented Textile & Garments Group, Gazipur",
     },
   },
+  "it-ot-security": {
+    seo: {
+      title: "IT & OT Cybersecurity, VAPT & SCADA Security Solutions in Bangladesh — Suffix IT",
+      description:
+        "Suffix IT Limited delivers ISO 27001-certified IT & OT cybersecurity in Dhaka, Bangladesh—manual OWASP VAPT, SIEM/SOC monitoring, Fortinet/Palo Alto NGFW, IEC 62443 Purdue-model SCADA/PLC segmentation, and Bangladesh Bank compliance readiness.",
+      keywords: [
+        "cybersecurity company in Bangladesh",
+        "VAPT penetration testing service Dhaka",
+        "IT and OT security solutions Bangladesh",
+        "industrial SCADA PLC cybersecurity IEC 62443 BD",
+        "Purdue model factory network segmentation Bangladesh",
+        "ISO 27001 and Bangladesh Bank ICT security consulting",
+        "Wazuh Elastic SIEM and SOC monitoring Dhaka",
+        "Fortinet Palo Alto NGFW firewall setup Bangladesh",
+        "factory ransomware defense and OT NDR BD",
+        "Suffix IT IT and OT Security Solutions",
+      ],
+      serviceType: "IT & Operational Technology (OT) Cybersecurity",
+      areaServed: ["Bangladesh", "Global"],
+    },
+    aboutCard: {
+      badge: "ISO 27001 IT + IEC 62443 OT Defense",
+      heading: "Protect Banking Apps, Cloud Estates & Live Factory PLCs From Ransomware Crossover.",
+      description:
+        "Most vendors only understand office IT—leaving industrial SCADA and PLC networks dangerously exposed. Suffix IT combines manual OWASP/API VAPT, Zero-Trust NGFW & SIEM detection, Purdue-model IDMZ segmentation, and passive OT monitoring to defend your entire digital and physical perimeter.",
+      highlights: [
+        "Manual, PoC-verified Web, API, Mobile & Cloud VAPT with free post-fix re-testing",
+        "IEC 62443 Purdue-model IDMZ & protocol-aware Modbus/OPC-UA industrial firewalls",
+        "SIEM correlation, JIT MFA vendor access & ISO 27001 / BB ICT audit readiness",
+      ],
+    },
+    faqSubtitle:
+      "Clear answers on manual VAPT, IT vs. OT SCADA defense, ransomware containment, SIEM monitoring, and ISO 27001 / Bangladesh Bank compliance.",
+    talentRoles: [
+      {
+        id: "offensive-vapt-engineers",
+        title: "Manual VAPT & Offensive Security Engineers",
+        summary:
+          "Executing manual OWASP Top 10, API Top 10, OWASP MASVS mobile, and cloud penetration tests with reproducible PoCs and developer fix verification.",
+        skills: ["Manual VAPT", "OWASP Web / API", "Mobile MASVS", "MITRE ATT&CK", "Cloud Security", "Re-Test Certification"],
+        deliverable: "Actionable vulnerability reports accepted by enterprise & banking auditors.",
+      },
+      {
+        id: "ot-scada-architects",
+        title: "Industrial OT, SCADA & IEC 62443 Security Architects",
+        summary:
+          "Designing Purdue-model Level 3.5 IDMZs, protocol-aware DPI industrial firewalls (Modbus/TCP, PROFINET, OPC-UA), passive OT NDR, and JIT vendor access.",
+        skills: ["ISA / IEC 62443", "Purdue Model IDMZ", "Modbus / OPC-UA DPI", "Passive OT NDR", "JIT Remote Access", "PLC Backups"],
+        deliverable: "Zero-disruption plant floor isolation blocking IT-to-OT ransomware pivots.",
+      },
+      {
+        id: "siem-ngfw-engineers",
+        title: "Zero-Trust NGFW, EDR & SIEM Detection Leads",
+        summary:
+          "Deploying Fortinet/Palo Alto firewalls, east-west micro-segmentation, enterprise EDR, and centralized Wazuh/Elastic/Sentinel SIEM threat alerting.",
+        skills: ["Fortinet / Palo Alto", "Wazuh / Elastic SIEM", "Microsoft Sentinel", "EDR / XDR", "VLAN Micro-Seg", "Incident Response"],
+        deliverable: "Real-time lateral-movement detection and rapid threat containment.",
+      },
+      {
+        id: "isms-compliance-consultants",
+        title: "ISO 27001 & Bangladesh Bank Compliance Consultants",
+        summary:
+          "Bridging technical and governance gaps across ISO 27001:2022, NIST, and Bangladesh Bank Cybersecurity Framework mandates ahead of external audits.",
+        skills: ["ISO 27001:2022", "BB ICT Guidelines", "Risk Assessments", "ISMS Policies", "Access Audits", "Evidence Packs"],
+        deliverable: "Audit-ready compliance posture and verified control documentation.",
+      },
+    ],
+    testimonial: {
+      headline: "Trusted by CISOs, Banking Security Teams & Industrial Plant Heads",
+      subheadline:
+        "How regulated enterprises close VAPT findings and isolate SCADA/PLC operations safely with Suffix IT.",
+      quote:
+        "Other security firms treated our factory floor like a regular office network. Suffix IT mapped our Purdue-model IDMZ, deployed passive OT monitoring without interrupting a single PLC line, and cleared our annual VAPT and ISO 27001 audit smoothly.",
+      author: "Col. (Retd.) Ashraful Alam",
+      role: "Head of Information & Plant Security",
+      company: "Heavy Manufacturing & Power Infrastructure Group, Bangladesh",
+    },
+  },
 };
 
 export function getServiceProfile(service: Service): ServiceProfileOverride {

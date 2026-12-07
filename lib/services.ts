@@ -13,14 +13,9 @@ const additionalServiceDefinitions: { slug: string; name: string; icon: string; 
   { slug: "video-conferencing", name: "Suffix Video Conferencing", icon: "video", kind: "team", tone: "sky", headline: ["Bring your people", "into the conversation."], summary: "Discuss video conferencing and online collaboration around the way your team, customers or learners meet.", areas: ["Meeting requirements", "Participant experience", "Online collaboration", "System connections"] },
   { slug: "power-cooling", name: "Infrastructure Power & Cooling", icon: "settings", kind: "cloud", tone: "mint", headline: ["Support the systems", "your business runs on."], summary: "Discuss power and cooling requirements as part of planning and maintaining your IT infrastructure.", areas: ["Site & environment review", "Power requirements", "Cooling requirements", "Operational handover"] },
   { slug: "hospital-management", name: "Hospital Management", icon: "building-2", kind: "software", tone: "blue", headline: ["Connected information.", "Clearer hospital workflows."], summary: "Explore hospital management requirements around patient information, appointments and everyday administration.", areas: ["Patient information requirements", "Appointment workflows", "Billing requirements", "Operational reporting"] },
-  { slug: "it-ot-security", name: "IT & OT Security Solutions", icon: "shield-check", kind: "backup", tone: "blue", headline: ["Understand your environment.", "Plan its protection."], summary: "Discuss information and operational technology security needs in the context of your infrastructure and workflows.", areas: ["Environment review", "Access & network requirements", "Protection requirements", "Monitoring & response planning"] },
   { slug: "industrial-energy-monitoring", name: "Industrial Energy Monitoring", icon: "cpu", kind: "iot", tone: "mint", headline: ["Bring energy use", "into a clearer view."], summary: "Explore connected monitoring around the energy information your industrial operations need.", areas: ["Meter & device requirements", "Energy data requirements", "Monitoring views", "Alerts & reporting"] },
 ];
 const additionalServiceQuestions: Record<string, { q: string; a: string }[]> = {
-  "it-ot-security": [
-    { q: "How do you protect industrial OT networks alongside corporate IT?", a: "We enforce strict VLAN micro-segmentation, next-gen firewall policies, and encrypted VPN tunnels so SCADA/PLC networks remain isolated from public IT traffic." },
-    { q: "Do you perform vulnerability assessments and penetration testing (VAPT)?", a: "Yes. We conduct comprehensive VAPT audits, patch hardening, and continuous SIEM threat monitoring aligned with ISO 27001." },
-  ],
   "industrial-energy-monitoring": [
     { q: "Which meters and industrial protocols are supported?", a: "We support Modbus RTU/TCP, MQTT, OPC-UA, and standard digital energy meters across factories, gensets, and substations." },
     { q: "Can it generate automated tenant or department energy bills?", a: "Yes. Sub-meter consumption, peak-hour demand, and power factor data flow into automated billing and cost-center reports." },
@@ -431,6 +426,34 @@ export const serviceDetails: Service[] = [
       { q: "Do you provide Fluke cabling certification, OTDR fiber reports, and network documentation?", a: "Yes. Every structured cabling and network handover includes Fluke copper test reports, OTDR fiber-loss graphs, numbered patch-panel schedules, IP/VLAN sheets, and complete as-built topology diagrams so your team never inherits an undocumented tangle." },
       { q: "Do you offer ongoing Annual Maintenance Contracts (AMC) and 24/7 remote/on-site support?", a: "Yes. Our ISO 20000-1 managed AMC retainers include 24/7 SNMP/Prometheus device health alerts, scheduled firmware and security patching, quarterly physical server-room maintenance, and SLA-backed on-site engineers across Dhaka and industrial hubs." },
       { q: "How do we start a new office IT setup or existing network modernization?", a: "Book a physical site survey with our infrastructure architects. We inspect your floors, racks, ISP uplinks, and server workloads and deliver a clear topology diagram, transparent BOQ, and phased implementation timeline." },
+    ],
+  },
+  {
+    slug: "it-ot-security", name: "IT & OT Security Solutions", icon: "shield-check", kind: "backup", tone: "blue",
+    headline: ["Defend Corporate IT.", "Isolate Industrial OT."],
+    summary: "ISO 27001-certified IT and Operational Technology (OT) cybersecurity in Bangladesh—delivering manual OWASP VAPT, SIEM/SOC threat monitoring, Fortinet/Palo Alto NGFW, Purdue-model SCADA/PLC segmentation, and Bangladesh Bank compliance readiness.",
+    introduction: "IT & OT Security Solutions by Suffix IT Limited protects corporate networks, cloud apps, and mission-critical industrial plants (SCADA, PLCs, substations, manufacturing lines) across Bangladesh from ransomware and targeted cyber threats. Combining manual evidence-verified VAPT, Zero-Trust NGFW & SIEM monitoring, ISA/IEC 62443 Purdue-model IDMZ segmentation, and passive OT network defense, we help banks, enterprises, and factories harden both IT confidentiality and OT plant availability.",
+    outcome: "Zero IT-to-OT ransomware crossover, developer-ready VAPT remediation, and audit-ready ISO 27001 / BB ICT posture.",
+    benefits: [
+      "Manual OWASP Top 10, API & mobile VAPT with PoC evidence—not shallow automated scans",
+      "Purdue-Model IDMZ (Level 3.5) & IEC 62443 firewall segmentation isolate SCADA/PLCs safely",
+      "Passive OT Network Detection (NDR) spots threats without crashing fragile live controllers",
+      "SIEM/Wazuh/Sentinel monitoring & ISO 27001 / Bangladesh Bank Cybersecurity readiness",
+    ],
+    capabilities: [
+      { title: "Manual VAPT (Web, API, Mobile & Cloud)", text: "Uncover real business-logic flaws, authentication bypasses, and OWASP Top 10 / API Top 10 / MASVS gaps through manual penetration testing with developer-ready fix guides.", deliverables: ["Manual VAPT & PoC report", "Developer patch verification", "Re-test & closure certificate"] },
+      { title: "Industrial OT, SCADA & PLC Defense (IEC 62443)", text: "Segment factory networks using Purdue-model Zones & Conduits, protocol-aware DPI industrial firewalls (Modbus/TCP, PROFINET, OPC-UA), passive OT monitoring, and JIT MFA vendor access.", deliverables: ["Purdue IDMZ architecture", "Protocol-aware OT firewalls", "Passive OT NDR monitoring"] },
+      { title: "Zero-Trust NGFW, EDR & SIEM Threat Monitoring", text: "Deploy Fortinet/Palo Alto next-gen firewalls, east-west micro-segmentation, EDR endpoint protection, and 24/7 Wazuh/Elastic/Sentinel SIEM alerting to stop ransomware lateral movement.", deliverables: ["NGFW & zero-trust rules", "Centralized SIEM correlation", "Incident response runbooks"] },
+      { title: "ISO 27001 & Bangladesh Bank ICT Readiness", text: "Close technical and policy gaps against ISO 27001:2022, NIST, and Bangladesh Bank Cybersecurity Framework mandates—preparing clean evidence trails for external audits.", deliverables: ["ISMS gap & risk assessment", "Hardened GPO & MFA baseline", "Audit-ready evidence packs"] },
+    ],
+    questions: [
+      { q: "Why do industrial factories and power plants need specialized OT security beyond standard IT firewalls?", a: "Standard IT security prioritizes confidentiality and frequent reboots, whereas OT prioritizes plant availability—active port scans or unvetted patches can crash live PLCs and halt production. Suffix IT builds ISA/IEC 62443 Purdue-model IDMZ boundaries, protocol-aware DPI firewalls (Modbus/TCP, OPC-UA), and passive OT monitoring that protect SCADA without disrupting machinery." },
+      { q: "Is your VAPT purely automated scanning, or manual evidence-verified penetration testing?", a: "We perform manual, evidence-verified VAPT mapped to OWASP Top 10, OWASP API Top 10, OWASP MASVS (mobile), and MITRE ATT&CK—delivering reproducible Proof-of-Concept exploits, severity scoring, developer remediation code guidance, and a post-fix re-test certificate." },
+      { q: "How do you stop corporate IT ransomware from jumping onto the factory floor or SCADA network?", a: "We eliminate flat networks by placing an Industrial DMZ (Level 3.5) and stateful industrial firewalls between corporate IT and plant operations, blocking direct SMB/RDP routes, enforcing Just-in-Time MFA for OEM vendors, and maintaining air-gapped backups of PLC ladder logic and HMI projects." },
+      { q: "Do you help banks, FinTechs, and enterprises align with ISO 27001 and Bangladesh Bank Cybersecurity Guidelines?", a: "Yes. As an ISO 27001:2022 certified company ourselves, we run ISMS gap assessments, deploy technical controls (MFA, SIEM logging, VAPT remediation, encrypted backups), and prepare structured compliance documentation aligned with ISO 27001 and Bangladesh Bank ICT Security Guidelines." },
+      { q: "Which firewalls, SIEM, and endpoint security stacks do you deploy and manage?", a: "We architect and manage Fortinet FortiGate, Palo Alto, Sophos, and industrial DPI firewalls alongside Wazuh, Elastic Security, and Microsoft Sentinel SIEM platforms and enterprise EDR agents." },
+      { q: "Can you secure remote OEM maintenance access without leaving permanent VPN backdoors open?", a: "Yes. We replace risky always-on vendor VPNs with Zero-Trust, Just-in-Time (JIT) jump-host access requiring per-session MFA approval, least-privilege asset scoping, and full video/command session recording." },
+      { q: "How quickly can Suffix IT execute a VAPT audit or IT/OT security assessment?", a: "Web, API, and mobile VAPT engagements typically deliver full manual findings within 1 to 2 weeks (plus re-testing); enterprise IT/OT network architecture reviews and Purdue segmentation blueprints usually take 2 to 4 weeks." },
     ],
   },
   ...additionalServices,
