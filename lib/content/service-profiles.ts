@@ -452,6 +452,84 @@ const serviceProfileOverrides: Record<string, ServiceProfileOverride> = {
       company: "National Retail & Manufacturing Conglomerate",
     },
   },
+  "dedicated-teams": {
+    seo: {
+      title: "Dedicated Development Teams & IT Staff Augmentation in Bangladesh | ISO 27001 — Suffix IT",
+      description:
+        "Scale faster with pre-vetted senior software engineers, Flutter/Next.js developers, DevOps, AI, and QA squads from Suffix IT Limited in Dhaka, Bangladesh—embedded in 48 hours with ISO 27001 security, 100% IP ownership, and a 7-day trial.",
+      keywords: [
+        "IT staff augmentation Bangladesh",
+        "dedicated software development team Dhaka",
+        "hire remote developers in Bangladesh",
+        "offshore engineering squad Bangladesh ISO 27001",
+        "hire senior Next.js Node.js Flutter developers BD",
+        "remote DevOps and QA automation engineers Bangladesh",
+        "software team extension company Dhaka",
+        "dedicated engineering pod EU UK US overlap",
+        "risk-free trial remote software developers BD",
+        "Suffix IT dedicated teams staff augmentation",
+      ],
+      serviceType: "Dedicated Software Teams & IT Staff Augmentation",
+      areaServed: ["Bangladesh", "Global"],
+    },
+    aboutCard: {
+      badge: "48h Vetted Squad Onboarding",
+      heading: "Scale Engineering Velocity Without Recruitment Delays, EOR Headaches, or Attrition Risk.",
+      description:
+        "Hiring senior engineers locally takes months and hiring solo contractors risks IP gaps and sudden churn. Suffix IT embeds ISO 27001-governed full-stack, mobile, AI, DevOps, and QA engineers straight into your Slack, Jira, and GitHub—backed by proactive English communication, EU/UK/US overlap, and a 7-day trial.",
+      highlights: [
+        "Pre-vetted senior engineers matched in 24–48 hours with direct client interviews",
+        "Airtight Work-Made-for-Hire IP assignment, NDAs & ISO 27001 repo security",
+        "Zero local EOR, payroll, or office overhead—scale seamlessly month to month",
+      ],
+    },
+    faqSubtitle:
+      "Clear answers on 48-hour onboarding, time-zone overlap, English screening, IP protection, 7-day trials, and scaling flexibility.",
+    talentRoles: [
+      {
+        id: "senior-fullstack-pods",
+        title: "Senior Full-Stack & Microservices Developers",
+        summary:
+          "Shipping clean production code across Next.js, React, Node.js, NestJS, Java/Spring Boot, Go, Python, and PostgreSQL inside your existing Git/Jira workflow.",
+        skills: ["Next.js / React", "Node.js / NestJS", "Java / Python / Go", "PostgreSQL & Redis", "Microservices", "Code Reviews"],
+        deliverable: "Daily merged PRs with high test coverage and proactive sprint velocity.",
+      },
+      {
+        id: "mobile-squads",
+        title: "Dedicated Flutter, React Native & Native Mobile Pods",
+        summary:
+          "Accelerating Android and iOS releases with engineers experienced in 60fps UI, offline SQLite/SQLCipher sync, hardware SDKs, and store compliance.",
+        skills: ["Flutter / Dart", "React Native", "Kotlin & Swift", "Offline Sync", "OWASP MASVS", "Fastlane CI/CD"],
+        deliverable: "Predictable bi-weekly mobile releases with 99.7%+ crash-free sessions.",
+      },
+      {
+        id: "cloud-ai-specialists",
+        title: "Cloud DevOps, SRE & AI/LLM Engineers",
+        summary:
+          "Building Terraform IaC, Kubernetes clusters, zero-downtime CI/CD pipelines, and production RAG/LLM automation agents directly inside your cloud estate.",
+        skills: ["AWS / Azure / GCP", "Docker & Kubernetes", "Terraform IaC", "Python / LLM RAG", "Prometheus", "ISO 27001"],
+        deliverable: "Automated deployments, lower cloud spend, and production AI workflows.",
+      },
+      {
+        id: "qa-sdet-specialists",
+        title: "Embedded QA Automation (SDET) Specialists",
+        summary:
+          "Eliminating production regressions with automated Playwright, Cypress, Appium, API, and k6 load-testing pipelines integrated into every pull request.",
+        skills: ["Playwright / Cypress", "Appium / Maestro", "API Automation", "k6 Load Testing", "CI Quality Gates", "Bug Triage"],
+        deliverable: "Faster release confidence with automated regression safety nets.",
+      },
+    ],
+    testimonial: {
+      headline: "Trusted by Global CTOs & Engineering VPs",
+      subheadline:
+        "How scaling product teams double delivery velocity without recruitment bottlenecks using Suffix IT squads.",
+      quote:
+        "We interviewed four candidates from Suffix IT within 48 hours and embedded two senior full-stack engineers and a QA automation lead into our Jira board the following Monday. Their code discipline, English communication, and ownership feel indistinguishable from our headquarters team.",
+      author: "Daniel Lindholm",
+      role: "VP of Engineering",
+      company: "European B2B SaaS & FinTech Partner",
+    },
+  },
 };
 
 export function getServiceProfile(service: Service): ServiceProfileOverride {
