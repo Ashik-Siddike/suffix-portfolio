@@ -70,9 +70,9 @@ export const productDetails: Product[] = [
     image: "/assets/product-service/provident-fund-management.jpeg",
     badge: "Trust & Pension",
     version: "v2.1 Statutory",
-    highlightMetric: { label: "Statutory Rule", value: "100% Auto" },
-    summary: "Organise employee PF contributions, automated compound interest schedules, loan ledgers and year-end trust audit reporting.",
-    features: ["Employer & employee matching", "PF loan & repayment ledger", "Year-end interest allocation", "Statutory audit reports"],
+    highlightMetric: { label: "Trust Audit", value: "NBR Ready" },
+    summary: "Centralized Provident Fund management software for Bangladesh and global trusts—automating employee & employer contributions, NBR-recognized trust accounting, FDR profit distribution, PF loans, and exit settlements.",
+    features: ["NBR Recognized PF trust ledger", "Employee & employer matching", "FDR & bond profit distribution", "PF loans, vesting & settlements"],
   },
   {
     slug: "ecommerce",

@@ -54,11 +54,11 @@ const getHeadlineTagline = (slug: string) => {
   }
   if (slug.includes("provident")) {
     return {
-      accent: "Statutory Fund Accounting & Audit.",
-      sub: "Automated interest accrual, individual member ledgers, and audit-ready compliance.",
+      accent: "NBR Trust Accounting & PF Governance.",
+      sub: "Centralize employee & employer PF contributions, FDR investment profit splits, PF loans, vesting rules, and member exit settlements.",
       statNumber: "100%",
       statLabel: "Audit Reconciled",
-      statSub: "Immutable PF ledgers",
+      statSub: "NBR Recognized Trust Ledger",
     };
   }
   if (slug.includes("smart-pos") || slug.includes("pos")) {
