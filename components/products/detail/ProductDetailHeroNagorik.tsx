@@ -36,11 +36,11 @@ const getHeadlineTagline = (slug: string) => {
   }
   if (slug.includes("field")) {
     return {
-      accent: "Real-Time Field Telemetry & Order Sync.",
-      sub: "GPS field sales tracking, geofenced retail visits, and offline order capture.",
+      accent: "Anti-Spoof GPS & Offline Field SFA.",
+      sub: "Track field teams across 64 districts with geo-fenced attendance, offline SQLite order booking, beat planning, TA/DA claims, and live ERP sync.",
       statNumber: "100k+",
       statLabel: "Daily Field Visits",
-      statSub: "GPS-verified telemetry",
+      statSub: "Offline SQLite + Anti-Spoof GPS",
     };
   }
   if (slug.includes("e-commerce") || slug.includes("ecommerce")) {
