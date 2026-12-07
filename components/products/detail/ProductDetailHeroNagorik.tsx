@@ -25,7 +25,16 @@ interface ProductDetailHeroProps {
 }
 
 const getHeadlineTagline = (slug: string) => {
-  if (slug.includes("payroll") || slug.includes("hcm")) {
+  if (slug.includes("payroll")) {
+    return {
+      accent: "Audit-Ready Payroll, NBR Tax & BEFTN.",
+      sub: "Automate gross-to-net salaries, Income Tax Act 2023 monthly TDS, retroactive arrears, prorated festival bonuses, split cost-center GL, and 1-click bank/MFS advice.",
+      statNumber: "100%",
+      statLabel: "NBR Tax & GL Accuracy",
+      statSub: "TDS 2023, Arrears & BEFTN",
+    };
+  }
+  if (slug.includes("hcm")) {
     return {
       accent: "Zero-Error HR, Payroll & Compliance.",
       sub: "Centralize employee records, ZKTeco biometric attendance, leave & shifts, NBR TDS tax, Provident Fund, and 1-click bank/MFS disbursement.",

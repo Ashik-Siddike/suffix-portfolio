@@ -1937,10 +1937,149 @@ const consumerSurveyProfile: ProductProfile = {
   showPortfolio: false,
 };
 
+const payrollProfile: ProductProfile = {
+  seo: {
+    title: "Payroll Software in Bangladesh | NBR Income Tax Act 2023 TDS, BEFTN & ERP GL — Suffix IT",
+    description:
+      "Suffix Payroll System by Suffix IT Limited is a standalone enterprise payroll processing software in Bangladesh—automating salary formulas, Income Tax Act 2023 monthly TDS, retroactive arrear recalculations, festival bonuses, BEFTN/bank/MFS advice, split cost-center allocation, and ERP GL sync.",
+    keywords: [
+      "payroll software in Bangladesh",
+      "best salary calculation software Dhaka",
+      "NBR Income Tax Act 2023 TDS payroll software",
+      "BEFTN bank advice payroll software Bangladesh",
+      "arrear salary recalculation and festival bonus software",
+      "multi-branch cost center payroll GL integration BD",
+      "standalone enterprise payroll management system",
+      "bKash Nagad MFS salary disbursement software",
+      "digital payslip and tax certificate software Bangladesh",
+      "Suffix IT Payroll System",
+    ],
+    applicationCategory: "FinanceApplication",
+    operatingSystem: "Web, Cloud SaaS & On-Premise Server",
+  },
+  aboutText:
+    "Suffix Payroll System by Suffix IT Limited is a dedicated, finance-grade payroll processing platform built in Dhaka, Bangladesh for CFOs, accounts controllers, and payroll teams managing corporate offices, sister concerns, and multi-shift factories. It automates configurable gross-to-net salary formulas, Bangladesh Income Tax Act 2023 monthly TDS projections, retroactive arrear recalculations, prorated festival bonuses, maker-checker pay-run locking, validated BEFTN/commercial bank/MFS disbursement files, split cost-center General Ledger posting, and immutable audit trails.",
+  previewSummary:
+    "See how Suffix Payroll calculates gross-to-net salaries and Income Tax Act 2023 TDS, processes backdated arrears and festival bonuses, splits cost centers, and exports validated BEFTN bank advice in one click.",
+  pillarsSubtitle:
+    "Replace brittle Excel payroll sheets, manual arrear math, and rejected bank upload files with an audit-ready payroll engine built strictly for Bangladesh tax and financial controls.",
+  pillars: [
+    {
+      title: "Income Tax Act 2023 TDS & Dynamic Fiscal Projection",
+      desc: "Automates monthly TDS withholdings across Bangladesh's July–June fiscal year—accounting for statutory exemptions, gender/age slabs, investment rebates, and one-click annual NBR tax certificates.",
+      highlight: "100% NBR Compliant",
+    },
+    {
+      title: "Retroactive Arrear Engine & Prorated Festival Bonuses",
+      desc: "Process backdated promotions or increments without leaving the system—recomputing past Basic, Provident Fund, overtime, and proportional TDS deltas alongside prorated Eid/festival bonus runs.",
+      highlight: "Zero Excel Arrears",
+    },
+    {
+      title: "BEFTN / Bank Advice, Split Cost Centers & ERP GL Sync",
+      desc: "Export format-validated BEFTN, EBL/BRAC/City/DBBL/Prime bank advice, and bKash/Nagad files while posting split-department payroll journals directly into Rupantar ERP, Tally, SAP, or Odoo.",
+      highlight: "1-Click Bank & GL",
+    },
+  ],
+  moduleVisualOverrides: {
+    0: {
+      badge: "Formula Pay Engine",
+      card1Image: "/assets/products/card-payroll-system.jpg",
+      card1Caption: "Grade-Wise Earnings, Overtime, Loans & Custom Deductions",
+      card2Role: "Payroll & Compensation Manager",
+      card3Stat: "Zero Formula Errors",
+    },
+    1: {
+      badge: "Income Tax Act 2023",
+      card1Image: "/assets/products/product-pf-light.jpg",
+      card1Caption: "Dynamic Fiscal-Year TDS Projection & NBR Certificates",
+      card2Role: "Tax & Statutory Compliance Lead",
+      card3Stat: "100% NBR Tax Ready",
+    },
+    2: {
+      badge: "Retro Arrears & Bonus",
+      card1Image: "/assets/products/flagship-erp.jpg",
+      card1Caption: "Backdated Increment Deltas & Prorated Eid/Festival Runs",
+      card2Role: "HR Finance Specialist",
+      card3Stat: "Auto Arrear Deltas",
+    },
+    3: {
+      badge: "Maker-Checker & Audit",
+      card1Image: "/assets/products/product-hcm-light.jpg",
+      card1Caption: "Variance Review, Safe Recalculation & Immutable Logs",
+      card2Role: "Internal Auditor & Controller",
+      card3Stat: "DIFE & Audit Ready",
+    },
+    4: {
+      badge: "BEFTN, Banks & MFS",
+      card1Image: "/assets/products/card-ecommerce.jpg",
+      card1Caption: "Validated EBL/BRAC/DBBL/City Advice & bKash/Nagad",
+      card2Role: "Treasury & Disbursement Desk",
+      card3Stat: "1-Click Bank Advice",
+    },
+    5: {
+      badge: "Split Cost-Center GL",
+      card1Image: "/assets/products/rupantar-erp-suite.jpg",
+      card1Caption: "Multi-Unit Expense Splits & Direct ERP Journal Vouchers",
+      card2Role: "CFO & Chief Accountant",
+      card3Stat: "Instant GL Vouchers",
+    },
+  },
+  ecosystem: {
+    eyebrow: "Finance-Grade Standalone Payroll Engine",
+    heading: "Built for Both",
+    highlight: "Finance Controllers & Employees",
+    subtitle:
+      "Give payroll and accounts teams airtight tax accuracy, retroactive arrear automation, split cost-center GL posting, and 1-click bank disbursement—paired with self-service digital payslips.",
+    tab1Label: "Payroll, Tax & Disbursement Ops",
+    tab1Items: [
+      { title: "Flexible Multi-Company & Multi-Cycle Formulas", desc: "Configure Basic, House Rent, Medical, Conveyance, commissions, overtime, loans, and deductions across monthly, bi-weekly, or project cycles." },
+      { title: "Income Tax Act 2023 Monthly TDS Engine", desc: "Project annual taxable salary dynamically, spread remaining tax liability evenly across fiscal months, and issue NBR tax certificates." },
+      { title: "Automated Retroactive Arrear Recalculation", desc: "Enter any backdated increment or promotion effective date—the engine recalculates past deltas, PF differences, and TDS adjustments automatically." },
+      { title: "Prorated Festival & Off-Cycle Bonus Runs", desc: "Configure Eid-ul-Fitr, Eid-ul-Adha, Durga Puja, and performance bonuses with joining-date proration rules in minutes." },
+      { title: "Pre-Validated Bank Advice, BEFTN & MFS Files", desc: "Export clean corporate bank transfer sheets (EBL, BRAC, City, DBBL, Prime), BEFTN batches, and bKash/Nagad payout files without upload errors." },
+    ],
+    tab2Label: "CFO Controls, Audit & Employee Access",
+    tab2Items: [
+      { title: "Month-Over-Month Variance & Maker-Checker Lock", desc: "Spot abnormal salary jumps before payout, cancel/recalculate draft pay runs safely, and enforce multi-tier CFO sign-off before locking." },
+      { title: "Split Cost-Center & Project Salary Allocation", desc: "Split shared employees dynamically across factories, branches, or project codes (e.g., 60/40) for accurate management accounting." },
+      { title: "Direct Rupantar ERP, Tally, SAP & Odoo GL Sync", desc: "Auto-generate balanced General Ledger journal vouchers debiting salary/PF/bonus expense heads and crediting bank/tax payables." },
+      { title: "Immutable DIFE & Financial Audit Trails", desc: "Timestamp every salary revision, attendance override, tax tweak, and pay-run approval with user IDs for external audits." },
+      { title: "Encrypted Digital Payslip & Tax Card Portal", desc: "Let employees download password-protected monthly PDF payslips, PF summaries, and annual tax certificates without flooding HR." },
+    ],
+    image: "/assets/products/card-payroll-system.jpg",
+  },
+  whyChoose: [
+    { title: "Income Tax Act 2023 Native Engine", desc: "Handles Bangladesh's current statutory tax slabs, exemptions, and mid-year fiscal revisions without brittle manual Excel formulas.", tag: "NBR Tax Ready", backTag: "Statutory Compliance", backTitle: "Zero Tax Mismatches", backSub: "Auto-generates monthly TDS challan summaries, Section 108 filings, and employee tax cards.", statusTag: "100% Compliant" },
+    { title: "True Retroactive Arrear Calculation", desc: "Recalculates backdated promotions and increments cleanly across past pay periods—updating PF, overtime, and TDS projections accurately.", tag: "Auto Arrears", backTag: "Complex Payroll", backTitle: "No Excel Side-Sheets", backSub: "Produces itemized arrear breakdown sheets ready for employee payslips and audits.", statusTag: "Zero Manual Math" },
+    { title: "Zero-Rejection BEFTN & Bank Files", desc: "Validates bank account lengths and branch routing numbers before exporting EBL, BRAC, City, DBBL, Prime, BEFTN, or bKash/Nagad files.", tag: "1-Click Bank Advice", backTag: "Disbursement", backTitle: "Faster Payday Close", backSub: "Supports split cash/bank/MFS disbursements and multi-bank sister-concern payroll.", statusTag: "BEFTN & MFS Ready" },
+    { title: "Split Cost-Center & Automated GL", desc: "Eliminates manual journal voucher entry by mapping cost-center salary splits straight into Rupantar ERP, Tally, SAP, or Odoo.", tag: "ERP GL Sync", backTag: "Financial Control", backTitle: "Clean Books on Payday", backSub: "Separates Gross Salary, Employer PF, Bonus, Gratuity, and TDS liabilities cleanly.", statusTag: "Auto Journal Sync" },
+    { title: "Maker-Checker & Immutable Audits", desc: "Compare current vs. previous month variances automatically, allow safe draft recalculation, and log every override with full user history.", tag: "Audit Proof", backTag: "Governance", backTitle: "DIFE & Big-4 Ready", backSub: "Role-based confidentiality ensures payroll officers only view authorized salary grades.", statusTag: "ISO 27001 Secured" },
+    { title: "Runs Standalone or With Full HCM", desc: "Import attendance from Excel or any biometric device today—and expand effortlessly to full Rupantar HCM or SuffixPF whenever ready.", tag: "Modular Fit", backTag: "Flexible Rollout", backTitle: "Zero Forced Bloat", backSub: "Available as managed ISO 27001 Cloud SaaS or private On-Premise server in 2–3 weeks.", statusTag: "2–3 Week Go-Live" },
+  ],
+  steps: [
+    { step: "01", title: "Salary Structure, Tax Slabs & Bank Mapping", desc: "Configure pay grades, earnings/deductions, Income Tax Act 2023 rules, festival bonus templates, and corporate bank/BEFTN formats." },
+    { step: "02", title: "Attendance Feed, PF & GL Account Linking", desc: "Connect Excel/CSV or biometric attendance imports, Provident Fund deductions, split cost centers, and ERP General Ledger codes." },
+    { step: "03", title: "Parallel Shadow Payroll Verification", desc: "Run a side-by-side shadow pay cycle (including arrears and TDS checks) against your prior payroll to verify 100% penny accuracy." },
+    { step: "04", title: "Payday Go-Live & Fiscal-Year Local SLA", desc: "Launch 1-click bank disbursement, encrypted PDF payslips, and annual NBR tax updates backed by our Dhaka support engineers." },
+  ],
+  faqs: [
+    { q: "How is Suffix Payroll System different from Rupantar HCM & Payroll?", a: "Suffix Payroll System is a dedicated, finance-focused payroll engine built for organizations that want fast, audit-ready salary calculation, NBR Income Tax Act 2023 TDS, arrears, festival bonuses, BEFTN bank advice, and ERP GL posting—working standalone via Excel/biometric attendance import without forcing a full HR suite rollout (while staying 100% upgradable to Rupantar HCM anytime)." },
+    { q: "Does it automatically calculate monthly TDS under the Bangladesh Income Tax Act 2023?", a: "Yes. It projects each employee's annual taxable income across the July–June fiscal year, applies statutory exemptions and investment rebates, spreads tax evenly across remaining months, and generates annual NBR tax certificates and Section 108 summaries." },
+    { q: "How does the software handle retroactive arrear salary recalculations for backdated increments?", a: "Simply enter the new salary structure and effective backdate. The engine automatically recalculates past months, computes Basic, Provident Fund, and overtime deltas, adjusts monthly TDS proportionally, and attaches a clear arrear breakdown to the payslip." },
+    { q: "Can it process prorated Eid and festival bonuses separately or with monthly salary?", a: "Yes. Configurable festival bonus templates (Eid-ul-Fitr, Eid-ul-Adha, Durga Puja, performance bonus) apply your company's joining-date and confirmation eligibility rules automatically—either inside the monthly run or as an isolated off-cycle payout." },
+    { q: "Which Bangladeshi commercial banks, BEFTN formats, and MFS channels are supported?", a: "It generates pre-validated bulk salary advice files for major commercial banks (EBL, BRAC, City, DBBL, Prime, Standard Chartered, Islami Bank), Bangladesh Bank BEFTN batch sheets, and bKash/Nagad MFS disbursement lists." },
+    { q: "Can we split an employee's salary across multiple cost centers and sync with our accounting ERP?", a: "Yes. You can allocate an employee's salary percentage across branches, factories, or project cost centers and automatically generate balanced General Ledger journal vouchers for Rupantar ERP, Tally, SAP, Oracle, or Odoo." },
+    { q: "Can we recalculate a draft pay run before finalizing, and are overrides audited?", a: "Yes. Payroll officers can review month-over-month variance alerts and cancel/recalculate draft pay runs as needed before maker-checker lock. Once locked, every historical change and approval is preserved in an immutable audit log for DIFE and financial auditors." },
+  ],
+  teamTags: ["NBR Tax 2023 & BEFTN", "ISO 9001 & 27001"],
+  showVideoTeaser: false,
+  showPortfolio: false,
+};
+
 const productProfiles: Record<string, ProductProfile> = {
   "rupantar-erp": erpProfile,
   "rupantar-hcm": hcmProfile,
-  "payroll-system": hcmProfile,
+  "payroll-system": payrollProfile,
   "provident-fund": providentFundProfile,
   "rupantor-inventory": inventoryProfile,
   "field-force": fieldForceProfile,
