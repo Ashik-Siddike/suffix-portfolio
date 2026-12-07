@@ -374,6 +374,84 @@ const serviceProfileOverrides: Record<string, ServiceProfileOverride> = {
       company: "Diversified Manufacturing & Trading Group, Dhaka",
     },
   },
+  "system-integration": {
+    seo: {
+      title: "Enterprise System Integration & IT Consultancy in Bangladesh | API, ERP & SSO — Suffix IT",
+      description:
+        "Suffix IT Limited delivers enterprise IT consultancy and system integration in Dhaka, Bangladesh—connecting legacy ERPs, banking/MFS switches, SSO identity layers, and biometric/POS/IoT hardware via zero-data-loss API gateways and Kafka/RabbitMQ queues.",
+      keywords: [
+        "system integration company in Bangladesh",
+        "enterprise IT consultancy Dhaka",
+        "API gateway and middleware development Bangladesh",
+        "legacy ERP database integration SAP Oracle Odoo BD",
+        "zero data loss Kafka RabbitMQ integration services",
+        "biometric POS and hardware integration Bangladesh",
+        "SSO OAuth2 Keycloak Entra ID integration Dhaka",
+        "banking MFS payment switch integration Bangladesh",
+        "enterprise application integration EAI BD",
+        "Suffix IT consultancy and system integration",
+      ],
+      serviceType: "IT Consultancy & Enterprise System Integration",
+      areaServed: ["Bangladesh", "Global"],
+    },
+    aboutCard: {
+      badge: "Zero-Data-Loss EAI Architecture",
+      heading: "Unite Legacy ERPs, Cloud Apps, Banking Rails & Hardware Into One Resilient Enterprise Bus.",
+      description:
+        "Stop losing hours to manual CSV uploads and brittle database scripts that break on network blips. Suffix IT architects API Gateways, Anti-Corruption Layers, CDC sync, and RabbitMQ/Kafka Dead-Letter Queues so every order, payment, and biometric punch synchronizes reliably with full audit trails.",
+      highlights: [
+        "Idempotent Kafka/RabbitMQ queues + DLQ replay guarantee zero dropped transactions",
+        "Anti-Corruption Layers & CDC connect legacy SQL/SOAP ERPs without table locks",
+        "End-to-end OAuth2/OIDC SSO plus biometric, weighbridge, POS & Modbus bridges",
+      ],
+    },
+    faqSubtitle:
+      "Clear answers on zero-data-loss queues, legacy ERP database safety, SSO federation, hardware bridges, and SLA monitoring.",
+    talentRoles: [
+      {
+        id: "eai-middleware-architects",
+        title: "Enterprise Integration (EAI) & Middleware Architects",
+        summary:
+          "Designing decoupled API Gateways, Anti-Corruption Layers (ACL), event schemas, and idempotent message topologies across hybrid cloud and on-premise estates.",
+        skills: ["API Gateways", "Anti-Corruption Layer", "Kafka / RabbitMQ", "Dead-Letter Queues", "Circuit Breakers", "OpenAPI / GraphQL"],
+        deliverable: "Fault-tolerant integration blueprint with zero single points of failure.",
+      },
+      {
+        id: "erp-banking-integrators",
+        title: "ERP, Banking Switch & CDC Data Engineers",
+        summary:
+          "Building log-based CDC pipelines and bi-directional bridges for SAP, Oracle, Odoo, Rupantar ERP, ISO 8583 banking switches, BEFTN, and bKash/SSLCommerz.",
+        skills: ["Debezium CDC", "SAP / Oracle / Odoo", "SQL / ETL Pipelines", "bKash & SSLCommerz", "ISO 8583 / BEFTN", "Reconciliation Logs"],
+        deliverable: "Real-time multi-system financial and stock parity without legacy locks.",
+      },
+      {
+        id: "sso-security-engineers",
+        title: "Identity (SSO) & Zero-Trust API Security Leads",
+        summary:
+          "Federating Keycloak, Azure Entra ID, and Active Directory across modern and legacy apps with JWT validation, mTLS, rate limiting, and RBAC audit trails.",
+        skills: ["Keycloak / Entra ID", "OAuth 2.0 / OIDC", "mTLS & TLS 1.3", "JWT Edge Auth", "LDAP / AD Bridge", "ISO 27001"],
+        deliverable: "Unified single sign-on preserving exact user attribution across every hop.",
+      },
+      {
+        id: "hardware-bridge-engineers",
+        title: "Hardware-to-Cloud & SLA Observability Engineers",
+        summary:
+          "Integrating ZKTeco/Hikvision biometrics, POS printers, factory weighbridges, barcode/RFID scanners, and Modbus gateways with 24/7 Prometheus/Grafana alerts.",
+        skills: ["TCP/IP & RS-485", "ZKTeco / Biometrics", "Modbus / MQTT", "Prometheus & Grafana", "DLQ Monitoring", "24/7 SLA"],
+        deliverable: "Continuous live sync observability and sub-15-minute incident triage.",
+      },
+    ],
+    testimonial: {
+      headline: "Trusted by Enterprise CIOs & Infrastructure Architects",
+      subheadline:
+        "How multi-system organizations eliminate manual CSV bridges and sync failures with Suffix IT.",
+      quote:
+        "Our retail POS, legacy ERP, and online channels were constantly out of sync every time a branch network flickered. Suffix IT built a RabbitMQ event middleware with idempotency checks and live DLQ monitoring—we have processed over two million synced transactions with zero lost records.",
+      author: "Shahriar Kabir",
+      role: "Chief Information Officer (CIO)",
+      company: "National Retail & Manufacturing Conglomerate",
+    },
+  },
 };
 
 export function getServiceProfile(service: Service): ServiceProfileOverride {

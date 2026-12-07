@@ -11,7 +11,6 @@ export type Service = {
 const additionalServiceDefinitions: { slug: string; name: string; icon: string; kind: ServiceKind; tone: ServiceTone; headline: [string, string]; summary: string; areas: string[] }[] = [
   { slug: "learning-management", name: "Learning Management System", icon: "monitor", kind: "software", tone: "lavender", headline: ["Learning, organised.", "Progress, connected."], summary: "Explore learning management software around course content, learners and the training workflows your organisation needs.", areas: ["Course & content requirements", "Learner access", "Training workflows", "Progress & reporting"] },
   { slug: "video-conferencing", name: "Suffix Video Conferencing", icon: "video", kind: "team", tone: "sky", headline: ["Bring your people", "into the conversation."], summary: "Discuss video conferencing and online collaboration around the way your team, customers or learners meet.", areas: ["Meeting requirements", "Participant experience", "Online collaboration", "System connections"] },
-  { slug: "system-integration", name: "Consultancy & System Integration", icon: "layers", kind: "cloud", tone: "blue", headline: ["Separate systems.", "A connected approach."], summary: "Bring applications and infrastructure into a considered integration plan, grounded in your business requirements.", areas: ["Current-system assessment", "Integration planning", "Data & access requirements", "Implementation coordination"] },
   { slug: "power-cooling", name: "Infrastructure Power & Cooling", icon: "settings", kind: "cloud", tone: "mint", headline: ["Support the systems", "your business runs on."], summary: "Discuss power and cooling requirements as part of planning and maintaining your IT infrastructure.", areas: ["Site & environment review", "Power requirements", "Cooling requirements", "Operational handover"] },
   { slug: "hospital-management", name: "Hospital Management", icon: "building-2", kind: "software", tone: "blue", headline: ["Connected information.", "Clearer hospital workflows."], summary: "Explore hospital management requirements around patient information, appointments and everyday administration.", areas: ["Patient information requirements", "Appointment workflows", "Billing requirements", "Operational reporting"] },
   { slug: "bulk-sms", name: "Bulk SMS & WebRTC Services", icon: "message-square", kind: "team", tone: "lavender", headline: ["Managed Messaging &", "Encrypted Collaboration."], summary: "End-to-end managed transactional OTP routing, masking/non-masking SMS campaigns, and private-cloud WebRTC video conferencing operations.", areas: ["Managed OTP & Transactional SMS", "Branded Masking & Campaign Ops", "Managed WebRTC Video Rooms", "Telco SMPP & API Integration"] },
@@ -38,10 +37,6 @@ const additionalServiceQuestions: Record<string, { q: string; a: string }[]> = {
   "industrial-energy-monitoring": [
     { q: "Which meters and industrial protocols are supported?", a: "We support Modbus RTU/TCP, MQTT, OPC-UA, and standard digital energy meters across factories, gensets, and substations." },
     { q: "Can it generate automated tenant or department energy bills?", a: "Yes. Sub-meter consumption, peak-hour demand, and power factor data flow into automated billing and cost-center reports." },
-  ],
-  "system-integration": [
-    { q: "Can you integrate legacy databases or biometric hardware with modern cloud apps?", a: "Yes. We build fault-tolerant REST/GraphQL APIs, webhook bridges, and message queues connecting legacy ERPs, hardware devices, and cloud SaaS." },
-    { q: "How do you guarantee zero data loss during sync failures?", a: "We use transactional queues with idempotent retries, dead-letter alerts, and full reconciliation audit logs." },
   ],
 };
 
@@ -307,6 +302,34 @@ export const serviceDetails: Service[] = [
         q: "Who owns the code and intellectual property?",
         a: "You own 100% of all intellectual property, source code, documentation, and work product from day one. All engineers work under strict non-disclosure and IP assignment agreements.",
       },
+    ],
+  },
+  {
+    slug: "system-integration", name: "Consultancy & System Integration", icon: "layers", kind: "cloud", tone: "blue",
+    headline: ["Disconnected Silos.", "One Real-Time Enterprise Bus."],
+    summary: "Enterprise IT consultancy and system integration in Bangladesh—connecting legacy ERPs, core banking switches, biometric & POS hardware, SSO identity layers, and cloud SaaS via zero-data-loss API gateways and event queues.",
+    introduction: "Consultancy & System Integration by Suffix IT Limited unites fragmented legacy databases, ERPs (SAP, Oracle, Odoo, Rupantar), banking payment rails, and physical factory/retail hardware into one resilient enterprise bus in Dhaka, Bangladesh. Using API Gateways, Change Data Capture (CDC), RabbitMQ/Kafka message queues, Dead-Letter Queues (DLQ), and Anti-Corruption Layers (ACL), we guarantee idempotent, zero-data-loss synchronization without locking legacy tables.",
+    outcome: "Zero manual re-entry, zero dropped transactions, and full identity auditability across every connected system.",
+    benefits: [
+      "Event-driven Kafka/RabbitMQ queues + idempotency keys eliminate duplicate or dropped syncs",
+      "Anti-Corruption Layers (ACL) & CDC bridge legacy SQL/SOAP ERPs without table locking",
+      "Unified OAuth 2.0 / OIDC SSO (Keycloak, Entra ID) preserves user audit trails end-to-end",
+      "Hardware-to-cloud bridges for ZKTeco biometrics, POS terminals, barcode/RFID & Modbus IoT",
+    ],
+    capabilities: [
+      { title: "Enterprise IT Advisory & Integration Blueprinting", text: "Audit existing databases, legacy SOAP/SQL monoliths, network topologies, and security gaps to architect a decoupled integration roadmap with zero single points of failure.", deliverables: ["System & data-flow audit", "API & ACL architecture spec", "Risk & rollback playbook"] },
+      { title: "API Gateways, Middleware & Event-Driven Queues", text: "Engineer high-throughput REST/GraphQL gateways, RabbitMQ/Kafka event brokers, Dead-Letter Queues (DLQ), and circuit breakers with automated replay and monitoring.", deliverables: ["Hardened API gateway", "Idempotent message queues", "DLQ alerting & replay UI"] },
+      { title: "ERP, Banking, MFS & Legacy Database Sync", text: "Synchronize SAP, Oracle, Odoo, Rupantar ERP, ISO 8583 / local payment switches (bKash, Nagad, SSLCommerz, BEFTN), and e-commerce stores via log-based CDC and ETL.", deliverables: ["Bi-directional ERP bridges", "Banking & MFS reconciliation", "Zero-lock CDC pipelines"] },
+      { title: "SSO Identity & Hardware-to-Software Integration", text: "Implement centralized SSO (Keycloak, Azure Entra ID) alongside real-time TCP/IP and serial connectors for biometric devices, weighbridges, POS printers, and industrial sensors.", deliverables: ["OAuth2/OIDC SSO federation", "Biometric & POS SDK bridges", "24/7 SLA sync observability"] },
+    ],
+    questions: [
+      { q: "What systems can Suffix IT connect under Consultancy & System Integration?", a: "We integrate legacy ERPs (SAP, Oracle, Tally, Odoo, Rupantar ERP), core banking and payment switches (SSLCommerz, bKash, Nagad, BEFTN), e-commerce storefronts, CRMs, Active Directory/SSO providers, and physical hardware including ZKTeco/Hikvision biometrics, barcode/RFID scanners, weighbridges, and Modbus IoT gateways." },
+      { q: "How do you guarantee zero data loss when a legacy ERP or network link goes offline?", a: "We never rely on fragile direct database triggers. Instead, we decouple systems using persistent RabbitMQ or Apache Kafka message queues, unique `idempotency_key` deduplication, exponential-backoff retries, and Dead-Letter Queues (DLQ) with instant NOC alerts so failed payloads are inspected and replayed cleanly with zero lost orders or duplicate entries." },
+      { q: "How do you sync legacy ERPs or on-premise SQL databases without crashing or locking them?", a: "We deploy an Anti-Corruption Layer (ACL) paired with log-based Change Data Capture (CDC) or rate-limited proxy middleware—translating modern JSON/REST events into legacy schemas safely without heavy table-locking polling scripts." },
+      { q: "Can you unify login and security (SSO) across both modern web apps and older internal tools?", a: "Yes. We implement centralized Identity Providers (Keycloak, Microsoft Entra ID/Azure AD, or Okta) behind an API Gateway that validates OAuth 2.0 / OIDC JWT tokens at the edge and forwards authenticated user context headers downstream for clean end-to-end audit trails." },
+      { q: "Do you bridge physical hardware like biometric attendance, factory weighbridges, or POS peripherals?", a: "Yes. Our hardware-software integration engineers build reliable TCP/IP, RS-485/Modbus, BLE, and local agent connectors that push real-time biometric punch logs, weighbridge weights, and POS receipts straight into your cloud ERP." },
+      { q: "Do you provide post-deployment monitoring and SLA management for live integrations?", a: "Yes. Integration pipelines are actively monitored with Prometheus/Grafana dashboards, latency/DLQ alerts, automated reconciliation reports, and ISO 20000-1 Dhaka SLA retainers." },
+      { q: "How do we kick off an enterprise system integration engagement?", a: "We begin with a focused 1–2 week Architecture & Schema Discovery Sprint inspecting your source/target APIs, database schemas, and security perimeter—delivering an exact blueprint, timeline, and fixed milestone estimate." },
     ],
   },
   ...additionalServices,
