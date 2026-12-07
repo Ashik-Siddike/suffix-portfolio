@@ -44,9 +44,9 @@ export const productDetails: Product[] = [
     image: "/assets/products/flagship-hcm.jpg",
     badge: "Biometric & Tax",
     version: "v3.4 Cloud",
-    highlightMetric: { label: "Timeclock Sync", value: "Realtime" },
-    summary: "Keep workforce attendance, ZKTeco biometric timeclocks, statutory taxes and automated payroll organized in one unified platform.",
-    features: ["Biometric hardware sync", "Custom leave workflows", "Statutory tax engine", "Electronic bank advice export"],
+    highlightMetric: { label: "Payroll & HR", value: "ZKTeco & NBR" },
+    summary: "Integrated HCM and payroll management software for Bangladesh and global teams—automating employee records, ZKTeco biometric attendance, leave & holidays, NBR TDS tax, provident fund, and bank/MFS salary disbursement.",
+    features: ["ZKTeco & Hikvision live sync", "Shift rosters, leave & holidays", "NBR TDS & Section 108 tax engine", "1-click Bank Advice & PF sync"],
   },
   {
     slug: "rupantar-erp",

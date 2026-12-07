@@ -27,11 +27,11 @@ interface ProductDetailHeroProps {
 const getHeadlineTagline = (slug: string) => {
   if (slug.includes("payroll") || slug.includes("hcm")) {
     return {
-      accent: "Zero-Error Payroll & Compliance.",
-      sub: "Automated salary structures, statutory tax slabs, and electronic bank disbursement.",
+      accent: "Zero-Error HR, Payroll & Compliance.",
+      sub: "Centralize employee records, ZKTeco biometric attendance, leave & shifts, NBR TDS tax, Provident Fund, and 1-click bank/MFS disbursement.",
       statNumber: "10k+",
       statLabel: "Active Records / Run",
-      statSub: "Computed in < 1.2s",
+      statSub: "ZKTeco, NBR Tax & Bank Advice",
     };
   }
   if (slug.includes("field")) {

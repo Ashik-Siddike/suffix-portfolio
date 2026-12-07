@@ -2,6 +2,19 @@ import type { Product } from "./products";
 export type ProductModule = { title: string; text: string };
 type ProductContent = { lead: string; audience: string[]; modules: ProductModule[]; source?: string };
 const content: Record<string, ProductContent> = {
+  "rupantar-hcm": {
+    lead: "Simplify and automate employee records, biometric attendance, leave, holidays, payroll, tax, and provident fund in one organized HR platform.",
+    audience: ["Corporate & SME HR teams", "RMG & manufacturing compliance teams", "Finance & payroll controllers"],
+    source: "https://www.suffixit.com/products/rupantar-hcm",
+    modules: [
+      { title: "Core Employee Directory & Lifecycle", text: "Maintain centralized employee profiles, appointment letters, service books, probation reviews, promotions, increments, transfers, and full-and-final settlements in one searchable digital record." },
+      { title: "Biometric Attendance, Shifts & Overtime", text: "Pull real-time check-in/out logs via TCP/IP from ZKTeco, Hikvision, Realtime, and Virdi devices—or GPS mobile check-ins—with automated late rules, rotating factory shifts, and Bangladesh Labour Law overtime calculations." },
+      { title: "Leave, Holiday Calendar & Multi-Tier Approvals", text: "Configure earned, casual, sick, and maternity leave balances, branch-wise holiday calendars, carry-forward policies, and supervisor-to-HR approval workflows with instant mobile notifications." },
+      { title: "Automated Payroll, Salary Structures & Benefits", text: "Run zero-error gross-to-net payroll across grades, custom allowances, attendance deductions, festival bonuses, loans/advances, and multi-branch pay cycles in seconds." },
+      { title: "NBR Income Tax (TDS), Provident Fund & Gratuity", text: "Calculate monthly NBR fiscal-year TDS withholdings, rebates, Section 108 annual return statements, employee/employer Provident Fund matching, PF loans, and gratuity accrual automatically." },
+      { title: "1-Click Bank Advice, MFS & ERP GL Sync", text: "Export ready-to-upload salary disbursement files for commercial banks (EBL, BRAC, Prime, City, DBBL) and MFS channels (bKash, Nagad, Rocket) while auto-posting salary vouchers to Rupantar ERP." },
+    ],
+  },
   "payroll-system": {
     lead: "Bring the details of payroll into one connected workflow.",
     audience: ["HR & payroll teams", "Finance teams", "Multi-branch businesses"],
