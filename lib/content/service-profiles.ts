@@ -140,6 +140,84 @@ const serviceProfileOverrides: Record<string, ServiceProfileOverride> = {
     faqSubtitle:
       "Clear answers on Next.js vs. WordPress, Headless CMS editing, zero-loss SEO migrations, local payment gateways, and timelines.",
   },
+  "mobile-apps": {
+    seo: {
+      title: "Mobile App Development Company in Bangladesh | Android, iOS, Flutter & Offline — Suffix IT",
+      description:
+        "Suffix IT Limited is an ISO 27001-certified Android and iOS mobile app development company in Dhaka, Bangladesh—engineering Flutter, React Native, Kotlin, and Swift apps with offline SQLCipher sync, OWASP security, bKash/SSLCommerz payments, and Play Store/App Store launches.",
+      keywords: [
+        "mobile app development company in Bangladesh",
+        "Android and iOS app development Dhaka",
+        "Flutter app development company Bangladesh",
+        "React Native enterprise app agency BD",
+        "offline-first field mobile app development Bangladesh",
+        "fintech and bKash integrated mobile app BD",
+        "OWASP secure enterprise mobile apps Dhaka",
+        "custom mobile app outsourcing Bangladesh",
+        "Play Store and App Store publishing agency BD",
+        "Suffix IT mobile app development",
+      ],
+      serviceType: "Mobile App Development (Android & iOS)",
+      areaServed: ["Bangladesh", "Global"],
+    },
+    aboutCard: {
+      badge: "Offline-First & OWASP Secured",
+      heading: "60fps Android & iOS Apps Built for Both Flagship Phones and Rural 4G Field Networks.",
+      description:
+        "Whether launching a high-retention D2C shopping or fintech app in Flutter/React Native or a rugged offline-first field app in native Kotlin/Swift, Suffix IT engineers encrypted SQLCipher sync, idempotent bKash/card flows, and frictionless Play Store & App Store approvals.",
+      highlights: [
+        "Offline SQLite + SQLCipher AES encryption prevents data loss in zero-signal zones",
+        "OWASP MASVS security: KeyStore/Keychain, BiometricPrompt/FaceID & SSL pinning",
+        "100% ownership of source code plus your own Google Play & Apple Developer accounts",
+      ],
+    },
+    faqSubtitle:
+      "Clear answers on Flutter vs. Native, offline SQLite sync, bKash/IAP policies, OWASP security, and App Store approvals.",
+    talentRoles: [
+      {
+        id: "flutter-rn-leads",
+        title: "Senior Flutter & React Native Engineers",
+        summary:
+          "Shipping smooth 60fps cross-platform Android and iOS interfaces with native platform channels, animated UX, and shared business logic.",
+        skills: ["Flutter / Dart", "React Native", "TypeScript", "State Management", "60fps Animations", "Deep Linking"],
+        deliverable: "Dual-platform Android & iOS release from one maintainable codebase.",
+      },
+      {
+        id: "native-offline-engineers",
+        title: "Native Android (Kotlin), iOS (Swift) & Offline Sync Leads",
+        summary:
+          "Engineering resilient Room/SQLCipher offline databases, WorkManager background sync, BLE/barcode hardware links, and battery-safe GPS tracking.",
+        skills: ["Kotlin / Jetpack", "Swift / SwiftUI", "SQLite & SQLCipher", "BLE / NFC / GPS", "Play Integrity", "KeyStore / Keychain"],
+        deliverable: "Zero-crash performance across both flagship iPhones and budget Android phones.",
+      },
+      {
+        id: "mobile-backend-fintech",
+        title: "Mobile API, Push & MFS Payment Architects",
+        summary:
+          "Building idempotent bKash/Nagad/SSLCommerz/Stripe payment backends, FCM/APNs push pipelines, and real-time ERP/CRM synchronization.",
+        skills: ["Node.js / NestJS", "REST & GraphQL", "bKash & SSLCommerz", "FCM / APNs Push", "OAuth2 / Biometric", "Redis Queues"],
+        deliverable: "Zero orphan wallet transactions and sub-100ms mobile API responses.",
+      },
+      {
+        id: "mobile-qa-release",
+        title: "Mobile QA, Security & Store Release Engineers",
+        summary:
+          "Running multi-device regression suites, OWASP MASVS security checks, Fastlane CI/CD pipelines, and smooth Play Store / App Store / ABM submissions.",
+        skills: ["Fastlane CI/CD", "Appium / Maestro", "OWASP MASVS", "Firebase Crashlytics", "Play Console", "App Store Connect"],
+        deliverable: "99.7%+ crash-free sessions and compliant first-pass store approvals.",
+      },
+    ],
+    testimonial: {
+      headline: "Trusted by Product Founders & Enterprise Mobility Leaders",
+      subheadline:
+        "How organizations ship reliable Android and iOS apps for customers and nationwide field teams with Suffix IT.",
+      quote:
+        "Our previous vendor's mobile app froze on budget Android phones and lost orders whenever rural 4G dropped. Suffix IT rebuilt it with an encrypted offline SQLite engine and clean API sync—our field adoption jumped above 96% within weeks.",
+      author: "Farhana Rahman",
+      role: "Head of Digital Products & Mobility",
+      company: "National Consumer Goods & Retail Enterprise",
+    },
+  },
 };
 
 export function getServiceProfile(service: Service): ServiceProfileOverride {
