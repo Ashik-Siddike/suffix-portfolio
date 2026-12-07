@@ -9,7 +9,6 @@ export type Service = {
   questions: { q: string; a: string }[];
 };
 const additionalServiceDefinitions: { slug: string; name: string; icon: string; kind: ServiceKind; tone: ServiceTone; headline: [string, string]; summary: string; areas: string[] }[] = [
-  { slug: "learning-management", name: "Learning Management System", icon: "monitor", kind: "software", tone: "lavender", headline: ["Learning, organised.", "Progress, connected."], summary: "Explore learning management software around course content, learners and the training workflows your organisation needs.", areas: ["Course & content requirements", "Learner access", "Training workflows", "Progress & reporting"] },
   { slug: "power-cooling", name: "Infrastructure Power & Cooling", icon: "settings", kind: "cloud", tone: "mint", headline: ["Support the systems", "your business runs on."], summary: "Discuss power and cooling requirements as part of planning and maintaining your IT infrastructure.", areas: ["Site & environment review", "Power requirements", "Cooling requirements", "Operational handover"] },
   { slug: "hospital-management", name: "Hospital Management", icon: "building-2", kind: "software", tone: "blue", headline: ["Connected information.", "Clearer hospital workflows."], summary: "Explore hospital management requirements around patient information, appointments and everyday administration.", areas: ["Patient information requirements", "Appointment workflows", "Billing requirements", "Operational reporting"] },
 ];
@@ -512,6 +511,34 @@ export const serviceDetails: Service[] = [
       { q: "How many concurrent participants and breakout rooms can a session handle?", a: "Using horizontally scalable SFU (Selective Forwarding Unit) architecture on BDIX or private cloud, sessions smoothly support small board meetings, 100+ participant interactive classrooms with breakout rooms, and 1,000+ viewer live townhalls or webinars." },
       { q: "Can we embed live video conferencing directly into our LMS, hospital portal, or ERP?", a: "Yes. Clean REST APIs and iframe/WebRTC SDKs let you launch scheduled classes, doctor consultations, or HR interviews directly inside Moodle, Suffix LMS, Hospital Management, or custom web portals with automated attendance tracking." },
       { q: "How quickly can our organization launch its own branded video conferencing platform?", a: "Managed BDIX private-cloud branded deployments go live in 3 to 5 business days; full on-premise data center setups with Active Directory SSO and hybrid boardroom AV integration typically complete within 2 to 3 weeks." },
+    ],
+  },
+  {
+    slug: "learning-management", name: "Learning Management System (LMS)", icon: "monitor", kind: "software", tone: "lavender",
+    headline: ["DRM-Protected Courses.", "Measurable Learning ROI."],
+    summary: "Custom enterprise LMS, corporate training, and EdTech e-learning platform development in Bangladesh—featuring SCORM/xAPI compliance, Widevine/FairPlay anti-piracy DRM, Bangla MCQ exam proctoring, bKash/SSLCommerz enrollment, and embedded live classes.",
+    introduction: "Learning Management System (LMS) Solutions by Suffix IT Limited empowers corporations, banks, RMG groups, universities, and EdTech academies across Bangladesh to deliver structured training and monetized courses at scale. Whether deploying an enterprise SCORM/xAPI corporate academy synced with Rupantar HCM or a high-concurrency EdTech platform with Widevine/FairPlay video DRM, dynamic watermarking, Bangla/math MCQ exam proctoring, bKash/Nagad instant checkout, and embedded WebRTC live classes, we engineer fast 4G-friendly learning ecosystems with 100% ownership.",
+    outcome: "Zero Telegram video piracy, automated compliance training audits, and frictionless mobile learning across 64 districts.",
+    benefits: [
+      "Anti-piracy video security: Widevine/FairPlay DRM, screen-record blocks & user watermarking",
+      "SCORM 1.2/2004 & xAPI corporate academy synced natively with Rupantar HCM & departments",
+      "Scalable Bangla/English & math MCQ exam engine with webcam/tab-switch proctoring",
+      "Instant bKash, Nagad & SSLCommerz course checkout plus embedded WebRTC live classes",
+    ],
+    capabilities: [
+      { title: "Corporate Onboarding, SCORM/xAPI & Compliance LMS", text: "Map multi-branch company hierarchies (Division → Department → Role), assign mandatory ISO/safety/banking modules, track completion rates, and issue QR-verifiable certificates.", deliverables: ["SCORM & xAPI course player", "HRIS / Rupantar HCM sync", "Audit-ready training logs"] },
+      { title: "Anti-Piracy Video DRM & Low-Bandwidth Streaming", text: "Protect paid lectures from IDM downloaders and Telegram leaks using Google Widevine/Apple FairPlay DRM, mobile screen-capture blocks, dynamic phone/ID watermarks, and adaptive 4G HLS bitrates.", deliverables: ["Widevine & FairPlay DRM", "Dynamic user watermarking", "Adaptive 4G/offline mobile"] },
+      { title: "Bangla/Math MCQ Exams, Proctoring & Merit Lists", text: "Run concurrent high-stakes admission, BCS, or certification exams with Bangla Unicode, LaTeX math symbols, negative marking, randomized banks, webcam/tab-switch proctoring, and instant merit rankings.", deliverables: ["Timed Bangla/LaTeX exams", "Webcam & tab proctoring", "Auto merit & analytics"] },
+      { title: "Live WebRTC Classes, Moodle & bKash Monetization", text: "Embed zero-download Suffix Video Conferencing or Zoom live classes alongside automated bKash, Nagad, and SSLCommerz subscription checkouts—or customize and harden enterprise Moodle instances.", deliverables: ["Embedded live classes", "bKash / SSLCommerz checkout", "Custom or Moodle enterprise"] },
+    ],
+    questions: [
+      { q: "Who uses Suffix IT's Learning Management System (LMS) in Bangladesh?", a: "We build and deploy LMS platforms for corporate HR & bank training academies, RMG compliance and safety programs, universities and colleges, and commercial EdTech/coaching brands scaling across all 64 districts." },
+      { q: "How do you stop paid course videos from being downloaded or leaked on Telegram?", a: "Instead of vulnerable unlisted YouTube links, we implement multi-DRM encryption (Google Widevine for Web/Android and Apple FairPlay for iOS), disable mobile screen recording, enforce single-device session limits, and overlay moving dynamic watermarks displaying each learner's phone number and ID." },
+      { q: "Does the LMS support SCORM, xAPI, and corporate HRIS / Rupantar HCM integration?", a: "Yes. Corporate teams can upload standard Articulate Storyline or Adobe Captivate SCORM 1.2/2004 and xAPI packages, map department/branch reporting hierarchies, sync employee rosters automatically from Rupantar HCM, and export immutable compliance audit trails." },
+      { q: "Can it handle thousands of concurrent students taking timed Bangla MCQ exams?", a: "Yes. Our scalable exam engine supports Bangla Unicode and mathematical LaTeX notation, randomized question pools, section timers, negative marking, instant merit-list generation, and automated webcam/tab-switch proctoring reports." },
+      { q: "Does it integrate bKash, Nagad, and SSLCommerz for automated paid course enrollment?", a: "Yes. Learners pay via bKash, Nagad, Rocket, SSLCommerz, or international cards and get instant automated course access and digital invoices—eliminating manual payment verification delays." },
+      { q: "Can we run live interactive classes inside the LMS without paying per-student Zoom fees?", a: "Yes. We embed Suffix Video Conferencing (private-cloud WebRTC with automated attendance tracking and recordings) directly inside course pages—and also support Zoom or Google Meet APIs if preferred." },
+      { q: "Can you customize or manage an existing Moodle LMS instead of building from scratch?", a: "Yes. Depending on your academic or business goals, we either customize, speed-optimize, and integrate bKash/SSO onto an enterprise Moodle setup or engineer a bespoke Next.js/Flutter LMS with 100% source-code ownership." },
     ],
   },
   ...additionalServices,

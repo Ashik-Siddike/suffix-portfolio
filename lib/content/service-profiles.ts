@@ -1232,6 +1232,84 @@ const serviceProfileOverrides: Record<string, ServiceProfileOverride> = {
       company: "Leading Private Commercial Institution, Dhaka",
     },
   },
+  "learning-management": {
+    seo: {
+      title: "Learning Management System (LMS) Software in Bangladesh | Corporate, DRM & EdTech — Suffix IT",
+      description:
+        "Suffix IT Limited builds enterprise Learning Management Systems (LMS) and EdTech e-learning platforms in Dhaka, Bangladesh—with SCORM/xAPI, Widevine/FairPlay anti-piracy video DRM, Bangla MCQ proctoring, bKash/SSLCommerz checkout, and embedded live classes.",
+      keywords: [
+        "learning management system LMS Bangladesh",
+        "corporate training LMS software Dhaka",
+        "EdTech e-learning platform development Bangladesh",
+        "DRM video piracy protection LMS Bangladesh",
+        "SCORM xAPI compliant LMS software BD",
+        "Bangla MCQ online exam proctoring software",
+        "bKash SSLCommerz course selling LMS Bangladesh",
+        "Moodle enterprise partner and custom LMS Dhaka",
+        "employee onboarding and compliance LMS BD",
+        "Suffix IT Learning Management System",
+      ],
+      serviceType: "Learning Management System (LMS) & EdTech Development",
+      areaServed: ["Bangladesh", "Global"],
+    },
+    aboutCard: {
+      badge: "SCORM/xAPI + Anti-Piracy DRM LMS",
+      heading: "Scale Corporate Compliance Academies & Monetized EdTech Without Video Piracy.",
+      description:
+        "Stop losing paid course revenue to Telegram leaks and stop tracking employee training on spreadsheets. Suffix IT builds 4G-optimized web and mobile LMS platforms with Widevine/FairPlay DRM, Bangla MCQ proctoring, bKash instant enrollment, SCORM/xAPI, and embedded live classes.",
+      highlights: [
+        "Widevine/FairPlay DRM, screen-capture blocks & moving learner watermarks",
+        "SCORM/xAPI corporate hierarchies synced natively with Rupantar HCM & QR certs",
+        "Timed Bangla/math MCQ proctoring, bKash checkout & zero-install live classes",
+      ],
+    },
+    faqSubtitle:
+      "Clear answers on video DRM piracy protection, SCORM/xAPI corporate training, Bangla MCQ proctoring, bKash payments, and custom vs. Moodle builds.",
+    talentRoles: [
+      {
+        id: "lms-platform-architects",
+        title: "Enterprise LMS & SCORM / xAPI Architects",
+        summary:
+          "Engineering multi-tenant corporate academies, university portals, SCORM 1.2/2004 & xAPI players, QR certificates, and Rupantar HCM / Moodle integrations.",
+        skills: ["SCORM & xAPI", "Moodle Enterprise", "Next.js / Node.js", "HRIS / HCM Sync", "QR Certificates", "Multi-Tenant RBAC"],
+        deliverable: "Audit-ready corporate and academic LMS scaled for thousands of learners.",
+      },
+      {
+        id: "drm-video-engineers",
+        title: "Anti-Piracy Video DRM & Adaptive Streaming Leads",
+        summary:
+          "Securing paid video courses with Widevine/FairPlay multi-DRM, mobile screen-recording blocks, dynamic forensic watermarks, and 4G adaptive HLS bitrates.",
+        skills: ["Widevine & FairPlay", "Forensic Watermarks", "Adaptive HLS / CDN", "Offline App Sync", "Single-Device Lock", "Low-Bandwidth 4G"],
+        deliverable: "Zero IDM downloads and smooth 4G playback on budget Android phones.",
+      },
+      {
+        id: "exam-proctoring-engineers",
+        title: "High-Concurrency Exam & Proctoring Engineers",
+        summary:
+          "Building timed Bangla/English & LaTeX math MCQ engines with randomized question banks, webcam/tab-switch proctoring, and instant merit rankings.",
+        skills: ["Bangla & LaTeX MCQ", "Webcam Proctoring", "Tab-Switch Logs", "Redis Leaderboards", "Negative Marking", "Auto Grading"],
+        deliverable: "Cheat-resistant exams handling thousands of simultaneous test-takers.",
+      },
+      {
+        id: "edtech-payments-live",
+        title: "Live WebRTC Class & MFS Monetization Engineers",
+        summary:
+          "Integrating embedded Suffix Video Conferencing live rooms, automated attendance, coupon funnels, and instant bKash/Nagad/SSLCommerz subscriptions.",
+        skills: ["WebRTC Live Classes", "bKash & Nagad API", "SSLCommerz / Stripe", "Batch Management", "Attendance Logs", "24/7 Dhaka SLA"],
+        deliverable: "Frictionless paid enrollment with instant automated student onboarding.",
+      },
+    ],
+    testimonial: {
+      headline: "Trusted by Training Academies, Universities & Corporate HR Teams",
+      subheadline:
+        "How institutions protect course IP and scale compliance training nationwide with Suffix IT LMS.",
+      quote:
+        "Before switching to Suffix IT, our paid exam courses were being screen-recorded and resold on Telegram within days. Their DRM watermarking, Bangla MCQ engine, and automated bKash enrollment doubled our paid completion rate in one quarter.",
+      author: "Dr. Mahfuzur Rahman",
+      role: "Director of Digital Learning & Assessments",
+      company: "National Professional Training Academy, Dhaka",
+    },
+  },
 };
 
 export function getServiceProfile(service: Service): ServiceProfileOverride {
