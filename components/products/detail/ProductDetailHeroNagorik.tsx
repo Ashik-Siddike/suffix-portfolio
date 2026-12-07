@@ -79,6 +79,15 @@ const getHeadlineTagline = (slug: string) => {
       statSub: "Barcode, FIFO & Audit Ready",
     };
   }
+  if (slug.includes("hotel")) {
+    return {
+      accent: "0% Commission Booking Engine & Hotel PMS.",
+      sub: "Centralize hotel and resort reservations, visual room calendars, OTA sync, bKash/SSLCommerz deposits, restaurant folios, housekeeping, and NBR VAT night audits.",
+      statNumber: "0%",
+      statLabel: "Direct Booking Fee",
+      statSub: "PMS, OTA Sync & VAT Ready",
+    };
+  }
   if (slug.includes("erp")) {
     return {
       accent: "Unified Multi-Company Enterprise ERP.",
