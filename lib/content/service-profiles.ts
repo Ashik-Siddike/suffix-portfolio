@@ -1154,6 +1154,84 @@ const serviceProfileOverrides: Record<string, ServiceProfileOverride> = {
       company: "LEED Platinum RMG & Textile Group, Gazipur",
     },
   },
+  "video-conferencing": {
+    seo: {
+      title: "Enterprise Video Conferencing & Boardroom AV Solution in Bangladesh | Private Cloud — Suffix IT",
+      description:
+        "Suffix Video Conferencing by Suffix IT Limited delivers private-cloud, zero-download 1080p HD video conferencing, hybrid boardroom AV, and virtual classroom solutions in Dhaka, Bangladesh—replacing USD Zoom/Teams licenses with 100% data sovereignty.",
+      keywords: [
+        "enterprise video conferencing solution Bangladesh",
+        "private cloud Zoom alternative Bangladesh",
+        "boardroom AV and video conferencing Dhaka",
+        "on-premise video meeting software bank government BD",
+        "browser-based HD video conferencing Bangladesh",
+        "virtual classroom and webinar software Dhaka",
+        "self-hosted Jitsi WebRTC enterprise Bangladesh",
+        "SIP H.323 boardroom PTZ integration Dhaka",
+        "BDIX low latency video conferencing BD",
+        "Suffix Video Conferencing Suffix IT",
+      ],
+      serviceType: "Enterprise Video Conferencing & Hybrid Boardroom Solutions",
+      areaServed: ["Bangladesh", "Global"],
+    },
+    aboutCard: {
+      badge: "Sovereign BDIX & On-Premise HD",
+      heading: "Replace Recurring USD Zoom Licenses With Private-Cloud HD Meetings & Hybrid Boardrooms.",
+      description:
+        "Connect executive boards, distributed branches, classrooms, and remote clients through crisp 1080p browser audio/video without sending confidential recordings to foreign clouds. Suffix Video Conferencing combines zero-download WebRTC rooms, Active Directory SSO, local encrypted archiving, and physical boardroom AV integration.",
+      highlights: [
+        "100% browser-based 1080p HD audio/video, screen share, whiteboards & breakout rooms",
+        "On-premise or BDIX private-cloud hosting with AD/LDAP/MFA & local recordings",
+        "Turnkey boardroom PTZ camera, beamforming mic & LMS/telehealth SDK integration",
+      ],
+    },
+    faqSubtitle:
+      "Clear answers on Zoom/Teams replacement, on-premise data sovereignty, hybrid boardroom AV hardware, participant scale, and LMS embedding.",
+    talentRoles: [
+      {
+        id: "vc-platform-architects",
+        title: "Sovereign Video Conferencing & SFU Architects",
+        summary:
+          "Deploying horizontally scalable SFU clusters, local BDIX coturn TURN/STUN relays, and white-label meeting portals with adaptive 1080p HD quality.",
+        skills: ["WebRTC SFU Clusters", "BDIX / On-Premise", "1080p Adaptive HD", "Breakout & Polls", "Local Recordings", "High Concurrency"],
+        deliverable: "Zero-download branded meeting platform under 100% organizational control.",
+      },
+      {
+        id: "boardroom-av-engineers",
+        title: "Hybrid Boardroom AV & SIP/H.323 Integrators",
+        summary:
+          "Integrating PTZ tracking cameras (Logitech/Aver/Sony), Shure/Sennheiser beamforming mics, DSP echo cancellation, and legacy hardware room codecs.",
+        skills: ["PTZ Tracking Cameras", "Beamforming Mics", "AEC / DSP Audio", "4K Smart Panels", "SIP / H.323 Bridge", "Touch Control"],
+        deliverable: "One-tap executive boardrooms and senate halls with studio-clear audio.",
+      },
+      {
+        id: "vc-security-sso",
+        title: "Enterprise Security, AD SSO & Compliance Leads",
+        summary:
+          "Hardening government, bank, and enterprise meeting servers with Active Directory/LDAP SSO, MFA, waiting-room lobbies, and AES-256 local archives.",
+        skills: ["AD / LDAP / OIDC", "MFA Access", "ISO 27001", "BB Data Residency", "TLS 1.3 / DTLS", "Audit Logs"],
+        deliverable: "Compliance-ready sovereign collaboration passing strict security audits.",
+      },
+      {
+        id: "lms-telehealth-integrators",
+        title: "LMS, Telehealth & Custom Portal SDK Engineers",
+        summary:
+          "Embedding live video rooms, automated attendance logs, and lecture/consultation recording directly inside university LMS, hospital, and ERP apps.",
+        skills: ["Moodle / Canvas API", "Telehealth Embeds", "Attendance Webhooks", "Live RTMP Stream", "REST SDK", "24/7 Dhaka SLA"],
+        deliverable: "Seamless in-app virtual classrooms and remote client consultations.",
+      },
+    ],
+    testimonial: {
+      headline: "Trusted by Banks, Universities & Executive Leadership Teams",
+      subheadline:
+        "How regulated institutions cut travel and USD SaaS costs with private-cloud Suffix Video Conferencing.",
+      quote:
+        "Our board required all executive meeting recordings to stay strictly inside Bangladesh. Suffix IT deployed our branded private-cloud video conferencing with Active Directory login and upgraded our Gulshan boardroom AV—we saved 65% over annual international licenses.",
+      author: "Zafar Iqbal",
+      role: "EVP & Head of Digital Workplace",
+      company: "Leading Private Commercial Institution, Dhaka",
+    },
+  },
 };
 
 export function getServiceProfile(service: Service): ServiceProfileOverride {

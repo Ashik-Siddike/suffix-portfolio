@@ -10,7 +10,6 @@ export type Service = {
 };
 const additionalServiceDefinitions: { slug: string; name: string; icon: string; kind: ServiceKind; tone: ServiceTone; headline: [string, string]; summary: string; areas: string[] }[] = [
   { slug: "learning-management", name: "Learning Management System", icon: "monitor", kind: "software", tone: "lavender", headline: ["Learning, organised.", "Progress, connected."], summary: "Explore learning management software around course content, learners and the training workflows your organisation needs.", areas: ["Course & content requirements", "Learner access", "Training workflows", "Progress & reporting"] },
-  { slug: "video-conferencing", name: "Suffix Video Conferencing", icon: "video", kind: "team", tone: "sky", headline: ["Bring your people", "into the conversation."], summary: "Discuss video conferencing and online collaboration around the way your team, customers or learners meet.", areas: ["Meeting requirements", "Participant experience", "Online collaboration", "System connections"] },
   { slug: "power-cooling", name: "Infrastructure Power & Cooling", icon: "settings", kind: "cloud", tone: "mint", headline: ["Support the systems", "your business runs on."], summary: "Discuss power and cooling requirements as part of planning and maintaining your IT infrastructure.", areas: ["Site & environment review", "Power requirements", "Cooling requirements", "Operational handover"] },
   { slug: "hospital-management", name: "Hospital Management", icon: "building-2", kind: "software", tone: "blue", headline: ["Connected information.", "Clearer hospital workflows."], summary: "Explore hospital management requirements around patient information, appointments and everyday administration.", areas: ["Patient information requirements", "Appointment workflows", "Billing requirements", "Operational reporting"] },
 ];
@@ -485,6 +484,34 @@ export const serviceDetails: Service[] = [
       { q: "Is the platform ready for ISO 50001, USGBC LEED Green Factory, and buyer ESG Scope 1 & 2 audits?", a: "Yes. It automates Energy Baselines (EnB), Energy Performance Indicators (EnPIs), tamper-evident LEED metering logs, and GHG Protocol Scope 1 (gas/diesel) and Scope 2 (grid/solar) CO2e reports demanded by European and US buyers." },
       { q: "Can it generate automated monthly energy bills for sister concerns, departments, or commercial tenants?", a: "Yes. Sub-meter consumption, peak/off-peak tariff slabs, genset surcharges, and solar credits flow automatically into department cost centers or tenant invoices synced directly into Rupantar ERP accounting." },
       { q: "What happens if factory LAN drops or a sub-meter goes offline?", a: "Edge gateways buffer readings locally (store-and-forward) so zero historical intervals are lost, while instant meter-offline alerts notify maintenance crews immediately to prevent 'ghost data' gaps." },
+    ],
+  },
+  {
+    slug: "video-conferencing", name: "Suffix Video Conferencing", icon: "video", kind: "team", tone: "sky",
+    headline: ["Sovereign HD Meetings.", "Zero Travel Friction."],
+    summary: "Private-cloud enterprise video conferencing and hybrid boardroom solutions in Bangladesh—delivering zero-download 1080p HD browser meetings, Active Directory SSO, local encrypted recordings, and Zoom/Teams replacement with full data sovereignty.",
+    introduction: "Suffix Video Conferencing by Suffix IT Limited enables real-time live audio, 1080p HD video, screen sharing, and interactive collaboration across offices, remote teams, classrooms, and boardrooms—without paying recurring USD per-seat Zoom or Teams fees. Deployed on your own on-premise server or BDIX private cloud in Bangladesh, it guarantees 100% data residency for banks, ministries, universities, and corporations while integrating seamlessly with boardroom PTZ cameras, SIP/H.323 hardware, and LMS/ERP portals.",
+    outcome: "Crisp low-latency virtual meetings, zero overseas data leakage, and major travel and USD license savings.",
+    benefits: [
+      "100% browser-based HD audio/video & screen sharing—zero client app downloads required",
+      "Full data sovereignty on private cloud, BDIX, or internal bank/government intranets",
+      "Active Directory / LDAP / MFA login, waiting lobbies, host locks & local recordings",
+      "Seamless hybrid boardroom AV (Logitech/Aver PTZ, Shure mics) & LMS/telehealth embeds",
+    ],
+    capabilities: [
+      { title: "Branded Private-Cloud Virtual Meeting Rooms", text: "Host unlimited executive reviews, client presentations, and team standups on your own subdomain (meet.yourorg.com) with 1080p HD video, screen sharing, whiteboards, polls, and breakout rooms.", deliverables: ["White-label meeting portal", "Zero-install WebRTC browser", "Breakout rooms & polls"] },
+      { title: "Sovereign Security, AD SSO & Local Recordings", text: "Keep confidential board discussions and recordings strictly inside Bangladesh with Active Directory/LDAP/MFA authentication, waiting-room host approvals, and AES-256 local storage.", deliverables: ["AD / LDAP / OIDC SSO", "BDIX or on-premise SFU", "Encrypted local recordings"] },
+      { title: "Hybrid Boardroom AV & SIP/H.323 Bridging", text: "Integrate conference-room PTZ tracking cameras, beamforming ceiling/table mics, chairman/delegate units, DSP echo cancellation, and legacy SIP/H.323 codecs into one-tap meetings.", deliverables: ["Boardroom acoustic & AV spec", "PTZ & beamforming setup", "SIP/H.323 gateway bridge"] },
+      { title: "Virtual Classrooms, Telehealth & Portal Embedding", text: "Embed live video sessions directly into university LMS platforms (Moodle, Canvas, Suffix LMS), hospital telehealth portals, or corporate HR/interview apps with automated attendance logs.", deliverables: ["LMS & telehealth SDK embed", "Automated attendance reports", "24/7 Dhaka SLA support"] },
+    ],
+    questions: [
+      { q: "Why choose Suffix Video Conferencing over public Zoom or Microsoft Teams in Bangladesh?", a: "Public platforms bill recurring USD per-seat fees and route confidential audio/video and recordings through overseas clouds. Suffix Video Conferencing runs on your own private cloud or BDIX data center in BDT—delivering lower domestic latency, 100% data residency, zero app installs for guests, and complete control over recordings and user access." },
+      { q: "Do external clients, students, or patients need to install an app to join a meeting?", a: "No. Participants join in one click directly from Chrome, Safari, Edge, or Firefox on desktop or mobile—with adaptive 1080p HD video, crisp screen sharing, chat, and interactive whiteboards." },
+      { q: "Can banks, government ministries, and universities deploy it completely on-premise?", a: "Yes. We deploy the entire SFU media cluster, signaling server, local coturn TURN/STUN relays, and recording archive inside your private data center or secure intranet (including Active Directory/LDAP and MFA integration) so zero bytes leave your perimeter." },
+      { q: "Does Suffix Video Conferencing integrate with physical boardroom AV cameras and microphones?", a: "Yes. Our engineers integrate Logitech Rally, Aver, and Sony PTZ auto-tracking cameras, Shure/Sennheiser beamforming arrays, gooseneck delegate microphones, interactive 4K panels, and legacy SIP/H.323 hardware codecs." },
+      { q: "How many concurrent participants and breakout rooms can a session handle?", a: "Using horizontally scalable SFU (Selective Forwarding Unit) architecture on BDIX or private cloud, sessions smoothly support small board meetings, 100+ participant interactive classrooms with breakout rooms, and 1,000+ viewer live townhalls or webinars." },
+      { q: "Can we embed live video conferencing directly into our LMS, hospital portal, or ERP?", a: "Yes. Clean REST APIs and iframe/WebRTC SDKs let you launch scheduled classes, doctor consultations, or HR interviews directly inside Moodle, Suffix LMS, Hospital Management, or custom web portals with automated attendance tracking." },
+      { q: "How quickly can our organization launch its own branded video conferencing platform?", a: "Managed BDIX private-cloud branded deployments go live in 3 to 5 business days; full on-premise data center setups with Active Directory SSO and hybrid boardroom AV integration typically complete within 2 to 3 weeks." },
     ],
   },
   ...additionalServices,
