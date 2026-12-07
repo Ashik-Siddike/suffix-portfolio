@@ -70,6 +70,15 @@ const getHeadlineTagline = (slug: string) => {
       statSub: "Instant slip & cash drawer",
     };
   }
+  if (slug.includes("inventory")) {
+    return {
+      accent: "Multi-Warehouse Stock & Requisition Control.",
+      sub: "Streamline digital store requisitions, tiered approvals, barcode GRN receiving, FIFO/FEFO batch tracking, and inter-branch stock transfers.",
+      statNumber: "99.8%",
+      statLabel: "Inventory Accuracy",
+      statSub: "Barcode, FIFO & Audit Ready",
+    };
+  }
   if (slug.includes("erp")) {
     return {
       accent: "Unified Multi-Company Enterprise ERP.",
