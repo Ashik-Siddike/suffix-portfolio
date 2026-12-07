@@ -998,6 +998,84 @@ const serviceProfileOverrides: Record<string, ServiceProfileOverride> = {
       company: "Heavy Manufacturing & Power Infrastructure Group, Bangladesh",
     },
   },
+  "iot-solutions": {
+    seo: {
+      title: "Industrial IoT (IIoT) & Factory Automation Solutions in Bangladesh | Industry 4.0 — Suffix IT",
+      description:
+        "Suffix IT Limited delivers Industrial IoT (IIoT) and automation solutions in Dhaka, Bangladesh—retrofitting legacy factory machines with Modbus/OPC-UA/MQTT/LoRaWAN gateways for real-time OEE, ETP & cold-chain monitoring, and ERP integration.",
+      keywords: [
+        "industrial IoT company in Bangladesh",
+        "factory automation and Industry 4.0 Dhaka",
+        "RMG smart factory OEE IoT Bangladesh",
+        "PLC SCADA MQTT Modbus integration BD",
+        "legacy machine retrofit IIoT Bangladesh",
+        "cold chain temperature monitoring IoT Dhaka",
+        "ETP compliance IoT monitoring Bangladesh",
+        "LoRaWAN wireless sensor network factory BD",
+        "IoT to ERP ISA-95 integration Bangladesh",
+        "Suffix IT Automation and IoT Solutions",
+      ],
+      serviceType: "Industrial IoT (IIoT) & Factory Automation",
+      areaServed: ["Bangladesh", "Global"],
+    },
+    aboutCard: {
+      badge: "Industry 4.0 & Non-Invasive Retrofit",
+      heading: "Turn Legacy Machinery & Manual Shift Logs Into Automated, Real-Time Plant Intelligence.",
+      description:
+        "You don't need to replace multimillion-taka machines to build a Smart Factory. Suffix IT bridges industrial PLC/Modbus/LoRaWAN sensors directly to live OEE, ETP, cold-chain, and Rupantar ERP workflows—minimizing human error, cutting unplanned downtime, and unlocking fast ROI.",
+      highlights: [
+        "Non-invasive CT, vibration & optical retrofits keep machine warranties intact",
+        "Live second-by-second OEE, micro-stoppage detection & automated ETP/cold-chain logs",
+        "TLS 1.3 secured MQTT/OPC-UA pipelines feeding directly into Rupantar ERP & MES",
+      ],
+    },
+    faqSubtitle:
+      "Clear answers on legacy machine retrofits, supported PLC/LoRaWAN protocols, OEE ROI, cold-chain/ETP compliance, and pilot timelines.",
+    talentRoles: [
+      {
+        id: "edge-plc-engineers",
+        title: "Embedded Edge, PLC & Protocol Gateway Engineers",
+        summary:
+          "Connecting Siemens, Schneider, Delta, and Omron PLCs plus non-invasive CT/vibration/optical sensors over RS-485 Modbus, OPC-UA, MQTT, and LoRaWAN.",
+        skills: ["Modbus RTU/TCP", "OPC-UA & MQTT", "LoRaWAN Mesh", "Siemens / Delta PLC", "IP65 Edge Gateways", "Store & Forward"],
+        deliverable: "Zero-gap industrial data acquisition from legacy and modern assets.",
+      },
+      {
+        id: "oee-scada-architects",
+        title: "Smart Factory OEE & SCADA Dashboard Architects",
+        summary:
+          "Engineering live plant-floor OEE displays, micro-stoppage diagnostics, RMG ETP audit trails, and pharmaceutical cold-chain excursion alerts.",
+        skills: ["Real-Time OEE", "Custom SCADA / HMI", "Time-Series DB", "ETP Telemetry", "Cold-Chain Logs", "Predictive Alerts"],
+        deliverable: "Instant operational visibility replacing lagging paper shift sheets.",
+      },
+      {
+        id: "isa95-erp-integrators",
+        title: "ISA-95 Workflow Automation & ERP Integrators",
+        summary:
+          "Closing the loop between machine signals and business systems—streaming live production counts, scrap rates, and fault work orders straight into ERP.",
+        skills: ["ISA-95 Architecture", "Rupantar ERP / SAP", "REST & Webhooks", "Auto Work Orders", "Inventory Sync", "Kafka / MQTT"],
+        deliverable: "Automated shop-floor-to-boardroom costing and maintenance triggers.",
+      },
+      {
+        id: "iiot-security-sla",
+        title: "OT-Safe IoT Security & 24/7 Field SLA Engineers",
+        summary:
+          "Hardening wireless and cellular IoT deployments with TLS 1.3 device certificates, VLAN isolation, and responsive Dhaka hardware/software SLA care.",
+        skills: ["TLS 1.3 Device Auth", "IEC 62443 OT Safe", "4G / LoRaWAN Ops", "Remote OTA Updates", "ISO 27001", "24/7 Field SLA"],
+        deliverable: "Resilient round-the-clock industrial telemetry with rapid local support.",
+      },
+    ],
+    testimonial: {
+      headline: "Trusted by Industrial Plant Directors & Operations Heads",
+      subheadline:
+        "How factories eliminate blind downtime and manual clipboard logs with Suffix IT Automation & IoT.",
+      quote:
+        "Retrofitting our knitting and utility lines with Suffix IT's Modbus and LoRaWAN gateways exposed micro-stoppages our paper shift sheets completely missed. Within four months our line OEE climbed 14% and ETP buyer audit reporting became fully automated.",
+      author: "Engr. Moniruzzaman",
+      role: "Director of Plant Operations",
+      company: "Composite Textile & Manufacturing Plant, Savar",
+    },
+  },
 };
 
 export function getServiceProfile(service: Service): ServiceProfileOverride {
