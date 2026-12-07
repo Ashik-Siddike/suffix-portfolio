@@ -8,23 +8,6 @@ export type Service = {
   capabilities: { title: string; text: string; deliverables: string[] }[];
   questions: { q: string; a: string }[];
 };
-const additionalServiceDefinitions: { slug: string; name: string; icon: string; kind: ServiceKind; tone: ServiceTone; headline: [string, string]; summary: string; areas: string[] }[] = [
-  { slug: "power-cooling", name: "Infrastructure Power & Cooling", icon: "settings", kind: "cloud", tone: "mint", headline: ["Support the systems", "your business runs on."], summary: "Discuss power and cooling requirements as part of planning and maintaining your IT infrastructure.", areas: ["Site & environment review", "Power requirements", "Cooling requirements", "Operational handover"] },
-];
-const additionalServiceQuestions: Record<string, { q: string; a: string }[]> = {};
-
-const additionalServices: Service[] = additionalServiceDefinitions.map(item => ({
-  ...item,
-  introduction: item.summary,
-  outcome: "The right solution starts with understanding your requirements.",
-  benefits: ["Define the operational requirements", "Review the available technical approach", "Agree the delivery and support scope"],
-  capabilities: item.areas.map(title => ({ title, text: "We review " + title.toLowerCase() + " with your team and define the relevant work within the agreed project scope.", deliverables: ["Requirements review", "A practical approach", "Agreed next steps"] })),
-  questions: additionalServiceQuestions[item.slug] ?? [
-    { q: `What does ${item.name} cover?`, a: item.summary + " The exact architecture and deliverables are tailored to your operational scope." },
-    { q: "Can this integrate with our existing software and infrastructure?", a: "Yes. We assess your current applications, APIs, and security rules during discovery to ensure seamless compatibility." },
-    { q: "What post-launch support and SLA options are available?", a: "We provide flexible monthly SLA retainers covering 24/7 monitoring, security patching, and dedicated engineering support." },
-  ],
-}));
 
 export const serviceDetails: Service[] = [
   {
@@ -568,6 +551,33 @@ export const serviceDetails: Service[] = [
       { q: "Can patients download lab reports online and receive SMS notifications when reports are ready?", a: "Yes. Once a pathologist signs off a verified report, the system sends an automated SMS alert (via Suffix Bulk SMS) with a secure patient portal link and QR-verified PDF report download—plus optional telehealth consultations via Suffix Video Conferencing." },
     ],
   },
-  ...additionalServices,
+  {
+    slug: "power-cooling", name: "Infrastructure Power & Cooling", icon: "settings", kind: "cloud", tone: "mint",
+    headline: ["N+1 Precision Cooling.", "Uninterrupted Clean Power."],
+    summary: "Turnkey data center and server room power, Precision Air Conditioning (PAC), N+1 Online UPS (Vertiv/APC), intelligent PDUs, FM-200 fire suppression, and 24/7 environmental monitoring in Bangladesh.",
+    introduction: "Infrastructure Power & Cooling by Suffix IT Limited protects mission-critical server rooms, banks, telecom hubs, and data centers in Bangladesh against Dhaka's extreme 80%+ monsoon humidity, dust, voltage spikes, and load shedding. Moving facilities beyond failure-prone domestic split ACs, we engineer ASHRAE-compliant Vertiv/APC Precision Air Conditioning (PAC), N+1/2N double-conversion Online UPS with climate-controlled VRLA/Li-ion battery banks, metered PDUs, FM-200 clean-agent fire suppression, and 24/7 IoT thermal/leak telemetry.",
+    outcome: "Zero thermal throttling, zero condensation short-circuits, and tested N+1 power failover year-round.",
+    benefits: [
+      "Precision Cooling (SHR > 0.90, 45–55% RH) stops comfort-AC burnouts & monsoon condensation",
+      "N+1 / 2N Vertiv & APC Online UPS, metered PDUs & 22–25°C battery-life thermal protection",
+      "Turnkey raised floors, vapor-barrier sealing, hot/cold aisles & NFPA FM-200 / Novec 1230",
+      "24/7 rack temperature, humidity, water-leak & UPS battery SMS telemetry + quarterly AMC",
+    ],
+    capabilities: [
+      { title: "Precision Air Conditioning (PAC) & Airflow Design", text: "Calculate exact kW/BTU heat loads and deploy 24/7 continuous-duty Vertiv Liebert / APC Uniflair PAC or In-Row cooling with G4/F7 dust filtration, humidity regulation, and vapor-barrier room sealing.", deliverables: ["kW / BTU thermal sizing", "N+1 PAC / In-Row setup", "Hot/cold aisle & RH control"] },
+      { title: "N+1 / 2N Online UPS, Intelligent PDUs & Earthing", text: "Engineer pure-sine-wave double-conversion Online UPS systems, isolated clean earthing, metered/switched rack PDUs, ATS/generator sync, and temperature-controlled battery banks.", deliverables: ["N+1 / 2N UPS architecture", "Metered PDUs & clean ground", "Load-bank failover tests"] },
+      { title: "Raised Flooring, FM-200 / Novec 1230 & Leak Detection", text: "Build complete data-center white space featuring anti-static raised flooring, cable trays, NFPA-compliant clean-agent FM-200 / Novec 1230 fire suppression, and under-floor water-leak detection ropes.", deliverables: ["Anti-static raised floor", "FM-200 / Novec 1230 system", "Under-floor leak sensors"] },
+      { title: "24/7 Environmental IoT Telemetry & Preventive AMC", text: "Monitor rack hot-spots, RH%, UPS battery internal impedance, and breaker trips 24/7 via SNMP/Modbus SMS alerts—backed by quarterly load-bank drills and Dhaka AMC engineers.", deliverables: ["Live rack & UPS telemetry", "Quarterly battery/PAC AMC", "24/7 emergency Dhaka SLA"] },
+    ],
+    questions: [
+      { q: "Why do regular split 'Comfort ACs' keep failing or causing water damage in Bangladesh server rooms?", a: "Domestic split ACs are built for 8–10 hour human cooling, waste 35% capacity dehumidifying, and burn out compressors under 24/7 load. In Dhaka's 80%+ humidity, they cause either ESD static shock (< 40% RH) or dew-point condensation dripping onto live servers and PDUs. Precision Air Conditioners (PAC) maintain SHR > 0.90 dry cooling and strict 45–55% RH year-round." },
+      { q: "How does server room heat destroy UPS batteries and cause sudden blackouts during outages?", a: "VRLA UPS batteries are rated for 25°C—every 8°C to 10°C ambient heat rise cuts battery lifespan in half and risks swelling or thermal runaway. Suffix IT isolates and climate-controls battery banks at 22–25°C and performs quarterly impedance and load-bank checks so backups never fail at switchover." },
+      { q: "Which Online UPS, Precision AC, and fire suppression brands do you design and supply?", a: "We engineer and integrate genuine enterprise hardware including Vertiv (Liebert) and APC by Schneider Electric Online UPS, PAC/In-Row cooling, intelligent metered PDUs, and NFPA/UL-certified FM-200 or Novec 1230 clean-agent fire suppression systems." },
+      { q: "Do you handle complete turnkey server room build-outs under one BOQ?", a: "Yes. From site heat-load audit and vapor-barrier room sealing to anti-static raised flooring, server racks, N+1 Online UPS, PAC units, FM-200 fire suppression, and structured cabling—we manage the entire turnkey white-space handover under one accountable SLA." },
+      { q: "How do you guarantee our N+1 redundant UPS or cooling actually works during a real emergency?", a: "Redundancy on paper fails without testing. We run documented commissioning load-bank tests, ATS generator-switchover simulations, and scheduled quarterly failover drills under our preventive AMC." },
+      { q: "Can we monitor server room temperature, humidity, water leaks, and UPS battery health remotely?", a: "Yes. Our integrated DCIM/IoT environmental sensors stream live rack temperatures, relative humidity, under-floor leak ropes, door access, and UPS/PDU loads over SNMP/Modbus—triggering instant SMS and app alarms if any threshold breaches." },
+      { q: "How do we start a new server room build or upgrade an overheating existing IT room?", a: "Schedule an on-site thermal and power audit with our Dhaka infrastructure engineers. We measure current kW draw, rack hotspots, earthing resistance, and UPS load—delivering an exact sizing blueprint and turnkey BOQ." },
+    ],
+  },
 ];
 export const getService = (slug: string) => serviceDetails.find((service) => service.slug === slug);

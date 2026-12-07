@@ -1388,6 +1388,84 @@ const serviceProfileOverrides: Record<string, ServiceProfileOverride> = {
       company: "Multi-Specialty Hospital & Diagnostic Complex, Dhaka",
     },
   },
+  "power-cooling": {
+    seo: {
+      title: "Data Center Power, Precision Cooling (PAC) & Online UPS in Bangladesh — Suffix IT",
+      description:
+        "Suffix IT Limited delivers turnkey server room and data center power & precision cooling in Dhaka, Bangladesh—Vertiv/APC N+1 Online UPS, Precision AC (PAC), metered PDUs, FM-200 fire suppression, raised flooring, and 24/7 thermal telemetry.",
+      keywords: [
+        "data center precision cooling PAC Bangladesh",
+        "server room power and cooling solution Dhaka",
+        "Vertiv APC online UPS installation Bangladesh",
+        "FM-200 Novec 1230 server room fire suppression Dhaka",
+        "turnkey server room buildout raised floor Bangladesh",
+        "precision air conditioning vs comfort AC server room BD",
+        "N+1 UPS and intelligent PDU setup Dhaka",
+        "server room temperature humidity IoT monitoring BD",
+        "data center preventive AMC maintenance Bangladesh",
+        "Suffix IT Infrastructure Power and Cooling",
+      ],
+      serviceType: "Data Center & Server Room Power, Precision Cooling & Safety",
+      areaServed: ["Bangladesh", "Global"],
+    },
+    aboutCard: {
+      badge: "ASHRAE Precision Cooling & N+1 Power",
+      heading: "Engineered for Dhaka's 80% Monsoon Humidity, Grid Spikes & 24/7 Server Heat Loads.",
+      description:
+        "Stop risking server chassis condensation, burned-out split ACs, and heat-damaged UPS batteries. Suffix IT builds turnkey server rooms with Vertiv/APC Precision Air Conditioning (SHR > 0.90, 45–55% RH), tested N+1 Online UPS, metered PDUs, FM-200 fire suppression, and 24/7 environmental SMS alerts.",
+      highlights: [
+        "24/7 continuous-duty PAC units eliminate comfort-AC burnout & condensation shorts",
+        "N+1 / 2N Vertiv & APC Online UPS with 22–25°C battery protection & load-bank tests",
+        "Turnkey raised floors, FM-200 / Novec 1230 suppression & 24/7 leak/thermal telemetry",
+      ],
+    },
+    faqSubtitle:
+      "Clear answers on Precision AC vs. Comfort AC, VRLA battery heat failure, Vertiv/APC N+1 UPS, FM-200 fire safety, and preventive AMC drills.",
+    talentRoles: [
+      {
+        id: "precision-cooling-engineers",
+        title: "Precision Cooling (PAC) & Thermal Airflow Engineers",
+        summary:
+          "Sizing kW/BTU heat loads and installing continuous-duty Vertiv Liebert / APC Uniflair PACs, In-Row coolers, vapor barriers, and hot/cold aisle containment.",
+        skills: ["Vertiv / APC PAC", "kW / BTU Heat Sizing", "ASHRAE 45–55% RH", "Hot/Cold Aisles", "Vapor Sealing", "G4/F7 Filtration"],
+        deliverable: "Stable 22°C / 50% RH server environments with zero hot spots or condensation.",
+      },
+      {
+        id: "ups-power-architects",
+        title: "N+1 Online UPS, PDU & Clean Earthing Architects",
+        summary:
+          "Deploying double-conversion 3-phase and rackmount Online UPS systems, metered PDUs, isolated server earthing, ATS sync, and climate-controlled battery rooms.",
+        skills: ["Vertiv / APC UPS", "N+1 / 2N Power", "Metered PDUs", "Clean Earthing", "VRLA / Li-Ion Care", "Load-Bank Tests"],
+        deliverable: "Zero power-dip reboots and verified automatic generator/UPS switchovers.",
+      },
+      {
+        id: "whitespace-fire-engineers",
+        title: "Turnkey White-Space & FM-200 / Novec 1230 Leads",
+        summary:
+          "Executing anti-static raised flooring, enterprise rack containment, NFPA-compliant FM-200/Novec 1230 gas suppression, and under-floor water-leak detection.",
+        skills: ["FM-200 / Novec 1230", "NFPA Compliance", "Raised Flooring", "Leak Detection Rope", "Access Control", "Turnkey BOQ"],
+        deliverable: "Audit-ready, residue-free protected server room delivered under one BOQ.",
+      },
+      {
+        id: "dcim-amc-specialists",
+        title: "24/7 DCIM Environmental Telemetry & AMC Leads",
+        summary:
+          "Configuring live rack temperature, RH%, PDU load, and UPS battery impedance alerts alongside quarterly preventive maintenance and failover drills.",
+        skills: ["SNMP / Modbus DCIM", "Thermal SMS Alerts", "Battery Impedance", "Quarterly Drills", "ISO 20000-1", "24/7 Dhaka SLA"],
+        deliverable: "Early-warning anomaly detection preventing silent standby failures.",
+      },
+    ],
+    testimonial: {
+      headline: "Trusted by Banking, Telecom & Enterprise Data Center Managers",
+      subheadline:
+        "How mission-critical facilities eliminate thermal shutdowns and UPS battery failures with Suffix IT.",
+      quote:
+        "Two split ACs failed back-to-back during last summer's heatwave and ruined our UPS battery bank. Suffix IT engineered a proper N+1 Precision AC, vapor-sealed raised floor, Vertiv Online UPS, and 24/7 rack telemetry—our server room now stays rock-solid at 21°C and 50% humidity.",
+      author: "Engr. Ashfaqur Rahman",
+      role: "Head of Data Center & Facility Operations",
+      company: "Enterprise Financial & Telecom Hub, Gulshan, Dhaka",
+    },
+  },
 };
 
 export function getServiceProfile(service: Service): ServiceProfileOverride {
