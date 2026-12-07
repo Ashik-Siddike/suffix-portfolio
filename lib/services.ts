@@ -10,7 +10,6 @@ export type Service = {
 };
 const additionalServiceDefinitions: { slug: string; name: string; icon: string; kind: ServiceKind; tone: ServiceTone; headline: [string, string]; summary: string; areas: string[] }[] = [
   { slug: "power-cooling", name: "Infrastructure Power & Cooling", icon: "settings", kind: "cloud", tone: "mint", headline: ["Support the systems", "your business runs on."], summary: "Discuss power and cooling requirements as part of planning and maintaining your IT infrastructure.", areas: ["Site & environment review", "Power requirements", "Cooling requirements", "Operational handover"] },
-  { slug: "hospital-management", name: "Hospital Management", icon: "building-2", kind: "software", tone: "blue", headline: ["Connected information.", "Clearer hospital workflows."], summary: "Explore hospital management requirements around patient information, appointments and everyday administration.", areas: ["Patient information requirements", "Appointment workflows", "Billing requirements", "Operational reporting"] },
 ];
 const additionalServiceQuestions: Record<string, { q: string; a: string }[]> = {};
 
@@ -539,6 +538,34 @@ export const serviceDetails: Service[] = [
       { q: "Does it integrate bKash, Nagad, and SSLCommerz for automated paid course enrollment?", a: "Yes. Learners pay via bKash, Nagad, Rocket, SSLCommerz, or international cards and get instant automated course access and digital invoices—eliminating manual payment verification delays." },
       { q: "Can we run live interactive classes inside the LMS without paying per-student Zoom fees?", a: "Yes. We embed Suffix Video Conferencing (private-cloud WebRTC with automated attendance tracking and recordings) directly inside course pages—and also support Zoom or Google Meet APIs if preferred." },
       { q: "Can you customize or manage an existing Moodle LMS instead of building from scratch?", a: "Yes. Depending on your academic or business goals, we either customize, speed-optimize, and integrate bKash/SSO onto an enterprise Moodle setup or engineer a bespoke Next.js/Flutter LMS with 100% source-code ownership." },
+    ],
+  },
+  {
+    slug: "hospital-management", name: "Hospital Management System (HMS)", icon: "building-2", kind: "software", tone: "blue",
+    headline: ["One Patient Record.", "Zero Billing Leakage."],
+    summary: "End-to-end Hospital Management Software (HMS / HIS) and Diagnostic Center ERP in Bangladesh—unifying OPD/IPD admissions, HL7/ASTM pathology analyzer interfacing, PACS/DICOM radiology, pharmacy FEFO expiry, doctor referral commissions, and hybrid cloud/local uptime.",
+    introduction: "Hospital Management System (HMS) by Suffix IT Limited connects every clinical, diagnostic, and financial department of private hospitals, clinics, and diagnostic centers across Bangladesh on one unified patient record. From keyboard-fast morning OPD queues and consolidated IPD cabin/OT billing to direct Sysmex/Mindray/Roche lab analyzer interfacing (ASTM/HL7), PACS/DICOM imaging, FEFO pharmacy inventory, automated doctor referral commission ledgers, and hybrid local-plus-cloud resilience, we eliminate duplicate data entry and revenue leakage.",
+    outcome: "Faster morning patient flow, zero manual lab transcription errors, and 100% reconciled IPD and pharmacy revenue.",
+    benefits: [
+      "Single unified Patient ID across OPD, IPD, Pathology LIS, Radiology PACS, Pharmacy & Billing",
+      "Direct ASTM/HL7 lab analyzer interfacing (Sysmex, Mindray, Roche) stops typing mistakes",
+      "Unified IPD itemized billing, low-deposit alerts & auditable Doctor Referral (PC) ledgers",
+      "Hybrid local + cloud resilience keeps admission and pharmacy counters running offline",
+    ],
+    capabilities: [
+      { title: "OPD Appointments, IPD Admissions & EMR", text: "Manage keyboard-fast patient registration, doctor chamber tokens, cabin/ward/ICU bed maps, nursing notes, digital prescriptions, and structured discharge summaries on one EMR.", deliverables: ["Single-ID patient EMR", "OPD token & chamber queue", "IPD bed, OT & discharge flow"] },
+      { title: "Pathology LIS, Analyzer Interfacing & PACS", text: "Print sample barcodes, pull hematology/biochemistry readings directly from Sysmex, Mindray, Roche, or Erba analyzers into technician verify queues, and link DICOM X-ray/MRI/CT reports.", deliverables: ["ASTM/HL7 Lab Bridge sync", "Barcode sample & SMS alerts", "PACS / DICOM report portal"] },
+      { title: "Unified IPD Billing, bKash & Referral Commissions", text: "Aggregate cabin rent, OT consumables, nursing, pharmacy, and lab charges dynamically onto one IPD bill with advance-deposit alerts, bKash/card checkout, and transparent doctor referral (PC) ledgers.", deliverables: ["Itemized IPD & due billing", "Automated doctor PC ledger", "Rupantar ERP GL accounting"] },
+      { title: "In-House Pharmacy POS, FEFO Expiry & Hybrid Sync", text: "Track strip-to-box medicine units, flag 3–6 month short-expiry batches early, deduct stock live from OPD/IPD prescriptions, and keep counters running locally during internet hiccups.", deliverables: ["FEFO expiry & batch alerts", "Strip/box POS inventory", "Hybrid local + cloud sync"] },
+    ],
+    questions: [
+      { q: "What healthcare facilities use Suffix IT's Hospital Management System (HMS) in Bangladesh?", a: "Our modular HMS & Diagnostic ERP is engineered for multi-specialty private hospitals, specialized clinics, high-volume diagnostic centers, and multi-branch healthcare networks across Dhaka and Bangladesh." },
+      { q: "Do reception, lab, pharmacy, and accounts staff have to re-type patient names in separate modules?", a: "Never. Every patient receives one unified Patient ID at registration—automatically carrying demographics, doctor orders, lab samples, pharmacy indents, and itemized billing across every department without redundant typing." },
+      { q: "Can the LIS interface directly with our Sysmex, Mindray, Roche, or Erba pathology analyzers?", a: "Yes. Our local Lab Bridge connects uni-directionally or bi-directionally via ASTM/HL7 protocols (and serial parsers) to pull barcode-matched results directly into the technician's verify-and-sign inbox, eliminating dangerous manual transcription errors." },
+      { q: "How does it handle complex IPD billing, advance deposits, and doctor referral commissions (PC)?", a: "Every cabin charge, OT consumable, doctor visit, lab test, and pharmacy indent posts automatically to the patient's live IPD ledger with low-deposit warnings. Simultaneously, configurable doctor referral commission (PC) rules generate clean, auditable weekly or monthly payout statements with zero revenue leakage." },
+      { q: "Does the pharmacy module manage strip/box units and short-expiry medicine alerts?", a: "Yes. It handles box-to-strip-to-tablet conversions, enforces FEFO batch dispensing, alerts procurement 3 to 6 months before batch expiry, and links every pharmacy sale directly to OPD receipts or IPD bills." },
+      { q: "What happens during morning rush hours if our hospital's internet connection drops?", a: "We offer Hybrid Local + Cloud deployment—keeping an on-premise server inside your hospital so OPD billing, emergency admissions, lab barcodes, and pharmacy dispensing never stall during ISP drops, while syncing executive dashboards securely to the cloud." },
+      { q: "Can patients download lab reports online and receive SMS notifications when reports are ready?", a: "Yes. Once a pathologist signs off a verified report, the system sends an automated SMS alert (via Suffix Bulk SMS) with a secure patient portal link and QR-verified PDF report download—plus optional telehealth consultations via Suffix Video Conferencing." },
     ],
   },
   ...additionalServices,

@@ -1310,6 +1310,84 @@ const serviceProfileOverrides: Record<string, ServiceProfileOverride> = {
       company: "National Professional Training Academy, Dhaka",
     },
   },
+  "hospital-management": {
+    seo: {
+      title: "Hospital Management Software (HMS) & Diagnostic ERP in Bangladesh | OPD, IPD & LIS — Suffix IT",
+      description:
+        "Hospital Management System (HMS / HIS) by Suffix IT Limited unites OPD/IPD EMR, ASTM/HL7 pathology lab analyzer interfacing, PACS/DICOM radiology, FEFO pharmacy POS, doctor referral commissions, and hybrid cloud/local uptime for hospitals and diagnostic centers in Bangladesh.",
+      keywords: [
+        "hospital management software in Bangladesh",
+        "diagnostic center management software Dhaka",
+        "HMS HIS ERP software Bangladesh",
+        "pathology LIS lab analyzer interface ASTM HL7 BD",
+        "OPD IPD hospital billing software Bangladesh",
+        "doctor referral commission PC software diagnostic BD",
+        "hospital pharmacy expiry FEFO POS software Dhaka",
+        "PACS DICOM radiology EMR software Bangladesh",
+        "hybrid offline hospital management system BD",
+        "Suffix IT Hospital Management System",
+      ],
+      serviceType: "Hospital Management System (HMS) & Diagnostic ERP",
+      areaServed: ["Bangladesh", "Global"],
+    },
+    aboutCard: {
+      badge: "Unified EMR, LIS & Hybrid Uptime",
+      heading: "Connect OPD, IPD, Lab Analyzers & Pharmacy on One Patient Record—Even Offline.",
+      description:
+        "Replace disconnected billing, manual lab typing errors, and chaotic discharge reconciliations. Suffix IT's Hospital & Diagnostic ERP runs keyboard-fast morning queues, direct Sysmex/Mindray/Roche analyzer interfacing, automated doctor referral ledgers, and FEFO pharmacy control on hybrid local + cloud servers.",
+      highlights: [
+        "Single Patient ID eliminates duplicate data entry from reception to discharge",
+        "Direct ASTM/HL7 lab analyzer bridge + PACS/DICOM & QR-verified online reports",
+        "Live itemized IPD ledgers, doctor PC commission auditing & FEFO pharmacy POS",
+      ],
+    },
+    faqSubtitle:
+      "Clear answers on single-ID EMR flow, Sysmex/Mindray lab analyzer interfacing, IPD billing, doctor PC commissions, pharmacy expiry, and hybrid offline uptime.",
+    talentRoles: [
+      {
+        id: "his-clinical-architects",
+        title: "Clinical EMR, OPD & IPD Workflow Architects",
+        summary:
+          "Engineering keyboard-fast registration, doctor chamber queues, ICU/cabin bed maps, digital prescriptions, and unified Patient ID EMR records.",
+        skills: ["OPD / IPD EMR", "Token & Queue UX", "ICU / OT Scheduling", "Discharge Summaries", "Bangla/EN Reports", "RBAC Privacy"],
+        deliverable: "Frictionless morning rush-hour workflows with zero duplicate typing.",
+      },
+      {
+        id: "lis-pacs-integrators",
+        title: "Pathology LIS, Analyzer Bridge & PACS Engineers",
+        summary:
+          "Connecting Sysmex, Mindray, Roche, and Erba analyzers via ASTM/HL7 alongside barcode sample tracking, pathologist verification, and DICOM imaging.",
+        skills: ["ASTM / HL7 Bridge", "Sysmex / Mindray / Roche", "Barcode LIS", "PACS / DICOM", "QR PDF Reports", "SMS Report Alerts"],
+        deliverable: "Zero manual decimal transcription errors and faster lab turnaround.",
+      },
+      {
+        id: "healthcare-finance-leads",
+        title: "Hospital Billing, Referral (PC) & Pharmacy Leads",
+        summary:
+          "Automating consolidated IPD ledgers, advance-deposit alerts, auditable doctor referral commission ledgers, FEFO pharmacy POS, and Rupantar ERP GL sync.",
+        skills: ["Itemized IPD Billing", "Doctor PC Ledgers", "FEFO Pharmacy POS", "bKash / Card Split", "Rupantar ERP GL", "Audit Trails"],
+        deliverable: "100% revenue capture across cabins, diagnostics, and dispensaries.",
+      },
+      {
+        id: "hybrid-health-infra",
+        title: "Hybrid Local/Cloud & ISO 27001 Healthcare Engineers",
+        summary:
+          "Deploying resilient on-premise hospital servers synced to private cloud backups so clinical counters never halt during internet or power drops.",
+        skills: ["Hybrid Local + Cloud", "Encrypted Patient Data", "ISO 27001", "Automated Backups", "Telehealth Embed", "24/7 Dhaka SLA"],
+        deliverable: "Non-stop 24/7 hospital continuity backed by rapid Dhaka SLA support.",
+      },
+    ],
+    testimonial: {
+      headline: "Trusted by Hospital Directors & Diagnostic Center Owners",
+      subheadline:
+        "How healthcare institutions cut discharge delays and eliminate lab/billing leakage with Suffix IT HMS.",
+      quote:
+        "Connecting our biochemistry and hematology analyzers directly into Suffix IT's barcode LIS eliminated manual typing errors completely. Our IPD discharge time dropped from two hours to ten minutes, and every pharmacy and doctor referral taka is now reconciled automatically.",
+      author: "Dr. Syed Tariqul Alam",
+      role: "Managing Director",
+      company: "Multi-Specialty Hospital & Diagnostic Complex, Dhaka",
+    },
+  },
 };
 
 export function getServiceProfile(service: Service): ServiceProfileOverride {
