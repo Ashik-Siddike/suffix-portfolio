@@ -121,6 +121,7 @@ export default function Footer() {
               <li><Link href="/products/field-force">Field Force</Link></li>
               <li><Link href="/products/odms">Order &amp; Distributor</Link></li>
               <li><Link href="/products/smart-pos">Smart POS &amp; Billing</Link></li>
+              <li><Link href="/products/bulk-sms-meeting">Bulk SMS &amp; WebRTC</Link></li>
               <li><Link href="/products/call-center-software">EzyComm Call Center</Link></li>
               <li><Link href="/services/video-conferencing">Video Conferencing</Link></li>
               <li className="pt-0.5">
@@ -165,6 +166,8 @@ export default function Footer() {
               <li><Link href="/services/storage-backup">Storage &amp; Backup</Link></li>
               <li><Link href="/services/system-integration">System Integration</Link></li>
               <li><Link href="/services/dedicated-teams">BPO &amp; Staffing</Link></li>
+              <li><Link href="/services/bulk-sms">Bulk SMS &amp; WebRTC Services</Link></li>
+              <li><Link href="/services/call-center-services">Call Center &amp; Voice Services</Link></li>
               <li className="pt-0.5">
                 <Link href="/services" className="!text-sky-300 hover:!text-white !font-semibold inline-flex items-center gap-1">
                   View more services <span aria-hidden="true">&rarr;</span>

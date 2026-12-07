@@ -209,7 +209,7 @@ export default function ProductExplorer() {
           </div>
 
           <div className="flex flex-col gap-4 lg:ml-auto lg:items-end">
-            <p className="max-w-[480px] text-[14.5px] sm:text-[15px] leading-[1.8] text-[#1e293b] font-medium text-justify">
+            <p className="max-w-[480px] text-[14.5px] sm:text-[15px] leading-[1.8] text-[#1e293b] font-medium text-left">
               Every platform in the Suffix IT suite features production-grade web, mobile, and API
               foundations—organized across Enterprise Software, Telecom, Sales &amp; Distribution, and Customised Solutions.
             </p>

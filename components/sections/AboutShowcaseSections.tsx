@@ -1,20 +1,24 @@
 "use client";
 
-import React from "react";
+import React, { useEffect, useRef, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
-import { motion, useReducedMotion } from "motion/react";
+import { motion, useInView, useReducedMotion } from "motion/react";
 import {
+  Activity,
   ArrowUpRight,
-  Award,
+  Building2,
+  CalendarRange,
   CheckCircle2,
-  CircleDot,
+  Compass,
   Cpu,
   Layers3,
-  MoveUpRight,
   Quote,
+  ShieldCheck,
   Smartphone,
   Sparkles,
+  Target,
+  Users,
 } from "lucide-react";
 import {
   about,
@@ -23,7 +27,7 @@ import {
   trustedStats,
 } from "@/lib/about";
 
-const easeOutLuxury = [0.22, 1, 0.36, 1] as const;
+const easeOutLuxury = [0.16, 1, 0.3, 1] as const;
 
 const pillarIcons = {
   layers: Layers3,
@@ -32,82 +36,336 @@ const pillarIcons = {
   cpu: Cpu,
 } as const;
 
+/* ─────────────────────────────────────────────────────────────────────────────
+   Helper: Animated Numeric Counter for Trusted Metrics
+   Parses values like "9+ Years", "50+", "99.9%", "3 ISO" smoothly on viewport entry
+   ───────────────────────────────────────────────────────────────────────────── */
+function AnimatedMetricValue({ value }: { value: string }) {
+  const ref = useRef<HTMLSpanElement>(null);
+  const isInView = useInView(ref, { once: true, amount: 0.4 });
+  const prefersReduced = useReducedMotion();
+  const [display, setDisplay] = useState(value);
+
+  useEffect(() => {
+    if (!isInView || prefersReduced) return;
+
+    const match = value.match(/^(\d+(?:\.\d+)?)(.*)$/);
+    if (!match) return;
+
+    const target = parseFloat(match[1]);
+    const suffix = match[2] ?? "";
+    const decimals = match[1].includes(".") ? match[1].split(".")[1].length : 0;
+    const duration = 1250;
+    let rafId = 0;
+    const start = performance.now();
+
+    const tick = (now: number) => {
+      const t = Math.min(1, (now - start) / duration);
+      const eased = 1 - Math.pow(1 - t, 3);
+      const current = target * eased;
+      const formatted =
+        decimals > 0 ? current.toFixed(decimals) : String(Math.round(current));
+      setDisplay(`${formatted}${suffix}`);
+      if (t < 1) {
+        rafId = requestAnimationFrame(tick);
+      } else {
+        setDisplay(value);
+      }
+    };
+
+    rafId = requestAnimationFrame(tick);
+    return () => cancelAnimationFrame(rafId);
+  }, [isInView, prefersReduced, value]);
+
+  return (
+    <span ref={ref} className="tabular-nums">
+      {prefersReduced ? value : display}
+    </span>
+  );
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   Helper: Interactive Pointer-Tracking Spotlight Wrapper
+   ───────────────────────────────────────────────────────────────────────────── */
+function SpotlightSurface({
+  children,
+  className = "",
+  spotlightColor = "rgba(0, 114, 188, 0.12)",
+  style,
+}: {
+  children: React.ReactNode;
+  className?: string;
+  spotlightColor?: string;
+  style?: React.CSSProperties;
+}) {
+  const ref = useRef<HTMLDivElement>(null);
+  const [pos, setPos] = useState({ x: 50, y: 50, active: false });
+
+  const handleMove = (e: React.PointerEvent<HTMLDivElement>) => {
+    if (e.pointerType !== "mouse" || !ref.current) return;
+    const rect = ref.current.getBoundingClientRect();
+    setPos({
+      x: ((e.clientX - rect.left) / rect.width) * 100,
+      y: ((e.clientY - rect.top) / rect.height) * 100,
+      active: true,
+    });
+  };
+
+  return (
+    <div
+      ref={ref}
+      onPointerMove={handleMove}
+      onPointerLeave={() => setPos((p) => ({ ...p, active: false }))}
+      style={style}
+      className={`relative overflow-hidden ${className}`}
+    >
+      <span
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-0 transition-opacity duration-300"
+        style={{
+          opacity: pos.active ? 1 : 0,
+          background: `radial-gradient(420px circle at ${pos.x}% ${pos.y}%, ${spotlightColor}, transparent 70%)`,
+        }}
+      />
+      {children}
+    </div>
+  );
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   1. STORY JOURNEY MILESTONES + EDITORIAL VISION & MISSION (Light + Deep Navy Contrast)
+   ───────────────────────────────────────────────────────────────────────────── */
+const journeyMilestones = [
+  { year: "2017", label: "Founded in Dhaka", note: "Started with enterprise software & ICT engineering" },
+  { year: "2019", label: "Rupantar Product Suite", note: "Launched ERP, HCM, Payroll & Field Force platforms" },
+  { year: "2022", label: "ISO Triple Certified", note: "ISO 9001, ISO 27001 & ISO 20000-1 standards" },
+  { year: "Now", label: "AI, IoT & Global Scale", note: "Enterprise AI agents, industrial telemetry & cloud" },
+];
+
 export function AboutVisionMissionSection() {
   const prefersReduced = useReducedMotion();
 
   return (
-    <div
-      id="our-vision"
-      className="mt-14 grid grid-cols-1 md:grid-cols-2 gap-6 scroll-mt-24"
-    >
-      <motion.article
-        initial={
-          prefersReduced
-            ? { opacity: 1 }
-            : { opacity: 0, y: 26, scale: 0.96, filter: "blur(6px)" }
-        }
-        whileInView={{ opacity: 1, y: 0, scale: 1, filter: "blur(0px)" }}
+    <div id="our-vision" className="mt-12 md:mt-16 scroll-mt-24 space-y-8 md:space-y-10">
+      {/* Horizontal Architectural Journey Timeline Strip */}
+      <motion.div
+        initial={prefersReduced ? { opacity: 1 } : { opacity: 0, y: 20 }}
+        whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true, amount: 0.2 }}
         transition={{ duration: 0.65, ease: easeOutLuxury }}
-        whileHover={prefersReduced ? undefined : { y: -5 }}
-        className="group relative overflow-hidden rounded-[28px] border border-[#0072bc]/18 bg-gradient-to-br from-[#eaf3fc] via-white to-[#f4f9ff] p-7 sm:p-9 shadow-[0_18px_44px_-18px_rgba(0,114,188,0.2)] transition-[border-color,box-shadow] duration-300 hover:border-[#0072bc]/40 hover:shadow-[0_24px_54px_-16px_rgba(0,114,188,0.28)]"
+        className="relative overflow-hidden rounded-[26px] border border-[#d4e5f7] bg-gradient-to-br from-[#f6faff] via-white to-[#edf6ff] p-6 sm:p-7 shadow-[0_18px_44px_-22px_rgba(0,114,188,0.20)]"
       >
-        <span
+        {/* Subtle horizontal timeline connector line on desktop */}
+        <div
           aria-hidden="true"
-          className="pointer-events-none absolute -inset-y-6 -left-1/2 w-1/2 -skew-x-12 bg-gradient-to-r from-transparent via-white/75 to-transparent opacity-0 transition-all duration-700 group-hover:left-[125%] group-hover:opacity-100"
+          className="pointer-events-none absolute left-10 right-10 top-[39px] hidden h-[2px] bg-gradient-to-r from-[#0072bc]/25 via-[#38bdf8]/45 to-[#0072bc]/25 lg:block"
         />
-        <div className="relative z-10">
-          <span className="inline-flex items-center gap-2 rounded-full border border-[#0072bc]/20 bg-white/90 px-3.5 py-1 text-[11px] font-bold uppercase tracking-[0.14em] text-[#0072bc] shadow-2xs">
-            <CircleDot size={13} />
-            Our Vision
-          </span>
-          <h3 className="mt-4 text-2xl sm:text-[26px] font-extrabold tracking-[-0.025em] text-[#061c32]">
-            Technology that{" "}
-            <span className="font-serif italic font-normal text-[#0072bc]">
-              serves society
-            </span>
-          </h3>
-          <p className="mt-3 text-[15px] leading-[1.8] text-[#2a455a]">
-            {about.vision}
-          </p>
-        </div>
-      </motion.article>
 
-      <motion.article
-        initial={
-          prefersReduced
-            ? { opacity: 1 }
-            : { opacity: 0, y: 26, scale: 0.96, filter: "blur(6px)" }
-        }
-        whileInView={{ opacity: 1, y: 0, scale: 1, filter: "blur(0px)" }}
-        viewport={{ once: true, amount: 0.2 }}
-        transition={{ duration: 0.65, delay: 0.1, ease: easeOutLuxury }}
-        whileHover={prefersReduced ? undefined : { y: -5 }}
-        className="group relative overflow-hidden rounded-[28px] border border-[#0072bc]/18 bg-gradient-to-br from-[#ede8fa]/70 via-white to-[#f0f7fe] p-7 sm:p-9 shadow-[0_18px_44px_-18px_rgba(0,114,188,0.18)] transition-[border-color,box-shadow] duration-300 hover:border-[#0072bc]/40 hover:shadow-[0_24px_54px_-16px_rgba(0,114,188,0.26)]"
-      >
-        <span
-          aria-hidden="true"
-          className="pointer-events-none absolute -inset-y-6 -left-1/2 w-1/2 -skew-x-12 bg-gradient-to-r from-transparent via-white/75 to-transparent opacity-0 transition-all duration-700 group-hover:left-[125%] group-hover:opacity-100"
-        />
-        <div className="relative z-10">
-          <span className="inline-flex items-center gap-2 rounded-full border border-[#6d48e5]/20 bg-white/90 px-3.5 py-1 text-[11px] font-bold uppercase tracking-[0.14em] text-[#5b38d1] shadow-2xs">
-            <MoveUpRight size={13} />
-            Our Mission
-          </span>
-          <h3 className="mt-4 text-2xl sm:text-[26px] font-extrabold tracking-[-0.025em] text-[#061c32]">
-            Empowering{" "}
-            <span className="font-serif italic font-normal text-[#0072bc]">
-              clients &amp; people
-            </span>
-          </h3>
-          <p className="mt-3 text-[15px] leading-[1.8] text-[#2a455a]">
-            {about.mission}
-          </p>
+        <div className="relative z-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-5">
+          {journeyMilestones.map((item, idx) => (
+            <motion.div
+              key={item.year}
+              initial={prefersReduced ? { opacity: 1 } : { opacity: 0, y: 14 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, amount: 0.3 }}
+              transition={{ duration: 0.5, delay: prefersReduced ? 0 : idx * 0.08, ease: easeOutLuxury }}
+              className="group relative"
+            >
+              <div className="flex items-center gap-2.5">
+                <span className="relative flex size-6 shrink-0 items-center justify-center rounded-full bg-white ring-2 ring-[#0072bc]/25 shadow-sm transition-transform duration-300 group-hover:scale-110">
+                  <span className="size-2.5 rounded-full bg-gradient-to-br from-[#0072bc] to-[#38bdf8]" />
+                </span>
+                <span className="inline-flex items-center justify-center rounded-full border border-[#0072bc]/20 bg-white px-3 py-0.5 text-xs font-extrabold tracking-tight text-[#0072bc] shadow-sm">
+                  {item.year}
+                </span>
+                <span className="h-px flex-1 bg-gradient-to-r from-[#0072bc]/25 to-transparent lg:hidden" />
+              </div>
+              <h3 className="mt-3.5 text-[15.5px] font-extrabold tracking-tight text-[#061c32]">
+                {item.label}
+              </h3>
+              <p className="mt-1.5 text-[12.5px] leading-[1.65] text-[#4b657a]">
+                {item.note}
+              </p>
+            </motion.div>
+          ))}
         </div>
-      </motion.article>
+      </motion.div>
+
+      {/* High-Contrast Editorial Vision (Light Luxury) & Mission (Deep Midnight Navy) */}
+      <div className="grid grid-cols-1 lg:grid-cols-12 gap-5 md:gap-6">
+        {/* Vision — Sculptural Light Ice Glass Card */}
+        <motion.div
+          initial={prefersReduced ? { opacity: 1 } : { opacity: 0, y: 26, scale: 0.97 }}
+          whileInView={{ opacity: 1, y: 0, scale: 1 }}
+          viewport={{ once: true, amount: 0.2 }}
+          transition={{ duration: 0.7, ease: easeOutLuxury }}
+          className="lg:col-span-6"
+        >
+          <SpotlightSurface
+            spotlightColor="rgba(0, 114, 188, 0.14)"
+            className="group h-full rounded-[30px] border border-[#0072bc]/20 bg-gradient-to-br from-[#eaf4ff] via-white to-[#f4f9ff] p-7 sm:p-9 md:p-10 shadow-[0_22px_52px_-20px_rgba(0,114,188,0.22)] transition-all duration-300 hover:-translate-y-1 hover:border-[#0072bc]/45"
+          >
+            {/* Signature top gradient bar */}
+            <div
+              aria-hidden="true"
+              className="pointer-events-none absolute top-0 inset-x-0 h-[3px] bg-gradient-to-r from-[#0072bc] via-[#38bdf8] to-[#0072bc]"
+            />
+
+            {/* Ghost editorial numeral */}
+            <span
+              aria-hidden="true"
+              className="pointer-events-none absolute -right-3 -top-6 select-none font-serif italic text-[130px] leading-none text-[#0072bc]/[0.06]"
+            >
+              01
+            </span>
+
+            <div className="relative z-10 flex h-full flex-col justify-between">
+              <div>
+                <div className="flex items-center justify-between gap-3">
+                  <span className="inline-flex items-center gap-2 rounded-full border border-[#0072bc]/20 bg-white/95 px-3.5 py-1.5 text-[11px] font-extrabold uppercase tracking-[0.14em] text-[#0072bc] shadow-sm">
+                    <Compass size={13} />
+                    Our Vision
+                  </span>
+                  <span className="flex size-10 items-center justify-center rounded-2xl bg-[#0072bc]/10 text-[#0072bc] transition-transform duration-300 group-hover:rotate-12">
+                    <Compass size={19} />
+                  </span>
+                </div>
+
+                <h3 className="mt-6 text-2xl sm:text-[30px] font-extrabold leading-[1.18] tracking-[-0.03em] text-[#061c32]">
+                  Technology that{" "}
+                  <span className="font-serif italic font-normal text-[#0072bc]">
+                    serves society
+                  </span>
+                </h3>
+                <p className="mt-4 text-[15px] sm:text-[16px] leading-[1.82] text-[#2c475d] font-medium">
+                  {about.vision}
+                </p>
+              </div>
+
+              <div className="mt-7 pt-5 border-t border-[#0072bc]/[0.12] flex items-center justify-between text-xs font-bold text-[#0072bc]">
+                <span>Global ICT Recognition</span>
+                <span className="h-1.5 w-10 rounded-full bg-gradient-to-r from-[#0072bc] to-[#38bdf8]" />
+              </div>
+            </div>
+          </SpotlightSurface>
+        </motion.div>
+
+        {/* Mission — Contrasting Deep Midnight Sapphire Monolith with Subtle Architectural Backdrop */}
+        <motion.div
+          initial={prefersReduced ? { opacity: 1 } : { opacity: 0, y: 26, scale: 0.97 }}
+          whileInView={{ opacity: 1, y: 0, scale: 1 }}
+          viewport={{ once: true, amount: 0.2 }}
+          transition={{ duration: 0.7, delay: 0.1, ease: easeOutLuxury }}
+          className="lg:col-span-6"
+        >
+          <SpotlightSurface
+            spotlightColor="rgba(56, 189, 248, 0.22)"
+            className="group h-full rounded-[30px] border border-[#0ea5e9]/25 bg-gradient-to-br from-[#061c32] via-[#093258] to-[#005796] p-7 sm:p-9 md:p-10 text-white shadow-[0_26px_60px_-20px_rgba(6,28,50,0.45)] transition-all duration-300 hover:-translate-y-1 hover:border-[#38bdf8]/50"
+          >
+            {/* Subtle atmospheric architectural visual layer */}
+            <Image
+              src="/assets/colapsing-card/Laptop_displaying_holographic_co_20261027094509.jpg"
+              alt=""
+              aria-hidden="true"
+              fill
+              sizes="(max-width: 1024px) 100vw, 50vw"
+              className="pointer-events-none object-cover opacity-20 mix-blend-luminosity transition-transform duration-700 ease-out group-hover:scale-105"
+            />
+            <div
+              aria-hidden="true"
+              className="pointer-events-none absolute inset-0 bg-gradient-to-br from-[#061c32]/90 via-[#093258]/80 to-[#005796]/85"
+            />
+
+            {/* Ghost editorial numeral */}
+            <span
+              aria-hidden="true"
+              className="pointer-events-none absolute -right-3 -top-6 select-none font-serif italic text-[130px] leading-none text-white/[0.06]"
+            >
+              02
+            </span>
+
+            <div className="relative z-10 flex h-full flex-col justify-between">
+              <div>
+                <div className="flex items-center justify-between gap-3">
+                  <span className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-3.5 py-1.5 text-[11px] font-extrabold uppercase tracking-[0.14em] text-sky-200 backdrop-blur-md">
+                    <Target size={13} />
+                    Our Mission
+                  </span>
+                  <span className="flex size-10 items-center justify-center rounded-2xl bg-white/10 text-sky-300 ring-1 ring-white/15 transition-transform duration-300 group-hover:scale-110">
+                    <Target size={19} />
+                  </span>
+                </div>
+
+                <h3 className="mt-6 text-2xl sm:text-[30px] font-extrabold leading-[1.18] tracking-[-0.03em] text-white">
+                  Empowering{" "}
+                  <span className="font-serif italic font-normal !text-sky-300">
+                    clients &amp; people
+                  </span>
+                </h3>
+                <p className="mt-4 text-[15px] sm:text-[16px] leading-[1.82] text-sky-100/85 font-normal">
+                  {about.mission}
+                </p>
+              </div>
+
+              <div className="mt-7 pt-5 border-t border-white/15 flex items-center justify-between text-xs font-bold text-sky-200">
+                <span>Client Success · People Growth · Community</span>
+                <span className="h-1.5 w-10 rounded-full bg-gradient-to-r from-sky-300 to-cyan-200" />
+              </div>
+            </div>
+          </SpotlightSurface>
+        </motion.div>
+      </div>
     </div>
   );
 }
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   2. TRUSTED ALL OVER — Animated Counter Monoliths + Industry Proof Ribbon
+   ───────────────────────────────────────────────────────────────────────────── */
+const statDesign = [
+  {
+    icon: CalendarRange,
+    accent: "#0072bc",
+    tint: "#eef7ff",
+    border: "rgba(0, 114, 188, 0.24)",
+    glow: "rgba(0, 114, 188, 0.16)",
+    ghost: "01",
+  },
+  {
+    icon: Building2,
+    accent: "#0d9488",
+    tint: "#edfcf9",
+    border: "rgba(13, 148, 136, 0.24)",
+    glow: "rgba(13, 148, 136, 0.15)",
+    ghost: "02",
+  },
+  {
+    icon: Activity,
+    accent: "#4f46e5",
+    tint: "#f2f1ff",
+    border: "rgba(79, 70, 229, 0.22)",
+    glow: "rgba(79, 70, 229, 0.15)",
+    ghost: "03",
+  },
+  {
+    icon: ShieldCheck,
+    accent: "#0284c7",
+    tint: "#edf9ff",
+    border: "rgba(2, 132, 199, 0.24)",
+    glow: "rgba(2, 132, 199, 0.16)",
+    ghost: "04",
+  },
+];
+
+const sectorProof = [
+  "Government & Public Sector",
+  "Telecom Operators",
+  "Power & Utilities",
+  "Enterprise Conglomerates",
+  "FMCG & Distribution",
+  "RMG & Manufacturing",
+  "Hospitality",
+];
 
 export function AboutTrustedSection() {
   const prefersReduced = useReducedMotion();
@@ -115,16 +373,32 @@ export function AboutTrustedSection() {
   return (
     <section
       id="trusted-all-over"
-      className="relative overflow-hidden border-y border-[#d2e3f6] bg-gradient-to-b from-[#eaf3fc] via-[#f3f8ff] to-[#e7f1fb] !py-8 sm:!py-10 md:!py-12 scroll-mt-20"
+      data-about-self-animated
+      className="relative overflow-hidden border-y border-[#d4e6f9] bg-gradient-to-b from-[#edf5fd] via-[#f6faff] to-[#ebf4fc] !py-12 sm:!py-14 md:!py-16 scroll-mt-20"
       aria-labelledby="trusted-title"
     >
+      {/* Top luminous hairline sweep */}
+      <motion.div
+        aria-hidden="true"
+        initial={prefersReduced ? { scaleX: 1 } : { scaleX: 0 }}
+        whileInView={{ scaleX: 1 }}
+        viewport={{ once: true, amount: 0.2 }}
+        transition={{ duration: 0.9, ease: easeOutLuxury }}
+        className="pointer-events-none absolute inset-x-0 top-0 h-[2px] origin-center bg-gradient-to-r from-transparent via-[#0072bc]/50 to-transparent"
+      />
+
+      {/* Radial-masked blueprint dots */}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute inset-0 opacity-[0.35]"
+        className="pointer-events-none absolute inset-0 opacity-60"
         style={{
           backgroundImage:
-            "radial-gradient(circle at 1px 1px, rgba(0, 114, 188, 0.14) 1px, transparent 0)",
-          backgroundSize: "30px 30px",
+            "radial-gradient(rgba(0, 114, 188, 0.16) 1px, transparent 1px)",
+          backgroundSize: "26px 26px",
+          maskImage:
+            "radial-gradient(ellipse 85% 75% at 50% 50%, #000 55%, transparent 100%)",
+          WebkitMaskImage:
+            "radial-gradient(ellipse 85% 75% at 50% 50%, #000 55%, transparent 100%)",
         }}
       />
 
@@ -134,16 +408,16 @@ export function AboutTrustedSection() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.2 }}
           transition={{ duration: 0.65, ease: easeOutLuxury }}
-          className="flex flex-col md:flex-row md:items-end md:justify-between gap-6 mb-10"
+          className="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-6 mb-10 md:mb-12"
         >
-          <div>
-            <span className="inline-flex items-center gap-2 rounded-full border border-[#0072bc]/20 bg-white/90 px-3.5 py-1 text-[11px] font-bold uppercase tracking-[0.16em] text-[#0072bc] shadow-xs">
+          <div className="max-w-2xl">
+            <span className="inline-flex items-center gap-2 rounded-full border border-[#0072bc]/20 bg-white/95 px-3.5 py-1.5 text-[11px] font-extrabold uppercase tracking-[0.16em] text-[#0072bc] shadow-sm">
               <span className="size-1.5 rounded-full bg-[#0072bc]" />
               Trusted All Over
             </span>
             <h2
               id="trusted-title"
-              className="mt-3.5 text-[clamp(30px,4vw,48px)] font-extrabold leading-[1.12] tracking-[-0.03em] text-[#061c32]"
+              className="mt-4 text-[clamp(30px,4.2vw,50px)] font-extrabold leading-[1.08] tracking-[-0.035em] text-[#061c32]"
             >
               Proven reliability across{" "}
               <span className="font-serif italic font-normal text-[#0072bc]">
@@ -151,57 +425,166 @@ export function AboutTrustedSection() {
               </span>
             </h2>
           </div>
-          <p className="max-w-[440px] text-sm sm:text-[15px] leading-[1.75] text-[#2c485e] font-medium">
+          <p className="max-w-[440px] text-sm sm:text-[15px] leading-[1.78] text-[#355269] font-medium">
             From manufacturing conglomerates and telecom carriers to retail
-            networks and public-sector agencies, organizations trust Suffix IT
-            for mission-critical systems.
+            networks and public-sector agencies, organizations depend on Suffix
+            IT for mission-critical daily operations.
           </p>
         </motion.div>
 
+        {/* 4 Sculptural Animated Counter Cards */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
-          {trustedStats.map((stat, idx) => (
-            <motion.div
-              key={stat.label}
-              initial={
-                prefersReduced
-                  ? { opacity: 1 }
-                  : { opacity: 0, y: 28, scale: 0.94, filter: "blur(6px)" }
-              }
-              whileInView={{ opacity: 1, y: 0, scale: 1, filter: "blur(0px)" }}
-              viewport={{ once: true, amount: 0.2 }}
-              transition={{
-                duration: 0.6,
-                delay: prefersReduced ? 0 : 0.07 * idx,
-                ease: easeOutLuxury,
-              }}
-              whileHover={prefersReduced ? undefined : { y: -5 }}
-              className="group relative overflow-hidden rounded-[24px] border border-[#cfe2f7] bg-white/95 p-6 sm:p-7 shadow-[0_14px_36px_-16px_rgba(0,114,188,0.18)] transition-[border-color,box-shadow] duration-300 hover:border-[#0072bc]/45 hover:shadow-[0_22px_48px_-14px_rgba(0,114,188,0.28)]"
-            >
-              <span
-                aria-hidden="true"
-                className="pointer-events-none absolute inset-x-6 top-0 h-[2px] bg-gradient-to-r from-transparent via-[#0072bc]/40 to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100"
-              />
-              <div className="flex items-center justify-between">
-                <span className="text-3xl sm:text-[38px] font-extrabold tracking-tight text-[#0072bc] leading-none tabular-nums">
-                  {stat.value}
-                </span>
-                <span className="flex size-9 items-center justify-center rounded-xl bg-[#e8f3fc] text-[#0072bc] transition-transform duration-300 group-hover:scale-110">
-                  <Award size={18} />
-                </span>
-              </div>
-              <h3 className="mt-4 text-base font-extrabold tracking-tight text-[#061c32]">
-                {stat.label}
-              </h3>
-              <p className="mt-1.5 text-xs sm:text-[13px] leading-relaxed text-[#4f697d]">
-                {stat.detail}
-              </p>
-            </motion.div>
-          ))}
+          {trustedStats.map((stat, idx) => {
+            const design = statDesign[idx % statDesign.length];
+            const StatIcon = design.icon;
+            return (
+              <motion.div
+                key={stat.label}
+                initial={
+                  prefersReduced
+                    ? { opacity: 1 }
+                    : { opacity: 0, y: 30, scale: 0.95 }
+                }
+                whileInView={{ opacity: 1, y: 0, scale: 1 }}
+                viewport={{ once: true, amount: 0.2 }}
+                transition={{
+                  duration: 0.62,
+                  delay: prefersReduced ? 0 : idx * 0.08,
+                  ease: easeOutLuxury,
+                }}
+              >
+                <SpotlightSurface
+                  spotlightColor={design.glow}
+                  style={{
+                    background: `linear-gradient(170deg, #ffffff 0%, #ffffff 55%, ${design.tint} 100%)`,
+                    borderTopColor: design.border,
+                    borderRightColor: design.border,
+                    borderLeftColor: design.border,
+                    borderBottomColor: design.accent,
+                  }}
+                  className="group h-full rounded-[24px] border-[1.5px] border-b-[3.5px] p-6 sm:p-7 shadow-[0_16px_38px_-16px_rgba(0,114,188,0.18)] transition-all duration-300 hover:-translate-y-1.5 hover:shadow-[0_26px_52px_-16px_rgba(0,114,188,0.28)]"
+                >
+                  <span
+                    aria-hidden="true"
+                    style={{ color: design.accent }}
+                    className="pointer-events-none absolute -right-2 -top-4 select-none font-serif italic text-[82px] leading-none opacity-[0.07]"
+                  >
+                    {design.ghost}
+                  </span>
+
+                  <div className="relative z-10 flex h-full flex-col justify-between">
+                    <div>
+                      <div className="flex items-center justify-between gap-3">
+                        <span
+                          style={{
+                            backgroundColor: design.tint,
+                            color: design.accent,
+                            borderColor: design.border,
+                          }}
+                          className="flex size-11 items-center justify-center rounded-2xl border shadow-sm transition-transform duration-300 group-hover:scale-110 group-hover:-rotate-3"
+                        >
+                          <StatIcon size={20} strokeWidth={2.1} />
+                        </span>
+                      </div>
+
+                      <div
+                        style={{ color: design.accent }}
+                        className="mt-5 text-[36px] sm:text-[42px] font-black leading-none tracking-[-0.03em]"
+                      >
+                        <AnimatedMetricValue value={stat.value} />
+                      </div>
+
+                      <h3 className="mt-3 text-[16px] font-extrabold tracking-tight text-[#061c32]">
+                        {stat.label}
+                      </h3>
+                      <p className="mt-1.5 text-[12.5px] sm:text-[13px] leading-[1.65] text-[#4b657a] font-medium">
+                        {stat.detail}
+                      </p>
+                    </div>
+                  </div>
+                </SpotlightSurface>
+              </motion.div>
+            );
+          })}
         </div>
+
+        {/* Sector Presence Proof Ribbon */}
+        <motion.div
+          initial={prefersReduced ? { opacity: 1 } : { opacity: 0, y: 16 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, amount: 0.3 }}
+          transition={{ duration: 0.6, delay: 0.25, ease: easeOutLuxury }}
+          className="mt-8 flex flex-wrap items-center justify-center gap-2 sm:gap-2.5 rounded-2xl border border-[#cfe2f7] bg-white/80 px-4 py-3.5 backdrop-blur-md shadow-[0_10px_28px_-16px_rgba(0,114,188,0.16)]"
+        >
+          <span className="mr-1 text-[11px] font-extrabold uppercase tracking-[0.14em] text-[#0072bc]">
+            Sectors Served:
+          </span>
+          {sectorProof.map((sector) => (
+            <span
+              key={sector}
+              className="rounded-full border border-[#d6e7f7] bg-[#f4f9ff] px-3 py-1 text-[11.5px] font-semibold text-[#1e3a5f]"
+            >
+              {sector}
+            </span>
+          ))}
+        </motion.div>
       </div>
     </section>
   );
 }
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   3. FULL-SPECTRUM ECOSYSTEMS — Book-A-Demo Radiant Canvas + 12-Col Bento
+   ───────────────────────────────────────────────────────────────────────────── */
+const pillarExtras: Record<
+  string,
+  {
+    span: string;
+    chips: string[];
+    accent: string;
+    barGradient: string;
+    cornerGlow: string;
+    spotlight: string;
+    num: string;
+  }
+> = {
+  "Enterprise Software & ERP": {
+    span: "lg:col-span-7",
+    chips: ["Rupantar ERP", "HCM & Payroll", "Field Force (FFMS)", "Smart POS"],
+    accent: "#0068B5",
+    barGradient: "linear-gradient(90deg, #0068B5, #38BDF8, #0068B5)",
+    cornerGlow: "rgba(56, 189, 248, 0.16)",
+    spotlight: "rgba(0, 104, 181, 0.10)",
+    num: "01",
+  },
+  "Enterprise AI & Automation": {
+    span: "lg:col-span-5",
+    chips: ["Bangla & English AI", "AI BI Forecasting", "AI Call Center", "Workflow Agents"],
+    accent: "#6d28d9",
+    barGradient: "linear-gradient(90deg, #6d28d9, #a78bfa, #0068B5)",
+    cornerGlow: "rgba(139, 92, 246, 0.14)",
+    spotlight: "rgba(109, 40, 217, 0.09)",
+    num: "02",
+  },
+  "Web, Mobile & Telecom": {
+    span: "lg:col-span-5",
+    chips: ["Next.js Portals", "Flutter Mobile", "ICX Billing", "EzyComm Voice"],
+    accent: "#0d9488",
+    barGradient: "linear-gradient(90deg, #0d9488, #34d399, #0068B5)",
+    cornerGlow: "rgba(16, 185, 129, 0.14)",
+    spotlight: "rgba(13, 148, 136, 0.09)",
+    num: "03",
+  },
+  "Industrial IoT, Cloud & Security": {
+    span: "lg:col-span-7",
+    chips: ["Transformer Telemetry", "Energy Monitoring", "Managed Cloud", "IT & OT Zero-Trust"],
+    accent: "#0284c7",
+    barGradient: "linear-gradient(90deg, #0284c7, #38BDF8, #0068B5)",
+    cornerGlow: "rgba(14, 165, 233, 0.16)",
+    spotlight: "rgba(2, 132, 199, 0.10)",
+    num: "04",
+  },
+};
 
 export function AboutFullSpectrumSection() {
   const prefersReduced = useReducedMotion();
@@ -209,90 +592,193 @@ export function AboutFullSpectrumSection() {
   return (
     <section
       id="what-we-build"
-      className="relative overflow-hidden bg-gradient-to-br from-[#061c32] via-[#004e89] to-[#0072bc] !py-8 sm:!py-10 md:!py-12 text-white scroll-mt-20"
+      data-about-self-animated
+      className="relative overflow-hidden border-y border-slate-200/80 bg-[#F8FAFC] !py-14 sm:!py-16 md:!py-20 text-[#061c32] scroll-mt-20"
       aria-labelledby="spectrum-title"
     >
-      {/* Atmospheric glow */}
+      {/* Book A Demo Ambient Geometric Shapes & Lighting System */}
+      {/* 1. Tech Dot Grid Texture */}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute -top-32 right-0 size-[540px] rounded-full bg-[#38bdf8]/15 blur-3xl"
+        className="pointer-events-none absolute inset-0 z-0 opacity-40"
+        style={{
+          backgroundImage: "radial-gradient(#0068B5 1px, transparent 1px)",
+          backgroundSize: "28px 28px",
+        }}
+      />
+
+      {/* 2. Top-Center Radiant Ocean-Blue Aura */}
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute top-0 left-1/2 -translate-x-1/2 w-[900px] h-[500px] opacity-45 select-none blur-3xl z-0"
+        style={{
+          background:
+            "radial-gradient(ellipse at center, rgba(0, 104, 181, 0.22) 0%, rgba(56, 189, 248, 0.12) 45%, transparent 75%)",
+        }}
+      />
+
+      {/* 3. Bottom-Right Mint & Cyan Ambient Glow */}
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute bottom-1/4 right-[-10%] w-[600px] h-[600px] opacity-35 select-none blur-3xl z-0 animate-float-reverse"
+        style={{
+          background:
+            "radial-gradient(circle, rgba(16, 185, 129, 0.14) 0%, rgba(0, 104, 181, 0.08) 50%, transparent 75%)",
+        }}
+      />
+
+      {/* 4. Large Silver-Sky Orbital Decorative Rings */}
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute -top-24 -left-24 w-[650px] h-[650px] rounded-full border border-sky-400/15 border-dashed animate-orbit-spin z-0"
       />
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute -bottom-32 -left-24 size-[480px] rounded-full bg-[#0284c7]/20 blur-3xl"
+        className="pointer-events-none absolute top-12 left-12 w-[420px] h-[420px] rounded-full border border-sky-500/10 z-0"
       />
 
       <div className="relative z-10 mx-auto w-[calc(100%-32px)] max-w-[1240px] md:w-[calc(100%-64px)]">
         <motion.div
-          initial={prefersReduced ? { opacity: 1 } : { opacity: 0, y: 24 }}
+          initial={prefersReduced ? { opacity: 1 } : { opacity: 0, y: 26 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.2 }}
-          transition={{ duration: 0.65, ease: easeOutLuxury }}
-          className="flex flex-col md:flex-row md:items-end md:justify-between gap-6 mb-12"
+          transition={{ duration: 0.7, ease: easeOutLuxury }}
+          className="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-6 mb-12 md:mb-14"
         >
-          <div>
-            <span className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-3.5 py-1 text-[11px] font-bold uppercase tracking-[0.16em] text-sky-200 backdrop-blur-md">
-              <span className="size-1.5 rounded-full bg-sky-300" />
-              Full-Spectrum Software Company
+          <div className="max-w-2xl">
+            <span className="inline-flex items-center gap-2 rounded-full border border-[#0068B5]/20 bg-white/95 px-3.5 py-1.5 text-[11px] font-extrabold uppercase tracking-[0.16em] text-[#0068B5] shadow-sm backdrop-blur-md">
+              <span className="size-1.5 rounded-full bg-[#0068B5]" />
+              Full-Spectrum Technology Partner
             </span>
             <h2
               id="spectrum-title"
-              className="mt-3.5 text-[clamp(30px,4vw,48px)] font-extrabold leading-[1.12] tracking-[-0.03em] text-white"
+              className="mt-4 text-[clamp(30px,4.3vw,52px)] font-extrabold leading-[1.08] tracking-[-0.035em] text-[#061c32]"
             >
               Beyond code: Software, AI, IoT{" "}
-              <span className="font-serif italic font-normal text-sky-200">
+              <span className="font-serif italic font-normal text-[#0068B5]">
                 &amp; cloud ecosystems.
               </span>
             </h2>
           </div>
-          <p className="max-w-[440px] text-sm sm:text-[15px] leading-[1.75] text-sky-100/85">
+          <p className="max-w-[440px] text-sm sm:text-[15.5px] leading-[1.78] text-[#355269] font-medium">
             We are a full-stack technology partner—building enterprise
             software, AI automation, web &amp; mobile apps, industrial IoT, and
             resilient cloud infrastructure under one roof.
           </p>
         </motion.div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
+        {/* Asymmetric 12-Column Interactive Spotlight Bento Grid */}
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-5 md:gap-6">
           {fullSpectrumPillars.map((pillar, idx) => {
             const IconComp = pillarIcons[pillar.icon];
+            const extra = pillarExtras[pillar.title] ?? {
+              span: "lg:col-span-6",
+              chips: [],
+              accent: "#0068B5",
+              barGradient: "linear-gradient(90deg, #0068B5, #38BDF8, #0068B5)",
+              cornerGlow: "rgba(56, 189, 248, 0.16)",
+              spotlight: "rgba(0, 104, 181, 0.10)",
+              num: `0${idx + 1}`,
+            };
+
             return (
               <motion.div
                 key={pillar.title}
                 initial={
                   prefersReduced
                     ? { opacity: 1 }
-                    : { opacity: 0, y: 28, scale: 0.96 }
+                    : { opacity: 0, y: 30, scale: 0.97 }
                 }
                 whileInView={{ opacity: 1, y: 0, scale: 1 }}
-                viewport={{ once: true, amount: 0.18 }}
+                viewport={{ once: true, amount: 0.16 }}
                 transition={{
-                  duration: 0.6,
-                  delay: prefersReduced ? 0 : 0.08 * idx,
+                  duration: 0.65,
+                  delay: prefersReduced ? 0 : idx * 0.08,
                   ease: easeOutLuxury,
                 }}
-                whileHover={prefersReduced ? undefined : { y: -5 }}
+                className={extra.span}
               >
-                <Link
-                  href={pillar.href}
-                  className="group relative flex h-full flex-col justify-between overflow-hidden rounded-[26px] border border-white/15 bg-white/[0.08] p-7 sm:p-8 backdrop-blur-md transition-[background-color,border-color,box-shadow] duration-300 hover:border-sky-300/45 hover:bg-white/[0.13] hover:shadow-[0_24px_50px_-16px_rgba(0,0,0,0.35)]"
-                >
-                  <div>
-                    <div className="flex items-center justify-between gap-3">
-                      <span className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-3 py-1 text-[11px] font-bold uppercase tracking-wider text-sky-200">
-                        <IconComp size={13} />
-                        {pillar.tag}
-                      </span>
-                      <span className="flex size-9 items-center justify-center rounded-full border border-white/20 bg-white/10 text-white transition-all duration-300 group-hover:bg-white group-hover:text-[#0072bc] group-hover:translate-x-0.5 group-hover:-translate-y-0.5">
-                        <ArrowUpRight size={16} />
+                <Link href={pillar.href} className="block h-full">
+                  <SpotlightSurface
+                    spotlightColor={extra.spotlight}
+                    className="group flex h-full min-h-[270px] flex-col justify-between rounded-[28px] border border-slate-200/90 bg-white/95 p-7 sm:p-8 md:p-9 shadow-[0_22px_54px_-18px_rgba(0,104,181,0.12),0_4px_16px_rgba(15,23,42,0.04)] backdrop-blur-md transition-all duration-300 hover:-translate-y-1.5 hover:border-[#0068B5]/35 hover:shadow-[0_28px_64px_-18px_rgba(0,104,181,0.22)]"
+                  >
+                    {/* Top signature gradient bar & soft corner aura (matching Book A Demo card) */}
+                    <div
+                      aria-hidden="true"
+                      className="pointer-events-none absolute top-0 inset-x-0 h-[3px]"
+                      style={{ background: extra.barGradient }}
+                    />
+                    <div
+                      aria-hidden="true"
+                      className="pointer-events-none absolute -top-20 -right-20 h-52 w-52 rounded-full blur-2xl"
+                      style={{
+                        background: `radial-gradient(circle, ${extra.cornerGlow} 0%, transparent 72%)`,
+                      }}
+                    />
+
+                    {/* Subtle oversized ghost index */}
+                    <span
+                      aria-hidden="true"
+                      className="pointer-events-none absolute -right-2 -bottom-6 select-none font-serif italic text-[128px] leading-none text-[#0068B5]/[0.05] transition-transform duration-500 group-hover:scale-105"
+                    >
+                      {extra.num}
+                    </span>
+
+                    <div className="relative z-10">
+                      <div className="flex items-center justify-between gap-3">
+                        <div className="flex items-center gap-3">
+                          <span
+                            style={{
+                              color: extra.accent,
+                              backgroundColor: `${extra.accent}12`,
+                              borderColor: `${extra.accent}2e`,
+                            }}
+                            className="flex size-11 items-center justify-center rounded-2xl border transition-transform duration-300 group-hover:scale-110"
+                          >
+                            <IconComp size={20} />
+                          </span>
+                          <span
+                            style={{ color: extra.accent }}
+                            className="text-[11px] font-extrabold uppercase tracking-[0.15em]"
+                          >
+                            {pillar.tag}
+                          </span>
+                        </div>
+
+                        <span className="flex size-10 items-center justify-center rounded-full border border-slate-200 bg-[#F8FAFC] text-[#061c32] transition-all duration-300 group-hover:border-[#0068B5] group-hover:bg-[#0068B5] group-hover:text-white group-hover:translate-x-0.5 group-hover:-translate-y-0.5">
+                          <ArrowUpRight size={17} />
+                        </span>
+                      </div>
+
+                      <h3 className="mt-6 text-xl sm:text-[25px] font-extrabold tracking-[-0.02em] text-[#061c32] leading-snug">
+                        {pillar.title}
+                      </h3>
+                      <p className="mt-3 max-w-[540px] text-[14px] sm:text-[15px] leading-[1.78] text-[#475569]">
+                        {pillar.text}
+                      </p>
+                    </div>
+
+                    {/* Capability tags + Explore cue */}
+                    <div className="relative z-10 mt-7 flex flex-wrap items-center justify-between gap-3 border-t border-slate-200/80 pt-5">
+                      <div className="flex flex-wrap gap-2">
+                        {extra.chips.map((chip) => (
+                          <span
+                            key={chip}
+                            className="rounded-lg border border-slate-200/90 bg-[#F8FAFC] px-2.5 py-1 text-[11px] font-semibold text-[#1e3a5f] transition-colors duration-200 group-hover:border-[#0068B5]/25 group-hover:bg-[#eef7ff]"
+                          >
+                            {chip}
+                          </span>
+                        ))}
+                      </div>
+                      <span
+                        style={{ color: extra.accent }}
+                        className="text-xs font-bold tracking-wide opacity-90 group-hover:opacity-100"
+                      >
+                        Explore →
                       </span>
                     </div>
-                    <h3 className="mt-5 text-xl sm:text-2xl font-extrabold tracking-tight text-white">
-                      {pillar.title}
-                    </h3>
-                    <p className="mt-2.5 text-sm leading-[1.75] text-sky-100/80">
-                      {pillar.text}
-                    </p>
-                  </div>
+                  </SpotlightSurface>
                 </Link>
               </motion.div>
             );
@@ -303,77 +789,107 @@ export function AboutFullSpectrumSection() {
   );
 }
 
+/* ─────────────────────────────────────────────────────────────────────────────
+   4. MESSAGE FROM OUR FOUNDER & CEO — Magazine-Grade Editorial Leadership Spread
+   ───────────────────────────────────────────────────────────────────────────── */
 export function AboutCeoMessageSection() {
   const prefersReduced = useReducedMotion();
+
+  const quoteSentences = ceoMessage.quote.split(". ");
+  const leadSentence = quoteSentences[0] + ".";
+  const restQuote = quoteSentences.slice(1).join(". ");
 
   return (
     <section
       id="ceo-message"
-      className="relative overflow-hidden bg-gradient-to-b from-white via-[#f7fbff] to-white !py-8 sm:!py-10 md:!py-12 border-b border-[#e5eef8] scroll-mt-20"
+      data-about-self-animated
+      className="relative overflow-hidden bg-white !py-14 sm:!py-16 md:!py-20 border-b border-[#e5eef8] scroll-mt-20"
       aria-labelledby="ceo-title"
     >
+      {/* Quiet architectural light wash */}
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute right-0 top-1/2 -translate-y-1/2 h-[520px] w-[520px] rounded-full bg-gradient-to-bl from-[#e6f3ff] via-[#f4f9ff] to-transparent blur-3xl opacity-80"
+      />
+
       <div className="relative z-10 mx-auto w-[calc(100%-32px)] max-w-[1240px] md:w-[calc(100%-64px)]">
-        <motion.div
-          initial={
-            prefersReduced ? { opacity: 1 } : { opacity: 0, y: 28, scale: 0.98 }
-          }
-          whileInView={{ opacity: 1, y: 0, scale: 1 }}
-          viewport={{ once: true, amount: 0.2 }}
-          transition={{ duration: 0.7, ease: easeOutLuxury }}
-          className="relative overflow-hidden rounded-[32px] border border-[#0072bc]/18 bg-white p-6 sm:p-10 md:p-12 shadow-[0_24px_65px_-22px_rgba(0,114,188,0.2)]"
-        >
-          <div
-            className="pointer-events-none absolute -right-24 -top-24 size-80 rounded-full bg-[#0072bc]/8 blur-3xl"
-            aria-hidden="true"
-          />
-          <div className="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
-            {/* CEO Portrait */}
-            <motion.div
-              initial={prefersReduced ? { opacity: 1 } : { opacity: 0, x: -24 }}
-              whileInView={{ opacity: 1, x: 0 }}
-              viewport={{ once: true, amount: 0.2 }}
-              transition={{ duration: 0.65, delay: 0.08, ease: easeOutLuxury }}
-              className="lg:col-span-4"
-            >
-              <div className="group relative overflow-hidden rounded-[26px] border border-[#0072bc]/20 bg-[#eaf3fc] p-2.5 shadow-[0_18px_40px_-16px_rgba(0,114,188,0.24)]">
-                <div className="relative aspect-[4/5] w-full overflow-hidden rounded-[18px] bg-slate-100">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+          {/* Left: Sculptural Editorial Portrait Frame */}
+          <motion.div
+            initial={
+              prefersReduced ? { opacity: 1 } : { opacity: 0, x: -30, scale: 0.96 }
+            }
+            whileInView={{ opacity: 1, x: 0, scale: 1 }}
+            viewport={{ once: true, amount: 0.2 }}
+            transition={{ duration: 0.78, ease: easeOutLuxury }}
+            className="lg:col-span-5"
+          >
+            <div className="relative mx-auto max-w-[420px] lg:max-w-none">
+              {/* Architectural offset backdrop plate */}
+              <div
+                aria-hidden="true"
+                className="pointer-events-none absolute -bottom-4 -left-4 right-5 top-5 rounded-[30px] bg-gradient-to-br from-[#0072bc]/18 via-[#38bdf8]/12 to-[#e8f3fc] border border-[#0072bc]/15"
+              />
+
+              <div className="group relative overflow-hidden rounded-[28px] border border-[#0072bc]/20 bg-[#061c32] shadow-[0_30px_70px_-24px_rgba(6,28,50,0.34)]">
+                <div className="relative aspect-[4/5] w-full overflow-hidden">
                   <Image
                     src={ceoMessage.image}
                     alt={`${ceoMessage.name} — ${ceoMessage.role}`}
                     fill
-                    sizes="(max-width: 1024px) 100vw, 340px"
-                    className="object-cover object-top transition-transform duration-700 group-hover:scale-105"
+                    sizes="(max-width: 1024px) 100vw, 440px"
+                    className="object-cover object-top transition-transform duration-700 ease-out group-hover:scale-[1.04]"
                   />
-                  <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#061c32]/90 via-[#061c32]/50 to-transparent p-4 pt-12 text-white">
-                    <span className="inline-block rounded-full bg-[#0072bc] px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-wider text-white">
-                      MD &amp; CEO
-                    </span>
-                    <p className="mt-1.5 text-base font-extrabold leading-tight">
+                  {/* Editorial dark gradient bottom scrim */}
+                  <div className="absolute inset-x-0 bottom-0 h-2/5 bg-gradient-to-t from-[#041426]/95 via-[#041426]/55 to-transparent" />
+
+                  {/* Top-Right Est. Stamp */}
+                  <div className="absolute right-4 top-4 rounded-full border border-white/25 bg-[#041426]/50 px-3 py-1 text-[10px] font-bold uppercase tracking-[0.16em] text-sky-200 backdrop-blur-md">
+                    Since 2017
+                  </div>
+
+                  {/* Frosted Editorial Nameplate */}
+                  <div className="absolute inset-x-4 bottom-4 rounded-2xl border border-white/18 bg-white/10 p-4 text-white backdrop-blur-md">
+                    <p className="text-[11px] font-bold uppercase tracking-[0.16em] text-sky-300">
+                      Managing Director &amp; CEO
+                    </p>
+                    <p className="mt-1 text-lg sm:text-xl font-extrabold tracking-tight text-white leading-tight">
                       {ceoMessage.name}
                     </p>
-                    <p className="text-[11px] text-sky-100/85">
+                    <p className="mt-0.5 text-xs text-sky-100/80">
                       Suffix IT Limited
                     </p>
                   </div>
                 </div>
               </div>
-            </motion.div>
+            </div>
+          </motion.div>
 
-            {/* CEO Message Copy */}
-            <motion.div
-              initial={prefersReduced ? { opacity: 1 } : { opacity: 0, x: 24 }}
-              whileInView={{ opacity: 1, x: 0 }}
-              viewport={{ once: true, amount: 0.2 }}
-              transition={{ duration: 0.65, delay: 0.14, ease: easeOutLuxury }}
-              className="lg:col-span-8"
+          {/* Right: Editorial Pull-Quote & Signature */}
+          <motion.div
+            initial={prefersReduced ? { opacity: 1 } : { opacity: 0, x: 28 }}
+            whileInView={{ opacity: 1, x: 0 }}
+            viewport={{ once: true, amount: 0.2 }}
+            transition={{ duration: 0.78, delay: 0.1, ease: easeOutLuxury }}
+            className="lg:col-span-7 relative"
+          >
+            {/* Large decorative Instrument Serif quotation mark */}
+            <span
+              aria-hidden="true"
+              className="pointer-events-none absolute -left-3 -top-10 select-none font-serif italic text-[140px] leading-none text-[#0072bc]/[0.08]"
             >
-              <span className="inline-flex items-center gap-2 rounded-full border border-[#0072bc]/20 bg-[#f0f7fe] px-3.5 py-1 text-[11px] font-bold uppercase tracking-[0.14em] text-[#0072bc]">
-                <span className="size-1.5 rounded-full bg-[#0072bc]" />
-                Leadership Perspective
+              &ldquo;
+            </span>
+
+            <div className="relative z-10">
+              <span className="inline-flex items-center gap-2 rounded-full border border-[#0072bc]/20 bg-[#f0f7fe] px-3.5 py-1.5 text-[11px] font-extrabold uppercase tracking-[0.16em] text-[#0072bc]">
+                <Quote size={12} />
+                Founder&apos;s Note
               </span>
+
               <h2
                 id="ceo-title"
-                className="mt-3.5 text-2xl sm:text-3xl md:text-4xl font-extrabold tracking-[-0.025em] text-[#061c32]"
+                className="mt-4 text-[clamp(30px,4vw,46px)] font-extrabold leading-[1.1] tracking-[-0.03em] text-[#061c32]"
               >
                 Message from our{" "}
                 <span className="font-serif italic font-normal text-[#0072bc]">
@@ -381,31 +897,271 @@ export function AboutCeoMessageSection() {
                 </span>
               </h2>
 
-              <blockquote className="mt-5 relative pl-6 border-l-[3px] border-[#0072bc]">
-                <Quote
-                  size={22}
-                  className="text-[#0072bc]/40 mb-2"
-                  aria-hidden="true"
-                />
-                <p className="text-[15.5px] sm:text-[16.5px] leading-[1.85] text-[#1e3547] font-medium">
-                  &ldquo;{ceoMessage.quote}&rdquo;
+              {/* Lead Pull-Quote */}
+              <blockquote className="mt-6 space-y-4">
+                <p className="text-[20px] sm:text-[23px] font-bold leading-[1.45] tracking-[-0.015em] text-[#061c32]">
+                  &ldquo;{leadSentence}
+                </p>
+                <p className="text-[15.5px] sm:text-[16.5px] leading-[1.85] text-[#3c566b] font-medium">
+                  {restQuote}&rdquo;
                 </p>
               </blockquote>
 
-              <div className="mt-6 pt-5 border-t border-slate-200/80 flex flex-wrap gap-3">
+              {/* Editorial Calligraphic Signature */}
+              <div className="mt-7 flex flex-wrap items-end justify-between gap-4 border-t border-[#e2edf7] pt-6">
+                <div>
+                  <div className="font-serif italic text-[30px] sm:text-[34px] leading-none text-[#0072bc]">
+                    {ceoMessage.name}
+                  </div>
+                  <div className="mt-1.5 text-xs font-semibold uppercase tracking-[0.12em] text-[#60778a]">
+                    {ceoMessage.role}
+                  </div>
+                </div>
+              </div>
+
+              {/* Clean Architectural Credential Strip */}
+              <div className="mt-6 grid grid-cols-1 sm:grid-cols-3 gap-3">
                 {ceoMessage.highlights.map((item) => (
-                  <span
+                  <div
                     key={item}
-                    className="inline-flex items-center gap-1.5 rounded-full border border-[#0072bc]/15 bg-[#f4f9fe] px-3.5 py-1.5 text-xs font-semibold text-[#062b43]"
+                    className="flex items-start gap-2.5 rounded-2xl border border-[#dce9f6] bg-[#f8fbff] p-3.5"
                   >
-                    <CheckCircle2 size={14} className="text-[#0072bc]" />
-                    <span>{item}</span>
-                  </span>
+                    <CheckCircle2
+                      size={16}
+                      className="mt-0.5 shrink-0 text-[#0072bc]"
+                    />
+                    <span className="text-xs font-semibold leading-snug text-[#17334a]">
+                      {item}
+                    </span>
+                  </div>
                 ))}
               </div>
-            </motion.div>
+            </div>
+          </motion.div>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   5. LIFE AT SUFFIX IT — Cinematic Multi-Photo Editorial Culture Mosaic
+   ───────────────────────────────────────────────────────────────────────────── */
+const culturePillars = [
+  {
+    title: "Collaborative Craft",
+    text: "Engineers, designers, and domain leads sit together to solve real business problems.",
+  },
+  {
+    title: "Shared Learning",
+    text: "Weekly architecture reviews, curiosity-driven R&D, and open mentorship across squads.",
+  },
+  {
+    title: "Built to Belong",
+    text: "Long-term careers, celebrated milestones, and a culture where every voice shapes the product.",
+  },
+];
+
+export function AboutLifeSection() {
+  const prefersReduced = useReducedMotion();
+
+  return (
+    <section
+      id="culture"
+      data-about-self-animated
+      className="relative overflow-hidden bg-gradient-to-b from-[#f3f8ff] via-[#eef6fe] to-[#f7fbff] border-b border-[#dce9f6] !py-14 sm:!py-16 md:!py-20 scroll-mt-20"
+      aria-labelledby="culture-title"
+    >
+      <div className="relative z-10 mx-auto w-[calc(100%-32px)] max-w-[1240px] md:w-[calc(100%-64px)]">
+        {/* Top Editorial Header */}
+        <motion.div
+          initial={prefersReduced ? { opacity: 1 } : { opacity: 0, y: 24 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, amount: 0.2 }}
+          transition={{ duration: 0.65, ease: easeOutLuxury }}
+          className="mb-10 md:mb-12 flex flex-col lg:flex-row lg:items-end lg:justify-between gap-6"
+        >
+          <div className="max-w-2xl">
+            <span className="inline-flex items-center gap-2 rounded-full border border-[#0072bc]/20 bg-white/95 px-3.5 py-1.5 text-[11px] font-extrabold uppercase tracking-[0.16em] text-[#0072bc] shadow-sm">
+              <Users size={13} />
+              Life at Suffix IT
+            </span>
+            <h2
+              id="culture-title"
+              className="mt-4 text-[clamp(30px,4.4vw,52px)] font-extrabold leading-[1.08] tracking-[-0.035em] text-[#061c32]"
+            >
+              Good solutions start{" "}
+              <span className="font-serif italic font-normal text-[#0072bc]">
+                with the right people.
+              </span>
+            </h2>
           </div>
+
+          <p className="max-w-[440px] text-sm sm:text-[15px] leading-[1.78] text-[#3d586e] font-medium">
+            Our work brings software, engineering, and client support together.
+            We value practical thinking, shared learning, and a deep
+            understanding of the people who rely on our systems every day.
+          </p>
         </motion.div>
+
+        {/* Asymmetric Award-Winning Culture Bento Mosaic */}
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-5 md:gap-6">
+          {/* Main Hero Team Panorama (8 Cols) */}
+          <motion.figure
+            initial={
+              prefersReduced ? { opacity: 1 } : { opacity: 0, y: 28, scale: 0.98 }
+            }
+            whileInView={{ opacity: 1, y: 0, scale: 1 }}
+            viewport={{ once: true, amount: 0.16 }}
+            transition={{ duration: 0.75, ease: easeOutLuxury }}
+            className="group relative lg:col-span-8 m-0 overflow-hidden rounded-[30px] border border-[#0072bc]/15 bg-[#061c32] shadow-[0_26px_64px_-22px_rgba(6,28,50,0.28)]"
+          >
+            <div className="relative aspect-[16/10] sm:aspect-[16/9] lg:h-full lg:min-h-[450px] w-full overflow-hidden">
+              <Image
+                src={about.images.team}
+                alt="Suffix IT team together at Corporate Day, Sarah Resort, Gazipur, on 15 October 2022"
+                fill
+                sizes="(max-width: 1024px) 100vw, 68vw"
+                className="object-cover object-bottom transition-transform duration-700 ease-out group-hover:scale-[1.035]"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-[#041426]/90 via-[#041426]/20 to-transparent" />
+
+              {/* Top-Left Real Moment Badge */}
+              <div className="absolute left-5 top-5 inline-flex items-center gap-2 rounded-full border border-white/25 bg-[#041426]/45 px-3.5 py-1.5 text-[11px] font-bold text-white backdrop-blur-md">
+                <span className="size-2 rounded-full bg-emerald-400" />
+                <span>Suffix IT Corporate Day · Gazipur</span>
+              </div>
+
+              {/* Bottom Editorial Caption */}
+              <figcaption className="absolute inset-x-5 bottom-5 flex flex-col sm:flex-row sm:items-end sm:justify-between gap-3 rounded-2xl border border-white/15 bg-white/10 p-4 sm:p-5 text-white backdrop-blur-md">
+                <div>
+                  <span className="block text-sm sm:text-base font-extrabold tracking-tight text-white">
+                    One Team. Shared Ambition.
+                  </span>
+                  <span className="mt-0.5 block text-xs text-sky-100/80">
+                    15 October 2022 · Sarah Resort, Gazipur
+                  </span>
+                </div>
+                <span className="font-serif italic text-xl sm:text-2xl text-sky-200 leading-tight">
+                  We dream big. We win together.
+                </span>
+              </figcaption>
+            </div>
+          </motion.figure>
+
+          {/* Right Column: Royal-Blue Culture Manifesto Card (4 Cols) */}
+          <motion.div
+            initial={
+              prefersReduced ? { opacity: 1 } : { opacity: 0, y: 28, scale: 0.98 }
+            }
+            whileInView={{ opacity: 1, y: 0, scale: 1 }}
+            viewport={{ once: true, amount: 0.16 }}
+            transition={{ duration: 0.75, delay: 0.1, ease: easeOutLuxury }}
+            className="lg:col-span-4 flex flex-col justify-between rounded-[30px] border border-[#0284c7]/30 bg-gradient-to-br from-[#061c32] via-[#004e89] to-[#0072bc] p-7 sm:p-8 text-white shadow-[0_26px_60px_-20px_rgba(0,114,188,0.4)] relative overflow-hidden"
+          >
+            <div
+              aria-hidden="true"
+              className="pointer-events-none absolute -right-20 -top-20 size-56 rounded-full bg-sky-300/20 blur-3xl"
+            />
+            <div className="relative z-10">
+              <span className="text-[11px] font-extrabold uppercase tracking-[0.16em] text-sky-200">
+                Our Culture Code
+              </span>
+              <h3 className="mt-3 text-2xl sm:text-[26px] font-extrabold leading-[1.18] tracking-tight text-white">
+                Working together.{" "}
+                <span className="font-serif italic font-normal !text-sky-200">
+                  Growing together.
+                </span>
+              </h3>
+
+              <div className="mt-6 space-y-4">
+                {culturePillars.map((pillar, i) => (
+                  <div
+                    key={pillar.title}
+                    className="rounded-2xl border border-white/[0.12] bg-white/[0.07] p-4 backdrop-blur-sm"
+                  >
+                    <div className="flex items-center gap-2.5">
+                      <span className="text-[11px] font-extrabold text-sky-300">
+                        0{i + 1}
+                      </span>
+                      <span className="text-sm font-bold text-white">
+                        {pillar.title}
+                      </span>
+                    </div>
+                    <p className="mt-1.5 text-xs leading-relaxed text-sky-100/80">
+                      {pillar.text}
+                    </p>
+                  </div>
+                ))}
+              </div>
+            </div>
+
+            <Link
+              href="/career"
+              className="relative z-10 mt-6 inline-flex items-center justify-between rounded-full border border-white/25 bg-white/[0.12] px-5 py-3 text-xs font-bold text-white transition-all duration-300 hover:bg-white hover:text-[#0072bc]"
+            >
+              <span>Join our engineering team</span>
+              <ArrowUpRight size={16} />
+            </Link>
+          </motion.div>
+
+          {/* Bottom Secondary Photography Strip (6 + 6 Cols) */}
+          <motion.figure
+            initial={prefersReduced ? { opacity: 1 } : { opacity: 0, y: 24 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, amount: 0.2 }}
+            transition={{ duration: 0.68, delay: 0.08, ease: easeOutLuxury }}
+            className="group relative lg:col-span-6 m-0 h-[240px] sm:h-[280px] overflow-hidden rounded-[26px] border border-[#0072bc]/15 bg-[#dce8f5] shadow-[0_18px_44px_-18px_rgba(6,28,50,0.18)]"
+          >
+            <Image
+              src={about.images.collaboration}
+              alt="Suffix IT engineers collaborating on product architecture"
+              fill
+              sizes="(max-width: 1024px) 100vw, 50vw"
+              className="object-cover transition-transform duration-700 ease-out group-hover:scale-105"
+            />
+            <div className="absolute inset-0 bg-gradient-to-t from-[#041426]/85 via-[#041426]/15 to-transparent" />
+            <figcaption className="absolute inset-x-5 bottom-4 flex items-center justify-between text-white">
+              <div>
+                <span className="block text-sm font-bold">Cross-Functional Squads</span>
+                <span className="text-[11px] text-sky-100/80">
+                  Software, AI, IoT &amp; delivery aligned daily
+                </span>
+              </div>
+              <span className="rounded-full border border-white/25 bg-white/10 px-2.5 py-1 text-[10px] font-bold uppercase tracking-wider backdrop-blur-sm">
+                Collaboration
+              </span>
+            </figcaption>
+          </motion.figure>
+
+          <motion.figure
+            initial={prefersReduced ? { opacity: 1 } : { opacity: 0, y: 24 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, amount: 0.2 }}
+            transition={{ duration: 0.68, delay: 0.16, ease: easeOutLuxury }}
+            className="group relative lg:col-span-6 m-0 h-[240px] sm:h-[280px] overflow-hidden rounded-[26px] border border-[#0072bc]/15 bg-[#dce8f5] shadow-[0_18px_44px_-18px_rgba(6,28,50,0.18)]"
+          >
+            <Image
+              src={about.images.detail}
+              alt="Craft and engineering precision in every Suffix IT build"
+              fill
+              sizes="(max-width: 1024px) 100vw, 50vw"
+              className="object-cover transition-transform duration-700 ease-out group-hover:scale-105"
+            />
+            <div className="absolute inset-0 bg-gradient-to-t from-[#041426]/85 via-[#041426]/15 to-transparent" />
+            <figcaption className="absolute inset-x-5 bottom-4 flex items-center justify-between text-white">
+              <div>
+                <span className="block text-sm font-bold">Craft in Every Detail</span>
+                <span className="text-[11px] text-sky-100/80">
+                  Thoughtful UX, resilient architecture &amp; rigorous QA
+                </span>
+              </div>
+              <span className="rounded-full border border-white/25 bg-white/10 px-2.5 py-1 text-[10px] font-bold uppercase tracking-wider backdrop-blur-sm">
+                Engineering
+              </span>
+            </figcaption>
+          </motion.figure>
+        </div>
       </div>
     </section>
   );

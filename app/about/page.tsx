@@ -2,13 +2,11 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import {
-  ArrowDown,
+  // ArrowDown,
   ArrowUpRight,
-  CalendarCheck2,
-  Cpu,
-  Globe2,
-  MapPin,
+  // Globe2,
   MoveUpRight,
+  // Sparkles,
 } from "lucide-react";
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
@@ -17,15 +15,15 @@ import AboutValues from "@/components/sections/AboutValues";
 import {
   AboutCeoMessageSection,
   AboutFullSpectrumSection,
+  AboutLifeSection,
   AboutTrustedSection,
   AboutVisionMissionSection,
 } from "@/components/sections/AboutShowcaseSections";
-import ServiceDetailValueBentoNagorik from "@/components/services/detail/ServiceDetailValueBentoNagorik";
 import AboutRecognition from "@/components/sections/AboutRecognition";
 import Partnerships from "@/components/sections/Partnerships";
 import AboutProjectBanner from "@/components/sections/AboutProjectBanner";
 import ScrollProgress from "@/components/animations/ScrollProgress";
-import { SuffixGlassReveal } from "@/components/ui/liquid-glass-logo-reveal";
+// import { SuffixGlassReveal } from "@/components/ui/liquid-glass-logo-reveal";
 import { about } from "@/lib/about";
 import { site } from "@/lib/site";
 import styles from "./about.styles";
@@ -83,204 +81,225 @@ export default function AboutPage() {
       <Header />
       <AboutMotion>
         <main id="main" className={styles.page}>
-          {/* 1. ABOUT US HERO & DESCRIPTION */}
-          <section className={styles.hero} aria-labelledby="about-title">
+          {/* 1. MONUMENTAL EDITORIAL HERO — ABOUT SUFFIX IT */}
+          <section
+            className="relative isolate overflow-hidden bg-gradient-to-b from-[#e8f3fc] via-[#f2f8ff] to-white !pt-6 !pb-10 md:!pt-9 md:!pb-14 border-b border-[#dce9f6]"
+            aria-label="About Suffix IT"
+          >
+            {/* Subtle Architectural Blueprint Grid */}
+            <div
+              aria-hidden="true"
+              className="pointer-events-none absolute inset-0 -z-10 opacity-55"
+              style={{
+                backgroundImage:
+                  "linear-gradient(to right, rgba(0, 114, 188, 0.06) 1px, transparent 1px), linear-gradient(to bottom, rgba(0, 114, 188, 0.06) 1px, transparent 1px)",
+                backgroundSize: "40px 40px",
+                maskImage:
+                  "radial-gradient(ellipse 85% 75% at 50% 30%, #000 50%, transparent 100%)",
+                WebkitMaskImage:
+                  "radial-gradient(ellipse 85% 75% at 50% 30%, #000 50%, transparent 100%)",
+              }}
+            />
+            <div
+              aria-hidden="true"
+              className="pointer-events-none absolute -top-32 right-0 -z-10 size-[600px] rounded-full bg-[radial-gradient(circle,rgba(56,189,248,0.24)_0%,rgba(0,114,188,0.12)_45%,transparent_72%)] blur-3xl"
+            />
+
+            {/* Commented out per request: About Suffix IT Hero Intro + Liquid Glass Emblem
             <div className={`${styles.container} relative z-10`}>
-              <div className={styles.heroTop} data-about-intro>
-                <span className={styles.eyebrow}>
-                  <i /> About Suffix IT
+              {/* Top Heritage Strip *\/}
+              <div
+                className="flex flex-wrap items-center justify-between gap-3 pb-6 md:pb-8 border-b border-[#0072bc]/10"
+                data-about-intro
+              >
+                <span className="inline-flex items-center gap-2 rounded-full border border-[#0072bc]/20 bg-white/95 px-3.5 py-1.5 text-[11px] font-extrabold uppercase tracking-[0.16em] text-[#0072bc] shadow-sm">
+                  <span className="size-2 rounded-full bg-[#0072bc] animate-pulse" />
+                  About Suffix IT
                 </span>
-                <span className={styles.location}>
-                  <Globe2 size={14} /> Software, AI, IoT &amp; Cloud · Since 2017
+                <span className="inline-flex items-center gap-2 rounded-full border border-[#0072bc]/12 bg-white/75 px-3.5 py-1.5 text-[11px] font-semibold text-[#3f5c73] backdrop-blur-sm">
+                  <Globe2 size={13} className="text-[#0072bc]" />
+                  <span>Software, AI, IoT &amp; Cloud · Est. 2017</span>
                 </span>
               </div>
 
-              <div className="flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6 lg:gap-8 py-2 md:py-4">
-                <div className="w-full lg:max-w-[62%] xl:max-w-[64%]">
+              {/* Hero Main Split: Monumental Typography + Interactive Liquid Glass Logo *\/}
+              <div className="grid grid-cols-1 lg:grid-cols-12 items-center gap-8 lg:gap-10 py-7 md:py-10">
+                <div className="lg:col-span-7">
                   <h1
                     id="about-title"
-                    className="m-0 text-[clamp(34px,5.2vw,66px)] lg:text-[58px] xl:text-[70px] 2xl:text-[76px] font-[700] leading-[1.06] tracking-[-1.8px] md:tracking-[-2.8px]"
+                    className="m-0 text-[clamp(38px,5.6vw,72px)] font-extrabold leading-[1.04] tracking-[-0.035em] text-[#061c32]"
                   >
                     <span className={styles.line}>
-                      <span
-                        data-about-title
-                        className="whitespace-normal sm:whitespace-nowrap"
-                      >
-                        People. Purpose.
-                      </span>
+                      <span data-about-title>People. Purpose.</span>
                     </span>
                     <span className={styles.line}>
                       <em
                         data-about-title
-                        className="font-normal italic text-[var(--br)] [font-family:var(--font-serif),Georgia,serif] whitespace-normal sm:whitespace-nowrap"
+                        className="font-normal italic text-[#0072bc] [font-family:var(--font-serif),Georgia,serif]"
                       >
                         Practical technology.
                       </em>
                     </span>
                   </h1>
+
+                  <p
+                    data-about-intro
+                    className="mt-5 max-w-[580px] text-[15.5px] sm:text-[17.5px] leading-[1.75] text-[#355269] font-medium"
+                  >
+                    {about.summary}
+                  </p>
+
+                  {/* Dual Action Row *\/}
+                  <div
+                    data-about-intro
+                    className="mt-7 flex flex-wrap items-center gap-3.5"
+                  >
+                    <a
+                      href="#our-story"
+                      className="btn-demo-reflect relative inline-flex min-h-[48px] items-center gap-2.5 rounded-full bg-gradient-to-r from-[#004e89] via-[#0072bc] to-[#0284c7] px-6 py-3 text-xs sm:text-sm font-bold text-white shadow-[0_12px_28px_-8px_rgba(0,114,188,0.5)] transition-all duration-300 hover:-translate-y-0.5"
+                    >
+                      <span>Discover our story</span>
+                      <ArrowDown size={15} />
+                    </a>
+                    <a
+                      href="#ceo-message"
+                      className="inline-flex min-h-[48px] items-center gap-2 rounded-full border border-[#0072bc]/25 bg-white/95 px-6 py-3 text-xs sm:text-sm font-bold text-[#062b43] shadow-sm transition-all duration-300 hover:-translate-y-0.5 hover:border-[#0072bc] hover:text-[#0072bc]"
+                    >
+                      <span>Founder&apos;s Note</span>
+                      <ArrowUpRight size={15} />
+                    </a>
+                  </div>
                 </div>
 
+                {/* Right: Sculptural Liquid Glass Orbital Stage *\/}
                 <div
-                  className="relative w-full sm:w-[380px] md:w-[420px] lg:w-[450px] xl:w-[480px] h-[240px] sm:h-[350px] md:h-[390px] xl:h-[420px] flex items-center justify-center mx-auto lg:mx-0 shrink-0 select-none animate-float-gentle"
+                  className="lg:col-span-5 relative flex flex-col items-center justify-center"
                   data-about-intro
                 >
-                  <div
-                    className="pointer-events-none absolute size-[240px] sm:size-[380px] md:size-[410px] rounded-full bg-[radial-gradient(circle,rgba(56,189,248,0.36)_0%,rgba(0,114,188,0.24)_45%,transparent_70%)] blur-3xl opacity-90 transition-all duration-700"
-                    aria-hidden="true"
-                  />
-                  <div
-                    data-about-orbit
-                    className="pointer-events-none absolute size-[240px] sm:size-[380px] md:size-[410px] rounded-full border border-[#0072bc]/25 border-dashed animate-[spin_100s_linear_infinite]"
-                    aria-hidden="true"
-                  />
-                  <SuffixGlassReveal
-                    className="size-full rounded-3xl cursor-pointer"
-                    background="#e8f3fc"
-                    look="light"
-                    logo="/assets/about/s-logo.png"
-                    logoColor="#0072bc"
-                    originalColors={false}
-                    tileSize={360}
-                    tuning={{
-                      startZoom: 2.3,
-                      dispersion: 1.85,
-                      colorBleed: 1.35,
-                      corner: 4.8,
-                      specular: 1.25,
-                      sheen: 1.1,
-                    }}
-                  />
-                </div>
-              </div>
-
-              <div className={styles.heroBottom} data-about-intro>
-                <p>{about.summary}</p>
-                <a href="#our-story" className={styles.roundLink}>
-                  <span>Discover our story</span>
-                  <span className={styles.roundIcon}>
-                    <ArrowDown size={20} />
+                  <div className="relative flex w-full max-w-[420px] aspect-[5/4] sm:aspect-square items-center justify-center select-none animate-float-gentle">
+                    <div
+                      className="pointer-events-none absolute inset-4 rounded-full bg-[radial-gradient(circle,rgba(56,189,248,0.34)_0%,rgba(0,114,188,0.20)_48%,transparent_72%)] blur-3xl"
+                      aria-hidden="true"
+                    />
+                    <div
+                      data-about-orbit
+                      className="pointer-events-none absolute inset-3 rounded-full border border-[#0072bc]/25 border-dashed animate-[spin_90s_linear_infinite]"
+                      aria-hidden="true"
+                    />
+                    <div
+                      className="pointer-events-none absolute inset-10 rounded-full border border-[#0072bc]/12"
+                      aria-hidden="true"
+                    />
+                    <SuffixGlassReveal
+                      className="size-full rounded-[32px] cursor-pointer"
+                      background="#eaf4ff"
+                      look="light"
+                      logo="/assets/about/s-logo.png"
+                      logoColor="#0072bc"
+                      originalColors={false}
+                      tileSize={360}
+                      tuning={{
+                        startZoom: 2.3,
+                        dispersion: 1.85,
+                        colorBleed: 1.35,
+                        corner: 4.8,
+                        specular: 1.25,
+                        sheen: 1.1,
+                      }}
+                    />
+                  </div>
+                  <span className="mt-2 inline-flex items-center gap-1.5 text-[11px] font-semibold text-[#5a768d]">
+                    <Sparkles size={12} className="text-[#0072bc]" />
+                    <span>Interactive Glass Emblem · Hover to refract</span>
                   </span>
-                </a>
+                </div>
               </div>
             </div>
+            */}
 
-            <div className={styles.heroStage} data-about-stage>
-              <div className={styles.heroImageWrap}>
-                <Image
-                  src={about.images.hero}
-                  alt="People collaborating in a creative workspace at Suffix IT"
-                  fill
-                  priority
-                  sizes="100vw"
-                  data-about-hero-image
-                />
-                <span className={styles.imageIndex}>People make it possible.</span>
-                <div className={styles.heroImageTitle}>
-                  People who understand.
-                  <br />
-                  <em>Technology that works.</em>
-                </div>
-                <a href="#culture" className={styles.posterLink}>
-                  Life at Suffix IT <ArrowUpRight size={20} />
-                </a>
-              </div>
-              <div className={styles.originPanel}>
-                <span>Our beginning</span>
-                <strong>2017</strong>
-                <div className={styles.originLines} aria-hidden="true">
-                  <i />
-                  <i />
-                  <i />
-                </div>
-                <p>
-                  Built with purpose.
-                  <br />
-                  Scaling across borders.
-                </p>
-                <MoveUpRight size={24} />
-              </div>
-            </div>
-
-            <div className={styles.container}>
+            {/* Cinematic Full-Bleed Architectural Stage + Origin Monolith */}
+            <div className="mx-auto mt-2 w-[calc(100%-24px)] max-w-[1380px] md:w-[calc(100%-48px)]">
               <div
-                className="grid gap-4 pt-6 pb-3 md:grid-cols-3 md:gap-5 md:pt-8 md:pb-4"
-                data-about-stagger
+                className="grid grid-cols-1 md:grid-cols-[1fr_235px] xl:grid-cols-[1fr_265px] overflow-hidden rounded-[28px] md:rounded-[34px] border border-[#0072bc]/15 shadow-[0_32px_80px_-28px_rgba(6,28,50,0.3)]"
+                data-about-stage
               >
-                <div className="group rounded-2xl border border-[#0072bc]/15 bg-white p-6 md:p-7 shadow-[0_14px_34px_-14px_rgba(0,114,188,0.16)] transition-all duration-300 hover:-translate-y-1 hover:border-[#0072bc]/35 hover:shadow-[0_20px_42px_-14px_rgba(0,114,188,0.24)]">
-                  <div className="flex items-center justify-between">
-                    <span className="text-[11px] font-bold uppercase tracking-[0.12em] text-[#0072bc]">
+                <div className={styles.heroImageWrap}>
+                  <Image
+                    src={about.images.hero}
+                    alt="People collaborating in a creative workspace at Suffix IT"
+                    fill
+                    priority
+                    sizes="(max-width: 1024px) 100vw, 80vw"
+                    data-about-hero-image
+                  />
+                  <span className="absolute left-5 top-5 md:left-8 md:top-7 inline-flex items-center gap-2 rounded-full border border-white/30 bg-[#041426]/40 px-3.5 py-1 text-[11px] font-semibold text-white backdrop-blur-md">
+                    <span className="size-1.5 rounded-full bg-sky-300" />
+                    People make it possible.
+                  </span>
+                  <div className={styles.heroImageTitle}>
+                    People who understand.
+                    <br />
+                    <em>Technology that works.</em>
+                  </div>
+                  <a
+                    href="#culture"
+                    className="absolute bottom-5 left-5 md:bottom-9 md:left-auto md:right-8 inline-flex min-h-11 items-center gap-2.5 rounded-full border border-white/40 bg-white/15 px-4 py-2.5 text-xs font-bold text-white backdrop-blur-md transition-all duration-300 hover:bg-white hover:text-[#061c32]"
+                  >
+                    <span>Life at Suffix IT</span>
+                    <ArrowUpRight size={16} />
+                  </a>
+                </div>
+
+                {/* Deep Royal-Blue Origin Monolith */}
+                <div className="relative flex flex-row flex-wrap items-center justify-between gap-4 overflow-hidden bg-gradient-to-b from-[#061c32] via-[#004e89] to-[#0072bc] px-6 py-6 text-white md:flex-col md:items-start md:justify-between md:px-7 md:py-8">
+                  <div className={styles.originLines} aria-hidden="true">
+                    <i />
+                    <i />
+                    <i />
+                  </div>
+                  <div className="relative z-10">
+                    <span className="block text-[11px] font-bold uppercase tracking-[0.16em] text-sky-200">
                       Our Beginning
                     </span>
-                    <span className="flex size-9 items-center justify-center rounded-xl bg-[#e8f3fc] text-[#0072bc]">
-                      <CalendarCheck2 size={18} />
+                    <strong className="mt-1 block text-[46px] md:text-[62px] xl:text-[68px] font-black leading-none tracking-[-0.04em] text-white">
+                      2017
+                    </strong>
+                  </div>
+                  <div className="relative z-10 md:mt-auto">
+                    <p className="text-xs md:text-[13.5px] leading-[1.7] text-sky-100/90 font-medium">
+                      Built with purpose.
+                      <br />
+                      Scaling across borders.
+                    </p>
+                    <span className="mt-4 hidden md:inline-flex size-10 items-center justify-center rounded-full border border-white/25 bg-white/10 text-sky-200">
+                      <MoveUpRight size={18} />
                     </span>
                   </div>
-                  <p className="mt-3 text-[24px] md:text-[26px] font-bold tracking-[-0.6px] text-[#062b43]">
-                    Building since 2017.
-                  </p>
-                  <p className="mt-1.5 text-xs sm:text-[13px] leading-relaxed text-[#526b80]">
-                    9+ years of shipping reliable enterprise software and
-                    long-term client systems.
-                  </p>
-                </div>
-
-                <div className="group rounded-2xl border border-[#0072bc]/15 bg-white p-6 md:p-7 shadow-[0_14px_34px_-14px_rgba(0,114,188,0.16)] transition-all duration-300 hover:-translate-y-1 hover:border-[#0072bc]/35 hover:shadow-[0_20px_42px_-14px_rgba(0,114,188,0.24)]">
-                  <div className="flex items-center justify-between">
-                    <span className="text-[11px] font-bold uppercase tracking-[0.12em] text-[#0072bc]">
-                      Our Focus
-                    </span>
-                    <span className="flex size-9 items-center justify-center rounded-xl bg-[#ede8fa] text-[#6d48e5]">
-                      <Cpu size={18} />
-                    </span>
-                  </div>
-                  <p className="mt-3 text-[24px] md:text-[26px] font-bold tracking-[-0.6px] text-[#062b43]">
-                    Software, AI &amp; IoT.
-                  </p>
-                  <p className="mt-1.5 text-xs sm:text-[13px] leading-relaxed text-[#526b80]">
-                    ERP, HCM, Field Force, web &amp; mobile apps, industrial
-                    IoT, and enterprise AI platforms.
-                  </p>
-                </div>
-
-                <div className="group rounded-2xl border border-[#0072bc]/15 bg-white p-6 md:p-7 shadow-[0_14px_34px_-14px_rgba(0,114,188,0.16)] transition-all duration-300 hover:-translate-y-1 hover:border-[#0072bc]/35 hover:shadow-[0_20px_42px_-14px_rgba(0,114,188,0.24)]">
-                  <div className="flex items-center justify-between">
-                    <span className="text-[11px] font-bold uppercase tracking-[0.12em] text-[#0072bc]">
-                      Global Reach
-                    </span>
-                    <span className="flex size-9 items-center justify-center rounded-xl bg-[#def2eb] text-[#0f9f6e]">
-                      <MapPin size={18} />
-                    </span>
-                  </div>
-                  <p className="mt-3 text-[24px] md:text-[26px] font-bold tracking-[-0.6px] text-[#062b43]">
-                    Local Roots. Global Scale.
-                  </p>
-                  <p className="mt-1.5 text-xs sm:text-[13px] leading-relaxed text-[#526b80]">
-                    Serving nationwide enterprises, telecom operators, and
-                    international partners.
-                  </p>
                 </div>
               </div>
             </div>
           </section>
 
-          {/* 2. OUR STORY & OUR VISION / MISSION */}
+          {/* 2. OUR STORY & VISION — Kinetic Word-Scrub Statement + Journey + Contrasting Vision/Mission */}
           <section
             id="our-story"
-            className={styles.story}
+            className="bg-white !py-14 sm:!py-16 md:!py-20"
             aria-labelledby="story-title"
           >
             <div className={styles.container}>
-              <div className={styles.sectionTop}>
-                <span className={styles.eyebrow}>
-                  <i /> Our story &amp; vision
+              <div className="mb-6 md:mb-8 flex items-center justify-between gap-4">
+                <span className="inline-flex items-center gap-2 rounded-full border border-[#0072bc]/20 bg-[#f0f7fe] px-3.5 py-1.5 text-[11px] font-extrabold uppercase tracking-[0.16em] text-[#0072bc]">
+                  <span className="size-1.5 rounded-full bg-[#0072bc]" />
+                  Our Story &amp; Vision
                 </span>
-                <span className={styles.smallNote}>
-                  Software, AI, IoT and ongoing support.
+                <span className="hidden text-xs font-semibold text-[#60778a] md:block">
+                  Software, AI, IoT &amp; long-term partnership.
                 </span>
               </div>
+
               <h2
                 id="story-title"
-                className={styles.statement}
+                className="m-0 max-w-[1080px] text-[clamp(30px,5.2vw,64px)] font-bold leading-[1.14] tracking-[-0.03em] text-[#061c32]"
                 data-about-statement
                 aria-label={statement}
               >
@@ -290,20 +309,103 @@ export default function AboutPage() {
                   </span>
                 ))}
               </h2>
-              <div className={styles.storyBottom}>
-                <div className={styles.storySignature} data-about-reveal>
-                  <span className={styles.signatureMark}>S.</span>
-                  <span>
-                    Understanding your needs.
-                    <br />
-                    Building what comes next.
-                  </span>
+
+              <div className="mt-9 md:mt-12 grid grid-cols-1 lg:grid-cols-12 items-center gap-8 lg:gap-12 border-t border-[#e5eef8] pt-9 md:pt-11">
+                {/* Left: Editorial Engineering Studio Photography */}
+                <div className="lg:col-span-6" data-about-reveal>
+                  <figure className="group relative m-0 overflow-hidden rounded-[28px] border border-[#0072bc]/15 bg-[#eaf4ff] shadow-[0_26px_64px_-22px_rgba(6,28,50,0.22)]">
+                    <div className="relative aspect-[16/11] w-full overflow-hidden">
+                      <Image
+                        src="/assets/services/dedicated-team-collaboration.webp"
+                        alt="Suffix IT engineers collaborating on enterprise software architecture in Dhaka"
+                        fill
+                        sizes="(max-width: 1024px) 100vw, 50vw"
+                        className="object-cover object-center transition-transform duration-700 ease-out group-hover:scale-[1.04]"
+                      />
+                      <div
+                        aria-hidden="true"
+                        className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#041426]/80 via-[#041426]/15 to-transparent"
+                      />
+
+                      {/* Top-Right Studio Tag */}
+                      <div className="absolute right-4 top-4 inline-flex items-center gap-2 rounded-full border border-white/25 bg-[#041426]/55 px-3.5 py-1.5 text-[11px] font-bold text-white backdrop-blur-md">
+                        <span className="size-1.5 rounded-full bg-sky-300" />
+                        <span>Dhaka Studio · Est. 2017</span>
+                      </div>
+
+                      {/* Bottom Glass Caption Bar */}
+                      <figcaption className="absolute inset-x-4 bottom-4 flex items-center justify-between gap-3 rounded-2xl border border-white/20 bg-white/[0.12] px-4 py-3 text-white backdrop-blur-md">
+                        <div>
+                          <span className="block text-xs sm:text-[13px] font-extrabold tracking-tight text-white">
+                            Practical Engineering, Real Impact
+                          </span>
+                          <span className="block text-[11px] text-sky-100/85">
+                            Dedicated teams building software, AI &amp; IoT systems
+                          </span>
+                        </div>
+                        <span className="hidden sm:inline-flex shrink-0 items-center rounded-full bg-white/20 px-2.5 py-1 text-[10px] font-bold uppercase tracking-wider text-sky-100">
+                          9+ Years
+                        </span>
+                      </figcaption>
+                    </div>
+                  </figure>
                 </div>
-                <div className={styles.storyCopy} data-about-reveal>
-                  <p>{about.story}</p>
-                  <Link href="/contact" className={styles.textLink}>
-                    Discuss your requirements <ArrowUpRight size={18} />
-                  </Link>
+
+                {/* Right: Story Narrative + Editorial Proof Points + Actions */}
+                <div className="lg:col-span-6" data-about-reveal>
+                  <span className="inline-flex items-center gap-2 text-[11px] font-extrabold uppercase tracking-[0.16em] text-[#0072bc]">
+                    <span className="h-[2px] w-6 rounded-full bg-[#0072bc]" />
+                    Who We Are
+                  </span>
+                  <p className="mt-4 text-[15.5px] sm:text-[16.5px] leading-[1.85] text-[#355269] font-medium">
+                    {about.story}
+                  </p>
+
+                  {/* Crisp 3-Metric Editorial Proof Row */}
+                  <div className="mt-7 grid grid-cols-3 gap-3 sm:gap-4 border-y border-[#e5eef8] py-5">
+                    <div>
+                      <span className="block text-xl sm:text-2xl font-extrabold tracking-tight text-[#061c32]">
+                        2017
+                      </span>
+                      <span className="mt-0.5 block text-[11px] sm:text-xs font-semibold text-[#5b7489]">
+                        Founded in Dhaka
+                      </span>
+                    </div>
+                    <div className="border-l border-[#e5eef8] pl-3 sm:pl-4">
+                      <span className="block text-xl sm:text-2xl font-extrabold tracking-tight text-[#0072bc]">
+                        3× ISO
+                      </span>
+                      <span className="mt-0.5 block text-[11px] sm:text-xs font-semibold text-[#5b7489]">
+                        Certified Quality
+                      </span>
+                    </div>
+                    <div className="border-l border-[#e5eef8] pl-3 sm:pl-4">
+                      <span className="block text-xl sm:text-2xl font-extrabold tracking-tight text-[#061c32]">
+                        360°
+                      </span>
+                      <span className="mt-0.5 block text-[11px] sm:text-xs font-semibold text-[#5b7489]">
+                        Software · AI · IoT
+                      </span>
+                    </div>
+                  </div>
+
+                  {/* Dual Clean Action Row */}
+                  <div className="mt-6 flex flex-wrap items-center gap-3">
+                    <Link
+                      href="/contact"
+                      className="btn-demo-reflect relative inline-flex min-h-[46px] items-center gap-2 rounded-full bg-gradient-to-r from-[#004e89] via-[#0072bc] to-[#0284c7] px-5 py-2.5 text-xs sm:text-[13px] font-bold text-white shadow-[0_12px_26px_-10px_rgba(0,114,188,0.55)] transition-all duration-300 hover:-translate-y-0.5"
+                    >
+                      <span>Discuss your requirements</span>
+                      <ArrowUpRight size={15} />
+                    </Link>
+                    <Link
+                      href="/products"
+                      className="inline-flex min-h-[46px] items-center gap-2 rounded-full border border-[#0072bc]/25 bg-[#f4f9ff] px-5 py-2.5 text-xs sm:text-[13px] font-bold text-[#0072bc] transition-all duration-200 hover:border-[#0072bc] hover:bg-[#eaf4ff]"
+                    >
+                      <span>Explore our products</span>
+                      <ArrowUpRight size={15} />
+                    </Link>
+                  </div>
                 </div>
               </div>
 
@@ -311,74 +413,19 @@ export default function AboutPage() {
             </div>
           </section>
 
-          {/* 3. TRUSTED ALL OVER (HOMEPAGE ICE-BLUE GRADIENT BAND + PRO MOTION) */}
+          {/* 3. TRUSTED ALL OVER — Animated Counter Monoliths + Industry Proof Ribbon */}
           <AboutTrustedSection />
 
-          {/* 4. FULL-SPECTRUM ENGINEERING (HOMEPAGE BRAND-BLUE GLASS BAND + PRO MOTION) */}
+          {/* 4. BEYOND CODE: FULL-SPECTRUM ECOSYSTEMS — Asymmetric 12-Col Deep-Navy Interactive Bento */}
           <AboutFullSpectrumSection />
 
-          {/* 5. CEO & FOUNDER'S MESSAGE (WITH PORTRAIT & ANIMATION) */}
+          {/* 5. MESSAGE FROM OUR FOUNDER & CEO — Magazine-Grade Editorial Leadership Spread */}
           <AboutCeoMessageSection />
 
-          {/* 6. LIFE AT SUFFIX IT */}
-          <section
-            id="culture"
-            className={styles.culture}
-            aria-labelledby="culture-title"
-          >
-            <div className={styles.container}>
-              <div className={styles.sectionTop} data-about-reveal>
-                <span className={styles.eyebrow}>
-                  <i /> Life at Suffix IT
-                </span>
-                <span className={styles.smallNote}>
-                  Working together. Learning together.
-                </span>
-              </div>
-              <div className={styles.cultureHeading}>
-                <h2
-                  className={styles.heading}
-                  id="culture-title"
-                  data-about-reveal="heading"
-                >
-                  Good solutions start
-                  <br />
-                  <em>with the right people.</em>
-                </h2>
-                <p data-about-reveal>
-                  Our work brings software, engineering and client support
-                  together. We value practical thinking, shared learning and a
-                  clear understanding of the people who use our solutions.
-                </p>
-              </div>
-              <figure className="mx-auto my-0 w-full max-w-[1080px] overflow-hidden rounded-3xl border border-[#0072bc]/12 bg-white shadow-[0_20px_50px_-18px_rgba(6,43,67,0.16)]">
-                <div className="relative aspect-[2032/1335] w-full sm:aspect-[2.1/1]">
-                  <Image
-                    src={about.images.team}
-                    alt="Suffix IT team together at Corporate Day, Sarah Resort, Gazipur, on 15 October 2022"
-                    fill
-                    sizes="(max-width: 760px) 100vw, 1080px"
-                    className="object-cover object-bottom"
-                  />
-                </div>
-                <figcaption className="flex flex-col gap-3 px-6 py-4 md:flex-row md:items-center md:justify-between md:px-8 md:py-5">
-                  <div>
-                    <span className="block text-sm font-bold text-[#062b43]">
-                      Suffix IT Corporate Day
-                    </span>
-                    <span className="mt-1 block text-xs leading-relaxed text-[#60778a]">
-                      15 October 2022 · Sarah Resort, Gazipur
-                    </span>
-                  </div>
-                  <p className="text-[16px] font-semibold leading-snug tracking-[-.4px] text-[#0072bc] md:text-[20px]">
-                    We dream big. We win together.
-                  </p>
-                </figcaption>
-              </figure>
-            </div>
-          </section>
+          {/* 6. LIFE AT SUFFIX IT — Cinematic Multi-Photo Editorial Culture Mosaic */}
+          <AboutLifeSection />
 
-          {/* 7. VALUES & VALUE BENTO */}
+          {/* 7. THE PRINCIPLES BEHIND OUR WORK — Interactive Values Scene Switcher */}
           <section
             id="values"
             className={styles.values}
@@ -409,17 +456,15 @@ export default function AboutPage() {
             </div>
           </section>
 
-          <ServiceDetailValueBentoNagorik />
-
-          {/* 8. QUALITY & SECURITY (CERTIFICATIONS & MEMBERSHIPS ONLY) */}
+          {/* 8. QUALITY, SECURITY & SERVICE — Interactive Physical ISO Stamp Board */}
           <AboutRecognition />
 
-          {/* 9. OUR TECHNOLOGY PARTNERSHIPS (HOMEPAGE SECTION) */}
-          <div className="[&_section]:!py-8 sm:[&_section]:!py-10 md:[&_section]:!py-12">
+          {/* 9. OUR TECHNOLOGY PARTNERSHIPS — Interactive GSAP Card Fan Carousel */}
+          <div className="[&_section]:!py-10 sm:[&_section]:!py-12 md:[&_section]:!py-14">
             <Partnerships />
           </div>
 
-          {/* 10. CAREERS & CLOSING PROJECT BANNER */}
+          {/* 10. CAREERS AT SUFFIX IT & CLOSING PROJECT BANNER */}
           <section
             id="careers"
             className={styles.careers}

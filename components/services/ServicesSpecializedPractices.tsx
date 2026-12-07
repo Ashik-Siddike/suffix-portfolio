@@ -26,10 +26,22 @@ interface FilterTab {
 }
 
 const filterTabs: FilterTab[] = [
-  { key: "all", label: "All Services", count: 13 },
-  { key: "software-apps", label: "Software & Digital", count: 4 },
-  { key: "enterprise-systems", label: "Enterprise & Industry", count: 5 },
-  { key: "cloud-infra", label: "Cloud, Infrastructure & Security", count: 4 },
+  { key: "all", label: "All Services", count: navbarServicesList.length },
+  {
+    key: "software-apps",
+    label: "Software & Digital",
+    count: navbarServicesList.filter((s) => s.category === "software-apps").length,
+  },
+  {
+    key: "enterprise-systems",
+    label: "Enterprise & Industry",
+    count: navbarServicesList.filter((s) => s.category === "enterprise-systems").length,
+  },
+  {
+    key: "cloud-infra",
+    label: "Cloud, Infrastructure & Security",
+    count: navbarServicesList.filter((s) => s.category === "cloud-infra").length,
+  },
 ];
 
 function getSpheresConfig(index: string) {

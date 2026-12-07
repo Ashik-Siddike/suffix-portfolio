@@ -231,7 +231,7 @@ export default function SpatialRebuildHero() {
             </h1>
 
             {/* Authoritative Subtitle */}
-            <p className="order-3 lg:order-none relative z-30 mt-2 mb-4 sm:mt-3 sm:mb-5 text-[12.5px] sm:text-[15.5px] leading-[1.7] text-[#1e293b] max-w-[500px] font-medium text-justify">
+            <p className="order-3 lg:order-none relative z-30 mt-2 mb-4 sm:mt-3 sm:mb-5 text-[12.5px] sm:text-[15.5px] leading-[1.7] text-[#1e293b] max-w-[500px] font-medium text-left">
               Suffix IT builds enterprise AI assistants, business intelligence, ERP, automated HR &amp; payroll, fintech integrations, and mobile platforms for forward-thinking organizations worldwide.
             </p>
 

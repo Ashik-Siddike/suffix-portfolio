@@ -7,9 +7,10 @@ const nextConfig: NextConfig = {
   allowedDevOrigins: [
     "localhost",
     "127.0.0.1",
-    "192.168.*",
-    "10.*",
-    "172.16.*",
+    "172.168.22.23",
+    "192.168.*.*",
+    "10.*.*.*",
+    "172.*.*.*",
     "*.local",
   ],
   experimental: {

@@ -2,13 +2,6 @@
 @tailwind components;
 @tailwind utilities;
 
-@layer base {
-   p {
-      text-align: justify;
-      text-justify: inter-word;
-   }
-}
-
 button {
    background-color: transparent;
    border-style: none;
@@ -686,7 +679,8 @@ section {
    font-size: clamp(20px, 2.2vw, 28px);
    font-weight: 900;
    line-height: 1.2;
-   letter-spacing: .14em;
+   letter-spacing: .04em;
+   word-spacing: .08em;
    text-transform: uppercase;
 }
 
@@ -733,7 +727,8 @@ h2 em {
 .sh p {
    color: var(--mute);
    margin-top: 14px;
-   font-size: 17px
+   font-size: 17px;
+   text-align: center
 }
 
 .mq {
@@ -4436,7 +4431,7 @@ h1 em {
    padding-top: 14px;
    padding-bottom: 4px;
    padding-right: 320px;
-   border-top: 1px solid rgba(255, 255, 255, .1);
+   border-top: 1px solid transparent;
    display: flex;
    justify-content: space-between;
    align-items: center;
@@ -5136,4 +5131,59 @@ section#hero {
 
 .no-scrollbar::-webkit-scrollbar {
    display: none;
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   GSAP Card Fan Carousel (.fan-layout & .fan-card)
+   ───────────────────────────────────────────────────────────────────────────── */
+.fan-layout {
+   height: 17.5rem;
+   overflow: visible;
+   perspective: 1200px;
+}
+
+.fan-card {
+   position: absolute;
+   width: 9.75rem;
+   height: 13rem;
+   border-radius: 1.15rem;
+   will-change: transform, opacity;
+   transform-origin: center center;
+   user-select: none;
+}
+
+@media (min-width: 640px) {
+   .fan-layout {
+      height: 19.5rem;
+   }
+
+   .fan-card {
+      width: 11rem;
+      height: 14.5rem;
+      border-radius: 1.25rem;
+   }
+}
+
+@media (min-width: 768px) {
+   .fan-layout {
+      height: 21.5rem;
+   }
+
+   .fan-card {
+      width: 12.5rem;
+      height: 16rem;
+      border-radius: 1.35rem;
+   }
+}
+
+@media (min-width: 1024px) {
+   .fan-layout {
+      height: 24rem;
+   }
+
+   .fan-card {
+      width: 14.5rem;
+      height: 18.5rem;
+      border-radius: 1.5rem;
+   }
 }

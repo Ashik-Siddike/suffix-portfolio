@@ -55,7 +55,7 @@ export default function AboutMotion({ children }: { children: ReactNode }) {
             register(child, "text", Math.min(column, 3) * 60);
           });
         });
-        scope.querySelectorAll<HTMLElement>("main > section:not(:first-child)").forEach((section) => {
+        scope.querySelectorAll<HTMLElement>("main > section:not(:first-child):not([data-about-self-animated])").forEach((section) => {
           section.querySelectorAll<HTMLElement>("figure").forEach((figure) => register(figure, "image"));
           const heading = section.querySelector<HTMLElement>("h2");
           if (heading) register(heading, "heading");

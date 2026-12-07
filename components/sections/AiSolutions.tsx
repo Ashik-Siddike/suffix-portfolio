@@ -48,7 +48,7 @@ export default function AiSolutions() {
           className="text-center mx-auto mb-8 sm:mb-10 flex flex-col items-center [&_.sh]:mb-0"
         >
           <SectionHeader
-            eyebrow="AI-Driven Software Engineering"
+            headingClassName="!text-[clamp(30px,3.6vw,44px)] !font-extrabold !leading-[1.15] !tracking-[-0.03em] !text-[#061c32]"
             text="Our engineers pair human expertise with AI to automate, optimize, and ship enterprise software faster."
           >
             AI-Driven <em>Development</em> Excellence

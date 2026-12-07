@@ -242,13 +242,50 @@ export default function IndustriesShowcase() {
   return (
     <section
       id="industries"
-      className="relative overflow-hidden bg-[#eef5fc] border-y border-[#dce9f6] pt-7 pb-12 md:pt-8 md:pb-14 scroll-mt-20"
+      style={{
+        background:
+          "linear-gradient(150deg, #ddebfa 0%, #e6eefb 38%, #eceef9 70%, #dfecf8 100%)",
+      }}
+      className="relative overflow-hidden border-y border-[#c5ddf4]/80 pt-11 pb-14 md:pt-14 md:pb-16 scroll-mt-20"
       aria-label="Industries we serve"
     >
-      {/* Soft ambient background glow */}
+      {/* Top luminous section divider hairline */}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[780px] h-[320px] rounded-full bg-gradient-to-r from-[#0072bc]/5 via-[#38bdf8]/6 to-[#0072bc]/5 blur-3xl"
+        className="pointer-events-none absolute inset-x-0 top-0 h-[2px] bg-gradient-to-r from-transparent via-[#0072bc]/40 to-transparent"
+      />
+
+      {/* Subtle radial-masked blueprint dot texture */}
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-0 opacity-55"
+        style={{
+          backgroundImage:
+            "radial-gradient(rgba(0, 114, 188, 0.15) 1px, transparent 1px)",
+          backgroundSize: "26px 26px",
+          maskImage:
+            "radial-gradient(ellipse 85% 75% at 50% 50%, #000 50%, transparent 100%)",
+          WebkitMaskImage:
+            "radial-gradient(ellipse 85% 75% at 50% 50%, #000 50%, transparent 100%)",
+        }}
+      />
+
+      {/* Soft multi-tone ambient light washes */}
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute -top-24 -left-16 h-[340px] w-[520px] rounded-full blur-3xl"
+        style={{
+          background:
+            "radial-gradient(ellipse at center, rgba(0, 114, 188, 0.14) 0%, transparent 72%)",
+        }}
+      />
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute -bottom-24 -right-16 h-[360px] w-[540px] rounded-full blur-3xl"
+        style={{
+          background:
+            "radial-gradient(ellipse at center, rgba(99, 102, 241, 0.12) 0%, rgba(56, 189, 248, 0.10) 48%, transparent 74%)",
+        }}
       />
 
       <div className="w relative z-10">

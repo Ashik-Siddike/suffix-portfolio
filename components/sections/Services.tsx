@@ -92,6 +92,28 @@ const services = [
     "gradientFrom": "#0284c7",
     "gradientTo": "#0072bc",
     "href": "/services/dedicated-teams"
+  },
+  {
+    "icon": "message-square",
+    "title": "Bulk SMS & WebRTC Services",
+    "desc": "Managed telco-grade OTP routing, branded masking SMS campaigns, API integration, and private encrypted WebRTC video conferencing operations.",
+    "tags": [
+      "Managed Comms"
+    ],
+    "gradientFrom": "#6366f1",
+    "gradientTo": "#0284c7",
+    "href": "/services/bulk-sms"
+  },
+  {
+    "icon": "phone",
+    "title": "Call Center & Voice Services",
+    "desc": "Turnkey 24/7 inbound customer support desks, outbound telemarketing, automated voice blast campaigns, and live SLA-tracked QA operations.",
+    "tags": [
+      "24/7 Voice & BPO"
+    ],
+    "gradientFrom": "#f97316",
+    "gradientTo": "#ea580c",
+    "href": "/services/call-center-services"
   }
 ];
 
@@ -145,10 +167,10 @@ export default function Services() {
            ======================================================== */}
         <div
           ref={carouselRef}
-          className="mx-auto flex max-w-7xl overflow-x-auto snap-x snap-mandatory gap-6 py-6 px-4 no-scrollbar md:mx-auto md:px-0 md:overflow-visible md:grid md:grid-cols-2 lg:grid-cols-4 md:justify-items-center md:py-8 rv-stagger"
+          className="mx-auto flex max-w-7xl overflow-x-auto snap-x snap-mandatory gap-6 py-6 px-4 no-scrollbar md:mx-auto md:px-0 md:overflow-visible md:flex-wrap md:justify-center md:py-8 rv-stagger"
           style={{
             rowGap: "clamp(28px, 3vw, 40px)",
-            columnGap: "clamp(24px, 2.5vw, 36px)",
+            columnGap: "clamp(24px, 2.5vw, 32px)",
           }}
         >
           {services.map((item, index) => {
@@ -158,7 +180,7 @@ export default function Services() {
                 key={item.title}
                 ref={(el) => { cardRefs.current[index] = el; }}
                 data-service-idx={index}
-                className={`group relative w-[80vw] max-w-[295px] shrink-0 snap-center md:w-full md:max-w-none md:shrink min-h-[280px] md:min-h-[330px] transition-all duration-500 rv-up stagger-${(index % 4) + 1}`}
+                className={`group relative w-[80vw] max-w-[295px] shrink-0 snap-center md:w-[calc(50%-16px)] md:max-w-none lg:w-[calc(25%-24px)] min-h-[280px] md:min-h-[330px] transition-all duration-500 rv-up stagger-${(index % 4) + 1}`}
               >
                 {/* Skewed gradient panel 1 */}
                 <span
@@ -211,7 +233,7 @@ export default function Services() {
                     </div>
 
                     {/* Title & Description */}
-                    <h3 className="text-lg xl:text-[19px] font-extrabold tracking-tight text-[#17162a] mb-2.5 whitespace-nowrap">
+                    <h3 className="text-lg xl:text-[19px] font-extrabold tracking-tight text-[#17162a] leading-snug mb-2.5">
                       {item.title}
                     </h3>
                     <p className="text-[#28354a] text-[14.5px] sm:text-[15px] leading-[1.65] mb-6 font-medium">

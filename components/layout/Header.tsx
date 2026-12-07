@@ -12,6 +12,65 @@ import { navigation, isNavigationActive, isChildActive, type NavigationItem } fr
 import "./navigation.css";
 
 const hashEvent = "suffix:navigation";
+
+type DropdownPreviewConfig = {
+  image: string;
+  imageAlt: string;
+  imageClassName: string;
+  eyebrow: string;
+  headlinePrefix: string;
+  headlineAccent: string;
+  description: string;
+  meta: string;
+  ctaLabel: string;
+};
+
+const DROPDOWN_PREVIEWS: Record<string, DropdownPreviewConfig> = {
+  products: {
+    image: "/assets/colapsing-card/ERP_dashboard_floating_in_studio_20261027094445.jpg",
+    imageAlt: "Suffix IT enterprise software suite dashboards",
+    imageClassName: "object-cover object-center opacity-60 saturate-110",
+    eyebrow: "Explore Products",
+    headlinePrefix: "Software for the ",
+    headlineAccent: "way you work.",
+    description: "Ready-made enterprise platforms for your people, customers, and everyday operations.",
+    meta: "17+ Ready-to-Deploy Platforms",
+    ctaLabel: "View all products",
+  },
+  services: {
+    image: "/assets/colapsing-card/Laptop_displaying_holographic_co_20261027094509.jpg",
+    imageAlt: "Suffix IT software engineering and enterprise technology services",
+    imageClassName: "object-cover object-center opacity-55 saturate-110",
+    eyebrow: "Explore Services",
+    headlinePrefix: "Expertise that ",
+    headlineAccent: "works together.",
+    description: "End-to-end software, infrastructure, cloud, and managed ICT delivery built for scale.",
+    meta: "14 Core Engineering Practices",
+    ctaLabel: "View all services",
+  },
+  ai: {
+    image: "/assets/products/ai-solutions-feature-v2.png",
+    imageAlt: "Suffix IT enterprise artificial intelligence neural processor",
+    imageClassName: "object-cover object-center opacity-75 saturate-110",
+    eyebrow: "Enterprise AI",
+    headlinePrefix: "Intelligent AI for ",
+    headlineAccent: "enterprise scale.",
+    description: "Autonomous assistants, predictive BI, and intelligent workflow automation.",
+    meta: "4 Production AI Engines",
+    ctaLabel: "View all AI solutions",
+  },
+  iot: {
+    image: "/assets/colapsing-card/IoT_solutions_tech_illustration_28c0c8cd_2K.jpg",
+    imageAlt: "Suffix IT industrial IoT telemetry and smart hardware automation",
+    imageClassName: "object-cover object-center opacity-55 saturate-110",
+    eyebrow: "Smart Hardware & IoT",
+    headlinePrefix: "Industrial IoT & ",
+    headlineAccent: "smart telemetry.",
+    description: "Real-time power monitoring, transformer protection, and connected field sensors.",
+    meta: "4 Connected IoT Systems",
+    ctaLabel: "Explore all IoT solutions",
+  },
+};
 function subscribeHash(callback: () => void) {
   window.addEventListener("hashchange", callback);
   window.addEventListener("popstate", callback);
@@ -129,8 +188,8 @@ function Navigation({ pathname }: { pathname: string }) {
                       className={`relative flex items-center rounded-full transition-all duration-200 ${isActive
                         ? "text-white"
                         : isMenuOpen
-                          ? "bg-white text-[#0072bc] shadow-xs"
-                          : "text-[#0f2942] hover:bg-white/95 hover:text-[#0072bc] hover:shadow-xs"
+                          ? "bg-white text-[#0072bc] shadow-sm"
+                          : "text-[#0f2942] hover:bg-white/95 hover:text-[#0072bc] hover:shadow-sm"
                         }`}
                     >
                       {isActive && (
@@ -238,7 +297,20 @@ function Navigation({ pathname }: { pathname: string }) {
       {/* Desktop Dropdown Panels */}
       {navigation
         .filter((item) => item.children)
-        .map((item) => (
+        .map((item) => {
+          const preview = DROPDOWN_PREVIEWS[item.id] ?? {
+            image: "/assets/colapsing-card/ERP_dashboard_floating_in_studio_20261027094445.jpg",
+            imageAlt: item.label,
+            imageClassName: "object-cover object-center opacity-55 saturate-110",
+            eyebrow: `Explore ${item.label}`,
+            headlinePrefix: `${item.label} `,
+            headlineAccent: "solutions.",
+            description: item.description ?? "",
+            meta: "Enterprise Solutions",
+            ctaLabel: `View all ${item.label}`,
+          };
+
+          return (
           <div
             key={item.id}
             id={"desktop-" + item.id}
@@ -248,72 +320,79 @@ function Navigation({ pathname }: { pathname: string }) {
           >
             <div
               className={`site-nav-panel pointer-events-auto mx-auto grid max-h-[calc(100dvh-104px)] ${item.id === "iot" || item.id === "ai"
-                ? "max-w-[920px] grid-cols-[290px_1fr]"
-                : "max-w-[1180px] grid-cols-[250px_1fr]"
+                ? "max-w-[940px] grid-cols-[300px_1fr]"
+                : "max-w-[1180px] grid-cols-[276px_1fr]"
                 } overflow-y-auto overscroll-contain rounded-[26px] border border-solid border-[#0072bc]/18 bg-white shadow-[0_28px_70px_-18px_rgba(0,104,181,.32)]`}
             >
-              {/* Left Column Preview Card */}
-              {item.id === "iot" ? (
-                <div className="relative flex flex-col justify-between overflow-hidden bg-[#0c1a26] p-7 text-white">
-                  <Image
-                    src="/assets/colapsing-card/IoT_solutions_tech_illustration_28c0c8cd_2K.jpg"
-                    alt="IoT and Automation"
-                    fill
-                    sizes="290px"
-                    className="object-cover opacity-45 transition-transform duration-700 hover:scale-105"
-                  />
-                  <div className="absolute inset-0 bg-gradient-to-t from-[#061826] via-[#061826]/70 to-[#061826]/40" />
-                  <div className="relative z-10">
-                    <span className="inline-flex rounded-full bg-[#0072bc] px-2.5 py-0.5 text-[9px] font-bold uppercase tracking-wider text-white shadow-sm">
-                      Smart Hardware &amp; IoT
-                    </span>
-                    <p className="mt-4 text-[22px] font-bold leading-tight tracking-tight text-white">
-                      Industrial Telemetry &amp; Connected Devices
-                    </p>
-                    <p className="mt-2.5 text-[11px] leading-[1.7] text-slate-300">
-                      Real-time power monitoring, transformer telemetry &amp; automated industrial sensors.
-                    </p>
-                  </div>
-                  <div className="relative z-10 mt-6 border-t border-white/15 pt-3">
-                    <Link
-                      href={item.href}
-                      onClick={navigate}
-                      className="flex min-h-10 items-center justify-between text-xs font-bold text-sky-400 hover:text-white transition-colors"
-                    >
-                      <span>Explore All IoT Solutions</span>
-                      <ArrowUpRight size={15} />
-                    </Link>
-                  </div>
-                </div>
-              ) : (
-                <div className="relative flex flex-col overflow-hidden bg-gradient-to-br from-[#061c32] via-[#004e89] to-[#0072bc] p-7 text-white">
-                  <div
-                    aria-hidden="true"
-                    className="pointer-events-none absolute -top-12 -right-12 size-40 rounded-full bg-sky-400/20 blur-2xl"
-                  />
-                  <span className="relative z-10 inline-flex w-fit rounded-full bg-white/15 px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-wider text-sky-200 border border-white/20">
-                    Explore {item.label.toLowerCase()}
+              {/* Left Column Editorial Imagery Preview Card */}
+              <div className="group/preview relative flex min-h-[320px] flex-col justify-between overflow-hidden bg-[#041526] p-7 text-white">
+                <Image
+                  src={preview.image}
+                  alt={preview.imageAlt}
+                  fill
+                  sizes="300px"
+                  className={`${preview.imageClassName} transition-transform duration-700 ease-out group-hover/preview:scale-105 motion-reduce:transform-none`}
+                />
+                {/* Layered dark-sapphire editorial scrim for crisp contrast + atmospheric depth */}
+                <div
+                  aria-hidden="true"
+                  className="pointer-events-none absolute inset-0 bg-gradient-to-b from-[#041526]/90 via-[#06223d]/60 to-[#041526]/95"
+                />
+                <div
+                  aria-hidden="true"
+                  className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_88%_12%,rgba(56,189,248,0.28),transparent_56%)]"
+                />
+                <div
+                  aria-hidden="true"
+                  className="pointer-events-none absolute inset-y-0 right-0 w-px bg-gradient-to-b from-white/15 via-sky-300/25 to-white/10"
+                />
+
+                {/* Top Badge & Editorial Headline */}
+                <div className="relative z-10">
+                  <span className="inline-flex w-fit items-center gap-2 rounded-full border border-white/20 bg-[#041526]/55 px-3 py-1 text-[10px] font-bold uppercase tracking-[0.14em] text-sky-200 shadow-sm backdrop-blur-md">
+                    <span
+                      aria-hidden="true"
+                      className="size-1.5 rounded-full bg-sky-400 shadow-[0_0_8px_rgba(56,189,248,0.9)]"
+                    />
+                    {preview.eyebrow}
                   </span>
-                  <p className="relative z-10 mt-5 text-[26px] font-bold leading-[1.15] tracking-[-.8px] text-white">
-                    {item.id === "services"
-                      ? "Expertise that works together."
-                      : item.id === "ai"
-                        ? "Intelligent AI for enterprise scale."
-                        : "Software for the way you work."}
+
+                  <p className="mt-5 text-[24px] font-bold leading-[1.16] tracking-[-0.02em] text-white drop-shadow-[0_2px_12px_rgba(0,0,0,0.38)]">
+                    {preview.headlinePrefix}
+                    <em
+                      className="font-normal italic text-sky-300"
+                      style={{ fontFamily: "var(--font-serif), Georgia, serif" }}
+                    >
+                      {preview.headlineAccent}
+                    </em>
                   </p>
-                  <p className="relative z-10 mb-8 mt-4 text-[11.5px] leading-[1.8] text-sky-100/80">
-                    {item.description}
+
+                  <p className="mt-3 text-[12px] leading-[1.68] text-sky-100/85">
+                    {preview.description}
                   </p>
+                </div>
+
+                {/* Bottom Frosted CTA Dock */}
+                <div className="relative z-10 mt-7 pt-4">
+                  <div className="mb-3 flex items-center gap-2 text-[10.5px] font-semibold uppercase tracking-[0.12em] text-sky-200/80">
+                    <span className="h-px flex-1 bg-gradient-to-r from-sky-300/40 to-transparent" aria-hidden="true" />
+                    <span>{preview.meta}</span>
+                  </div>
                   <Link
                     href={item.href}
                     onClick={navigate}
-                    className="relative z-10 mt-auto flex min-h-11 items-center justify-between gap-4 border-t border-white/15 pt-3 text-xs font-bold text-sky-300 hover:text-white transition-colors"
+                    className="group/cta flex min-h-[44px] w-full items-center justify-between gap-3 rounded-2xl border border-white/20 bg-white/[0.12] px-4 py-2.5 text-[12.5px] font-bold text-white shadow-[inset_0_1px_0_rgba(255,255,255,0.22)] backdrop-blur-md transition-all duration-300 hover:border-sky-300/60 hover:bg-[#0072bc] hover:shadow-[0_12px_26px_-8px_rgba(0,114,188,0.75)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-300"
                   >
-                    View all {item.label.toLowerCase()}
-                    <ArrowUpRight size={17} />
+                    <span>{preview.ctaLabel}</span>
+                    <span className="flex size-7 shrink-0 items-center justify-center rounded-full bg-white/15 text-sky-200 transition-all duration-300 group-hover/cta:bg-white group-hover/cta:text-[#0072bc]">
+                      <ArrowUpRight
+                        size={14}
+                        className="transition-transform duration-300 group-hover/cta:translate-x-0.5 group-hover/cta:-translate-y-0.5 motion-reduce:transform-none"
+                      />
+                    </span>
                   </Link>
                 </div>
-              )}
+              </div>
 
               {/* Right Column Links */}
               <nav
@@ -409,7 +488,8 @@ function Navigation({ pathname }: { pathname: string }) {
               </nav>
             </div>
           </div>
-        ))}
+          );
+        })}
 
       {/* Mobile Navigation Drawer */}
       <nav

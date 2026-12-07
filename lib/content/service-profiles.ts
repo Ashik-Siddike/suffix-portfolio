@@ -281,7 +281,7 @@ export function getServiceTestimonial(service: Service): ServiceTestimonialProfi
       company: "Enterprise Manufacturing Group",
     };
   }
-  if (["call-center-services", "dedicated-teams"].includes(service.slug)) {
+  if (["call-center-services", "dedicated-teams", "bulk-sms"].includes(service.slug)) {
     return {
       headline: "Trusted by High-Volume Support & Engineering Leaders",
       subheadline: `How fast-growing organizations scale capacity and customer satisfaction with ${service.name}.`,

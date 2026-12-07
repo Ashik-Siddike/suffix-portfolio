@@ -242,7 +242,7 @@ export default function IotExplorer() {
 
           <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
             {iotProducts.map(({ product, href }) => (
-              <ProductNotchedCard key={product.slug} product={product} href={href} />
+              <ProductNotchedCard key={product.slug} product={product} href={href} variant="clean" />
             ))}
           </div>
 
