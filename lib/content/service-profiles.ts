@@ -842,6 +842,84 @@ const serviceProfileOverrides: Record<string, ServiceProfileOverride> = {
       company: "Financial Services & Corporate Group, Dhaka",
     },
   },
+  "it-infrastructure": {
+    seo: {
+      title: "IT Infrastructure Management, Networking & AMC Services in Bangladesh — Suffix IT",
+      description:
+        "Suffix IT Limited delivers turnkey enterprise IT infrastructure in Dhaka, Bangladesh—Fluke-tested Cat6A/fiber cabling, Cisco/Aruba/Fortinet SD-WAN & Wi-Fi 6, VMware/Proxmox virtualization, Active Directory, and 24/7 AMC support.",
+      keywords: [
+        "IT infrastructure management company in Bangladesh",
+        "turnkey server room and structured cabling Dhaka",
+        "enterprise networking Cisco Aruba Fortinet Bangladesh",
+        "multi-branch SD-WAN and dual ISP failover BD",
+        "office Wi-Fi 6 deployment and RF survey Dhaka",
+        "VMware to Proxmox VE server virtualization Bangladesh",
+        "IT Annual Maintenance Contract AMC Dhaka",
+        "Active Directory and Entra ID setup Bangladesh",
+        "managed IT services MSP Dhaka ISO 20000-1",
+        "Suffix IT Infrastructure Management",
+      ],
+      serviceType: "Enterprise IT Infrastructure & Managed AMC Services",
+      areaServed: ["Bangladesh", "Global"],
+    },
+    aboutCard: {
+      badge: "Turnkey Networks, Compute & AMC",
+      heading: "Fluke-Tested Cabling, Dual-ISP SD-WAN & HA Servers Built for Zero-Downtime Operations.",
+      description:
+        "Stop troubleshooting undocumented cable tangles, dropped factory Wi-Fi, and single-ISP blackouts. Suffix IT designs, builds, and maintains end-to-end corporate networks, server rooms, VMware/Proxmox HA clusters, and Active Directory domains backed by ISO 20000-1 AMC SLAs.",
+      highlights: [
+        "Dual-ISP SD-WAN keeps ERP, VoIP & M365 live through Dhaka fiber cuts",
+        "Fluke-certified Cat6A/fiber, VLAN segmentation & RF heat-mapped Wi-Fi 6",
+        "Dell/HPE VMware & Proxmox VE HA clusters backed by 24/7 NOC & on-site AMC",
+      ],
+    },
+    faqSubtitle:
+      "Clear answers on site surveys, Dual-ISP SD-WAN failover, VMware-to-Proxmox migration, Wi-Fi 6 heat-mapping, and annual AMC SLAs.",
+    talentRoles: [
+      {
+        id: "network-sdwan-architects",
+        title: "Cisco, Aruba & Fortinet Network / SD-WAN Architects",
+        summary:
+          "Engineering segmented multi-VLAN enterprise backbones, Dual-ISP application-aware SD-WAN, and high-density RF heat-mapped Wi-Fi 6 for offices and factories.",
+        skills: ["Cisco & Aruba", "FortiGate SD-WAN", "Wi-Fi 6 RF Survey", "VLAN / BGP / OSPF", "Site-to-Site VPN", "Dual-ISP Failover"],
+        deliverable: "Zero-drop multi-branch connectivity with clean as-built network maps.",
+      },
+      {
+        id: "virtualization-ad-leads",
+        title: "Server Virtualization & Active Directory Leads",
+        summary:
+          "Deploying Dell PowerEdge & HPE ProLiant HA clusters on VMware vSphere, Proxmox VE, and Hyper-V alongside centralized Active Directory / Entra ID policies.",
+        skills: ["VMware vSphere", "Proxmox VE HA", "Windows Server AD", "Entra ID Hybrid", "Dell / HPE Servers", "GPO & DNS/DHCP"],
+        deliverable: "Consolidated, resilient enterprise compute with lower licensing overhead.",
+      },
+      {
+        id: "structured-cabling-leads",
+        title: "Turnkey Server Room & Structured Cabling Engineers",
+        summary:
+          "Executing clean Cat6/Cat6A copper and single/multi-mode fiber backbones with rack dressing, Fluke certification, OTDR fiber testing, and port labeling.",
+        skills: ["Cat6A & Fiber", "Fluke Certification", "OTDR Splicing", "Rack Architecture", "Patch Scheduling", "BOQ Planning"],
+        deliverable: "Certified physical layer with 10 Gbps readiness and full test reports.",
+      },
+      {
+        id: "amc-msp-engineers",
+        title: "24/7 NOC Monitoring & On-Site AMC Engineers",
+        summary:
+          "Delivering proactive SNMP/Prometheus monitoring, scheduled firmware/OS patching, quarterly hardware checks, and SLA-backed on-site support across Bangladesh.",
+        skills: ["SNMP / Prometheus", "Firmware Patching", "Preventive Audits", "Rapid Hardware Swap", "ISO 20000-1", "On-Site SLA"],
+        deliverable: "Predictable year-round infrastructure uptime under one monthly AMC.",
+      },
+    ],
+    testimonial: {
+      headline: "Trusted by Multi-Branch Corporate & Manufacturing IT Teams",
+      subheadline:
+        "How organizations modernize messy networks and achieve uninterrupted branch uptime with Suffix IT.",
+      quote:
+        "Our factory and Dhaka head office used to lose ERP access twice a week from ISP drops and messy flat switches. Suffix IT rebuilt our cabling with Fluke certification, rolled out FortiGate Dual-ISP SD-WAN and Proxmox HA servers, and hasn't missed an AMC SLA in two years.",
+      author: "Tariqul Islam",
+      role: "Senior Manager, IT Infrastructure",
+      company: "Export-Oriented Textile & Garments Group, Gazipur",
+    },
+  },
 };
 
 export function getServiceProfile(service: Service): ServiceProfileOverride {
