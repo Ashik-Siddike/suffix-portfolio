@@ -79,6 +79,15 @@ const getHeadlineTagline = (slug: string) => {
       statSub: "Barcode, FIFO & Audit Ready",
     };
   }
+  if (slug.includes("call-center") || slug.includes("ezycomm")) {
+    return {
+      accent: "EzyComm Inbound, Outbound & Voice AI Ready.",
+      sub: "Unify 096XX SIP trunks, Bangla/English IVR & ACD routing, predictive dialers, voice blast, WebRTC browser softphones, CRM screen-pop, and 100% call recording.",
+      statNumber: "10k+/h",
+      statLabel: "Outbound & IVR Scale",
+      statSub: "096 SIP, WebRTC & CRM Pop",
+    };
+  }
   if (slug.includes("bulk-sms") || slug.includes("meeting")) {
     return {
       accent: "BTRC Bulk SMS API & Private WebRTC Rooms.",

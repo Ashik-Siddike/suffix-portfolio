@@ -157,14 +157,16 @@ const content: Record<string, ProductContent> = {
     ],
   },
   "call-center-software": {
-    lead: "Omnichannel contact center software built for inbound care and outbound campaigns.",
-    audience: ["Customer support teams", "Sales & telemarketing", "Enterprise contact centers"],
+    lead: "Streamline inbound customer support, outbound calling campaigns, and business voice communication with Bangla/English IVR, WebRTC softphones, CRM screen-pop, and live SLA wallboards.",
+    audience: ["Banks, FinTechs & telecom helpdesks", "E-commerce COD confirmation & care teams", "BPOs, healthcare & enterprise call centers"],
+    source: "https://www.suffixit.com/products/call-center-software",
     modules: [
-      { title: "Smart ACD & Multi-Level IVR", text: "Skill-based call routing, custom IVR menus, and priority VIP queues." },
-      { title: "WebRTC Browser Softphone", text: "Take and place HD calls directly in the browser with no desktop installation." },
-      { title: "Outbound Dialer & Voice Blast", text: "Preview/auto-dialers and scheduled bulk voice campaigns with live tracking." },
-      { title: "CRM Screen-Pop & Ticketing", text: "Instant caller history pop-ups, call dispositions, and integrated support tickets." },
-      { title: "Call Recording & Live Wallboards", text: "Encrypted call archives, supervisor whisper/barge-in, and real-time SLA metrics." },
+      { title: "Bangla/English Multi-Level IVR & Smart ACD", text: "Greet callers with studio-clear Bangla and English IVR trees, route inquiries via skills-based ACD queues, enforce business-hour rules, and prioritize VIP callers in under 2 seconds." },
+      { title: "096XX IPTSP SIP Trunking & WebRTC Softphone", text: "Connect BTRC-licensed 096XX IPTSP SIP trunks or international VoIP carriers natively—empowering office and remote agents to take HD calls directly inside their web browser or IP phones." },
+      { title: "Predictive / Preview Dialer & Voice Blast", text: "Scale telesales, COD order verification, payment reminders, and automated voice blast broadcasts (10k+ calls/hr) with live answer detection, DND filtering, and callback scheduling." },
+      { title: "Instant CRM, ERP & E-Commerce Screen-Pop", text: "Trigger 200ms caller pop-ups displaying customer history, active orders, and support tickets from Rupantar ERP, Suffix E-Commerce, Zoho, Salesforce, or custom CRMs to slash Average Handle Time." },
+      { title: "Live Supervisor Wallboards & Whisper / Barge-In", text: "Track live queue depth, abandoned calls, agent break times, and SLA compliance on floor TV wallboards—while supervisors monitor live calls, whisper coaching tips, or barge into escalations." },
+      { title: "100% AES-256 Call Recording, QA & Post-Call SMS", text: "Archive every inbound and outbound conversation securely for dispute resolution and QA scorecards, paired with automated follow-up SMS or WhatsApp confirmation triggers via Suffix Bulk SMS." },
     ],
   },
   "odms": {
