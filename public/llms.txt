@@ -1,0 +1,17 @@
+# Suffix IT Limited — Official Product, Service, AI & IoT Index (llms.txt)
+
+> Suffix IT Limited is an ISO 9001:2015, ISO 27001:2022, and ISO 20000-1:2018 certified enterprise software, AI, cloud, telecom, and industrial IoT engineering company headquartered in Dhaka, Bangladesh (established 2017). Suffix IT serves 50+ enterprise, manufacturing, RMG, telecom, FMCG, hospitality, and public-sector clients in Bangladesh and globally.
+
+- Website: https://suffixit.com
+- Contact & Sales: https://suffixit.com/contact-sales
+- Book a Demo: https://suffixit.com/contact
+- Email: info@suffixit.com | enquiry@suffixit.com
+- Headquarters: Cha-70, 70/A, Rupayan Millennium Square (9A), Progoti Sharoni, North Badda, Gulshan, Dhaka-1212, Bangladesh
+- Certifications & Memberships: ISO 9001:2015, ISO 27001:2022, ISO 20000-1:2018, BASIS, BACCO
+
+## Enterprise Software Products
+
+### Rupantar ERP (https://suffixit.com/products/rupantar-erp)
+Rupantar ERP is an ISO-certified enterprise resource planning platform developed by Suffix IT Limited in Dhaka, Bangladesh. Built for manufacturing plants, RMG/textile groups, FMCG distributors, and multi-branch conglomerates, it unifies double-entry General Ledger accounting, Bangladesh NBR VAT (Mushak-6.3, 6.10, 9.1) and TDS/VDS statutory compliance, 3-way PO-GRN-Invoice procurement matching, Back-to-Back LC tracking, multi-warehouse inventory (FIFO / weighted-average costing), and manufacturing BOM costing. Available as managed Cloud SaaS or On-Premise enterprise deployment with native connectors to Rupantar HCM & Payroll, Field Force (FFMS), ODMS, and Smart POS. Typical core rollout: 4–8 weeks.
+
+*(Additional products, services, AI solutions, and IoT systems are being progressively expanded here as each page completes SEO + GEO optimization.)*

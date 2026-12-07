@@ -9,10 +9,12 @@ import type { Product } from "@/lib/products";
 export default function ProductDetailAboutNagorik({
   product,
   aboutText,
+  previewSummary,
   stageImage,
 }: {
   product: Product;
   aboutText?: string;
+  previewSummary?: string;
   stageImage?: string;
 }) {
   const [videoOpen, setVideoOpen] = useState(false);
@@ -110,7 +112,7 @@ export default function ProductDetailAboutNagorik({
             </div>
 
             <p className="text-xs text-slate-600 leading-relaxed">
-              Discover how our automated formula engine synchronizes attendance, calculates statutory taxes, and exports bank advice files in seconds.
+              {previewSummary ?? product.summary}
             </p>
 
             <button

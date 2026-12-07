@@ -19,7 +19,7 @@ export default function AboutValues() {
   return <div className={styles.valuesExperience}>
     <div className={styles.valueScenes} data-about-reveal="image" data-about-fx="shutter-zoom">
       {scenes.map((scene, index) => <div key={scene.image + index} className={styles.valueScene} data-active={active === `value-${index}`} aria-hidden={active !== `value-${index}`}>
-        <Image src={scene.image} alt="Illustrative collaboration photograph" fill sizes="(max-width: 760px) 100vw, 50vw" />
+        <Image src={scene.image} alt={`${scene.line} — Suffix IT Dhaka office`} fill sizes="(max-width: 760px) 100vw, 50vw" />
         <div className={styles.sceneCaption}><span>{values[index].tag}</span><h3>{scene.line}</h3><p>{scene.detail}</p></div>
       </div>)}
       <span className={styles.sceneMark} aria-hidden="true"><ArrowUpRight /></span>

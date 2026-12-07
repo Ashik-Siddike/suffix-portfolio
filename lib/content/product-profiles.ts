@@ -44,7 +44,28 @@ export interface ProductPillarItem {
   highlight: string;
 }
 
+export interface ProductSEOConfig {
+  title: string;
+  description: string;
+  keywords: string[];
+  applicationCategory?: string;
+  operatingSystem?: string;
+}
+
+export interface ProductModuleVisualOverride {
+  badge: string;
+  card1Caption: string;
+  card2Role: string;
+  card3Stat: string;
+  card1Image?: string;
+}
+
 export interface ProductProfile {
+  seo?: ProductSEOConfig;
+  aboutText?: string;
+  previewSummary?: string;
+  pillarsSubtitle?: string;
+  moduleVisualOverrides?: Record<number, ProductModuleVisualOverride>;
   ecosystem: ProductEcosystemConfig;
   whyChoose: ProductWhyCardConfig[];
   steps: ProductStepConfig[];
@@ -56,52 +77,143 @@ export interface ProductProfile {
 }
 
 const erpProfile: ProductProfile = {
+  seo: {
+    title: "Rupantar ERP Software in Bangladesh | NBR VAT, Accounting & Multi-Warehouse ERP — Suffix IT",
+    description:
+      "Rupantar ERP by Suffix IT Limited is an ISO-certified cloud and on-premise ERP software built for Bangladesh and global enterprises—unifying double-entry accounting, NBR VAT (Mushak), procurement, manufacturing BOM, and multi-warehouse inventory.",
+    keywords: [
+      "ERP software in Bangladesh",
+      "best ERP software company in Bangladesh",
+      "cloud ERP software Bangladesh",
+      "Rupantar ERP",
+      "Suffix IT ERP",
+      "NBR VAT compliant ERP software",
+      "Mushak 6.3 ERP software Bangladesh",
+      "manufacturing ERP software Dhaka",
+      "RMG garments ERP Bangladesh",
+      "accounting and inventory ERP software",
+      "multi-warehouse ERP Bangladesh",
+      "enterprise resource planning Dhaka",
+    ],
+    applicationCategory: "BusinessApplication",
+    operatingSystem: "Web, Cloud SaaS, On-Premise Linux/Windows Server",
+  },
+  aboutText:
+    "Rupantar ERP is an ISO-certified enterprise resource planning platform developed by Suffix IT Limited in Dhaka, Bangladesh since 2017. Built for manufacturing plants, RMG groups, distributors, and multi-branch enterprises, it unifies double-entry General Ledger accounting, NBR VAT (Mushak) compliance, procurement approvals, and multi-warehouse inventory into one auditable cloud or on-premise system.",
+  previewSummary:
+    "See how Rupantar ERP connects purchase requisitions, multi-warehouse stock movements, NBR VAT invoicing, and automated double-entry ledger posting across every branch in real time.",
+  pillarsSubtitle:
+    "Replace disconnected spreadsheets and delayed month-end closings with an enterprise ERP engineered for multi-company accounting, real-time stock control, and statutory compliance.",
+  pillars: [
+    {
+      title: "Real-Time Double-Entry Accounting & Group Consolidation",
+      desc: "Every GRN, warehouse transfer, sales invoice, and supplier payment auto-posts balanced double-entry journals—giving CFOs live P&L, cash flow, and multi-company balance sheets without spreadsheet reconciliation.",
+      highlight: "Zero Month-End Lag",
+    },
+    {
+      title: "NBR VAT (Mushak) & Statutory Tax Built Into Every Transaction",
+      desc: "Generate Mushak-6.3 tax invoices, Mushak-6.10 registers, Mushak-9.1 return summaries, and automated TDS/VDS withholding ledgers directly from daily purchase and sales entries.",
+      highlight: "NBR VAT Ready",
+    },
+    {
+      title: "Multi-Warehouse Stock, Procurement & Manufacturing Control",
+      desc: "Enforce 3-way PO-GRN-Invoice matching, FIFO or weighted-average stock valuation, Bill of Materials (BOM) costing, and dealer credit caps across all factories and regional depots.",
+      highlight: "End-to-End Traceability",
+    },
+  ],
+  moduleVisualOverrides: {
+    0: {
+      badge: "Multi-Company Double-Entry GL",
+      card1Image: "/assets/products/flagship-erp.jpg",
+      card1Caption: "Live Trial Balance, P&L & Group Consolidation",
+      card2Role: "Chief Financial Officer & Controller",
+      card3Stat: "Instant Journal Auto-Post",
+    },
+    1: {
+      badge: "NBR VAT & Mushak Ready",
+      card1Image: "/assets/products/rupantar-erp-suite.jpg",
+      card1Caption: "Automated Mushak 6.3, 6.10 & 9.1 Schedules",
+      card2Role: "VAT & Statutory Compliance Lead",
+      card3Stat: "100% Audit-Ready Returns",
+    },
+    2: {
+      badge: "3-Way PO · GRN · Bill Match",
+      card1Image: "/assets/products/flagship-erp.jpg",
+      card1Caption: "Procurement Approvals & Back-to-Back LC Control",
+      card2Role: "Head of Procurement & Commercial",
+      card3Stat: "Zero Duplicate Supplier Bills",
+    },
+    3: {
+      badge: "FIFO & Weighted-Avg Stock",
+      card1Image: "/assets/product-service/inventory-requisition-management.jpeg",
+      card1Caption: "Multi-Warehouse Bin, Batch & Reorder Sync",
+      card2Role: "Supply Chain & Warehouse Manager",
+      card3Stat: "Live Cross-Depot Visibility",
+    },
+    4: {
+      badge: "Credit Limits & VAT Invoicing",
+      card1Image: "/assets/product-service/order-distributor-management.jpeg",
+      card1Caption: "Quotations, Delivery Challans & AR Aging",
+      card2Role: "Commercial & Sales Operations Lead",
+      card3Stat: "Real-Time Credit Enforcement",
+    },
+    5: {
+      badge: "BOM Costing & HCM Sync",
+      card1Image: "/assets/products/flagship-hcm.jpg",
+      card1Caption: "Production WIP Batches & Auto Payroll Vouchers",
+      card2Role: "Factory Operations & Plant Director",
+      card3Stat: "Unified ERP + HCM Core",
+    },
+  },
   ecosystem: {
     eyebrow: "Unified ERP Architecture",
     heading: "One Core Ledger for",
-    highlight: "Finance & Operations",
+    highlight: "Finance, VAT & Supply Chain",
     subtitle:
-      "Connect multi-warehouse inventory, procurement approvals, sales invoicing, and double-entry general ledger into a single source of truth.",
-    tab1Label: "Operations & Supply Chain",
+      "Unify multi-warehouse inventory, procurement approvals, commercial LC tracking, NBR VAT invoicing, and double-entry accounting into a single auditable platform.",
+    tab1Label: "Operations, Inventory & Production",
     tab1Items: [
-      { title: "Multi-Warehouse Stock Control", desc: "Track real-time stock quantities, bin locations, FIFO/LIFO valuation, and inter-branch transfers." },
-      { title: "Procurement & Purchase Requisitions", desc: "Automate vendor quotations, purchase orders, GRN verification, and supplier bill matching." },
-      { title: "Sales Orders & Delivery Challans", desc: "Manage quotations, credit limits, dispatch notes, and automated customer invoicing." },
-      { title: "Production & Bill of Materials", desc: "Track raw material consumption, work-in-progress batches, and finished goods costing." },
-      { title: "Role-Based Approval Workflows", desc: "Enforce multi-tier authorization across requisitions, discounts, and purchase releases." },
+      { title: "Multi-Warehouse Stock & Valuation", desc: "Monitor real-time stock quantities, bin locations, FIFO or weighted-average costing, batch expiry, and inter-branch warehouse transfers." },
+      { title: "Procurement, RFQ & 3-Way Matching", desc: "Automate purchase requisitions, comparative vendor quotations, PO approvals, GRN inspection, and 3-way supplier invoice matching." },
+      { title: "Sales Orders, Credit Caps & Challans", desc: "Enforce customer credit limits, tiered dealer pricing, delivery challans, and VAT-compliant invoicing linked directly to receivables." },
+      { title: "Manufacturing BOM & WIP Costing", desc: "Manage multi-level Bill of Materials, raw material issuance, floor consumption variance, and accurate finished-goods unit costing." },
+      { title: "Commercial & Back-to-Back LC Tracking", desc: "Track import/export LCs, landed cost allocation (freight, customs duty, port charges), and shipment milestones for industrial and RMG units." },
     ],
-    tab2Label: "Finance & Compliance",
+    tab2Label: "Finance, NBR VAT & Governance",
     tab2Items: [
-      { title: "Double-Entry General Ledger", desc: "Real-time journal auto-posting across companies, divisions, cost centers, and branches." },
-      { title: "Automated Tax & VAT Reconciliation", desc: "Built-in statutory tax ledgers, automated withholding calculations, and audit-ready returns." },
-      { title: "Accounts Payable & Receivable", desc: "Aging schedules, automated payment reminders, cheque management, and bank reconciliation." },
-      { title: "Fixed Asset & Depreciation Engine", desc: "Track asset capitalization, location transfers, maintenance logs, and scheduled depreciation." },
-      { title: "Executive P&L & Balance Sheets", desc: "Instant drill-down financial statements with multi-currency and consolidated group reporting." },
+      { title: "Multi-Company Double-Entry GL", desc: "Auto-post balanced journals across unlimited sister concerns, branches, divisions, and cost centers with instant group consolidation." },
+      { title: "NBR VAT (Mushak) & TDS/VDS Automation", desc: "Generate Mushak-6.3 invoices, Mushak-6.10 registers, Mushak-9.1 summaries, and automated statutory tax withholdings without manual spreadsheets." },
+      { title: "Accounts Payable, Receivable & Treasury", desc: "Control vendor/customer aging schedules, post-dated cheque registers, payment approvals, and automated commercial bank reconciliation." },
+      { title: "Fixed Assets & Scheduled Depreciation", desc: "Track asset capitalization, factory/branch custody transfers, maintenance history, and automated straight-line or reducing-balance depreciation." },
+      { title: "Drill-Down Financial Statements & Audit Logs", desc: "Generate IFRS-aligned Trial Balance, P&L, Balance Sheet, and Cash Flow statements with immutable user-level audit trails for external auditors." },
     ],
     image: "/assets/products/rupantar-erp-suite.jpg",
   },
   whyChoose: [
-    { title: "Real-Time Double-Entry GL", desc: "Every stock movement, invoice, and payment automatically posts balanced journal entries with zero manual re-entry.", tag: "Zero Reconciliation Lag", backTag: "Core Accounting", backTitle: "Automated Ledger Posting", backSub: "Eliminates month-end spreadsheet reconciliation across branches and cost centers.", statusTag: "100% Audit Trail" },
-    { title: "Multi-Company & Multi-Branch", desc: "Operate unlimited subsidiaries, warehouses, and retail branches from one centralized enterprise instance.", tag: "Consolidated View", backTag: "Enterprise Scale", backTitle: "Cross-Entity Governance", backSub: "Inter-company transfers and consolidated financial statements in real time.", statusTag: "Multi-Entity Ready" },
-    { title: "Procurement-to-Pay Automation", desc: "Three-way matching between Purchase Order, Goods Receipt Note (GRN), and Vendor Invoice prevents leakage.", tag: "3-Way PO Matching", backTag: "Spend Control", backTitle: "Leakage-Free Procurement", backSub: "Automated budget caps and multi-level approval chains before funds leave.", statusTag: "Zero Duplicate Bills" },
-    { title: "Statutory Tax & Audit Engine", desc: "Configurable tax slabs, automated VAT/GST ledgers, and immutable transaction logs for external auditors.", tag: "Audit Compliant", backTag: "Fiscal Governance", backTitle: "Built-In Tax & Compliance", backSub: "Generates clean statutory summaries and period-end tax certificates automatically.", statusTag: "Audit Ready" },
-    { title: "API-First Ecosystem Sync", desc: "Native connectors for HCM Payroll, Field Force (FFMS), Smart POS, and external banking or e-commerce APIs.", tag: "Open REST APIs", backTag: "Connected Stack", backTitle: "Seamless Integrations", backSub: "Webhook and REST pipelines keep every business tool synchronized in real time.", statusTag: "< 100ms Sync" },
-    { title: "Cloud or On-Premise Control", desc: "Deploy on managed high-availability cloud or inside your own corporate data center with full data sovereignty.", tag: "Flexible Deployment", backTag: "Infrastructure Choice", backTitle: "Cloud or Private Server", backSub: "Encrypted AES-256 storage, automated daily snapshots, and role-based access.", statusTag: "99.99% Uptime" },
+    { title: "Real-Time Double-Entry GL", desc: "Every stock receipt, dispatch, invoice, and bank payment posts balanced double-entry journals immediately—cutting month-end closing from weeks to hours.", tag: "Zero Reconciliation Lag", backTag: "Core Accounting", backTitle: "Automated Ledger Posting", backSub: "Eliminates manual spreadsheet consolidation across branches, factories, and sister concerns.", statusTag: "100% Audit Trail" },
+    { title: "Built for NBR VAT & Local Realities", desc: "Engineered in Dhaka with native Mushak-6.3, 6.10, and 9.1 VAT workflows, TDS/VDS rules, and commercial LC landed costing out of the box.", tag: "NBR VAT Compliant", backTag: "Bangladesh & Global Tax", backTitle: "Statutory Compliance Built-In", backSub: "Configurable tax and VAT rules adapt cleanly to Bangladesh NBR updates and international GST.", statusTag: "Mushak Ready" },
+    { title: "Leakage-Free 3-Way PO Matching", desc: "System-enforced matching between Purchase Order, Goods Receipt Note (GRN), and Vendor Invoice blocks over-billing and unauthorized spend.", tag: "3-Way PO Matching", backTag: "Spend Control", backTitle: "Zero Duplicate Vendor Bills", backSub: "Multi-tier requisition approvals and budget caps stop procurement leakage before payment.", statusTag: "Budget Protected" },
+    { title: "Multi-Company & Multi-Branch Scale", desc: "Run unlimited legal entities, manufacturing plants, depots, and retail outlets from one centralized ERP with role-based data isolation.", tag: "Consolidated Group View", backTag: "Enterprise Architecture", backTitle: "Cross-Entity Governance", backSub: "Automated inter-company transactions and instant group-level financial statements.", statusTag: "Multi-Entity Ready" },
+    { title: "Native Rupantar Suite & REST APIs", desc: "Connect seamlessly with Rupantar HCM & Payroll, Field Force (FFMS), Smart POS, ODMS, e-commerce storefronts, and commercial banking portals.", tag: "Open REST APIs", backTag: "Connected Stack", backTitle: "Zero Data Silos", backSub: "Real-time API and webhook pipelines keep sales, HR, warehouse, and finance aligned.", statusTag: "< 100ms Sync" },
+    { title: "Cloud SaaS or Private On-Premise", desc: "Host on Suffix IT's ISO 27001-certified cloud or deploy inside your own corporate data center with full database ownership and AES-256 encryption.", tag: "ISO 27001 Certified", backTag: "Deployment Sovereignty", backTitle: "Cloud or On-Premise Server", backSub: "Automated encrypted backups, granular RBAC, and on-site Dhaka/Chattogram engineering support.", statusTag: "99.99% Uptime" },
   ],
   steps: [
-    { step: "01", title: "Process Discovery & Chart of Accounts", desc: "We map your company hierarchy, chart of accounts, warehouse rules, and approval matrices." },
-    { step: "02", title: "Master Data Migration", desc: "Clean import of opening balances, vendor/customer ledgers, SKU catalogs, and historical stock." },
-    { step: "03", title: "UAT & Department Training", desc: "Hands-on role-based training for finance, procurement, inventory, and sales operators." },
-    { step: "04", title: "Go-Live & Ongoing SLA Support", desc: "Parallel run verification followed by dedicated 24/7 engineering and functional support." },
+    { step: "01", title: "Discovery, Chart of Accounts & Process Blueprint", desc: "Our Dhaka-based ERP consultants map your group structure, Chart of Accounts, VAT rules, warehouse workflows, and approval matrix in Week 1–2." },
+    { step: "02", title: "Clean Master Data & Opening Balance Migration", desc: "We validate and import your opening trial balances, customer/vendor ledgers, multi-warehouse SKU catalog, and active BOMs from Excel or legacy systems." },
+    { step: "03", title: "Parallel UAT & Role-Based Department Training", desc: "Finance, procurement, store, and commercial operators verify live workflows in a parallel run with hands-on training and Bangla/English SOP guides." },
+    { step: "04", title: "Zero-Downtime Go-Live & 24/7 Local SLA Support", desc: "Cutover smoothly with on-ground implementation engineers and ISO 20000-1 backed ongoing support, tax-rule updates, and feature scaling." },
   ],
   faqs: [
-    { q: "Which core modules are included in Rupantar ERP?", a: "Rupantar ERP includes General Ledger & Finance, Accounts Payable/Receivable, Inventory & Multi-Warehouse, Procurement, Sales & Invoicing, Fixed Assets, and optional HR & Payroll integration." },
-    { q: "Can we migrate our opening balances and SKU catalog from Excel or legacy software?", a: "Yes. Our implementation team validates, cleans, and imports your chart of accounts, opening trial balances, vendor/customer master lists, and warehouse stock without downtime." },
-    { q: "Does Rupantar ERP support multiple branches, companies, and currencies?", a: "Yes. You can manage unlimited legal entities, branches, and warehouses with consolidated reporting and multi-currency transaction support." },
-    { q: "How is user access and financial approval security enforced?", a: "Granular Role-Based Access Control (RBAC) restricts screen access, field visibility, and approval limits by department, while immutable audit trails log every edit." },
-    { q: "Is it available as both Cloud SaaS and On-Premise deployment?", a: "Yes. Choose managed cloud hosting with zero server maintenance or an on-premise enterprise license deployed on your own infrastructure." },
+    { q: "What is Rupantar ERP and which industries in Bangladesh use it?", a: "Rupantar ERP is an enterprise resource planning platform built by Suffix IT Limited for manufacturing plants, RMG and textile groups, FMCG distributors, trading conglomerates, and multi-branch service enterprises. It unifies double-entry finance, NBR VAT (Mushak), procurement, inventory, sales, and production costing in one system." },
+    { q: "Does Rupantar ERP support Bangladesh NBR VAT (Mushak) and TDS/VDS compliance?", a: "Yes. Rupantar ERP includes built-in NBR VAT automation supporting Mushak-6.3 tax invoices, Mushak-6.10 purchase/sales registers, Mushak-9.1 return summaries, and configurable TDS/VDS withholding ledgers—keeping your accounts continuously audit-ready." },
+    { q: "Can we migrate our opening balances, customer ledgers, and stock from Tally, Excel, or legacy ERP?", a: "Yes. Our implementation team cleans, maps, and imports your Chart of Accounts, opening trial balances, vendor and customer sub-ledgers, SKU lists, and warehouse stock quantities from Tally, Excel, or legacy databases with full reconciliation sign-off." },
+    { q: "How long does Rupantar ERP implementation typically take?", a: "Core finance, procurement, sales, and multi-warehouse inventory modules typically go live within 4 to 8 weeks depending on branch count and data readiness. Multi-factory groups with custom BOM, LC, and HCM/FFMS integrations generally roll out in structured 8 to 14 week phases." },
+    { q: "Is Rupantar ERP available on both Cloud and On-Premise servers?", a: "Yes. You can deploy Rupantar ERP as a managed Cloud SaaS subscription with zero server overhead, or as an On-Premise enterprise installation inside your own corporate data center with full data sovereignty and AES-256 encryption." },
+    { q: "Does Rupantar ERP integrate with HR & Payroll, Field Force (FFMS), and Smart POS?", a: "Yes. Rupantar ERP natively connects with Rupantar HCM & Payroll for automated salary journal posting, Field Force Management (FFMS) and ODMS for secondary/distributor orders, and Smart POS for live retail counter stock and revenue sync—plus open REST APIs for third-party systems." },
+    { q: "How is Rupantar ERP priced and supported after go-live?", a: "Pricing is tailored transparently based on your selected modules, number of legal entities/branches, and cloud vs. on-premise licensing—with zero hidden per-transaction fees. Every rollout is backed by Suffix IT's ISO 9001, ISO 27001, and ISO 20000-1 certified Dhaka support and engineering team." },
   ],
-  showVideoTeaser: true,
+  teamTags: ["ISO 9001 & 27001", "Dhaka On-Site + Global SLA"],
+  showVideoTeaser: false,
   showPortfolio: true,
 };
 

@@ -57,9 +57,9 @@ export const productDetails: Product[] = [
     image: "/assets/products/flagship-erp.jpg",
     badge: "Core Enterprise",
     version: "v4.2 Multi-GL",
-    highlightMetric: { label: "Accounting", value: "Double-Entry" },
-    summary: "Connect multi-warehouse inventory, procurement, automated VAT/tax billing and double-entry finance across operations.",
-    features: ["Multi-warehouse inventory", "Automated VAT & tax engine", "Double-entry general ledger", "Granular audit trail"],
+    highlightMetric: { label: "Accounting", value: "NBR VAT & GL" },
+    summary: "Enterprise ERP software built in Bangladesh for manufacturing, RMG, distribution, and multi-branch groups—unifying double-entry accounting, NBR VAT (Mushak), procurement, and multi-warehouse inventory.",
+    features: ["Multi-warehouse inventory & costing", "NBR VAT (Mushak) & statutory tax", "Multi-company double-entry GL", "3-way PO, GRN & audit control"],
   },
   {
     slug: "provident-fund",

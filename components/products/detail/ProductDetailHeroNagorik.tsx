@@ -72,11 +72,11 @@ const getHeadlineTagline = (slug: string) => {
   }
   if (slug.includes("erp")) {
     return {
-      accent: "Unified Multi-Entity Enterprise Core.",
-      sub: "Synchronized finance, supply chain, procurement approvals, and automated VAT & tax.",
+      accent: "Unified Multi-Company Enterprise ERP.",
+      sub: "Built for Bangladesh & global enterprises — real-time double-entry GL, NBR VAT (Mushak) compliance, multi-warehouse inventory, and procurement control.",
       statNumber: "99.98%",
       statLabel: "Ledger Accuracy",
-      statSub: "VAT, Tax & GL integrated",
+      statSub: "NBR VAT, Multi-GL & Audit Ready",
     };
   }
   return {

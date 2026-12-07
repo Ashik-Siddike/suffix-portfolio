@@ -74,16 +74,39 @@ const moduleVisuals: Record<number, ModuleVisual> = {
   },
 };
 
+export interface ModuleVisualOverride {
+  badge: string;
+  card1Caption: string;
+  card2Role: string;
+  card3Stat: string;
+  card1Image?: string;
+}
+
 export default function ProductDetailModulesNagorik({
   product,
   modules,
+  visualOverrides,
+  modulesSubtitle,
 }: {
   product: Product;
   modules: ProductModule[];
+  visualOverrides?: Record<number, ModuleVisualOverride>;
+  modulesSubtitle?: string;
 }) {
   const [activeIndex, setActiveIndex] = useState<number>(0);
 
-  const activeVisual = moduleVisuals[activeIndex % 6] || moduleVisuals[0];
+  const baseVisual = moduleVisuals[activeIndex % 6] || moduleVisuals[0];
+  const override = visualOverrides?.[activeIndex];
+  const activeVisual: ModuleVisual = override
+    ? {
+        ...baseVisual,
+        badge: override.badge,
+        card1Caption: override.card1Caption,
+        card2Role: override.card2Role,
+        card3Stat: override.card3Stat,
+        card1Image: override.card1Image ?? baseVisual.card1Image,
+      }
+    : baseVisual;
 
   return (
     <section className="relative py-8 sm:py-10 md:py-12 bg-white border-b border-slate-100 overflow-x-clip">
@@ -98,7 +121,8 @@ export default function ProductDetailModulesNagorik({
             Our {product.name} Modules
           </h2>
           <p className="mt-2 text-sm sm:text-base text-[#475569]">
-            The details that do the work. Tailored to your corporate payroll structures and branch hierarchy.
+            {modulesSubtitle ??
+              `Every operational module engineered to fit your ${product.name} workflows, approvals, and branch structure.`}
           </p>
         </div>
 

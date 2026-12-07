@@ -5,10 +5,10 @@ export const about = {
   vision: "To become a globally recognised ICT solutions provider that responds to society’s needs and contributes positively to people’s lives.",
   mission: "To use our passion for technology to help clients succeed, create rewarding opportunities for our people and contribute to the wider community.",
   images: {
-    hero: "/assets/about/workspace-placeholder.jpg",
-    collaboration: "/assets/about/collaboration-placeholder.jpg",
-    culture: "/assets/about/culture-placeholder.jpg",
-    detail: "/assets/about/design-placeholder.jpg",
+    hero: "/assets/about/suffix-office-build-whats-next.jpg",
+    collaboration: "/assets/about/suffix-office-team-mentorship.jpg",
+    culture: "/assets/about/suffix-office-engineering-floor.jpg",
+    detail: "/assets/about/suffix-office-idea-loading.jpg",
     team: "/assets/about/suffix-it-corporate-day.webp",
   },
 };

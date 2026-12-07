@@ -60,7 +60,7 @@ function Photo({
     <figure className={`${styles.photo} ${className}`}>
       <Image
         src={src}
-        alt={`${label} — illustrative photograph`}
+        alt={`${label} — Suffix IT Limited office in Dhaka`}
         fill
         priority={priority}
         sizes="(max-width: 760px) 100vw, (max-width: 1100px) 80vw, 1100px"
@@ -323,8 +323,8 @@ export default function AboutPage() {
                   <figure className="group relative m-0 overflow-hidden rounded-[28px] border border-[#0072bc]/15 bg-[#eaf4ff] shadow-[0_26px_64px_-22px_rgba(6,28,50,0.22)]">
                     <div className="relative aspect-[16/11] w-full overflow-hidden">
                       <Image
-                        src="/assets/services/dedicated-team-collaboration.webp"
-                        alt="Suffix IT engineers collaborating on enterprise software architecture in Dhaka"
+                        src="/assets/about/suffix-office-engineering-floor.jpg"
+                        alt="Suffix IT engineering floor and collaborative workspace in Dhaka"
                         fill
                         sizes="(max-width: 1024px) 100vw, 50vw"
                         className="object-cover object-center transition-transform duration-700 ease-out group-hover:scale-[1.04]"
