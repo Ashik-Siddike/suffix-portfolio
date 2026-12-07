@@ -17,18 +17,12 @@ const additionalServiceDefinitions: { slug: string; name: string; icon: string; 
   { slug: "it-infrastructure", name: "IT Infrastructure", icon: "cloud", kind: "cloud", tone: "sky", headline: ["A practical foundation", "for everyday operations."], summary: "Plan networks, servers and the IT environment behind your applications and business operations.", areas: ["Infrastructure assessment", "Network & server planning", "Deployment requirements", "Maintenance & support"] },
   { slug: "it-ot-security", name: "IT & OT Security Solutions", icon: "shield-check", kind: "backup", tone: "blue", headline: ["Understand your environment.", "Plan its protection."], summary: "Discuss information and operational technology security needs in the context of your infrastructure and workflows.", areas: ["Environment review", "Access & network requirements", "Protection requirements", "Monitoring & response planning"] },
   { slug: "industrial-energy-monitoring", name: "Industrial Energy Monitoring", icon: "cpu", kind: "iot", tone: "mint", headline: ["Bring energy use", "into a clearer view."], summary: "Explore connected monitoring around the energy information your industrial operations need.", areas: ["Meter & device requirements", "Energy data requirements", "Monitoring views", "Alerts & reporting"] },
-  { slug: "call-center-services", name: "Call Center & Voice Services", icon: "phone", kind: "team", tone: "blue", headline: ["Every customer call,", "handled with care."], summary: "Dedicated inbound help desk teams, outbound telemarketing & retention, automated voice blast campaigns, and 24/7 omnichannel support operations.", areas: ["24/7 Inbound Help Desk Ops", "Outbound Dialer & Telemarketing", "Automated Voice Blast & IVR", "Live Chat, QA & SLA Reporting"] },
 ];
 const additionalServiceQuestions: Record<string, { q: string; a: string }[]> = {
   "bulk-sms": [
     { q: "How is Bulk SMS & WebRTC Services different from buying the software product?", a: "Our product provides the self-hosted or licensed software suite, while our service covers end-to-end managed operations—operator SMPP routing, BTRC-compliant masking approvals, campaign execution, API integration, and managed WebRTC video room hosting." },
     { q: "How fast are transactional OTP messages delivered?", a: "Priority transactional routes connect over direct operator SMPP links for sub-3-second OTP delivery with real-time delivery receipt (DLR) webhooks." },
     { q: "Can you host and manage private WebRTC meeting rooms for our organization?", a: "Yes. We deploy, secure, and maintain end-to-end encrypted WebRTC rooms on private cloud or on-premise servers with zero client app installation required." },
-  ],
-  "call-center-services": [
-    { q: "What channels are covered under Call Center & Voice Services?", a: "We operate managed inbound phone help desks, outbound telemarketing/retention campaigns, automated voice blast & IVR alerts, and 24/7 live chat support teams." },
-    { q: "How do you track agent quality and SLA compliance?", a: "Every call and chat is logged with 100% call recording, live supervisor wallboards, pickup-time alerts, and weekly CSAT/FCR quality reports." },
-    { q: "Can your voice and support agents work inside our existing CRM or ticketing portal?", a: "Yes. Our managed agents can operate directly inside your CRM/helpdesk or run on our EzyComm platform connected via REST APIs." },
   ],
   "it-ot-security": [
     { q: "How do you protect industrial OT networks alongside corporate IT?", a: "We enforce strict VLAN micro-segmentation, next-gen firewall policies, and encrypted VPN tunnels so SCADA/PLC networks remain isolated from public IT traffic." },
@@ -342,6 +336,34 @@ export const serviceDetails: Service[] = [
       { q: "Do you bridge physical hardware like biometric attendance, factory weighbridges, or POS peripherals?", a: "Yes. Our hardware-software integration engineers build reliable TCP/IP, RS-485/Modbus, BLE, and local agent connectors that push real-time biometric punch logs, weighbridge weights, and POS receipts straight into your cloud ERP." },
       { q: "Do you provide post-deployment monitoring and SLA management for live integrations?", a: "Yes. Integration pipelines are actively monitored with Prometheus/Grafana dashboards, latency/DLQ alerts, automated reconciliation reports, and ISO 20000-1 Dhaka SLA retainers." },
       { q: "How do we kick off an enterprise system integration engagement?", a: "We begin with a focused 1–2 week Architecture & Schema Discovery Sprint inspecting your source/target APIs, database schemas, and security perimeter—delivering an exact blueprint, timeline, and fixed milestone estimate." },
+    ],
+  },
+  {
+    slug: "call-center-services", name: "Call Center & Voice Services", icon: "phone", kind: "team", tone: "blue",
+    headline: ["24/7 Trained Agents.", "Guaranteed SLA & QA."],
+    summary: "BACCO-affiliated, ISO 27001-certified outsourced call center and BPO services in Bangladesh—operating 24/7 Bangla & English inbound help desks, e-commerce COD order confirmation, outbound telemarketing, voice blasts, and omnichannel live chat.",
+    introduction: "Call Center & Voice Services by Suffix IT Limited provides turnkey managed contact center and BPO operations from our redundant Gulshan, Dhaka hub. Combining trained Bangla and English customer-care agents with our proprietary EzyComm ACD/IVR telephony platform, ISO 27001:2022 data protection, and shadow-trained reserve rosters, we deliver strict 80/20 pickup SLAs, higher First Contact Resolution (FCR), and lower e-commerce COD return losses—without you building a call center floor from scratch.",
+    outcome: "Zero facility CAPEX, 100% recorded QA transparency, and measurable CSAT and FCR lift from Week 1.",
+    benefits: [
+      "BACCO-affiliated, ISO 27001 & ISO 20000-1 certified Dhaka floor with dual power & fiber",
+      "Dedicated or shared 24/7 Bangla & neutral-English seats powered natively by EzyComm",
+      "Specialized e-commerce COD order verification desks that slash Return-to-Origin (RTO)",
+      "Shadow-trained reserve agent bench buffers churn while guaranteeing 80/20 pickup SLAs",
+    ],
+    capabilities: [
+      { title: "24/7 Inbound Help Desk & Technical Support", text: "Operate branded Bangla and English customer care, billing inquiries, and Tier-1/Tier-2 tech support desks backed by strict 80% in 20-second answer SLAs and live wallboards.", deliverables: ["Dedicated or shared BPO seats", "Bilingual SOP & knowledge base", "Live SLA & FCR scorecards"] },
+      { title: "E-Commerce COD Verification & Retention Desks", text: "Verify Cash-on-Delivery (COD) addresses and intent rapidly before courier booking to cut fake returns, while converting inbound inquiries and abandoned carts into orders.", deliverables: ["Rapid COD order confirmation", "Courier exception follow-ups", "Customer win-back calling"] },
+      { title: "Outbound Telesales, Surveys & Voice Blasts", text: "Run compliant outbound lead qualification, appointment setting, payment reminders, telephone surveys, and 10k+/hr automated Bangla/English Voice Blast & IVR campaigns.", deliverables: ["Predictive dialer campaigns", "Managed 10k/hr voice blasts", "Daily conversion & CDR logs"] },
+      { title: "Omnichannel Chat, Social Inbox & ISO 27001 QA", text: "Unify Facebook Messenger, WhatsApp, email, and live web chat alongside voice inside your Zendesk, Freshdesk, Salesforce, or EzyComm CRM—with 100% AES-256 call recording.", deliverables: ["Voice + WhatsApp + Messenger", "100% recorded QA calibration", "ISO 27001 PII masking"] },
+    ],
+    questions: [
+      { q: "How is Call Center & Voice Services different from licensing EzyComm Call Center Software?", a: "With EzyComm software you run your own internal agents; with Call Center & Voice Services, Suffix IT operates the entire managed BPO contact center for you—providing trained Bangla/English agents, supervisors, QA auditors, redundant Gulshan floor infrastructure, 096XX SIP lines, and EzyComm telephony under one predictable monthly SLA." },
+      { q: "What channels and languages do your managed contact center agents cover?", a: "Our agents deliver 24/7 coverage across inbound and outbound voice, Facebook Messenger, WhatsApp, email, and live web chat in natural Bangla and clear neutral English for domestic Bangladesh and international UK/US/EU/MENA customers." },
+      { q: "How do you prevent BPO agent churn from hurting our First Contact Resolution (FCR) and CSAT?", a: "We pair structured nesting training and guided CRM knowledge bases with a shadow-trained reserve bench and weekly QA calibration sessions—so unexpected absenteeism or attrition never breaks your 80/20 answer SLA or customer quality." },
+      { q: "Can your team handle high-volume e-commerce COD order confirmation and courier follow-ups?", a: "Yes. Our specialized e-commerce desks call COD buyers within minutes of checkout to verify addresses and intent, update Pathao/Steadfast/RedX delivery statuses, and handle exchanges—significantly lowering Return-to-Origin (RTO) shipping losses." },
+      { q: "How do you protect sensitive banking, FinTech, or customer PII data on the call center floor?", a: "Our Dhaka contact center operates under ISO 27001:2022 controls with biometric floor access, clean-desk policies, role-based PII masking, MFA-protected VPN tunnels, and AES-256 encrypted call recordings." },
+      { q: "Can your agents work directly inside our existing Zendesk, Freshdesk, Zoho, or custom ERP?", a: "Yes. Our managed agents can operate directly inside your existing ticketing or CRM portal, or work on our EzyComm platform connected via 200ms REST APIs for instant caller screen-pops." },
+      { q: "How quickly can we launch a managed 5-seat or 50-seat support desk with Suffix IT?", a: "Shared-desk support and COD confirmation campaigns can launch in 5 to 7 business days; dedicated 24/7 branded teams with custom IVR scripting and CRM integration typically go live within 1 to 3 weeks." },
     ],
   },
   ...additionalServices,

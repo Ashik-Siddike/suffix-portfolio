@@ -530,6 +530,84 @@ const serviceProfileOverrides: Record<string, ServiceProfileOverride> = {
       company: "European B2B SaaS & FinTech Partner",
     },
   },
+  "call-center-services": {
+    seo: {
+      title: "Call Center Outsourcing & Managed BPO Services in Bangladesh | 24/7 ISO 27001 — Suffix IT",
+      description:
+        "Suffix IT Limited delivers BACCO-affiliated, ISO 27001-certified outsourced call center and BPO services in Dhaka, Bangladesh—24/7 Bangla & English inbound help desks, e-commerce COD confirmation, outbound telesales, voice blast, and omnichannel live chat.",
+      keywords: [
+        "call center outsourcing company in Bangladesh",
+        "managed BPO services Dhaka BACCO",
+        "24/7 inbound customer support outsourcing BD",
+        "outbound telemarketing and voice blast service Bangladesh",
+        "ecommerce COD order confirmation call center BD",
+        "ISO 27001 contact center BPO Bangladesh",
+        "English and Bangla customer care outsourcing Dhaka",
+        "omnichannel WhatsApp Messenger live chat BPO BD",
+        "dedicated call center seats pricing Bangladesh",
+        "Suffix IT Call Center and Voice Services",
+      ],
+      serviceType: "Managed Call Center & BPO Voice Services",
+      areaServed: ["Bangladesh", "Global"],
+    },
+    aboutCard: {
+      badge: "BACCO & ISO 27001 Managed BPO",
+      heading: "24/7 Trained Bangla & English Support Desks—Backed by Our Own EzyComm Telephony.",
+      description:
+        "Skip the heavy CAPEX of building a call center floor, managing agent churn, and licensing telephony separately. Suffix IT operates dedicated and shared inbound care, e-commerce COD confirmation, outbound sales, and social-inbox desks from our redundant Gulshan hub with live SLA wallboards and 100% recorded QA.",
+      highlights: [
+        "80/20 answer-speed SLA with shadow-trained reserve rosters eliminating churn dips",
+        "Specialized COD verification & Messenger/WhatsApp desks built for BD e-commerce",
+        "ISO 27001 PII masking, AES-256 call archiving & weekly CSAT/FCR calibration reports",
+      ],
+    },
+    faqSubtitle:
+      "Clear answers on managed BPO vs. software licensing, 24/7 shifts, COD verification, ISO 27001 data security, and launch speed.",
+    talentRoles: [
+      {
+        id: "inbound-support-specialists",
+        title: "24/7 Bilingual Inbound Care & Tech Support Agents",
+        summary:
+          "Handling customer inquiries, order issues, billing support, and Tier-1/Tier-2 troubleshooting in fluent Bangla and neutral English with empathetic call discipline.",
+        skills: ["Inbound Voice Care", "Tier-1/2 Tech Desk", "Bangla & English", "Zendesk / Freshdesk", "80/20 SLA", "High FCR"],
+        deliverable: "Consistent sub-20-second pickup times and 90%+ customer satisfaction.",
+      },
+      {
+        id: "outbound-cod-specialists",
+        title: "Outbound Telesales, Retention & COD Confirmation Leads",
+        summary:
+          "Running rapid e-commerce COD verification calls, lead qualification, subscription renewals, telephone surveys, and 10k+/hr automated voice blast campaigns.",
+        skills: ["COD Verification", "Outbound Sales", "Voice Blast & IVR", "EzyComm Dialer", "RTO Reduction", "Lead Qualification"],
+        deliverable: "Lower fake COD return rates and measurable outbound conversion lift.",
+      },
+      {
+        id: "omnichannel-chat-desk",
+        title: "Omnichannel WhatsApp, Messenger & Live Chat Agents",
+        summary:
+          "Responding to Facebook comments, Messenger DMs, WhatsApp orders, and website live chats in real time so digital ad spend converts immediately.",
+        skills: ["WhatsApp Business", "Facebook Messenger", "Web Live Chat", "Order Entry OMS", "Email Ticketing", "CRM Logging"],
+        deliverable: "Under-2-minute chat response times across every social and web channel.",
+      },
+      {
+        id: "qa-wfm-supervisors",
+        title: "Floor Supervisors, WFM & ISO 27001 QA Auditors",
+        summary:
+          "Monitoring live EzyComm SLA wallboards, coaching agents via Listen/Whisper/Barge-in, auditing 100% encrypted recordings, and delivering weekly executive KPIs.",
+        skills: ["WFM Scheduling", "QA Calibration", "CSAT / FCR Audits", "Live Wallboards", "ISO 27001 Security", "Weekly Reporting"],
+        deliverable: "100% transparent call recordings, SLA compliance, and zero PII leaks.",
+      },
+    ],
+    testimonial: {
+      headline: "Trusted by High-Volume E-Commerce, Telecom & Enterprise Brands",
+      subheadline:
+        "How growing businesses cut COD returns and raise customer satisfaction with Suffix IT's managed contact center.",
+      quote:
+        "Handing our 24/7 customer hotline and COD order verification desk to Suffix IT cut our return-to-origin rate by 31% in two months. Their supervisors share live EzyComm SLA dashboards and call recordings transparently every week.",
+      author: "Nusrat Chowdhury",
+      role: "Director of Customer Operations",
+      company: "National E-Commerce & Services Brand, Dhaka",
+    },
+  },
 };
 
 export function getServiceProfile(service: Service): ServiceProfileOverride {
