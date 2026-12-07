@@ -211,11 +211,11 @@ export const productDetails: Product[] = [
     kind: "software",
     tone: "lavender",
     image: "/assets/product-service/consumer-contact-survey.jpeg",
-    badge: "Outreach · Insights",
+    badge: "CRM + Offline CAPI",
     version: "v2.1 Forms",
-    highlightMetric: { label: "Feedback", value: "Real-Time" },
-    summary: "Organise omnichannel customer outreach, capture offline and online survey responses, and turn field feedback into actionable executive reports.",
-    features: ["Dynamic survey builder", "Offline field response capture", "NPS & CSAT scoring", "Regional sentiment analytics"],
+    highlightMetric: { label: "Field Capture", value: "100% Offline" },
+    summary: "Centralized consumer contact management and omnichannel survey software in Bangladesh—combining unified customer records, offline mobile CAPI field surveys with anti-curbstoning GPS audits, Bangla SMS/IVR polls, and real-time NPS & CSAT analytics.",
+    features: ["Centralized consumer contact CRM", "Offline Bangla/EN CAPI & GPS proof", "SMS, Web & IVR voice survey polls", "Live NPS/CSAT & detractor alerts"],
   },
 ];
 

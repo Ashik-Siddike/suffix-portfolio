@@ -183,14 +183,16 @@ const content: Record<string, ProductContent> = {
     ],
   },
   "consumer-survey": {
-    lead: "Capture structured customer feedback across SMS, voice, and field teams in real time.",
-    audience: ["Brand & market research teams", "Customer experience leads", "Field survey operations"],
+    lead: "Centralize consumer contact records and run verified mobile field CAPI, SMS, and IVR voice surveys to collect, monitor, and analyze real-time customer feedback.",
+    audience: ["FMCG brands & market research agencies", "Banks, telecoms & CX/NPS teams", "NGOs, development & M&E field teams"],
+    source: "https://www.suffixit.com/products/consumer-survey",
     modules: [
-      { title: "Dynamic Multi-Logic Survey Builder", text: "Create branching questionnaires with ratings, photos, and geo-tagged responses." },
-      { title: "Offline Mobile Field Capture", text: "Surveyors collect consumer responses in remote areas with automatic background sync." },
-      { title: "Omnichannel SMS & Voice Outreach", text: "Trigger automated post-purchase SMS links or IVR feedback surveys." },
-      { title: "NPS, CSAT & Sentiment Dashboards", text: "Track real-time satisfaction scores segmented by region, product, and campaign." },
-      { title: "Clean CSV & Executive Reporting", text: "Export validated response datasets and visual campaign summaries in one click." },
+      { title: "Centralized Consumer Contact & Profile CRM", text: "Maintain clean, deduplicated consumer directories with demographic segments, territory tags, opt-in consent logs, interaction timelines, and longitudinal survey history in one searchable database." },
+      { title: "No-Code Bangla & English Skip-Logic Builder", text: "Design dynamic questionnaires with conditional branching, rating scales, grid tables, local unit validations, and bilingual Bangla/English prompts—no fragile XLSForm coding required." },
+      { title: "Offline-First Mobile CAPI & Anti-Fraud Audits", text: "Collect field interviews across remote upazilas, chars, and retail shops with zero internet using SQLite storage—protected against curbstoning via GPS coordinates, speed checks, and live camera photos." },
+      { title: "Omnichannel SMS, Web & Bangla IVR Voice Polls", text: "Reach both urban smartphone buyers and rural feature-phone consumers via automated post-purchase SMS links, web forms, and keypad IVR voice surveys connected natively to EzyComm and Suffix Bulk SMS." },
+      { title: "Real-Time NPS, CSAT & Territory Sentiment Analytics", text: "Monitor live Net Promoter Score (NPS), CSAT, response quotas, and regional cross-tabs across all 64 districts the moment responses sync—replacing weeks of manual Excel cleaning." },
+      { title: "Close-the-Loop Detractor Alerts & Clean BI Exports", text: "Automatically escalate low CSAT/NPS detractor scores to support teams for instant recovery while exporting validated datasets in 1 click to Excel, CSV, SPSS-ready formats, or Power BI APIs." },
     ],
   },
 };

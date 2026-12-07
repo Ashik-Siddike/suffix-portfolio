@@ -79,6 +79,15 @@ const getHeadlineTagline = (slug: string) => {
       statSub: "Barcode, FIFO & Audit Ready",
     };
   }
+  if (slug.includes("consumer") || slug.includes("survey")) {
+    return {
+      accent: "Consumer CRM, Offline CAPI & Live NPS.",
+      sub: "Manage consumer contact records and run anti-fraud GPS field surveys, Bangla SMS/IVR voice polls, and real-time 64-district NPS & CSAT analytics.",
+      statNumber: "100%",
+      statLabel: "Offline Geo-Verified",
+      statSub: "CAPI, SMS/IVR & Live NPS",
+    };
+  }
   if (slug.includes("odms")) {
     return {
       accent: "Primary & Secondary Distributor Control.",
