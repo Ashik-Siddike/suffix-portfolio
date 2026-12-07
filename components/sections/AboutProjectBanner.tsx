@@ -7,7 +7,7 @@ export default function AboutProjectBanner() {
   return <section id="start-a-project" className={styles.closing} aria-labelledby="project-banner-title">
     <div className={styles.container}>
       <div className={styles.projectBanner}>
-        <svg className="pointer-events-none absolute inset-0 size-full" viewBox="0 0 1240 440" preserveAspectRatio="none" aria-hidden="true">
+        <svg className="pointer-events-none absolute inset-0 size-full" viewBox="0 0 1240 440" preserveAspectRatio="none" aria-hidden="true" data-about-reveal data-about-fx="banner-rise">
           <rect width="1240" height="440" fill="#0066aa" />
           <path d="M650 0H1240V440H0V375C295 390 488 261 650 0Z" fill="#0879be" />
           <path d="M820 0H1240V440H270C535 383 690 237 820 0Z" fill="#198bc9" />
@@ -15,7 +15,7 @@ export default function AboutProjectBanner() {
           <path d="M1240 20V440H848C963 266 1083 105 1240 20Z" fill="#60b8e3" />
           <path d="M1240 177V440H1076C1122 319 1171 245 1240 177Z" fill="#8bcff0" />
         </svg>
-        <div className={styles.projectBannerCopy} data-about-reveal="heading">
+        <div className={styles.projectBannerCopy} data-about-reveal="heading" data-about-fx="slide-left">
           <span>Let’s talk about your next project</span>
           <h2 id="project-banner-title">Technology that fits<br />your business.</h2>
           <p>Whether you need ready-made software, a custom application or support for your IT systems, we’ll help you explore the right approach.</p>
@@ -24,7 +24,7 @@ export default function AboutProjectBanner() {
             <Link href="/#products" className={styles.projectBannerLink}>Explore our products <ArrowUpRight size={16} /></Link>
           </div>
         </div>
-        <div className={styles.projectBannerVisual} data-about-reveal="image" aria-label="Software, infrastructure and support expertise">
+        <div className={styles.projectBannerVisual} data-about-reveal="image" data-about-fx="card-deal-3d" aria-label="Software, infrastructure and support expertise">
           <div className="absolute inset-x-3 bottom-[-14px] top-8 rotate-[5deg] rounded-2xl border border-solid border-white/30 bg-white/20" aria-hidden="true" />
           <div className="relative rounded-2xl border border-solid border-white/80 bg-white p-5 shadow-[0_20px_55px_-20px_rgba(0,45,85,.5)] sm:p-6">
             <div className="mb-5 flex items-center justify-between border-0 border-b border-solid border-[#e0edf7] pb-4">

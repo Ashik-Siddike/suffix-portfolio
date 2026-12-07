@@ -187,7 +187,7 @@ export default function AboutRecognition() {
   return (
     <section id="recognition" className={stampStyles.section} aria-labelledby="recognition-title">
       <div className={styles.container}>
-        <div className={stampStyles.heading} data-about-reveal="heading">
+        <div className={stampStyles.heading} data-about-reveal="heading" data-about-fx="blur-rise">
           <div>
             <span className={stampStyles.eyebrow}><span />Standards &amp; industry connections</span>
             <h2 id="recognition-title">Quality, security<br /><em>and service.</em></h2>
@@ -199,7 +199,7 @@ export default function AboutRecognition() {
             {groups.map((group, groupIdx) => (
               <div key={group.label} className={groupIdx > 0 ? "border-t border-[#d7e2e8] pt-2.5" : ""}>
                 <div className="flex items-center gap-3 px-3 pt-0.5 pb-1">
-                  <span className="inline-flex items-center rounded-full bg-[#0072bc] px-3 py-0.5 text-[10px] font-bold uppercase tracking-[0.12em] text-white shadow-xs">
+                  <span className="inline-flex items-center rounded-full bg-[#0072bc] px-3 py-0.5 text-[10px] font-bold uppercase tracking-[0.12em] text-white shadow-sm">
                     {group.label}
                   </span>
                   <span className="h-px flex-1 bg-[#d7e2e8]" />

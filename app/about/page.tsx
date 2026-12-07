@@ -232,17 +232,21 @@ export default function AboutPage() {
                     sizes="(max-width: 1024px) 100vw, 80vw"
                     data-about-hero-image
                   />
-                  <span className="absolute left-5 top-5 md:left-8 md:top-7 inline-flex items-center gap-2 rounded-full border border-white/30 bg-[#041426]/40 px-3.5 py-1 text-[11px] font-semibold text-white backdrop-blur-md">
+                  <span
+                    data-about-hero-caption
+                    className="absolute left-5 top-5 md:left-8 md:top-7 inline-flex items-center gap-2 rounded-full border border-white/30 bg-[#041426]/40 px-3.5 py-1 text-[11px] font-semibold text-white backdrop-blur-md"
+                  >
                     <span className="size-1.5 rounded-full bg-sky-300" />
                     People make it possible.
                   </span>
-                  <div className={styles.heroImageTitle}>
+                  <div className={styles.heroImageTitle} data-about-hero-caption>
                     People who understand.
                     <br />
                     <em>Technology that works.</em>
                   </div>
                   <a
                     href="#culture"
+                    data-about-hero-caption
                     className="absolute bottom-5 left-5 md:bottom-9 md:left-auto md:right-8 inline-flex min-h-11 items-center gap-2.5 rounded-full border border-white/40 bg-white/15 px-4 py-2.5 text-xs font-bold text-white backdrop-blur-md transition-all duration-300 hover:bg-white hover:text-[#061c32]"
                   >
                     <span>Life at Suffix IT</span>
@@ -251,7 +255,10 @@ export default function AboutPage() {
                 </div>
 
                 {/* Deep Royal-Blue Origin Monolith */}
-                <div className="relative flex flex-row flex-wrap items-center justify-between gap-4 overflow-hidden bg-gradient-to-b from-[#061c32] via-[#004e89] to-[#0072bc] px-6 py-6 text-white md:flex-col md:items-start md:justify-between md:px-7 md:py-8">
+                <div
+                  data-about-origin-panel
+                  className="relative flex flex-row flex-wrap items-center justify-between gap-4 overflow-hidden bg-gradient-to-b from-[#061c32] via-[#004e89] to-[#0072bc] px-6 py-6 text-white md:flex-col md:items-start md:justify-between md:px-7 md:py-8"
+                >
                   <div className={styles.originLines} aria-hidden="true">
                     <i />
                     <i />
@@ -311,8 +318,8 @@ export default function AboutPage() {
               </h2>
 
               <div className="mt-9 md:mt-12 grid grid-cols-1 lg:grid-cols-12 items-center gap-8 lg:gap-12 border-t border-[#e5eef8] pt-9 md:pt-11">
-                {/* Left: Editorial Engineering Studio Photography */}
-                <div className="lg:col-span-6" data-about-reveal>
+                {/* Left: Editorial Engineering Studio Photography — Vertical Curtain Unmask */}
+                <div className="lg:col-span-6" data-about-reveal="image" data-about-fx="curtain-up">
                   <figure className="group relative m-0 overflow-hidden rounded-[28px] border border-[#0072bc]/15 bg-[#eaf4ff] shadow-[0_26px_64px_-22px_rgba(6,28,50,0.22)]">
                     <div className="relative aspect-[16/11] w-full overflow-hidden">
                       <Image
@@ -351,8 +358,8 @@ export default function AboutPage() {
                   </figure>
                 </div>
 
-                {/* Right: Story Narrative + Editorial Proof Points + Actions */}
-                <div className="lg:col-span-6" data-about-reveal>
+                {/* Right: Story Narrative + Editorial Proof Points + Actions — Horizontal Slide */}
+                <div className="lg:col-span-6" data-about-reveal data-about-fx="slide-right">
                   <span className="inline-flex items-center gap-2 text-[11px] font-extrabold uppercase tracking-[0.16em] text-[#0072bc]">
                     <span className="h-[2px] w-6 rounded-full bg-[#0072bc]" />
                     Who We Are
@@ -420,7 +427,7 @@ export default function AboutPage() {
           <AboutFullSpectrumSection />
 
           {/* 5. MESSAGE FROM OUR FOUNDER & CEO — Magazine-Grade Editorial Leadership Spread */}
-          <AboutCeoMessageSection />
+          {/* <AboutCeoMessageSection /> */}
 
           {/* 6. LIFE AT SUFFIX IT — Cinematic Multi-Photo Editorial Culture Mosaic */}
           <AboutLifeSection />
@@ -435,6 +442,7 @@ export default function AboutPage() {
               <div
                 className={styles.valuesHeading}
                 data-about-reveal="heading"
+                data-about-fx="slide-left"
               >
                 <div>
                   <span className={styles.eyebrow}>
@@ -471,7 +479,7 @@ export default function AboutPage() {
             aria-labelledby="careers-title"
           >
             <div className={`${styles.container} ${styles.careerGrid}`}>
-              <div className={styles.careerVisual}>
+              <div className={styles.careerVisual} data-about-reveal="image" data-about-fx="diagonal-unmask">
                 <Photo
                   src={about.images.culture}
                   label="Your next chapter could start here."
@@ -486,7 +494,7 @@ export default function AboutPage() {
                   <span>Build together.</span>
                 </div>
               </div>
-              <div className={styles.careerCopy} data-about-reveal="heading">
+              <div className={styles.careerCopy} data-about-reveal="heading" data-about-fx="slide-right">
                 <span className={styles.eyebrow}>
                   <i /> Careers at Suffix IT
                 </span>

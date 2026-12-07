@@ -147,34 +147,49 @@ export function AboutVisionMissionSection() {
 
   return (
     <div id="our-vision" className="mt-12 md:mt-16 scroll-mt-24 space-y-8 md:space-y-10">
-      {/* Horizontal Architectural Journey Timeline Strip */}
+      {/* Horizontal Architectural Journey Timeline Strip — Self-Drawing Rail + Spring Nodes */}
       <motion.div
         initial={prefersReduced ? { opacity: 1 } : { opacity: 0, y: 20 }}
         whileInView={{ opacity: 1, y: 0 }}
-        viewport={{ once: true, amount: 0.2 }}
+        viewport={{ once: true, amount: 0.25 }}
         transition={{ duration: 0.65, ease: easeOutLuxury }}
         className="relative overflow-hidden rounded-[26px] border border-[#d4e5f7] bg-gradient-to-br from-[#f6faff] via-white to-[#edf6ff] p-6 sm:p-7 shadow-[0_18px_44px_-22px_rgba(0,114,188,0.20)]"
       >
-        {/* Subtle horizontal timeline connector line on desktop */}
-        <div
+        {/* Self-drawing horizontal timeline connector line on desktop */}
+        <motion.div
           aria-hidden="true"
-          className="pointer-events-none absolute left-10 right-10 top-[39px] hidden h-[2px] bg-gradient-to-r from-[#0072bc]/25 via-[#38bdf8]/45 to-[#0072bc]/25 lg:block"
+          initial={prefersReduced ? { scaleX: 1 } : { scaleX: 0 }}
+          whileInView={{ scaleX: 1 }}
+          viewport={{ once: true, amount: 0.35 }}
+          transition={{ duration: 0.95, delay: 0.12, ease: easeOutLuxury }}
+          className="pointer-events-none absolute left-10 right-10 top-[39px] hidden h-[2px] origin-left bg-gradient-to-r from-[#0072bc]/35 via-[#38bdf8]/60 to-[#0072bc]/35 lg:block"
         />
 
         <div className="relative z-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-5">
           {journeyMilestones.map((item, idx) => (
             <motion.div
               key={item.year}
-              initial={prefersReduced ? { opacity: 1 } : { opacity: 0, y: 14 }}
+              initial={prefersReduced ? { opacity: 1 } : { opacity: 0, y: 18 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, amount: 0.3 }}
-              transition={{ duration: 0.5, delay: prefersReduced ? 0 : idx * 0.08, ease: easeOutLuxury }}
+              transition={{ duration: 0.55, delay: prefersReduced ? 0 : 0.14 + idx * 0.14, ease: easeOutLuxury }}
               className="group relative"
             >
               <div className="flex items-center gap-2.5">
-                <span className="relative flex size-6 shrink-0 items-center justify-center rounded-full bg-white ring-2 ring-[#0072bc]/25 shadow-sm transition-transform duration-300 group-hover:scale-110">
+                <motion.span
+                  initial={prefersReduced ? { scale: 1 } : { scale: 0 }}
+                  whileInView={{ scale: 1 }}
+                  viewport={{ once: true, amount: 0.3 }}
+                  transition={{
+                    type: "spring",
+                    stiffness: 420,
+                    damping: 18,
+                    delay: prefersReduced ? 0 : 0.18 + idx * 0.14,
+                  }}
+                  className="relative flex size-6 shrink-0 items-center justify-center rounded-full bg-white ring-2 ring-[#0072bc]/25 shadow-sm transition-transform duration-300 group-hover:scale-110"
+                >
                   <span className="size-2.5 rounded-full bg-gradient-to-br from-[#0072bc] to-[#38bdf8]" />
-                </span>
+                </motion.span>
                 <span className="inline-flex items-center justify-center rounded-full border border-[#0072bc]/20 bg-white px-3 py-0.5 text-xs font-extrabold tracking-tight text-[#0072bc] shadow-sm">
                   {item.year}
                 </span>
@@ -191,14 +206,21 @@ export function AboutVisionMissionSection() {
         </div>
       </motion.div>
 
-      {/* High-Contrast Editorial Vision (Light Luxury) & Mission (Deep Midnight Navy) */}
-      <div className="grid grid-cols-1 lg:grid-cols-12 gap-5 md:gap-6">
-        {/* Vision — Sculptural Light Ice Glass Card */}
+      {/* High-Contrast Editorial Vision & Mission — Opposing 3D Book-Spread Entry */}
+      <div
+        className="grid grid-cols-1 lg:grid-cols-12 gap-5 md:gap-6"
+        style={{ perspective: "1100px" }}
+      >
+        {/* Vision — Swings in smoothly from the left */}
         <motion.div
-          initial={prefersReduced ? { opacity: 1 } : { opacity: 0, y: 26, scale: 0.97 }}
-          whileInView={{ opacity: 1, y: 0, scale: 1 }}
+          initial={
+            prefersReduced
+              ? { opacity: 1 }
+              : { opacity: 0, x: -46, rotateY: 8, scale: 0.96 }
+          }
+          whileInView={{ opacity: 1, x: 0, rotateY: 0, scale: 1 }}
           viewport={{ once: true, amount: 0.2 }}
-          transition={{ duration: 0.7, ease: easeOutLuxury }}
+          transition={{ duration: 0.8, ease: easeOutLuxury }}
           className="lg:col-span-6"
         >
           <SpotlightSurface
@@ -250,12 +272,16 @@ export function AboutVisionMissionSection() {
           </SpotlightSurface>
         </motion.div>
 
-        {/* Mission — Contrasting Deep Midnight Sapphire Monolith with Subtle Architectural Backdrop */}
+        {/* Mission — Swings symmetrically in from the right */}
         <motion.div
-          initial={prefersReduced ? { opacity: 1 } : { opacity: 0, y: 26, scale: 0.97 }}
-          whileInView={{ opacity: 1, y: 0, scale: 1 }}
+          initial={
+            prefersReduced
+              ? { opacity: 1 }
+              : { opacity: 0, x: 46, rotateY: -8, scale: 0.96 }
+          }
+          whileInView={{ opacity: 1, x: 0, rotateY: 0, scale: 1 }}
           viewport={{ once: true, amount: 0.2 }}
-          transition={{ duration: 0.7, delay: 0.1, ease: easeOutLuxury }}
+          transition={{ duration: 0.8, delay: prefersReduced ? 0 : 0.1, ease: easeOutLuxury }}
           className="lg:col-span-6"
         >
           <SpotlightSurface
@@ -403,14 +429,14 @@ export function AboutTrustedSection() {
       />
 
       <div className="relative z-10 mx-auto w-[calc(100%-32px)] max-w-[1240px] md:w-[calc(100%-64px)]">
-        <motion.div
-          initial={prefersReduced ? { opacity: 1 } : { opacity: 0, y: 24 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, amount: 0.2 }}
-          transition={{ duration: 0.65, ease: easeOutLuxury }}
-          className="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-6 mb-10 md:mb-12"
-        >
-          <div className="max-w-2xl">
+        <div className="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-6 mb-10 md:mb-12">
+          <motion.div
+            initial={prefersReduced ? { opacity: 1 } : { opacity: 0, x: -30 }}
+            whileInView={{ opacity: 1, x: 0 }}
+            viewport={{ once: true, amount: 0.2 }}
+            transition={{ duration: 0.7, ease: easeOutLuxury }}
+            className="max-w-2xl"
+          >
             <span className="inline-flex items-center gap-2 rounded-full border border-[#0072bc]/20 bg-white/95 px-3.5 py-1.5 text-[11px] font-extrabold uppercase tracking-[0.16em] text-[#0072bc] shadow-sm">
               <span className="size-1.5 rounded-full bg-[#0072bc]" />
               Trusted All Over
@@ -424,16 +450,25 @@ export function AboutTrustedSection() {
                 critical industries.
               </span>
             </h2>
-          </div>
-          <p className="max-w-[440px] text-sm sm:text-[15px] leading-[1.78] text-[#355269] font-medium">
+          </motion.div>
+          <motion.p
+            initial={prefersReduced ? { opacity: 1 } : { opacity: 0, x: 30 }}
+            whileInView={{ opacity: 1, x: 0 }}
+            viewport={{ once: true, amount: 0.2 }}
+            transition={{ duration: 0.7, delay: prefersReduced ? 0 : 0.08, ease: easeOutLuxury }}
+            className="max-w-[440px] text-sm sm:text-[15px] leading-[1.78] text-[#355269] font-medium"
+          >
             From manufacturing conglomerates and telecom carriers to retail
             networks and public-sector agencies, organizations depend on Suffix
             IT for mission-critical daily operations.
-          </p>
-        </motion.div>
+          </motion.p>
+        </div>
 
-        {/* 4 Sculptural Animated Counter Cards */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+        {/* 4 Sculptural Animated Counter Cards — 3D Perspective Tilt-Up Cascade */}
+        <div
+          className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5"
+          style={{ perspective: "1000px" }}
+        >
           {trustedStats.map((stat, idx) => {
             const design = statDesign[idx % statDesign.length];
             const StatIcon = design.icon;
@@ -443,15 +478,16 @@ export function AboutTrustedSection() {
                 initial={
                   prefersReduced
                     ? { opacity: 1 }
-                    : { opacity: 0, y: 30, scale: 0.95 }
+                    : { opacity: 0, y: 42, rotateX: 26, scale: 0.92 }
                 }
-                whileInView={{ opacity: 1, y: 0, scale: 1 }}
+                whileInView={{ opacity: 1, y: 0, rotateX: 0, scale: 1 }}
                 viewport={{ once: true, amount: 0.2 }}
                 transition={{
-                  duration: 0.62,
-                  delay: prefersReduced ? 0 : idx * 0.08,
+                  duration: 0.72,
+                  delay: prefersReduced ? 0 : idx * 0.09,
                   ease: easeOutLuxury,
                 }}
+                style={{ transformOrigin: "bottom center" }}
               >
                 <SpotlightSurface
                   spotlightColor={design.glow}
@@ -508,24 +544,33 @@ export function AboutTrustedSection() {
           })}
         </div>
 
-        {/* Sector Presence Proof Ribbon */}
+        {/* Sector Presence Proof Ribbon — Staggered Pill Wave */}
         <motion.div
-          initial={prefersReduced ? { opacity: 1 } : { opacity: 0, y: 16 }}
-          whileInView={{ opacity: 1, y: 0 }}
+          initial={prefersReduced ? { opacity: 1 } : { opacity: 0, y: 20, scale: 0.98 }}
+          whileInView={{ opacity: 1, y: 0, scale: 1 }}
           viewport={{ once: true, amount: 0.3 }}
-          transition={{ duration: 0.6, delay: 0.25, ease: easeOutLuxury }}
+          transition={{ duration: 0.6, delay: prefersReduced ? 0 : 0.2, ease: easeOutLuxury }}
           className="mt-8 flex flex-wrap items-center justify-center gap-2 sm:gap-2.5 rounded-2xl border border-[#cfe2f7] bg-white/80 px-4 py-3.5 backdrop-blur-md shadow-[0_10px_28px_-16px_rgba(0,114,188,0.16)]"
         >
           <span className="mr-1 text-[11px] font-extrabold uppercase tracking-[0.14em] text-[#0072bc]">
             Sectors Served:
           </span>
-          {sectorProof.map((sector) => (
-            <span
+          {sectorProof.map((sector, sIdx) => (
+            <motion.span
               key={sector}
+              initial={prefersReduced ? { opacity: 1 } : { opacity: 0, scale: 0.85, y: 8 }}
+              whileInView={{ opacity: 1, scale: 1, y: 0 }}
+              viewport={{ once: true, amount: 0.3 }}
+              transition={{
+                type: "spring",
+                stiffness: 360,
+                damping: 22,
+                delay: prefersReduced ? 0 : 0.26 + sIdx * 0.045,
+              }}
               className="rounded-full border border-[#d6e7f7] bg-[#f4f9ff] px-3 py-1 text-[11.5px] font-semibold text-[#1e3a5f]"
             >
               {sector}
-            </span>
+            </motion.span>
           ))}
         </motion.div>
       </div>
@@ -667,7 +712,7 @@ export function AboutFullSpectrumSection() {
           </p>
         </motion.div>
 
-        {/* Asymmetric 12-Column Interactive Spotlight Bento Grid */}
+        {/* Asymmetric 12-Column Interactive Spotlight Bento Grid — Corner-Converging Blueprint Assembly */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-5 md:gap-6">
           {fullSpectrumPillars.map((pillar, idx) => {
             const IconComp = pillarIcons[pillar.icon];
@@ -681,18 +726,26 @@ export function AboutFullSpectrumSection() {
               num: `0${idx + 1}`,
             };
 
+            const quadrantOffsets = [
+              { x: -42, y: -24 },
+              { x: 42, y: -24 },
+              { x: -42, y: 28 },
+              { x: 42, y: 28 },
+            ];
+            const offset = quadrantOffsets[idx % quadrantOffsets.length];
+
             return (
               <motion.div
                 key={pillar.title}
                 initial={
                   prefersReduced
                     ? { opacity: 1 }
-                    : { opacity: 0, y: 30, scale: 0.97 }
+                    : { opacity: 0, x: offset.x, y: offset.y, scale: 0.94 }
                 }
-                whileInView={{ opacity: 1, y: 0, scale: 1 }}
+                whileInView={{ opacity: 1, x: 0, y: 0, scale: 1 }}
                 viewport={{ once: true, amount: 0.16 }}
                 transition={{
-                  duration: 0.65,
+                  duration: 0.78,
                   delay: prefersReduced ? 0 : idx * 0.08,
                   ease: easeOutLuxury,
                 }}
@@ -703,10 +756,18 @@ export function AboutFullSpectrumSection() {
                     spotlightColor={extra.spotlight}
                     className="group flex h-full min-h-[270px] flex-col justify-between rounded-[28px] border border-slate-200/90 bg-white/95 p-7 sm:p-8 md:p-9 shadow-[0_22px_54px_-18px_rgba(0,104,181,0.12),0_4px_16px_rgba(15,23,42,0.04)] backdrop-blur-md transition-all duration-300 hover:-translate-y-1.5 hover:border-[#0068B5]/35 hover:shadow-[0_28px_64px_-18px_rgba(0,104,181,0.22)]"
                   >
-                    {/* Top signature gradient bar & soft corner aura (matching Book A Demo card) */}
-                    <div
+                    {/* Top signature gradient bar — draws left-to-right on entry */}
+                    <motion.div
                       aria-hidden="true"
-                      className="pointer-events-none absolute top-0 inset-x-0 h-[3px]"
+                      initial={prefersReduced ? { scaleX: 1 } : { scaleX: 0 }}
+                      whileInView={{ scaleX: 1 }}
+                      viewport={{ once: true, amount: 0.25 }}
+                      transition={{
+                        duration: 0.85,
+                        delay: prefersReduced ? 0 : 0.25 + idx * 0.08,
+                        ease: easeOutLuxury,
+                      }}
+                      className="pointer-events-none absolute top-0 inset-x-0 h-[3px] origin-left"
                       style={{ background: extra.barGradient }}
                     />
                     <div
@@ -814,25 +875,47 @@ export function AboutCeoMessageSection() {
 
       <div className="relative z-10 mx-auto w-[calc(100%-32px)] max-w-[1240px] md:w-[calc(100%-64px)]">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
-          {/* Left: Sculptural Editorial Portrait Frame */}
-          <motion.div
-            initial={
-              prefersReduced ? { opacity: 1 } : { opacity: 0, x: -30, scale: 0.96 }
-            }
-            whileInView={{ opacity: 1, x: 0, scale: 1 }}
-            viewport={{ once: true, amount: 0.2 }}
-            transition={{ duration: 0.78, ease: easeOutLuxury }}
-            className="lg:col-span-5"
-          >
+          {/* Left: Sculptural Editorial Portrait Frame — Bottom-Up Magazine Cover Curtain Unmask */}
+          <div className="lg:col-span-5">
             <div className="relative mx-auto max-w-[420px] lg:max-w-none">
-              {/* Architectural offset backdrop plate */}
-              <div
+              {/* Architectural offset backdrop plate glides diagonally behind portrait */}
+              <motion.div
                 aria-hidden="true"
+                initial={
+                  prefersReduced
+                    ? { opacity: 1 }
+                    : { opacity: 0, x: -24, y: 24 }
+                }
+                whileInView={{ opacity: 1, x: 0, y: 0 }}
+                viewport={{ once: true, amount: 0.25 }}
+                transition={{ duration: 0.85, delay: 0.15, ease: easeOutLuxury }}
                 className="pointer-events-none absolute -bottom-4 -left-4 right-5 top-5 rounded-[30px] bg-gradient-to-br from-[#0072bc]/18 via-[#38bdf8]/12 to-[#e8f3fc] border border-[#0072bc]/15"
               />
 
-              <div className="group relative overflow-hidden rounded-[28px] border border-[#0072bc]/20 bg-[#061c32] shadow-[0_30px_70px_-24px_rgba(6,28,50,0.34)]">
-                <div className="relative aspect-[4/5] w-full overflow-hidden">
+              <motion.div
+                initial={
+                  prefersReduced
+                    ? { opacity: 1 }
+                    : {
+                        opacity: 0,
+                        clipPath: "inset(100% 0% 0% 0% round 28px)",
+                      }
+                }
+                whileInView={{
+                  opacity: 1,
+                  clipPath: "inset(0% 0% 0% 0% round 28px)",
+                }}
+                viewport={{ once: true, amount: 0.2 }}
+                transition={{ duration: 0.95, ease: easeOutLuxury }}
+                className="group relative overflow-hidden rounded-[28px] border border-[#0072bc]/20 bg-[#061c32] shadow-[0_30px_70px_-24px_rgba(6,28,50,0.34)]"
+              >
+                <motion.div
+                  initial={prefersReduced ? { scale: 1 } : { scale: 1.12 }}
+                  whileInView={{ scale: 1 }}
+                  viewport={{ once: true, amount: 0.2 }}
+                  transition={{ duration: 1.1, ease: easeOutLuxury }}
+                  className="relative aspect-[4/5] w-full overflow-hidden"
+                >
                   <Image
                     src={ceoMessage.image}
                     alt={`${ceoMessage.name} — ${ceoMessage.role}`}
@@ -860,26 +943,30 @@ export function AboutCeoMessageSection() {
                       Suffix IT Limited
                     </p>
                   </div>
-                </div>
-              </div>
+                </motion.div>
+              </motion.div>
             </div>
-          </motion.div>
+          </div>
 
-          {/* Right: Editorial Pull-Quote & Signature */}
+          {/* Right: Editorial Pull-Quote & Wet-Ink Calligraphic Signature */}
           <motion.div
-            initial={prefersReduced ? { opacity: 1 } : { opacity: 0, x: 28 }}
-            whileInView={{ opacity: 1, x: 0 }}
+            initial={prefersReduced ? { opacity: 1 } : { opacity: 0, y: 24 }}
+            whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.2 }}
-            transition={{ duration: 0.78, delay: 0.1, ease: easeOutLuxury }}
+            transition={{ duration: 0.75, delay: prefersReduced ? 0 : 0.12, ease: easeOutLuxury }}
             className="lg:col-span-7 relative"
           >
-            {/* Large decorative Instrument Serif quotation mark */}
-            <span
+            {/* Large decorative Instrument Serif quotation mark rotates gently in */}
+            <motion.span
               aria-hidden="true"
+              initial={prefersReduced ? { opacity: 1 } : { opacity: 0, scale: 0.55, rotate: -16 }}
+              whileInView={{ opacity: 1, scale: 1, rotate: 0 }}
+              viewport={{ once: true, amount: 0.25 }}
+              transition={{ duration: 0.85, delay: 0.18, ease: easeOutLuxury }}
               className="pointer-events-none absolute -left-3 -top-10 select-none font-serif italic text-[140px] leading-none text-[#0072bc]/[0.08]"
             >
               &ldquo;
-            </span>
+            </motion.span>
 
             <div className="relative z-10">
               <span className="inline-flex items-center gap-2 rounded-full border border-[#0072bc]/20 bg-[#f0f7fe] px-3.5 py-1.5 text-[11px] font-extrabold uppercase tracking-[0.16em] text-[#0072bc]">
@@ -907,23 +994,41 @@ export function AboutCeoMessageSection() {
                 </p>
               </blockquote>
 
-              {/* Editorial Calligraphic Signature */}
+              {/* Editorial Calligraphic Signature — Left-to-Right Ink Unmask */}
               <div className="mt-7 flex flex-wrap items-end justify-between gap-4 border-t border-[#e2edf7] pt-6">
                 <div>
-                  <div className="font-serif italic text-[30px] sm:text-[34px] leading-none text-[#0072bc]">
+                  <motion.div
+                    initial={
+                      prefersReduced
+                        ? { opacity: 1 }
+                        : { clipPath: "inset(0 100% 0 0)", opacity: 0 }
+                    }
+                    whileInView={{ clipPath: "inset(0 0% 0 0)", opacity: 1 }}
+                    viewport={{ once: true, amount: 0.4 }}
+                    transition={{ duration: 0.95, delay: prefersReduced ? 0 : 0.22, ease: easeOutLuxury }}
+                    className="font-serif italic text-[30px] sm:text-[34px] leading-none text-[#0072bc]"
+                  >
                     {ceoMessage.name}
-                  </div>
+                  </motion.div>
                   <div className="mt-1.5 text-xs font-semibold uppercase tracking-[0.12em] text-[#60778a]">
                     {ceoMessage.role}
                   </div>
                 </div>
               </div>
 
-              {/* Clean Architectural Credential Strip */}
+              {/* Clean Architectural Credential Strip — Staggered Spring Tiles */}
               <div className="mt-6 grid grid-cols-1 sm:grid-cols-3 gap-3">
-                {ceoMessage.highlights.map((item) => (
-                  <div
+                {ceoMessage.highlights.map((item, cIdx) => (
+                  <motion.div
                     key={item}
+                    initial={prefersReduced ? { opacity: 1 } : { opacity: 0, y: 18, scale: 0.94 }}
+                    whileInView={{ opacity: 1, y: 0, scale: 1 }}
+                    viewport={{ once: true, amount: 0.3 }}
+                    transition={{
+                      duration: 0.55,
+                      delay: prefersReduced ? 0 : 0.28 + cIdx * 0.08,
+                      ease: easeOutLuxury,
+                    }}
                     className="flex items-start gap-2.5 rounded-2xl border border-[#dce9f6] bg-[#f8fbff] p-3.5"
                   >
                     <CheckCircle2
@@ -933,7 +1038,7 @@ export function AboutCeoMessageSection() {
                     <span className="text-xs font-semibold leading-snug text-[#17334a]">
                       {item}
                     </span>
-                  </div>
+                  </motion.div>
                 ))}
               </div>
             </div>
@@ -1004,16 +1109,26 @@ export function AboutLifeSection() {
           </p>
         </motion.div>
 
-        {/* Asymmetric Award-Winning Culture Bento Mosaic */}
+        {/* Asymmetric Award-Winning Culture Bento Mosaic — Widescreen Cinema Shutter + Counter-Tilt Deck */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-5 md:gap-6">
-          {/* Main Hero Team Panorama (8 Cols) */}
+          {/* Main Hero Team Panorama (8 Cols) — Center-Out Widescreen Aperture Unmask */}
           <motion.figure
             initial={
-              prefersReduced ? { opacity: 1 } : { opacity: 0, y: 28, scale: 0.98 }
+              prefersReduced
+                ? { opacity: 1 }
+                : {
+                    opacity: 0,
+                    clipPath: "inset(10% 8% 10% 8% round 30px)",
+                    scale: 0.96,
+                  }
             }
-            whileInView={{ opacity: 1, y: 0, scale: 1 }}
+            whileInView={{
+              opacity: 1,
+              clipPath: "inset(0% 0% 0% 0% round 30px)",
+              scale: 1,
+            }}
             viewport={{ once: true, amount: 0.16 }}
-            transition={{ duration: 0.75, ease: easeOutLuxury }}
+            transition={{ duration: 0.95, ease: easeOutLuxury }}
             className="group relative lg:col-span-8 m-0 overflow-hidden rounded-[30px] border border-[#0072bc]/15 bg-[#061c32] shadow-[0_26px_64px_-22px_rgba(6,28,50,0.28)]"
           >
             <div className="relative aspect-[16/10] sm:aspect-[16/9] lg:h-full lg:min-h-[450px] w-full overflow-hidden">
@@ -1049,14 +1164,16 @@ export function AboutLifeSection() {
             </div>
           </motion.figure>
 
-          {/* Right Column: Royal-Blue Culture Manifesto Card (4 Cols) */}
+          {/* Right Column: Royal-Blue Culture Manifesto Card (4 Cols) — Editorial Tilt Slide */}
           <motion.div
             initial={
-              prefersReduced ? { opacity: 1 } : { opacity: 0, y: 28, scale: 0.98 }
+              prefersReduced
+                ? { opacity: 1 }
+                : { opacity: 0, x: 42, rotate: 2, scale: 0.95 }
             }
-            whileInView={{ opacity: 1, y: 0, scale: 1 }}
+            whileInView={{ opacity: 1, x: 0, rotate: 0, scale: 1 }}
             viewport={{ once: true, amount: 0.16 }}
-            transition={{ duration: 0.75, delay: 0.1, ease: easeOutLuxury }}
+            transition={{ duration: 0.82, delay: prefersReduced ? 0 : 0.1, ease: easeOutLuxury }}
             className="lg:col-span-4 flex flex-col justify-between rounded-[30px] border border-[#0284c7]/30 bg-gradient-to-br from-[#061c32] via-[#004e89] to-[#0072bc] p-7 sm:p-8 text-white shadow-[0_26px_60px_-20px_rgba(0,114,188,0.4)] relative overflow-hidden"
           >
             <div
@@ -1076,8 +1193,16 @@ export function AboutLifeSection() {
 
               <div className="mt-6 space-y-4">
                 {culturePillars.map((pillar, i) => (
-                  <div
+                  <motion.div
                     key={pillar.title}
+                    initial={prefersReduced ? { opacity: 1 } : { opacity: 0, x: 22 }}
+                    whileInView={{ opacity: 1, x: 0 }}
+                    viewport={{ once: true, amount: 0.25 }}
+                    transition={{
+                      duration: 0.55,
+                      delay: prefersReduced ? 0 : 0.22 + i * 0.09,
+                      ease: easeOutLuxury,
+                    }}
                     className="rounded-2xl border border-white/[0.12] bg-white/[0.07] p-4 backdrop-blur-sm"
                   >
                     <div className="flex items-center gap-2.5">
@@ -1091,7 +1216,7 @@ export function AboutLifeSection() {
                     <p className="mt-1.5 text-xs leading-relaxed text-sky-100/80">
                       {pillar.text}
                     </p>
-                  </div>
+                  </motion.div>
                 ))}
               </div>
             </div>
@@ -1105,12 +1230,16 @@ export function AboutLifeSection() {
             </Link>
           </motion.div>
 
-          {/* Bottom Secondary Photography Strip (6 + 6 Cols) */}
+          {/* Bottom Secondary Photography Strip (6 + 6 Cols) — Opposing Editorial Counter-Tilt */}
           <motion.figure
-            initial={prefersReduced ? { opacity: 1 } : { opacity: 0, y: 24 }}
-            whileInView={{ opacity: 1, y: 0 }}
+            initial={
+              prefersReduced
+                ? { opacity: 1 }
+                : { opacity: 0, x: -38, rotate: -2.2, scale: 0.96 }
+            }
+            whileInView={{ opacity: 1, x: 0, rotate: 0, scale: 1 }}
             viewport={{ once: true, amount: 0.2 }}
-            transition={{ duration: 0.68, delay: 0.08, ease: easeOutLuxury }}
+            transition={{ duration: 0.78, delay: prefersReduced ? 0 : 0.08, ease: easeOutLuxury }}
             className="group relative lg:col-span-6 m-0 h-[240px] sm:h-[280px] overflow-hidden rounded-[26px] border border-[#0072bc]/15 bg-[#dce8f5] shadow-[0_18px_44px_-18px_rgba(6,28,50,0.18)]"
           >
             <Image
@@ -1135,10 +1264,14 @@ export function AboutLifeSection() {
           </motion.figure>
 
           <motion.figure
-            initial={prefersReduced ? { opacity: 1 } : { opacity: 0, y: 24 }}
-            whileInView={{ opacity: 1, y: 0 }}
+            initial={
+              prefersReduced
+                ? { opacity: 1 }
+                : { opacity: 0, x: 38, rotate: 2.2, scale: 0.96 }
+            }
+            whileInView={{ opacity: 1, x: 0, rotate: 0, scale: 1 }}
             viewport={{ once: true, amount: 0.2 }}
-            transition={{ duration: 0.68, delay: 0.16, ease: easeOutLuxury }}
+            transition={{ duration: 0.78, delay: prefersReduced ? 0 : 0.16, ease: easeOutLuxury }}
             className="group relative lg:col-span-6 m-0 h-[240px] sm:h-[280px] overflow-hidden rounded-[26px] border border-[#0072bc]/15 bg-[#dce8f5] shadow-[0_18px_44px_-18px_rgba(6,28,50,0.18)]"
           >
             <Image
