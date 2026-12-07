@@ -45,11 +45,11 @@ const getHeadlineTagline = (slug: string) => {
   }
   if (slug.includes("e-commerce") || slug.includes("ecommerce")) {
     return {
-      accent: "High-Velocity Digital Commerce.",
-      sub: "Sub-second storefronts, real-time inventory sync, and instant payment gateways.",
-      statNumber: "< 80ms",
-      statLabel: "Checkout Latency",
-      statSub: "+32% conversion lift",
+      accent: "Omnichannel Next.js Commerce & ERP Sync.",
+      sub: "Launch a sub-0.8s SEO storefront with SSLCommerz, bKash, Nagad & Stripe, COD fraud screening, 1-click Pathao/Steadfast/RedX dispatch, and live POS stock sync.",
+      statNumber: "< 0.8s",
+      statLabel: "Storefront Speed",
+      statSub: "Next.js, MFS, Couriers & ERP",
     };
   }
   if (slug.includes("provident")) {
