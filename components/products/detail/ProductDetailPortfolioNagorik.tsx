@@ -4,7 +4,7 @@ import React, { useRef } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { motion, useScroll, useTransform, type MotionValue } from "motion/react";
-import { ArrowUpRight, CheckCircle2, Sparkles } from "lucide-react";
+import { ArrowUpRight, Sparkles } from "lucide-react";
 import type { Product } from "@/lib/products";
 import { servicePalette } from "@/lib/service-palette";
 
@@ -77,23 +77,9 @@ function PortfolioStackedCard({
 
         {/* Top Tab Bar (Always visible in the stack) */}
         <div className="flex flex-wrap items-center justify-between gap-3 pb-4 mb-5 border-b border-black/10">
-          <div className="flex items-center gap-3">
-            <span
-              className={`rounded-full px-3 py-1 text-[11px] font-extrabold uppercase tracking-wider shadow-xs ${card.pill}`}
-            >
-              {card.tag || `Case 0${index + 1}`}
-            </span>
-            <h3 className={`text-lg sm:text-2xl lg:text-[24px] font-black tracking-tight ${card.accent}`}>
-              {card.title}
-            </h3>
-          </div>
-
-          <div className="hidden sm:flex items-center gap-2">
-            <span className="text-xs font-bold text-slate-700/80">Enterprise Case Study</span>
-            <span className="size-6 rounded-full bg-white/70 flex items-center justify-center text-slate-800 shadow-2xs">
-              <ArrowUpRight size={13} />
-            </span>
-          </div>
+          <h3 className={`text-lg sm:text-2xl lg:text-[24px] font-black tracking-tight ${card.accent}`}>
+            {card.title}
+          </h3>
         </div>
 
         {/* Main Card Content */}
@@ -143,11 +129,6 @@ function PortfolioStackedCard({
                 <span>Review Architecture</span>
                 <ArrowUpRight size={15} />
               </Link>
-
-              <div className="flex items-center gap-2 text-xs font-bold text-slate-600">
-                <CheckCircle2 size={15} className="text-emerald-600" />
-                <span>Live in Production</span>
-              </div>
             </div>
           </div>
 

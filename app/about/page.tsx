@@ -266,7 +266,7 @@ export default function AboutPage() {
                   </div>
                   <div className="relative z-10">
                     <span className="block text-[11px] font-bold uppercase tracking-[0.16em] text-sky-200">
-                      Our Beginning
+                      Since
                     </span>
                     <strong className="mt-1 block text-[46px] md:text-[62px] xl:text-[68px] font-black leading-none tracking-[-0.04em] text-white">
                       2017
