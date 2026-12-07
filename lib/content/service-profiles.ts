@@ -608,6 +608,84 @@ const serviceProfileOverrides: Record<string, ServiceProfileOverride> = {
       company: "National E-Commerce & Services Brand, Dhaka",
     },
   },
+  "bulk-sms": {
+    seo: {
+      title: "Managed Bulk SMS, BTRC Masking & WebRTC Hosting Services in Bangladesh — Suffix IT",
+      description:
+        "Suffix IT Limited delivers managed Bulk SMS marketing, BTRC Masking Sender ID registration, direct SMPP OTP routing, and BDIX-hosted private WebRTC video conferencing operations in Dhaka, Bangladesh under 24/7 ISO 20000-1 SLAs.",
+      keywords: [
+        "managed bulk SMS service Bangladesh",
+        "BTRC masking SMS registration service Dhaka",
+        "SMPP aggregator and OTP routing service Bangladesh",
+        "managed WebRTC SFU TURN hosting Dhaka BDIX",
+        "Bangla Unicode bulk SMS campaign management BD",
+        "transactional OTP SMS integration service Bangladesh",
+        "private cloud video conferencing hosting Dhaka",
+        "enterprise A2P SMS failover routing BD",
+        "telehealth and banking WebRTC managed hosting",
+        "Suffix IT Bulk SMS and WebRTC services",
+      ],
+      serviceType: "Managed Bulk SMS & WebRTC Infrastructure Services",
+      areaServed: ["Bangladesh", "Global"],
+    },
+    aboutCard: {
+      badge: "Managed A2P SMS & BDIX WebRTC",
+      heading: "We Run the SMPP Routes, BTRC Masking Paperwork & Private WebRTC Servers—So You Don't Have To.",
+      description:
+        "Offload telecom complexity to our Dhaka specialists. Suffix IT handles end-to-end BTRC Masking approvals, carrier-grade SMPP failover routing for sub-3-second OTPs, Bangla campaign execution, and BDIX-hosted WebRTC SFU + coturn relays that pierce ISP CGNATs reliably.",
+      highlights: [
+        "Complete BTRC Masking filing (GP, Robi, Banglalink, Teletalk) in 3–7 working days",
+        "Isolated priority SMPP OTP queues with automatic multi-carrier congestion failover",
+        "BDIX-connected SFU & coturn TURN/STUN servers delivering low-jitter 1080p WebRTC",
+      ],
+    },
+    faqSubtitle:
+      "Clear answers on managed operations vs. software licensing, BTRC Masking approvals, SMPP OTP speed, and BDIX WebRTC hosting.",
+    talentRoles: [
+      {
+        id: "smpp-telco-engineers",
+        title: "SMPP Aggregator & Carrier Routing Engineers",
+        summary:
+          "Managing direct MNO SMSC binds, multi-carrier automatic failover, isolated OTP queues, and real-time DLR webhook reliability at enterprise scale.",
+        skills: ["SMPP v3.4 Binds", "MNO Failover Routing", "Priority OTP Queues", "DLR Webhooks", "REST APIs", "500k/min Throughput"],
+        deliverable: "Sub-3-second transactional OTP delivery with 99.95% gateway uptime.",
+      },
+      {
+        id: "btrc-campaign-ops",
+        title: "BTRC Compliance & Managed Campaign Specialists",
+        summary:
+          "Handling Masking Sender ID registration paperwork, DND opt-out scrubbing, Bangla Unicode segmentation, and scheduled high-ROI SMS broadcasts.",
+        skills: ["BTRC Masking Filing", "GP/Robi/BL/TT Setup", "Bangla Unicode", "DND Scrubbing", "Merge Tags", "Campaign ROI Logs"],
+        deliverable: "Compliant branded Sender IDs and transparent post-campaign DLR reports.",
+      },
+      {
+        id: "webrtc-media-architects",
+        title: "Managed WebRTC SFU & Coturn Infrastructure Leads",
+        summary:
+          "Deploying and tuning Mediasoup/Jitsi/FreeSWITCH SFU clusters and BDIX-local coturn TURN/STUN relays to guarantee crisp HD video across corporate firewalls.",
+        skills: ["WebRTC SFU", "Coturn TURN / STUN", "BDIX Low Latency", "MOS QoS Telemetry", "TLS 1.3", "Auto-Scaling"],
+        deliverable: "Zero-drop 1080p browser video meetings with sovereign private recording.",
+      },
+      {
+        id: "comms-integration-noc",
+        title: "API Integration & 24/7 Telecom NOC Engineers",
+        summary:
+          "Integrating SMS/WebRTC SDKs into client banking, ERP, e-commerce, and telehealth platforms backed by round-the-clock SLA monitoring.",
+        skills: ["ERP / App SDK Embed", "Prometheus Alerts", "IP Allowlisting", "ISO 27001 Security", "24/7 NOC", "SLA Governance"],
+        deliverable: "Turnkey platform integration with proactive route and media health alerts.",
+      },
+    ],
+    testimonial: {
+      headline: "Trusted by Banks, FinTechs & Telehealth Platforms",
+      subheadline:
+        "How mission-critical apps rely on Suffix IT for sub-second OTP delivery and private-cloud WebRTC hosting.",
+      quote:
+        "During peak payment hours our old SMS vendor delayed OTPs by over a minute. Suffix IT migrated us onto managed priority SMPP binds and deployed our private BDIX WebRTC consultation rooms—OTP complaints dropped to zero overnight.",
+      author: "Mehedi Hasan",
+      role: "VP of Platform Engineering",
+      company: "Digital Finance & Healthcare Group, Dhaka",
+    },
+  },
 };
 
 export function getServiceProfile(service: Service): ServiceProfileOverride {
