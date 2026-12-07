@@ -3,17 +3,37 @@
 import React from "react";
 import Image from "next/image";
 import { motion } from "motion/react";
-import { TrendingUp, ShoppingBag, Zap, CheckCircle2 } from "lucide-react";
+import { Layers, Zap, CheckCircle2 } from "lucide-react";
 import type { Service } from "@/lib/services";
+import type { ServiceAboutCardConfig } from "@/lib/content/service-profiles";
 import type { ServiceMediaConfig } from "../serviceDataMap";
 
 export default function ServiceDetailAboutNagorik({
   service,
   mediaConfig,
+  aboutCard,
 }: {
   service: Service;
   mediaConfig: ServiceMediaConfig;
+  aboutCard?: ServiceAboutCardConfig;
 }) {
+  const cardBadge = aboutCard?.badge || "Tailored Architecture";
+  const cardHeading =
+    aboutCard?.heading ||
+    service.outcome ||
+    `Engineered for Reliable, Scalable ${service.name}.`;
+  const cardDescription =
+    aboutCard?.description || service.introduction || service.summary;
+  const cardHighlights =
+    aboutCard?.highlights && aboutCard.highlights.length > 0
+      ? aboutCard.highlights
+      : service.benefits && service.benefits.length > 0
+        ? service.benefits.slice(0, 3)
+        : [
+            "ISO 9001, ISO 27001 & ISO 20000-1 aligned engineering governance",
+            "Clean REST/GraphQL integrations with existing ERP, CRM & cloud systems",
+            "100% source-code ownership backed by responsive Dhaka SLA support",
+          ];
   return (
     <section className="sec-trans-section relative !py-8 sm:!py-10 md:!py-12 bg-white border-b border-slate-100 overflow-hidden">
       <div className="mx-auto max-w-[1240px] px-4 sm:px-6 lg:px-8">
@@ -36,7 +56,7 @@ export default function ServiceDetailAboutNagorik({
 
           {/* Watermark Icon */}
           <div className="hidden lg:block opacity-10 text-slate-800 pointer-events-none -mr-4">
-            <ShoppingBag size={110} />
+            <Layers size={110} />
           </div>
         </div>
 
@@ -74,31 +94,28 @@ export default function ServiceDetailAboutNagorik({
           >
             <div>
               <div className="inline-flex items-center gap-2 rounded-full bg-amber-400/30 px-3 py-1 text-xs font-bold text-amber-900 mb-4">
-                <span>Tailored Architecture</span>
+                <span>{cardBadge}</span>
               </div>
 
               <h3 className="text-2xl sm:text-3xl font-extrabold text-[#0f172a] tracking-tight leading-snug">
-                Engineered for High-Concurrency Sales, Instant Checkouts, and Infinite Extensibility.
+                {cardHeading}
               </h3>
 
               <p className="mt-4 text-sm sm:text-base text-slate-700 leading-relaxed">
-                Whether you need a bespoke Next.js storefront, a scalable Shopify Plus replatforming, or deep multi-warehouse ERP synchronization, Suffix IT constructs resilient e-commerce systems that maintain peak speed even during million-visitor campaign drops.
+                {cardDescription}
               </p>
             </div>
 
             <div className="mt-8 space-y-3 pt-6 border-t border-amber-200/60">
-              <div className="flex items-center gap-2.5 text-xs sm:text-sm font-semibold text-slate-800">
-                <CheckCircle2 size={16} className="text-emerald-700 shrink-0" />
-                <span>Sub-second page transitions &amp; Google Core Web Vitals optimization</span>
-              </div>
-              <div className="flex items-center gap-2.5 text-xs sm:text-sm font-semibold text-slate-800">
-                <CheckCircle2 size={16} className="text-emerald-700 shrink-0" />
-                <span>Multi-gateway payment routing with failover (bKash, Nagad, Cards)</span>
-              </div>
-              <div className="flex items-center gap-2.5 text-xs sm:text-sm font-semibold text-slate-800">
-                <CheckCircle2 size={16} className="text-emerald-700 shrink-0" />
-                <span>Real-time inventory synchronization across physical stores and warehouses</span>
-              </div>
+              {cardHighlights.map((highlight) => (
+                <div
+                  key={highlight}
+                  className="flex items-center gap-2.5 text-xs sm:text-sm font-semibold text-slate-800"
+                >
+                  <CheckCircle2 size={16} className="text-emerald-700 shrink-0" />
+                  <span>{highlight}</span>
+                </div>
+              ))}
             </div>
           </motion.div>
         </div>

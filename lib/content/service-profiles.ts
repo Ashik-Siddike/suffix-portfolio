@@ -3,6 +3,123 @@ import type { ProductWhyCardConfig } from "./product-profiles";
 import type { TalentRole } from "@/components/services/detail/ServiceDetailTalentMatrixNagorik";
 import type { ServiceTestimonialProfile } from "@/components/services/detail/ServiceDetailTestimonialsNagorik";
 
+export interface ServiceSEOConfig {
+  title: string;
+  description: string;
+  keywords: string[];
+  serviceType: string;
+  areaServed?: string[];
+}
+
+export interface ServiceAboutCardConfig {
+  badge: string;
+  heading: string;
+  description: string;
+  highlights: string[];
+}
+
+export interface ServiceProfileOverride {
+  seo?: ServiceSEOConfig;
+  aboutCard?: ServiceAboutCardConfig;
+  faqSubtitle?: string;
+  whyChoose?: ProductWhyCardConfig[];
+  talentRoles?: TalentRole[];
+  testimonial?: ServiceTestimonialProfile;
+}
+
+const serviceProfileOverrides: Record<string, ServiceProfileOverride> = {
+  "custom-software": {
+    seo: {
+      title: "Custom Software Development Company in Bangladesh | ISO 27001 Enterprise Apps — Suffix IT",
+      description:
+        "Suffix IT Limited delivers ISO 27001-certified custom software development in Dhaka, Bangladesh for local enterprises and global clients—covering bespoke web platforms, legacy system modernization, enterprise API integrations, and full-IP dedicated squads.",
+      keywords: [
+        "custom software development company in Bangladesh",
+        "enterprise software development Dhaka",
+        "ISO 27001 software company Bangladesh",
+        "bespoke business application development BD",
+        "legacy software modernization Bangladesh",
+        "offshore custom software outsourcing Dhaka",
+        "fixed scope and dedicated software team Bangladesh",
+        "full-stack Next.js Node.js Java Python development BD",
+        "enterprise API and ERP integration services",
+        "Suffix IT custom software engineering",
+      ],
+      serviceType: "Custom Software Development",
+      areaServed: ["Bangladesh", "Global"],
+    },
+    aboutCard: {
+      badge: "ISO 27001 Enterprise Engineering",
+      heading: "Engineered Around Your Real Workflows—With 100% Source-Code & IP Ownership.",
+      description:
+        "Whether you are replacing fragile multi-sheet Excel operations, modernizing a legacy .NET/PHP/Java monolith using the Strangler-Fig pattern, or launching a multi-tenant SaaS platform, Suffix IT pairs structured Discovery & SRS blueprints with senior full-stack squads and automated QA.",
+      highlights: [
+        "Structured Discovery Sprint (SRS, ERD & wireframes) eliminates scope creep",
+        "Clean REST/GraphQL APIs connecting ERP, banking, biometric & cloud stacks",
+        "100% Git repository & IP ownership backed by ISO 27001 & 24/7 Dhaka SLA",
+      ],
+    },
+    faqSubtitle:
+      "Clear answers on discovery sprints, fixed-scope vs. dedicated teams, legacy modernization, IP ownership, and enterprise SLAs.",
+    talentRoles: [
+      {
+        id: "solution-architects",
+        title: "Principal Solution & Cloud Architects",
+        summary:
+          "Translating complex corporate workflows into clear SRS blueprints, domain-driven database ERDs, microservices topologies, and Strangler-Fig modernization roadmaps.",
+        skills: ["System Architecture", "PostgreSQL / Oracle", "Microservices", "AWS / Azure / BDIX", "ISO 27001", "OpenAPI"],
+        deliverable: "Signed SRS, architecture blueprint, and predictable delivery roadmap.",
+      },
+      {
+        id: "fullstack-engineers",
+        title: "Senior Full-Stack Application Engineers",
+        summary:
+          "Building responsive enterprise portals, multi-tenant SaaS apps, and high-throughput API backends with strict TypeScript/Java/Python code quality.",
+        skills: ["Next.js / React", "Node.js / NestJS", "Java Spring Boot", "Python / .NET", "Redis", "RBAC & Audit Logs"],
+        deliverable: "Clean, modular, 100% client-owned codebase with weekly sprint demos.",
+      },
+      {
+        id: "integration-modernization",
+        title: "Legacy Modernization & Integration Specialists",
+        summary:
+          "Refactoring aging desktop or monolithic apps incrementally while wiring resilient bridges to ERPs, payment gateways, and hardware devices.",
+        skills: ["Strangler-Fig Migration", "REST & GraphQL", "RabbitMQ / Kafka", "Legacy ETL", "OAuth 2.0 / SSO", "Zero Downtime"],
+        deliverable: "Safe incremental cutovers with 100% historical data parity.",
+      },
+      {
+        id: "qa-devops",
+        title: "Automated QA & DevOps Release Engineers",
+        summary:
+          "Guarding every production release with automated Playwright regression suites, load testing, containerized Docker/Kubernetes pipelines, and 24/7 SLA observability.",
+        skills: ["Playwright / Cypress", "CI/CD Pipelines", "Docker & Kubernetes", "Load Testing", "Security Audits", "24/7 SLA"],
+        deliverable: "99.98% production uptime and zero-defect sprint releases.",
+      },
+    ],
+    testimonial: {
+      headline: "Trusted by Enterprise CTOs & Operations Directors",
+      subheadline:
+        "How organizations replace brittle legacy tools and ship mission-critical custom software with Suffix IT.",
+      quote:
+        "Suffix IT took our tangled legacy workflows, mapped every approval rule during discovery, and delivered a clean, ISO-compliant web platform ahead of schedule. Having 100% code ownership and direct access to their Dhaka architects made all the difference.",
+      author: "Tanvir Ahmed",
+      role: "Chief Technology & Operations Lead",
+      company: "Enterprise Industrial & Distribution Group",
+    },
+  },
+};
+
+export function getServiceProfile(service: Service): ServiceProfileOverride {
+  const override = serviceProfileOverrides[service.slug];
+  return {
+    seo: override?.seo,
+    aboutCard: override?.aboutCard,
+    faqSubtitle: override?.faqSubtitle,
+    whyChoose: override?.whyChoose ?? getServiceWhyChoose(service),
+    talentRoles: override?.talentRoles ?? getServiceTalentRoles(service),
+    testimonial: override?.testimonial ?? getServiceTestimonial(service),
+  };
+}
+
 const softwareWhyChoose: ProductWhyCardConfig[] = [
   {
     title: "100% Source Code & IP Ownership",

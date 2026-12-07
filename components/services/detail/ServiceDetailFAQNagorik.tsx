@@ -9,8 +9,10 @@ import type { Service } from "@/lib/services";
 
 export default function ServiceDetailFAQNagorik({
   service,
+  faqSubtitle,
 }: {
   service: Service;
+  faqSubtitle?: string;
 }) {
   const [openIndex, setOpenIndex] = useState<number | null>(0);
 
@@ -47,7 +49,7 @@ export default function ServiceDetailFAQNagorik({
           transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1] }}
           className="trans-faq-header mb-14"
         >
-          <div className="inline-flex items-center gap-2 rounded-full bg-white border border-sky-200 px-3.5 py-1 text-xs font-bold text-[#0072bc] mb-3 shadow-xs">
+          <div className="inline-flex items-center gap-2 rounded-full bg-white border border-sky-200 px-3.5 py-1 text-xs font-bold text-[#0072bc] mb-3 shadow-sm">
             <HelpCircle size={14} className="text-[#0072bc]" />
             <span>Got Questions?</span>
           </div>
@@ -55,7 +57,8 @@ export default function ServiceDetailFAQNagorik({
             Frequently Asked Questions
           </h2>
           <p className="mt-3 text-base text-[#475569] max-w-xl">
-            Everything you need to know about timelines, payment gateways, ERP integrations, and enterprise warranties.
+            {faqSubtitle ||
+              `Everything you need to know about ${service.name} scope, timelines, integrations, security, and enterprise SLAs.`}
           </p>
         </motion.div>
 

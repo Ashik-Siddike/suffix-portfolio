@@ -1,11 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { getService, serviceDetails } from "@/lib/services";
-import {
-  getServiceTalentRoles,
-  getServiceTestimonial,
-  getServiceWhyChoose,
-} from "@/lib/content/service-profiles";
+import { getServiceProfile } from "@/lib/content/service-profiles";
 import ServiceShell from "@/components/services/ServiceShell";
 import { getServiceMedia } from "@/components/services/serviceDataMap";
 
@@ -37,14 +33,25 @@ export async function generateMetadata({
   const service = getService(slug);
   if (!service) return {};
 
+  const profile = getServiceProfile(service);
+  const title = profile.seo?.title ?? `${service.name} | Suffix IT Limited`;
+  const description = profile.seo?.description ?? service.summary;
+
   return {
-    title: `${service.name} | Suffix IT Limited`,
-    description: service.summary,
+    title,
+    description,
+    keywords: profile.seo?.keywords,
     alternates: { canonical: `/services/${service.slug}` },
     openGraph: {
-      title: `${service.name} | Suffix IT`,
-      description: service.summary,
+      title,
+      description,
       url: `/services/${service.slug}`,
+      type: "website",
+    },
+    twitter: {
+      card: "summary_large_image",
+      title,
+      description,
     },
   };
 }
@@ -59,27 +66,111 @@ export default async function ServiceDetailPage({
   if (!service) notFound();
 
   const mediaConfig = getServiceMedia(slug);
-  const whyChoose = getServiceWhyChoose(service);
-  const customRoles = getServiceTalentRoles(service);
-  const testimonial = getServiceTestimonial(service);
+  const profile = getServiceProfile(service);
   const related = serviceDetails.filter((item) => item.slug !== slug).slice(0, 3);
+
+  const canonicalUrl = `https://suffixit.com/services/${service.slug}`;
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Service",
+        "@id": `${canonicalUrl}#service`,
+        name: service.name,
+        serviceType: profile.seo?.serviceType ?? service.name,
+        description: profile.seo?.description ?? service.summary,
+        url: canonicalUrl,
+        areaServed: (profile.seo?.areaServed ?? ["Bangladesh", "Global"]).map((area) => ({
+          "@type": area === "Bangladesh" ? "Country" : "Place",
+          name: area,
+        })),
+        provider: {
+          "@type": "Organization",
+          "@id": "https://suffixit.com/#organization",
+          name: "Suffix IT Limited",
+          url: "https://suffixit.com",
+          foundingDate: "2017",
+          address: {
+            "@type": "PostalAddress",
+            streetAddress: "Cha-70, 70/A, Rupayan Millennium Square (9A), Progoti Sharoni, North Badda, Gulshan",
+            addressLocality: "Dhaka",
+            postalCode: "1212",
+            addressCountry: "BD",
+          },
+        },
+        hasOfferCatalog: {
+          "@type": "OfferCatalog",
+          name: `${service.name} Capabilities`,
+          itemListElement: service.capabilities.map((cap) => ({
+            "@type": "Offer",
+            itemOffered: {
+              "@type": "Service",
+              name: cap.title,
+              description: cap.text,
+            },
+          })),
+        },
+      },
+      {
+        "@type": "BreadcrumbList",
+        itemListElement: [
+          { "@type": "ListItem", position: 1, name: "Home", item: "https://suffixit.com" },
+          { "@type": "ListItem", position: 2, name: "Services", item: "https://suffixit.com/services" },
+          { "@type": "ListItem", position: 3, name: service.name, item: canonicalUrl },
+        ],
+      },
+      ...(service.questions && service.questions.length > 0
+        ? [
+            {
+              "@type": "FAQPage",
+              mainEntity: service.questions.map((faq) => ({
+                "@type": "Question",
+                name: faq.q,
+                acceptedAnswer: {
+                  "@type": "Answer",
+                  text: faq.a,
+                },
+              })),
+            },
+          ]
+        : []),
+    ],
+  };
 
   return (
     <ServiceShell>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+      />
+
       {/* 1. HERO SECTION: Category tag, clear service title, dual buttons, signature notched card */}
       <ServiceDetailHeroNagorik service={service} mediaConfig={mediaConfig} />
 
       {/* 2. ABOUT SECTION: Watermark icon + photo + soft yellow accent value card */}
-      <ServiceDetailAboutNagorik service={service} mediaConfig={mediaConfig} />
+      <ServiceDetailAboutNagorik
+        service={service}
+        mediaConfig={mediaConfig}
+        aboutCard={profile.aboutCard}
+      />
 
       {/* 3. TALENT & CAPABILITY MATRIX: Interactive role selector + dynamic tech stack preview card */}
-      <ServiceDetailTalentMatrixNagorik service={service} customRoles={customRoles} />
+      <ServiceDetailTalentMatrixNagorik
+        service={service}
+        customRoles={profile.talentRoles}
+      />
 
       {/* 4. WHY CHOOSE SUFFIX IT: 6 glowing cards in Suffix IT theme palette */}
-      <ServiceDetailWhyChooseNagorik service={service} whyChoose={whyChoose} />
+      <ServiceDetailWhyChooseNagorik
+        service={service}
+        whyChoose={profile.whyChoose}
+      />
 
       {/* 5. TESTIMONIALS & STATS BENTO */}
-      <ServiceDetailTestimonialsNagorik service={service} testimonial={testimonial} />
+      <ServiceDetailTestimonialsNagorik
+        service={service}
+        testimonial={profile.testimonial}
+      />
 
       {/* 7. TECH WE USE: Modern stack dual marquee with colored tech logos (from Homepage) */}
       <Tech />
@@ -88,7 +179,10 @@ export default async function ServiceDetailPage({
       {/* <ServiceDetailEngagementNagorik /> */}
 
       {/* 9. FREQUENTLY ASKED QUESTIONS: Advisor profile on left + expandable FAQ accordion on right */}
-      <ServiceDetailFAQNagorik service={service} />
+      <ServiceDetailFAQNagorik
+        service={service}
+        faqSubtitle={profile.faqSubtitle}
+      />
 
       {/* 10. STRATEGIC CONSULTATION LEAD FORM: Suffix IT brand gradient + clean white form card */}
       <ServiceDetailLeadFormNagorik serviceName={service.name} />
