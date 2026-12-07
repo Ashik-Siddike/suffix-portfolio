@@ -119,6 +119,19 @@ const content: Record<string, ProductContent> = {
       { title: "Real-Time ASR, ACD & Trunk QoS Monitoring", text: "Track Answer-Seizure Ratio (ASR), Average Call Duration (ACD), Minutes of Use (MoU), concurrent channels, and missing-CDR-file alerts to stop route degradation or revenue leaks fast." },
     ],
   },
+  "bulk-sms-meeting": {
+    lead: "Unify high-speed BTRC-compliant Bulk SMS & OTP APIs with encrypted, zero-download WebRTC video meetings on your own branded domain.",
+    audience: ["Banks, FinTechs & e-commerce platforms", "Enterprise IT, HR & executive teams", "Telehealth, EdTech & SaaS product teams"],
+    source: "https://www.suffixit.com/products/bulk-sms-meeting",
+    modules: [
+      { title: "Priority OTP, REST & SMPP v3.4 Gateway", text: "Dispatch sub-second 2FA login codes, banking alerts, and e-commerce order updates over dedicated transactional queues with JSON REST APIs, SMPP binds, IP allowlists, and real-time DLR webhooks." },
+      { title: "BTRC-Compliant Masking, Non-Masking & Bangla Unicode", text: "Send branded Masking Sender IDs across GP, Robi, Banglalink, and Teletalk—or instant Non-Masking routes—with lossless Bangla Unicode concatenation and automated DND/opt-out filtering." },
+      { title: "Segmented Bulk SMS Campaign Studio", text: "Upload Excel/CSV audiences, personalize messages with dynamic merge tags, schedule festival or billing reminders, and track per-department credit usage and delivery ROI live." },
+      { title: "Encrypted Browser-Based WebRTC Video Rooms", text: "Host 1080p HD virtual meetings, client demos, telehealth sessions, and webinars directly inside desktop and mobile browsers with zero third-party app installs or USD per-seat Zoom fees." },
+      { title: "Private-Cloud SFU Architecture & Sovereign Privacy", text: "Deploy SFU media routing and local TURN/STUN relays inside your own private cloud or BDIX data center with waiting-room lobbies, host locks, HD screen sharing, chat, and local recordings." },
+      { title: "SMS-Triggered Instant Meetings & ERP/CRM Embedding", text: "Automatically send branded SMS invites and reminders containing one-click WebRTC meeting links directly from Rupantar ERP, EzyComm Call Center, hospital portals, or custom applications." },
+    ],
+  },
   "transformer-monitoring": {
     lead: "Keep operational status visible, wherever your team is.",
     audience: ["Operations teams", "Maintenance teams", "Electrical infrastructure teams"],

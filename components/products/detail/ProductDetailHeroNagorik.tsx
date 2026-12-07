@@ -79,6 +79,15 @@ const getHeadlineTagline = (slug: string) => {
       statSub: "Barcode, FIFO & Audit Ready",
     };
   }
+  if (slug.includes("bulk-sms") || slug.includes("meeting")) {
+    return {
+      accent: "BTRC Bulk SMS API & Private WebRTC Rooms.",
+      sub: "Dispatch sub-second OTPs and Bangla Masking SMS via REST/SMPP APIs alongside zero-download, encrypted 1080p browser video meetings on your private cloud.",
+      statNumber: "500k/m",
+      statLabel: "SMS Throughput",
+      statSub: "OTP, Masking & Private WebRTC",
+    };
+  }
   if (slug.includes("interconnect") || slug.includes("icx")) {
     return {
       accent: "Carrier-Grade ICX CDR Mediation & Settlement.",
