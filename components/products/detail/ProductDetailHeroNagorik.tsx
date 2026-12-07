@@ -88,6 +88,15 @@ const getHeadlineTagline = (slug: string) => {
       statSub: "Barcode, FIFO & Audit Ready",
     };
   }
+  if (slug === "ai-chatbot") {
+    return {
+      accent: "24/7 Bangla, Banglish & English RAG AI.",
+      sub: "Automate customer support, order lookups, and lead qualification across Web, WhatsApp, and Facebook Messenger with citation-grounded RAG and warm EzyComm handoffs.",
+      statNumber: "< 1.2s",
+      statLabel: "Grounded AI Reply",
+      statSub: "Bangla/EN RAG & ERP Sync",
+    };
+  }
   if (slug.includes("transformer")) {
     return {
       accent: "24/7 Industrial IoT Transformer Telemetry.",

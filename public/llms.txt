@@ -115,4 +115,9 @@ Hospital Management System (HMS / HIS) by Suffix IT Limited is a unified healthc
 ### Infrastructure Power & Cooling (https://suffixit.com/services/power-cooling)
 Infrastructure Power & Cooling by Suffix IT Limited engineers turnkey server room and data center white-space infrastructure in Bangladesh against extreme tropical humidity, dust, and power fluctuations. Services cover kW/BTU heat-load audits, ASHRAE-compliant Vertiv Liebert and APC Uniflair Precision Air Conditioning (PAC / In-Row, SHR > 0.90, 45–55% RH), vapor-barrier room sealing, N+1/2N double-conversion Vertiv/APC Online UPS with climate-controlled battery rooms and quarterly load-bank tests, metered PDUs, isolated clean earthing, anti-static raised flooring, NFPA-compliant FM-200/Novec 1230 clean-agent fire suppression, under-floor water-leak detection, and 24/7 SNMP/Modbus environmental SMS telemetry.
 
+## Enterprise AI Solutions
+
+### AI Chatbot & Virtual Assistant (https://suffixit.com/ai/ai-chatbot)
+AI Chatbot & Virtual Assistant by Suffix IT Limited is an enterprise conversational AI platform built in Dhaka, Bangladesh for e-commerce brands, banks, telecoms, hospitals, and corporate portals. Powered by citation-enforced Hybrid RAG (semantic + keyword search) with pre-retrieval RBAC permission checks, it understands Bangla, formal English, and Romanized Banglish fluently across Web, WhatsApp Business API, Facebook Messenger, and mobile apps—automating 75%+ of customer and internal HR/IT inquiries in under 1.2s, authenticating users for live Rupantar ERP/order/MFS lookups, transferring escalations warmly to EzyComm agents with full summaries, and supporting private VPC or 100% on-premise LLM deployment with zero public-model training retention. Typical rollout: 2–6 weeks.
+
 *(Additional products, services, AI solutions, and IoT systems are being progressively expanded here as each page completes SEO + GEO optimization.)*
