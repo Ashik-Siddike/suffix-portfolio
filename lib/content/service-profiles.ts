@@ -106,6 +106,40 @@ const serviceProfileOverrides: Record<string, ServiceProfileOverride> = {
       company: "Enterprise Industrial & Distribution Group",
     },
   },
+  "web-ecommerce": {
+    seo: {
+      title: "Web & E-Commerce Development Agency in Bangladesh | Next.js, Headless CMS & CRO — Suffix IT",
+      description:
+        "Suffix IT Limited is an ISO 27001-certified web and e-commerce development agency in Dhaka, Bangladesh—engineering 95+ Core Web Vitals Next.js corporate websites, Headless CMS portals, Shopify/WooCommerce replatforms, and SSLCommerz/bKash/ERP-connected online stores.",
+      keywords: [
+        "web development company in Bangladesh",
+        "corporate website development agency Dhaka",
+        "Next.js web development agency Bangladesh",
+        "custom ecommerce development company Dhaka",
+        "headless CMS Strapi Sanity development BD",
+        "WooCommerce and Shopify replatforming Bangladesh",
+        "Core Web Vitals speed optimization agency BD",
+        "SSLCommerz bKash Nagad website integration",
+        "enterprise web portal development Bangladesh",
+        "Suffix IT web and ecommerce engineering",
+      ],
+      serviceType: "Web & E-Commerce Development",
+      areaServed: ["Bangladesh", "Global"],
+    },
+    aboutCard: {
+      badge: "95+ Core Web Vitals & CRO",
+      heading: "Engineered for Sub-Second Speed, High-Concurrency Sales, and Zero-Friction Checkouts.",
+      description:
+        "Whether you need an authoritative Next.js corporate website with a Headless CMS, a zero-SEO-loss replatform from sluggish WooCommerce/Magento, or an enterprise online store synced live with bKash, couriers, and multi-warehouse ERP stock, Suffix IT builds web platforms designed to convert on 4G mobile.",
+      highlights: [
+        "Sub-second LCP & 95+ Google Core Web Vitals on mobile and desktop",
+        "Multi-gateway payment routing (SSLCommerz, bKash, Nagad, Stripe) & courier webhooks",
+        "Decoupled Headless CMS + real-time POS & Rupantar ERP inventory sync",
+      ],
+    },
+    faqSubtitle:
+      "Clear answers on Next.js vs. WordPress, Headless CMS editing, zero-loss SEO migrations, local payment gateways, and timelines.",
+  },
 };
 
 export function getServiceProfile(service: Service): ServiceProfileOverride {
