@@ -764,6 +764,84 @@ const serviceProfileOverrides: Record<string, ServiceProfileOverride> = {
       company: "Multi-Branch Manufacturing & Retail Group, Dhaka",
     },
   },
+  "storage-backup": {
+    seo: {
+      title: "Enterprise Storage, Immutable Backup & Disaster Recovery (DRaaS) in Bangladesh — Suffix IT",
+      description:
+        "Suffix IT Limited delivers ransomware-proof 3-2-1-1-0 immutable backups, Veeam, Synology NAS, SAN/TrueNAS storage, and offsite BDIX Disaster Recovery (DRaaS) in Dhaka, Bangladesh—aligned with ISO 27001 and Bangladesh Bank ICT guidelines.",
+      keywords: [
+        "enterprise data backup and recovery Bangladesh",
+        "disaster recovery DRaaS provider Dhaka",
+        "ransomware-proof immutable backup Bangladesh",
+        "Veeam backup implementation partner Dhaka",
+        "Synology NAS and enterprise SAN storage BD",
+        "3-2-1-1-0 backup and S3 Object Lock Bangladesh",
+        "offsite cloud backup BDIX Dhaka",
+        "Bangladesh Bank ICT guideline DR site setup",
+        "TrueNAS ZFS enterprise storage Dhaka",
+        "Suffix IT Storage and Backup Solutions",
+      ],
+      serviceType: "Enterprise Data Storage, Backup & Disaster Recovery (DRaaS)",
+      areaServed: ["Bangladesh", "Global"],
+    },
+    aboutCard: {
+      badge: "3-2-1-1-0 Ransomware-Proof BDR",
+      heading: "Immutable WORM Backups & 15-Minute Verified Recovery—Never Pay a Ransom Again.",
+      description:
+        "Standard shared NAS backups are the first target modern ransomware encrypts. Suffix IT engineers enterprise SAN/Synology/TrueNAS storage paired with Veeam Hardened Immutable Repositories, off-domain MFA, local Dhaka offsite DRaaS, and automated quarterly restore drills.",
+      highlights: [
+        "WORM & S3 Object-Lock immutability resists malware and compromised admin logins",
+        "Veeam Instant VM Recovery & local BDIX DR replication for tight 15-min RTO targets",
+        "Quarterly sandbox restore verification & ISO 27001 / Bangladesh Bank ICT audit logs",
+      ],
+    },
+    faqSubtitle:
+      "Clear answers on ransomware-proof 3-2-1-1-0 immutability, Veeam/Synology/SAN sizing, 15-minute RTO recovery, and regulatory audits.",
+    talentRoles: [
+      {
+        id: "san-nas-architects",
+        title: "Enterprise SAN, Synology NAS & ZFS Storage Architects",
+        summary:
+          "Sizing and deploying high-availability Dell/HPE/Lenovo SANs, RAID-6 Synology RackStation arrays, and TrueNAS ZFS clusters with Online-UPS power protection.",
+        skills: ["Dell / HPE SAN", "Synology RackStation", "TrueNAS ZFS", "iSCSI / Fibre Channel", "RAID-6 & Btrfs", "AES-256"],
+        deliverable: "High-IOPS resilient primary and backup storage with zero filesystem corruption.",
+      },
+      {
+        id: "veeam-immutable-engineers",
+        title: "Veeam & Immutable Ransomware Defense Engineers",
+        summary:
+          "Configuring Veeam Hardened Linux Repositories, S3 Object Lock WORM retention, off-domain MFA isolation, and automated Oracle/SQL/ERP application-aware backups.",
+        skills: ["Veeam B&R", "WORM / Object Lock", "Hardened Linux Repo", "MS SQL / Oracle", "M365 / Workspace", "Zero-Trust RBAC"],
+        deliverable: "100% immutable backup points immune to ransomware encryption or deletion.",
+      },
+      {
+        id: "draas-bcp-specialists",
+        title: "Offsite BDIX DRaaS & BCP Failover Specialists",
+        summary:
+          "Architecting secondary Dhaka DR replication sites, automated VMware/Hyper-V/Proxmox failover orchestration, and sub-15-minute Instant VM Recovery runbooks.",
+        skills: ["BDIX Offsite DRaaS", "Instant VM Recovery", "VMware / Proxmox", "RTO / RPO BIA", "WAN Acceleration", "Failover Drills"],
+        deliverable: "Proven disaster failover meeting strict business continuity timelines.",
+      },
+      {
+        id: "audit-recovery-leads",
+        title: "Automated Restore QA & Compliance Audit Leads",
+        summary:
+          "Running scheduled SureBackup sandbox verification drills, 24/7 backup-job NOC alerting, and signed audit documentation for ISO 27001 and Bangladesh Bank inspections.",
+        skills: ["SureBackup QA", "ISO 27001 Audits", "BB ICT Guidelines", "Chain-of-Custody Logs", "24/7 NOC Alerts", "SLA Governance"],
+        deliverable: "Zero-error verified restore proofs ready for internal and regulatory auditors.",
+      },
+    ],
+    testimonial: {
+      headline: "Trusted by Banking, FinTech & Enterprise IT Leaders",
+      subheadline:
+        "How organizations pass strict ICT audits and eliminate ransomware recovery fears with Suffix IT.",
+      quote:
+        "Before Suffix IT, our backups sat on a single office NAS with no restore testing. They redesigned our storage with Veeam Hardened Immutable Repositories and offsite Dhaka DR replication—our last quarterly sandbox failover restored core ERP VMs in 11 minutes.",
+      author: "Rezaul Karim",
+      role: "Deputy General Manager, IT & Risk",
+      company: "Financial Services & Corporate Group, Dhaka",
+    },
+  },
 };
 
 export function getServiceProfile(service: Service): ServiceProfileOverride {
