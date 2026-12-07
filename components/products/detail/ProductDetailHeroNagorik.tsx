@@ -97,6 +97,15 @@ const getHeadlineTagline = (slug: string) => {
       statSub: "Bangla/EN RAG & ERP Sync",
     };
   }
+  if (slug === "ai-bi") {
+    return {
+      accent: "Governed NL2SQL, ML Forecasting & Risk Radar.",
+      sub: "Turn raw ERP, POS, and financial data into instant conversational insights, SKU demand and cashflow predictions, anomaly alerts, and automated executive digests.",
+      statNumber: "< 3s",
+      statLabel: "Verified BI Query",
+      statSub: "Semantic NL2SQL & ML Forecasts",
+    };
+  }
   if (slug.includes("transformer")) {
     return {
       accent: "24/7 Industrial IoT Transformer Telemetry.",
