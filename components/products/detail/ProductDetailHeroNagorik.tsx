@@ -79,6 +79,15 @@ const getHeadlineTagline = (slug: string) => {
       statSub: "Barcode, FIFO & Audit Ready",
     };
   }
+  if (slug.includes("odms")) {
+    return {
+      accent: "Primary & Secondary Distributor Control.",
+      sub: "Streamline 24/7 dealer self-service orders, automated credit-limit holds, trade schemes & claim settlements, NBR Mushak-6.3 challans, and live FFMS/ERP sync.",
+      statNumber: "3x",
+      statLabel: "Faster Order-to-Cash",
+      statSub: "Credit Control, Schemes & ePOD",
+    };
+  }
   if (slug.includes("call-center") || slug.includes("ezycomm")) {
     return {
       accent: "EzyComm Inbound, Outbound & Voice AI Ready.",

@@ -170,14 +170,16 @@ const content: Record<string, ProductContent> = {
     ],
   },
   "odms": {
-    lead: "Connect primary orders, distributor credit limits, and warehouse dispatch in real time.",
-    audience: ["FMCG & manufacturing brands", "Regional distributors", "Supply chain teams"],
+    lead: "Centralize distributor profiles, primary and secondary order processing, credit-limit guardrails, trade schemes, and live depot-to-dealer dispatch tracking.",
+    audience: ["FMCG, food & beverage manufacturers", "Agro, building-material & pharma distributors", "Supply chain, depot & sales finance teams"],
+    source: "https://www.suffixit.com/products/odms",
     modules: [
-      { title: "Distributor Self-Service Portal", text: "Dealers place primary orders, check stock availability, and track shipments 24/7." },
-      { title: "Trade Schemes & Bonus Slabs", text: "Automate quantity slabs, free goods, and seasonal trade discounts without manual billing errors." },
-      { title: "Credit Limit & Aging Control", text: "Enforce dealer credit caps and overdue invoice holds automatically at order entry." },
-      { title: "Dispatch, Challan & Transit Tracking", text: "Generate delivery challans, partial shipments, and proof-of-delivery confirmations." },
-      { title: "Secondary Sales & Stock Visibility", text: "Track distributor-to-retailer sell-through alongside Field Force (FFMS) orders." },
+      { title: "24/7 Distributor Self-Service Order Portal", text: "Empower dealers nationwide to browse approved SKU price lists, submit primary replenishment orders from web or mobile, check live ledger statements, and track order approvals—eliminating WhatsApp/phone entry errors." },
+      { title: "Credit Limit, Overdue Aging & Approval Blocks", text: "Enforce per-distributor credit ceilings, maximum overdue days (30/60/90-day aging), cheque-bounce holds, and tiered management overrides automatically before depot stock is allocated." },
+      { title: "Automated Trade Schemes, Free Goods & Claims", text: "Calculate complex slab discounts, buy-X-get-Y bonus goods, combo bundles, and seasonal trade promos accurately at billing—paired with transparent digital scheme, damage, and expiry claim settlements." },
+      { title: "Depot Allocation, Mushak-6.3 Challans & ePOD", text: "Route orders to the nearest regional warehouse based on live FEFO/FIFO stock, print NBR Mushak-6.3 compliant delivery challans and load sheets, and verify partial or full truck deliveries with ePOD." },
+      { title: "Distributor Godown Stock & FFMS Secondary Sync", text: "Eliminate primary-vs-secondary blind spots by connecting dealer godown stock directly with Field Force Management (FFMS) retailer orders, van sales, and real-time sell-through velocity." },
+      { title: "Territory KPIs, Dealer Scorecards & ERP GL Sync", text: "Monitor target-vs-achievement, inactive dealers, SKU velocity, and collection speed across 64 districts while auto-posting invoices, discounts, and credit notes into Rupantar ERP, SAP, or Odoo." },
     ],
   },
   "consumer-survey": {
