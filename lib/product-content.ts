@@ -128,14 +128,16 @@ const content: Record<string, ProductContent> = {
     ],
   },
   "smart-pos": {
-    lead: "Fast counter checkout synchronized with multi-branch inventory and finance.",
-    audience: ["Retail chains", "Supermarkets & boutiques", "Multi-branch stores"],
+    lead: "High-speed offline barcode billing, NBR VAT receipts, MFS/card split payments, and real-time multi-branch inventory control.",
+    audience: ["Supershops & departmental stores", "Fashion boutiques & footwear chains", "Pharmacies & multi-outlet retailers"],
+    source: "https://www.suffixit.com/products/smart-pos",
     modules: [
-      { title: "Barcode & Touch Billing", text: "Sub-second item scanning, keyboard shortcuts, and thermal/A4 invoice printing." },
-      { title: "Offline Counter Resilience", text: "Continue billing during internet drops with automatic background synchronization." },
-      { title: "Multi-Outlet Stock Sync", text: "Real-time stock deduction across retail branches, online store, and central warehouse." },
-      { title: "Promotions, Loyalty & Returns", text: "Centralized discount campaigns, gift vouchers, and receipt-linked exchanges." },
-      { title: "Shift & Cash Reconciliation", text: "Blind shift closing, split tender tracking, and automated ERP journal posting." },
+      { title: "Sub-50ms Barcode, Touch & Weight-Scale Billing", text: "Process peak-hour checkout queues effortlessly with USB/Bluetooth barcode scanners, keyboard shortcuts, digital weight-scale barcode parsing, and instant Epson/Rongta/Zebra thermal receipts." },
+      { title: "100% Offline-Resilient Counter Checkout", text: "Keep printing invoices during store internet drops or power switches using local terminal caching—automatically syncing every receipt number, VAT entry, and stock deduction when online." },
+      { title: "NBR VAT (Mushak) & Split Payment Tender", text: "Print NBR-compliant VAT invoices and reconcile split tenders across Cash, Debit/Credit Cards, bKash, Nagad, and Rocket with zero end-of-day spreadsheet errors." },
+      { title: "Fashion Matrix, Pharmacy Expiry & Multi-Outlet Stock", text: "Manage clothing size/color/style variants, pharmacy batch expiry & generic lookups, central warehouse transfers, and real-time stock sync across physical outlets and Suffix E-Commerce." },
+      { title: "Promotions, Customer Loyalty & Receipt Exchanges", text: "Push branch-wide seasonal discounts, BOGO combos, member reward points, gift vouchers, and tamper-proof receipt-linked returns from head office in one click." },
+      { title: "Blind Shift Closing, Anti-Fraud & ERP GL Sync", text: "Track every void, discount override, and cash-drawer trigger with blind Z-report cashier reconciliation and automatic daily sales/COGS posting into Rupantar ERP." },
     ],
   },
   "call-center-software": {

@@ -63,11 +63,11 @@ const getHeadlineTagline = (slug: string) => {
   }
   if (slug.includes("smart-pos") || slug.includes("pos")) {
     return {
-      accent: "Fast Retail POS & Multi-Counter Billing.",
-      sub: "Sub-second barcode checkout, multi-counter cash drawers, and offline billing.",
+      accent: "Offline Barcode POS & NBR VAT Billing.",
+      sub: "Power supershops, fashion boutiques, and pharmacies with sub-50ms offline checkout, bKash/Nagad/card split payments, and live multi-branch stock sync.",
       statNumber: "< 50ms",
       statLabel: "Barcode Checkout",
-      statSub: "Instant slip & cash drawer",
+      statSub: "Offline, NBR VAT & ESC/POS",
     };
   }
   if (slug.includes("inventory")) {
