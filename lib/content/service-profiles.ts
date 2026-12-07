@@ -686,6 +686,84 @@ const serviceProfileOverrides: Record<string, ServiceProfileOverride> = {
       company: "Digital Finance & Healthcare Group, Dhaka",
     },
   },
+  "cloud-hosting": {
+    seo: {
+      title: "Managed Cloud & BDIX Hosting Solutions in Bangladesh | AWS, Azure & Private Cloud — Suffix IT",
+      description:
+        "Suffix IT Limited delivers ISO 27001-certified enterprise cloud computing, Tier-3 aligned BDIX NVMe private hosting (< 5ms RTT), and managed AWS/Azure/GCP services in Dhaka, Bangladesh—with VAT-compliant BDT invoicing, FinOps, and 99.98% uptime SLAs.",
+      keywords: [
+        "managed cloud hosting Bangladesh",
+        "enterprise BDIX VPS and private cloud Dhaka",
+        "AWS Azure GCP managed service partner Bangladesh",
+        "Tier 3 data center cloud hosting Dhaka",
+        "BDT invoicing enterprise cloud hosting BD",
+        "zero-downtime cloud migration services Bangladesh",
+        "Kubernetes and DevOps managed hosting Dhaka",
+        "local data residency private cloud Bangladesh",
+        "cloud FinOps cost optimization agency BD",
+        "Suffix IT Cloud and Hosting Solutions",
+      ],
+      serviceType: "Managed Cloud Computing & Enterprise Hosting",
+      areaServed: ["Bangladesh", "Global"],
+    },
+    aboutCard: {
+      badge: "Tier-3 BDIX & Multi-Cloud DevOps",
+      heading: "Sub-5ms Local BDIX Speed, Global AWS/Azure Scale & Predictable BDT Governance.",
+      description:
+        "Avoid USD card-limit disruptions, 120ms overseas latency, and unmanaged server crashes. Suffix IT designs, migrates, and manages Tier-3 aligned Dhaka BDIX NVMe private clouds and AWS/Azure/GCP Kubernetes clusters with Cloudflare WAF, FinOps cost control, and 24/7 NOC monitoring.",
+      highlights: [
+        "Local BDIX data residency (< 5ms RTT) with VAT-compliant BDT corporate invoicing",
+        "Zero-downtime blue-green & CDC migrations for live ERPs, stores & SQL clusters",
+        "24/7 Prometheus/Grafana NOC alerts, WAF hardening & 25–40% FinOps savings",
+      ],
+    },
+    faqSubtitle:
+      "Clear answers on BDIX vs. AWS/Azure, local BDT invoicing, zero-downtime migrations, traffic spikes, and FinOps cost reduction.",
+    talentRoles: [
+      {
+        id: "bdix-private-cloud",
+        title: "BDIX Private Cloud & Virtualization Architects",
+        summary:
+          "Engineering Tier-3 aligned KVM/OpenStack NVMe private clouds inside Dhaka facilities with redundant IIG uplinks, sub-5ms BDIX peering, and data residency.",
+        skills: ["BDIX Peering", "KVM / OpenStack", "NVMe SAN Clusters", "VLAN Isolation", "Data Residency", "99.98% Uptime"],
+        deliverable: "Blazing-fast domestic cloud infrastructure with flat BDT predictability.",
+      },
+      {
+        id: "hyperscaler-k8s-leads",
+        title: "AWS, Azure & GCP Kubernetes / FinOps Leads",
+        summary:
+          "Automating multi-AZ EKS/AKS/GKE infrastructure via Terraform while cutting wasted USD cloud spend through aggressive rightsizing and spot/reserved planning.",
+        skills: ["AWS / Azure / GCP", "Docker & Kubernetes", "Terraform IaC", "Cloud FinOps", "Auto-Scaling", "CI/CD Pipelines"],
+        deliverable: "25–40% lower cloud waste with elastic flash-sale scalability.",
+      },
+      {
+        id: "migration-db-engineers",
+        title: "Zero-Downtime Migration & Database SREs",
+        summary:
+          "Executing rehearsed blue-green cutovers, PostgreSQL/MySQL/Oracle CDC replication, and DNS transitions with zero lost production transactions.",
+        skills: ["Blue-Green Cutover", "Debezium / CDC", "PostgreSQL / Oracle", "Load Balancing", "Nginx / HAProxy", "Rollback Plans"],
+        deliverable: "Seamless server and cloud transitions with zero business disruption.",
+      },
+      {
+        id: "cloud-sec-noc",
+        title: "24/7 Cloud Security, WAF & NOC Engineers",
+        summary:
+          "Hardening Linux/Windows servers with Cloudflare WAF, automated TLS 1.3, DDoS mitigation, OS patching, and sub-15-minute P1 incident escalation.",
+        skills: ["Cloudflare WAF", "TLS 1.3 & DDoS", "Linux Hardening", "Prometheus & Grafana", "ISO 27001", "< 15m P1 SLA"],
+        deliverable: "Continuous 24/7 uptime protection and audit-ready security posture.",
+      },
+    ],
+    testimonial: {
+      headline: "Trusted by Enterprise IT Heads & High-Traffic Digital Brands",
+      subheadline:
+        "How organizations cut latency, control cloud spend, and eliminate outages with Suffix IT managed hosting.",
+      quote:
+        "Moving our ERP and e-commerce cluster onto Suffix IT's managed BDIX hybrid cloud cut domestic page response times by 70%, simplified our BDT VAT billing, and carried us through our biggest Eid sale with 100% uptime.",
+      author: "Mahmudul Hasan",
+      role: "Head of IT Infrastructure",
+      company: "Multi-Branch Manufacturing & Retail Group, Dhaka",
+    },
+  },
 };
 
 export function getServiceProfile(service: Service): ServiceProfileOverride {
