@@ -133,14 +133,16 @@ const content: Record<string, ProductContent> = {
     ],
   },
   "transformer-monitoring": {
-    lead: "Keep operational status visible, wherever your team is.",
-    audience: ["Operations teams", "Maintenance teams", "Electrical infrastructure teams"],
-    source: "https://www.suffixit.com/product/transformer-monitoring",
+    lead: "Prevent costly substation outages and winding burnouts with 24/7 IoT monitoring of transformer oil/winding temperature, oil level, 3-phase load balance, and power quality.",
+    audience: ["Factory & captive-power plant engineers", "Utility distribution grids (33/11kV & 11/0.4kV)", "Industrial facility & electrical O&M teams"],
+    source: "https://www.suffixit.com/products/transformer-monitoring",
     modules: [
-      { title: "Transformer status", text: "View the operational status of multiple transformers through a connected system." },
-      { title: "Monitoring history", text: "Review historical information to better understand transformer activity over time." },
-      { title: "Remote notifications", text: "Receive the remote alarms and notifications supported by the monitoring system." },
-      { title: "Mobile & desktop access", text: "Access monitoring information from a mobile device or computer." },
+      { title: "Oil (OTI), Winding (WTI) & Oil-Level Telemetry", text: "Monitor top-oil temperature, winding hotspots via PT100 RTDs, ambient humidity, and magnetic/float oil-level sensors continuously—detecting cooling failures, tank leaks, or oil theft immediately." },
+      { title: "3-Phase Load, Phase Imbalance & Power Factor", text: "Measure R/Y/B phase voltages, currents, neutral current, kW, kVA, kVAR, Power Factor, and THD via CTs/PTs and Modbus meters to eliminate phase imbalance and utility low-PF penalties." },
+      { title: "Debounced Multi-Stage SMS, App & Outage Alerts", text: "Eliminate operator alert fatigue by filtering brief motor-start spikes while dispatching instant SMS, email, and push alarms for sustained thermal overloads, oil drops, or battery-backed last-gasp grid outages." },
+      { title: "Modbus RTU/TCP, MQTT & Legacy SCADA Bridge", text: "Connect non-intrusively to existing multi-function meters, protection relays, and substation PLCs over RS-485 Modbus RTU, Modbus TCP/IP, MQTT, or OPC-UA—feeding both local SCADA HMIs and cloud dashboards." },
+      { title: "Offline Edge Buffering & IP65 Outdoor Resilience", text: "Engineered for Bangladesh monsoons, summer substation heat, and rural 4G/LoRaWAN dead zones—buffering time-series readings locally during cellular drops and backfilling automatically with zero data gaps." },
+      { title: "Multi-Site GIS Map, Trend Analytics & Preventive O&M", text: "Compare thermal aging, peak-hour load curves, and historical fault logs across dozens of industrial substations or rural feeders on mobile and desktop—shifting from emergency repairs to condition-based maintenance." },
     ],
   },
   "smart-pos": {

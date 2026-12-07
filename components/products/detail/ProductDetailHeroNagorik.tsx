@@ -88,6 +88,15 @@ const getHeadlineTagline = (slug: string) => {
       statSub: "Barcode, FIFO & Audit Ready",
     };
   }
+  if (slug.includes("transformer")) {
+    return {
+      accent: "24/7 Industrial IoT Transformer Telemetry.",
+      sub: "Prevent substation burnouts with real-time oil/winding temperature (OTI/WTI), oil-level leak alerts, 3-phase load imbalance, power factor, and Modbus/SCADA sync.",
+      statNumber: "24/7",
+      statLabel: "Live Edge Telemetry",
+      statSub: "OTI/WTI, Modbus & SCADA",
+    };
+  }
   if (slug.includes("consumer") || slug.includes("survey")) {
     return {
       accent: "Consumer CRM, Offline CAPI & Live NPS.",
