@@ -13,14 +13,8 @@ const additionalServiceDefinitions: { slug: string; name: string; icon: string; 
   { slug: "video-conferencing", name: "Suffix Video Conferencing", icon: "video", kind: "team", tone: "sky", headline: ["Bring your people", "into the conversation."], summary: "Discuss video conferencing and online collaboration around the way your team, customers or learners meet.", areas: ["Meeting requirements", "Participant experience", "Online collaboration", "System connections"] },
   { slug: "power-cooling", name: "Infrastructure Power & Cooling", icon: "settings", kind: "cloud", tone: "mint", headline: ["Support the systems", "your business runs on."], summary: "Discuss power and cooling requirements as part of planning and maintaining your IT infrastructure.", areas: ["Site & environment review", "Power requirements", "Cooling requirements", "Operational handover"] },
   { slug: "hospital-management", name: "Hospital Management", icon: "building-2", kind: "software", tone: "blue", headline: ["Connected information.", "Clearer hospital workflows."], summary: "Explore hospital management requirements around patient information, appointments and everyday administration.", areas: ["Patient information requirements", "Appointment workflows", "Billing requirements", "Operational reporting"] },
-  { slug: "industrial-energy-monitoring", name: "Industrial Energy Monitoring", icon: "cpu", kind: "iot", tone: "mint", headline: ["Bring energy use", "into a clearer view."], summary: "Explore connected monitoring around the energy information your industrial operations need.", areas: ["Meter & device requirements", "Energy data requirements", "Monitoring views", "Alerts & reporting"] },
 ];
-const additionalServiceQuestions: Record<string, { q: string; a: string }[]> = {
-  "industrial-energy-monitoring": [
-    { q: "Which meters and industrial protocols are supported?", a: "We support Modbus RTU/TCP, MQTT, OPC-UA, and standard digital energy meters across factories, gensets, and substations." },
-    { q: "Can it generate automated tenant or department energy bills?", a: "Yes. Sub-meter consumption, peak-hour demand, and power factor data flow into automated billing and cost-center reports." },
-  ],
-};
+const additionalServiceQuestions: Record<string, { q: string; a: string }[]> = {};
 
 const additionalServices: Service[] = additionalServiceDefinitions.map(item => ({
   ...item,
@@ -463,6 +457,34 @@ export const serviceDetails: Service[] = [
       { q: "Which firewalls, SIEM, and endpoint security stacks do you deploy and manage?", a: "We architect and manage Fortinet FortiGate, Palo Alto, Sophos, and industrial DPI firewalls alongside Wazuh, Elastic Security, and Microsoft Sentinel SIEM platforms and enterprise EDR agents." },
       { q: "Can you secure remote OEM maintenance access without leaving permanent VPN backdoors open?", a: "Yes. We replace risky always-on vendor VPNs with Zero-Trust, Just-in-Time (JIT) jump-host access requiring per-session MFA approval, least-privilege asset scoping, and full video/command session recording." },
       { q: "How quickly can Suffix IT execute a VAPT audit or IT/OT security assessment?", a: "Web, API, and mobile VAPT engagements typically deliver full manual findings within 1 to 2 weeks (plus re-testing); enterprise IT/OT network architecture reviews and Purdue segmentation blueprints usually take 2 to 4 weeks." },
+    ],
+  },
+  {
+    slug: "industrial-energy-monitoring", name: "Industrial Energy Monitoring", icon: "cpu", kind: "iot", tone: "mint",
+    headline: ["Cut Peak Penalties.", "Prove Green Compliance."],
+    summary: "Smart Industrial Energy Monitoring System (EMS / EnMS) in Bangladesh for RMG LEED factories, textiles, steel, and commercial plants—tracking grid, genset & solar sub-meters via Modbus for peak-demand control, PF savings, kWh/unit costing, and ISO 50001 / ESG Scope 1 & 2 reporting.",
+    introduction: "Industrial Energy Monitoring by Suffix IT Limited transforms raw electrical, gas, steam, and solar sub-meter readings into real-time cost savings and audit-ready sustainability reports for factories in Bangladesh and globally. Connecting multi-function energy meters, diesel/gas gensets, and rooftop solar inverters over RS-485 Modbus, OPC-UA, and MQTT, our EMS pinpoints idle baseload waste, stops utility Maximum Demand (MD) and Power Factor penalties, calculates energy intensity (kWh per kg or piece), and automates ISO 50001, LEED, and ESG Scope 1 & 2 carbon accounting.",
+    outcome: "10–18% lower factory energy bills, zero low-PF surcharges, and automated LEED / ISO 50001 / ESG audits.",
+    benefits: [
+      "Unified Single-Line Diagram (SLD) tracking Grid, Cummins/CAT Gensets & Rooftop Solar PV",
+      "Rolling 15-min Peak Demand (MD) & Power Factor alerts stop monthly utility penalty shocks",
+      "Specific Energy Consumption (kWh/kg or kWh/piece) spots compressed-air & idle-line waste",
+      "Automated ISO 50001 EnPIs, LEED green-factory logs, ESG Scope 1/2 CO2e & ERP cost billing",
+    ],
+    capabilities: [
+      { title: "Grid, Genset, Solar PV & Departmental Sub-Metering", text: "Poll incoming utility feeders, diesel/gas generators, rooftop solar inverters, air compressors, chillers, and production lines over RS-485 Modbus RTU/TCP, OPC-UA, and LoRaWAN.", deliverables: ["SEU energy audit & BOQ", "Modbus / LoRaWAN gateways", "Live Single-Line Diagrams"] },
+      { title: "Peak Demand (MD) & Power Factor Penalty Control", text: "Monitor rolling 15/30-minute Maximum Demand thresholds, phase imbalance, THD harmonics, and feeder Power Factor in real time—triggering instant SMS/APFC alerts before utility penalties hit.", deliverables: ["Rolling MD threshold alarms", "Feeder PF & APFC insights", "Off-peak load-shifting views"] },
+      { title: "Energy Intensity (kWh/Unit) & Waste Diagnostics", text: "Bind live energy consumption to shift outputs from ERP/MES to compute exact kWh/kg or kWh/piece, uncovering phantom night/weekend baseloads and leaking air compressors.", deliverables: ["SEC (kWh/kg & piece) KPIs", "Idle & baseload heatmaps", "Genset fuel-to-kWh ratio"] },
+      { title: "ISO 50001, LEED, ESG Carbon & Cost-Center Billing", text: "Automate USGBC LEED Energy & Atmosphere logs, ISO 50001 baselines, Scope 1 & Scope 2 CO2e carbon footprints for global apparel buyers, and department/tenant energy bills in Rupantar ERP.", deliverables: ["ISO 50001 & LEED audit packs", "ESG Scope 1 & 2 CO2e logs", "Automated ERP energy billing"] },
+    ],
+    questions: [
+      { q: "How much can an industrial factory save with Suffix IT's Energy Monitoring System (EMS)?", a: "Factories typically cut 10% to 18% off monthly utility and captive-power bills within the first year by eliminating low Power Factor surcharges, shaving 15-minute Maximum Demand peaks, fixing compressed-air/chiller idle waste, and optimizing diesel/gas genset fuel-to-kWh efficiency." },
+      { q: "Does it support existing Modbus energy meters, diesel/gas gensets, and rooftop solar PV?", a: "Yes. Our edge gateways natively poll Schneider, ABB, Siemens, Lovato, and standard digital Multi-Function Meters (MFMs), Cummins/Perkins/Caterpillar genset controllers, and solar inverters over RS-485 Modbus RTU, Modbus TCP/IP, OPC-UA, and MQTT." },
+      { q: "How does Industrial Energy Monitoring help prevent utility Maximum Demand and Power Factor penalties?", a: "The EMS tracks rolling 15- and 30-minute peak kW demand and per-feeder Power Factor continuously—alerting plant engineers via SMS/dashboard before a simultaneous chiller/compressor startup breaches contract demand or lets PF dip below 0.95." },
+      { q: "Can it calculate energy cost per garment piece or per kilogram of fabric/steel produced?", a: "Yes. By integrating live sub-meter kWh with shift production volumes from Rupantar ERP or your MES, the dashboard automatically computes Specific Energy Consumption (kWh/piece or kWh/kg) per line, batch, and shift." },
+      { q: "Is the platform ready for ISO 50001, USGBC LEED Green Factory, and buyer ESG Scope 1 & 2 audits?", a: "Yes. It automates Energy Baselines (EnB), Energy Performance Indicators (EnPIs), tamper-evident LEED metering logs, and GHG Protocol Scope 1 (gas/diesel) and Scope 2 (grid/solar) CO2e reports demanded by European and US buyers." },
+      { q: "Can it generate automated monthly energy bills for sister concerns, departments, or commercial tenants?", a: "Yes. Sub-meter consumption, peak/off-peak tariff slabs, genset surcharges, and solar credits flow automatically into department cost centers or tenant invoices synced directly into Rupantar ERP accounting." },
+      { q: "What happens if factory LAN drops or a sub-meter goes offline?", a: "Edge gateways buffer readings locally (store-and-forward) so zero historical intervals are lost, while instant meter-offline alerts notify maintenance crews immediately to prevent 'ghost data' gaps." },
     ],
   },
   ...additionalServices,

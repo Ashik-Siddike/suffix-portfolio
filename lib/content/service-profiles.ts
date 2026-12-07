@@ -1076,6 +1076,84 @@ const serviceProfileOverrides: Record<string, ServiceProfileOverride> = {
       company: "Composite Textile & Manufacturing Plant, Savar",
     },
   },
+  "industrial-energy-monitoring": {
+    seo: {
+      title: "Industrial Energy Monitoring System (EMS) in Bangladesh | ISO 50001, LEED & ESG — Suffix IT",
+      description:
+        "Suffix IT Limited delivers Industrial Energy Monitoring (EMS / EnMS) in Dhaka, Bangladesh for RMG LEED factories, textiles, steel, and commercial facilities—unifying grid, genset & solar Modbus sub-meters to cut peak/PF penalties and automate ISO 50001 & ESG Scope 1/2 reporting.",
+      keywords: [
+        "industrial energy monitoring system Bangladesh",
+        "factory energy management system EMS Dhaka",
+        "RMG LEED green factory energy monitoring BD",
+        "ISO 50001 energy management software Bangladesh",
+        "Modbus energy sub-metering and SCADA Dhaka",
+        "genset solar and grid energy monitoring Bangladesh",
+        "power factor and peak demand monitoring factory BD",
+        "ESG Scope 1 Scope 2 carbon reporting Bangladesh",
+        "kWh per piece textile energy intensity software",
+        "Suffix IT Industrial Energy Monitoring",
+      ],
+      serviceType: "Industrial Energy Monitoring & Management System (EMS)",
+      areaServed: ["Bangladesh", "Global"],
+    },
+    aboutCard: {
+      badge: "ISO 50001, LEED & ESG Ready EMS",
+      heading: "Turn Real-Time Grid, Genset & Solar Sub-Metering Into 10–18% Lower Factory Energy Costs.",
+      description:
+        "Stop discovering Power Factor surcharges, Maximum Demand spikes, and weekend idle waste only when the monthly DESCO/REB bill arrives. Suffix IT connects Modbus sub-meters across compressors, chillers, gensets, and solar PV into live SLDs, kWh/unit costing, and audit-ready ESG Scope 1 & 2 reports.",
+      highlights: [
+        "Live Grid + Diesel/Gas Genset + Rooftop Solar PV Single-Line Diagrams (SLD)",
+        "Rolling 15-min Peak Demand (MD) & Power Factor alerts eliminate utility penalties",
+        "Automated ISO 50001 EnPIs, USGBC LEED logs, ESG CO2e & ERP department billing",
+      ],
+    },
+    faqSubtitle:
+      "Clear answers on 10–18% energy ROI, Modbus meter/genset/solar compatibility, peak-demand & PF alerts, and ISO 50001 / LEED / ESG compliance.",
+    talentRoles: [
+      {
+        id: "ems-submeter-engineers",
+        title: "Modbus Sub-Metering & Genset/Solar Telemetry Engineers",
+        summary:
+          "Connecting Schneider/ABB/Siemens MFMs, Cummins/CAT genset controllers, gas/steam flow meters, and solar inverters over RS-485 Modbus and LoRaWAN.",
+        skills: ["Modbus RTU / TCP", "MFM & CT Sizing", "Genset Fuel Telemetry", "Solar PV Inverters", "LoRaWAN Meters", "Offline Buffer"],
+        deliverable: "100% accurate multi-utility metering with instant sensor-offline alerts.",
+      },
+      {
+        id: "power-quality-leads",
+        title: "Peak Demand (MD) & Power Quality Optimization Leads",
+        summary:
+          "Configuring rolling 15-minute demand alarms, APFC Power Factor dashboards, THD harmonic tracking, and off-peak load-shifting playbooks.",
+        skills: ["Maximum Demand (MD)", "Power Factor & APFC", "THD Harmonics", "Phase Imbalance", "Single-Line Diagrams", "SMS Alarms"],
+        deliverable: "Zero monthly utility PF penalties and shaved peak demand charges.",
+      },
+      {
+        id: "sec-erp-analysts",
+        title: "Energy Intensity (kWh/Unit) & ERP Costing Engineers",
+        summary:
+          "Linking shift production output from ERP/MES to feeder kWh to expose idle compressor waste and automate sister-concern or tenant energy billing.",
+        skills: ["SEC (kWh / kg)", "Baseload Heatmaps", "Rupantar ERP Sync", "Tariff Slab Billing", "Cost-Center Splits", "Power BI APIs"],
+        deliverable: "Exact per-piece energy costing and transparent departmental chargebacks.",
+      },
+      {
+        id: "iso50001-esg-specialists",
+        title: "ISO 50001, USGBC LEED & ESG Carbon Specialists",
+        summary:
+          "Generating tamper-evident Energy Baselines (EnB), EnPIs, LEED EA documentation, and GHG Protocol Scope 1 & Scope 2 CO2e exports for global buyers.",
+        skills: ["ISO 50001 EnMS", "USGBC LEED EA", "ESG Scope 1 & 2", "GHG Protocol CO2e", "Buyer Audit Packs", "24/7 SLA"],
+        deliverable: "One-click sustainability & carbon reports ready for international auditors.",
+      },
+    ],
+    testimonial: {
+      headline: "Trusted by LEED Green Factories & Energy-Intensive Plants",
+      subheadline:
+        "How Bangladeshi manufacturers slash utility penalties and pass global buyer ESG audits with Suffix IT EMS.",
+      quote:
+        "Installing Suffix IT's Industrial Energy Monitoring across our dyeing, compressor, and rooftop solar feeders immediately exposed night-shift idle draws and saved us over 14% on electricity and genset fuel within six months—while automating our LEED Platinum and buyer Scope 2 carbon reports.",
+      author: "Engr. Golam Kibria",
+      role: "Head of Utilities & Sustainability",
+      company: "LEED Platinum RMG & Textile Group, Gazipur",
+    },
+  },
 };
 
 export function getServiceProfile(service: Service): ServiceProfileOverride {
