@@ -79,6 +79,15 @@ const getHeadlineTagline = (slug: string) => {
       statSub: "Barcode, FIFO & Audit Ready",
     };
   }
+  if (slug.includes("interconnect") || slug.includes("icx")) {
+    return {
+      accent: "Carrier-Grade ICX CDR Mediation & Settlement.",
+      sub: "Mediate 50M+ daily Huawei/ZTE switch CDRs, rate incoming and outgoing voice traffic, reconcile partner invoices, and automate BTRC multi-party revenue sharing.",
+      statNumber: "50M+",
+      statLabel: "Daily Switch CDRs",
+      statSub: "ICX, IGW, ANS & BTRC Ready",
+    };
+  }
   if (slug.includes("hotel")) {
     return {
       accent: "0% Commission Booking Engine & Hotel PMS.",

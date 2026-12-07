@@ -107,14 +107,16 @@ const content: Record<string, ProductContent> = {
     ],
   },
   "interconnect-billing": {
-    lead: "Bring clarity to complex telecom billing and partner settlement.",
-    audience: ["Telecom operators", "Wholesale teams", "Billing & finance"],
-    source: "https://www.suffixit.com/product/interconnect-billing",
+    lead: "Calculate incoming and outgoing voice charges accurately across telecom operators with high-speed CDR mediation, automated partner reconciliation, and transparent inter-operator settlements.",
+    audience: ["ICX & IGW telecom operators", "ANS, MNO, PSTN & IPTSP carriers", "Wholesale voice & telecom finance teams"],
+    source: "https://www.suffixit.com/products/interconnect-billing",
     modules: [
-      { title: "Rating & billing", text: "Support interconnect billing and rating across wholesale service arrangements." },
-      { title: "Partner settlement", text: "Manage charges with network and content partners through settlement workflows." },
-      { title: "Revenue sharing", text: "Support complex revenue-sharing agreements and partner business models." },
-      { title: "Wholesale information", text: "Review information about agreements, costs and revenues to support operational decisions." },
+      { title: "Multi-Switch CDR Mediation & Deduplication", text: "Ingest, normalize, deduplicate, and archive 50M+ daily raw binary, ASN.1, and CSV Call Data Records (CDRs) from Huawei, ZTE, Dialogic, Ribbon/Sonus, and Asterisk/FreeSWITCH softswitches." },
+      { title: "Incoming & Outgoing Voice Rating Engine", text: "Rate domestic and international call traffic accurately by destination prefix, originating/terminating trunk, time-of-day band, call duration pulse (1/1, 6/6, 60/60), and effective date." },
+      { title: "Automated CDR Reconciliation & Dispute Control", text: "Compare partner operator invoices and CDR files side-by-side against internal switch records to isolate prefix, duration, or rate discrepancies in minutes instead of weeks." },
+      { title: "Inter-Operator Payable, Receivable & Netting Settlements", text: "Generate transparent inter-operator invoices, credit/debit notes, bilateral netting-off statements, multi-currency FX settlements, and synced Rupantar ERP accounting entries." },
+      { title: "BTRC Multi-Party Revenue Sharing & Audit Reports", text: "Execute complex BTRC revenue-sharing splits across ICX, IGW, and ANS partners automatically with immutable raw-CDR-to-invoice audit trails and regulator-ready usage summaries." },
+      { title: "Real-Time ASR, ACD & Trunk QoS Monitoring", text: "Track Answer-Seizure Ratio (ASR), Average Call Duration (ACD), Minutes of Use (MoU), concurrent channels, and missing-CDR-file alerts to stop route degradation or revenue leaks fast." },
     ],
   },
   "transformer-monitoring": {
