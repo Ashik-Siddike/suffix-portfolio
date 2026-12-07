@@ -218,6 +218,84 @@ const serviceProfileOverrides: Record<string, ServiceProfileOverride> = {
       company: "National Consumer Goods & Retail Enterprise",
     },
   },
+  seo: {
+    seo: {
+      title: "Technical SEO & GEO Agency in Bangladesh | Google & AI Search Growth — Suffix IT",
+      description:
+        "Suffix IT Limited delivers engineering-led Technical SEO, E-Commerce SEO, Local SEO, and Generative Engine Optimization (GEO) in Dhaka, Bangladesh—shipping Core Web Vitals fixes, @graph JSON-LD schema, llms.txt, and E-E-A-T content to rank on Google, ChatGPT, and Perplexity.",
+      keywords: [
+        "SEO agency in Bangladesh",
+        "technical SEO company Dhaka",
+        "GEO generative engine optimization agency Bangladesh",
+        "AI search optimization ChatGPT Perplexity BD",
+        "ecommerce SEO services Bangladesh",
+        "local SEO and Google Business Profile Dhaka",
+        "Next.js React technical SEO agency",
+        "Core Web Vitals optimization services BD",
+        "white-hat B2B SaaS SEO agency Bangladesh",
+        "Suffix IT SEO and GEO growth",
+      ],
+      serviceType: "Technical SEO & Generative Engine Optimization (GEO)",
+      areaServed: ["Bangladesh", "Global"],
+    },
+    aboutCard: {
+      badge: "Code-First Technical SEO + GEO",
+      heading: "Win Google Top Rankings and AI Search Recommendations—Without Unused PDF Audits.",
+      description:
+        "We eliminate the developer-marketer disconnect. Suffix IT pairs senior SEO strategists with full-stack engineers to ship Core Web Vitals code fixes, clean Next.js/Shopify/WooCommerce indexation, `@graph` JSON-LD entity markup, `llms.txt`, and high-converting BOFU content built for Google, ChatGPT, and Perplexity.",
+      highlights: [
+        "Direct production fixes for Core Web Vitals (LCP/INP/CLS), JS SSR & crawl waste",
+        "GEO architecture (`llms.txt`, `@graph` JSON-LD & answer-first BOFU entities)",
+        "100% White-Hat E-E-A-T strategy with transparent GA4 & Search Console ROI",
+      ],
+    },
+    faqSubtitle:
+      "Honest answers on Technical SEO implementation, Generative Engine Optimization (GEO), realistic timelines, e-commerce SEO, and white-hat reporting.",
+    talentRoles: [
+      {
+        id: "technical-seo-engineers",
+        title: "Full-Stack Technical SEO & Speed Engineers",
+        summary:
+          "Resolving JavaScript/Next.js hydration indexing, Core Web Vitals bottlenecks, faceted e-commerce duplicate URLs, and server-level crawl budgets directly in code.",
+        skills: ["Next.js / React SSR", "Core Web Vitals", "Screaming Frog", "Log Analysis", "Canonicals & Hreflang", "Cloudflare Edge"],
+        deliverable: "95+ Core Web Vitals and 100% clean Googlebot & AI-crawler indexation.",
+      },
+      {
+        id: "geo-entity-architects",
+        title: "GEO (Generative Engine Optimization) & Schema Architects",
+        summary:
+          "Structuring brand entities, `@graph` JSON-LD graphs, `llms.txt` indexes, and conversational BOFU FAQs to maximize Share of Answer in ChatGPT, Perplexity, and AI Overviews.",
+        skills: ["JSON-LD @graph", "llms.txt", "Entity SEO", "ChatGPT Search", "Perplexity Citations", "Google AI Overviews"],
+        deliverable: "Verified brand citations across top AI answer engines and rich SERP snippets.",
+      },
+      {
+        id: "eeat-content-strategists",
+        title: "BOFU Keyword & E-E-A-T Content Strategists",
+        summary:
+          "Mapping high-intent commercial keywords, competitor gaps, and humanized Bangla/English service, product, and comparison hubs that convert readers into demos.",
+        skills: ["Ahrefs / Semrush", "Search Intent Mapping", "BOFU Copywriting", "E-E-A-T Audits", "Internal Linking", "Digital PR"],
+        deliverable: "Compounding non-branded commercial traffic and higher demo conversions.",
+      },
+      {
+        id: "analytics-local-seo",
+        title: "Local SEO, GBP & GA4 Attribution Analysts",
+        summary:
+          "Optimizing Dhaka/Bangladesh Map Pack rankings alongside server-side GA4, Google Tag Manager, and Search Console lead-attribution dashboards.",
+        skills: ["Google Business Profile", "GA4 & GTM", "Search Console", "Looker Studio", "Conversion Tracking", "Local Citations"],
+        deliverable: "Clear monthly attribution tying organic visibility directly to revenue.",
+      },
+    ],
+    testimonial: {
+      headline: "Trusted by B2B SaaS, E-Commerce & Corporate Growth Teams",
+      subheadline:
+        "How brands replace vanity keyword reports with engineering-led SEO and AI search visibility.",
+      quote:
+        "Previous SEO vendors only sent monthly checklists our developers never had time to fix. Suffix IT cleaned up our technical crawl bloat, implemented full product schema and Core Web Vitals code fixes, and doubled our non-branded organic leads within five months.",
+      author: "Asifur Rahman",
+      role: "Head of Digital Marketing & Growth",
+      company: "Multi-Brand Retail & B2B Commerce Group",
+    },
+  },
 };
 
 export function getServiceProfile(service: Service): ServiceProfileOverride {
