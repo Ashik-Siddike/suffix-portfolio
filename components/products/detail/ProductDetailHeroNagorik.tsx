@@ -115,6 +115,15 @@ const getHeadlineTagline = (slug: string) => {
       statSub: "Bangla ASR, Copilot & 096 SIP",
     };
   }
+  if (slug === "ai-agents") {
+    return {
+      accent: "Autonomous IDP Agents & Guardrailed ERP Flows.",
+      sub: "Automate Bangla/English invoice & Mushak OCR, 3-way PO-GRN matching, human-in-the-loop approvals, and cross-system ERP, CRM, and email workflows with full audit trails.",
+      statNumber: "90%",
+      statLabel: "Less Manual Entry",
+      statSub: "IDP OCR, HITL & ERP Sync",
+    };
+  }
   if (slug.includes("transformer")) {
     return {
       accent: "24/7 Industrial IoT Transformer Telemetry.",
