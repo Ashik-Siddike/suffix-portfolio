@@ -46,7 +46,7 @@ export const recognition = [
 ];
 
 export const trustedStats = [
-  { value: "9+ Years", label: "Engineering Excellence", detail: "Delivering enterprise software & ICT solutions since 2017." },
+  { value: "10+ Years", label: "Engineering Excellence", detail: "Delivering enterprise software & ICT solutions across industries." },
   { value: "50+", label: "Enterprise Deployments", detail: "Trusted by telecom carriers, conglomerates & public-sector bodies." },
   { value: "99.9%", label: "Operational Uptime", detail: "Mission-critical ERP, billing & telemetry systems running 24/7." },
   { value: "3 ISO", label: "Certified Standards", detail: "ISO 9001, ISO 27001 & ISO 20000-1 certified processes." },

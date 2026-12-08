@@ -1602,7 +1602,7 @@ const consultingBpoWhyChoose: ProductWhyCardConfig[] = [
     backTag: "Advisory",
     backTitle: "Practical Blueprints",
     backSub: "Actionable architecture and rollout plans tailored to your budget and operational timeline.",
-    statusTag: "9+ Years Experience",
+    statusTag: "10+ Years Experience",
   },
   {
     title: "Dedicated Embedded Teams",

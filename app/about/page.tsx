@@ -351,7 +351,7 @@ export default function AboutPage() {
                           </span>
                         </div>
                         <span className="hidden sm:inline-flex shrink-0 items-center rounded-full bg-white/20 px-2.5 py-1 text-[10px] font-bold uppercase tracking-wider text-sky-100">
-                          9+ Years
+                          10+ Years
                         </span>
                       </figcaption>
                     </div>

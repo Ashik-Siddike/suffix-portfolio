@@ -38,7 +38,7 @@ export const mobileMenu: Link[] = [
 
 export const stats = [
   {
-    value: Math.max(1, new Date().getFullYear() - 2017),
+    value: Math.max(10, new Date().getFullYear() - 2016),
     suffix: "+",
     label: "Years of Experience",
   },
