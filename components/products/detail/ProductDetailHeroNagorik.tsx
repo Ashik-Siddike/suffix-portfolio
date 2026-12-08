@@ -133,6 +133,15 @@ const getHeadlineTagline = (slug: string) => {
       statSub: "Private AI, IIoT & ROI Plan",
     };
   }
+  if (slug === "vehicle-management") {
+    return {
+      accent: "Centralized Fleet Dispatch, Fuel Audit & Live GPS.",
+      sub: "Unify vehicle registers, digital trip requisitions, BTRC-ready GPS/OBD telematics, 3-way fuel anti-pilferage, driver records, BRTA renewals, and Rupantar ERP cost-center accounting.",
+      statNumber: "-20%",
+      statLabel: "Fuel & Idle Waste",
+      statSub: "GPS, BRTA Alerts & ERP Sync",
+    };
+  }
   if (slug.includes("transformer")) {
     return {
       accent: "24/7 Industrial IoT Transformer Telemetry.",

@@ -78,17 +78,17 @@ const iotProducts: IotEntry[] = [
     href: "/iot/vehicle-management",
     product: {
       slug: "vehicle-management",
-      name: "Vehicle Management",
+      name: "Vehicle Management System",
       category: "Industrial IoT",
       kind: "iot",
       tone: "lavender",
       image: "/assets/colapsing-card/Smartphone_with_GPS_radar_map_20261027094412.jpg",
-      badge: "GPS · Telematics",
-      version: "v2.5 Fleet",
-      highlightMetric: { label: "Fleet Tracking", value: "Live GPS" },
+      badge: "GPS · Fuel · Fleet",
+      version: "v2.8 Fleet",
+      highlightMetric: { label: "Fuel & Idle Cost", value: "-20% Saved" },
       summary:
-        "Coordinate fleet location, trip records, fuel logs, and preventive maintenance schedules through connected telematics.",
-      features: ["Live GPS & trip records", "Maintenance & fuel alerts"],
+        "Manage vehicle registers, pool & cargo trip assignments, live GPS telematics, fuel consumption, driver records, and BRTA/preventive maintenance in one centralized platform.",
+      features: ["Live GPS, fuel & KPL audits", "Trip dispatch & BRTA alerts"],
     },
   },
 ];
@@ -122,7 +122,7 @@ export default function IotExplorer() {
         <div className={serviceContainer}>
           <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-12 lg:gap-12">
             <div className="lg:col-span-7">
-              <div className="mb-4 inline-flex items-center gap-2 rounded-full border border-[#0072bc]/20 bg-white/90 px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-[#0072bc] shadow-xs backdrop-blur-md">
+              <div className="mb-4 inline-flex items-center gap-2 rounded-full border border-[#0072bc]/20 bg-white/90 px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-[#0072bc] shadow-sm backdrop-blur-md">
                 <Radio size={13} />
                 <span>Smart Hardware &amp; IoT</span>
               </div>
@@ -150,7 +150,7 @@ export default function IotExplorer() {
                 </a>
                 <Link
                   href="/contact-sales?solution=ai-iot-consultancy"
-                  className="inline-flex min-h-[48px] items-center gap-2 rounded-full border border-[#0072bc]/25 bg-white px-6 py-3 text-xs sm:text-sm font-bold text-[#005a96] shadow-xs transition-all duration-200 hover:border-[#0072bc] hover:bg-[#f0f7fe]"
+                  className="inline-flex min-h-[48px] items-center gap-2 rounded-full border border-[#0072bc]/25 bg-white px-6 py-3 text-xs sm:text-sm font-bold text-[#005a96] shadow-sm transition-all duration-200 hover:border-[#0072bc] hover:bg-[#f0f7fe]"
                 >
                   <span>Talk to IoT Engineers</span>
                   <ArrowUpRight size={15} />
@@ -226,7 +226,7 @@ export default function IotExplorer() {
         <div className="relative z-10 mx-auto w-[calc(100%-32px)] max-w-[1380px] md:w-[calc(100%-64px)]">
           <div className="mb-10 flex flex-col gap-4 border-b border-[#0072bc]/15 pb-5 sm:flex-row sm:items-end sm:justify-between">
             <div>
-              <div className="mb-2.5 inline-flex items-center gap-2 rounded-full border border-[#0072bc]/20 bg-white/90 px-3.5 py-1 text-xs font-bold text-[#0072bc] shadow-2xs">
+              <div className="mb-2.5 inline-flex items-center gap-2 rounded-full border border-[#0072bc]/20 bg-white/90 px-3.5 py-1 text-xs font-bold text-[#0072bc] shadow-sm">
                 <Layers3 size={14} />
                 <span>IoT Products &amp; Solutions</span>
               </div>
