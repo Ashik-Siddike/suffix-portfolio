@@ -481,7 +481,7 @@ export default function AboutPage() {
             <div className={`${styles.container} ${styles.careerGrid}`}>
               <div className={styles.careerVisual} data-about-reveal="image" data-about-fx="diagonal-unmask">
                 <Photo
-                  src={about.images.culture}
+                  src={about.images.team}
                   label="Your next chapter could start here."
                 />
                 <div

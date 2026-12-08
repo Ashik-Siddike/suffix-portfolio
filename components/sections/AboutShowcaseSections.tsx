@@ -290,7 +290,7 @@ export function AboutVisionMissionSection() {
           >
             {/* Subtle atmospheric architectural visual layer */}
             <Image
-              src="/assets/colapsing-card/Laptop_displaying_holographic_co_20261027094509.jpg"
+              src={about.images.detail}
               alt=""
               aria-hidden="true"
               fill

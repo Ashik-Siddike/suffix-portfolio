@@ -9,7 +9,7 @@ export const about = {
     collaboration: "/assets/about/suffix-office-team-mentorship.jpg",
     culture: "/assets/about/suffix-office-engineering-floor.jpg",
     detail: "/assets/about/suffix-office-idea-loading.jpg",
-    team: "/assets/about/suffix-it-corporate-day.webp",
+    team: "/assets/about/suffix-office-vision-coding.jpg",
   },
 };
 
