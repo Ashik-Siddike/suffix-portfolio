@@ -124,6 +124,15 @@ const getHeadlineTagline = (slug: string) => {
       statSub: "IDP OCR, HITL & ERP Sync",
     };
   }
+  if (slug === "ai-iot-consultancy") {
+    return {
+      accent: "Enterprise AI, Private LLM & Industrial IoT Advisory.",
+      sub: "Turn AI and IIoT goals into production ROI with data-readiness audits, private RAG/LLM architectures, Modbus/MQTT/SCADA blueprints, IEC 62443 OT security, and 3-week live PoCs.",
+      statNumber: "3 Wks",
+      statLabel: "Validated Live PoC",
+      statSub: "Private AI, IIoT & ROI Plan",
+    };
+  }
   if (slug.includes("transformer")) {
     return {
       accent: "24/7 Industrial IoT Transformer Telemetry.",
