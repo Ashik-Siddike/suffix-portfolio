@@ -106,6 +106,15 @@ const getHeadlineTagline = (slug: string) => {
       statSub: "Semantic NL2SQL & ML Forecasts",
     };
   }
+  if (slug === "ai-call-center") {
+    return {
+      accent: "Bangla Voice AI, Live Copilot & 100% Call QA.",
+      sub: "Automate inbound & outbound calls with Bangla/English Voice Bots, assist agents live with RAG prompts and instant CRM summaries, and score 100% of calls automatically.",
+      statNumber: "100%",
+      statLabel: "Calls Auto-Audited",
+      statSub: "Bangla ASR, Copilot & 096 SIP",
+    };
+  }
   if (slug.includes("transformer")) {
     return {
       accent: "24/7 Industrial IoT Transformer Telemetry.",
