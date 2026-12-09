@@ -271,83 +271,14 @@ function CorePracticeStackCard({
  * 2. Interactive Physics Antigravity Pill Field Sandbox
  */
 export default function ServicesShowcase() {
-  const containerRef = useRef<HTMLDivElement>(null);
-  const { scrollYProgress } = useScroll({
-    target: containerRef,
-    offset: ["start start", "end end"],
-  });
-
-  const count = coreServicesList.length;
-
   return (
-    <>
-      {/* ─────────────────────────────────────────────────────────────────────────────
-          1. 5 CORE FLAGSHIP PRACTICES: HORIZONTAL SIDE-SLIDING STACKING DECK
-         ───────────────────────────────────────────────────────────────────────────── */}
-      <section
-        id="core-practices"
-        className="relative w-full py-8 sm:py-10 md:py-12 bg-[#f8fbfe] border-b border-[#e2edf6] overflow-x-clip"
-      >
-        <div className={serviceContainer}>
-          {/* Top Bar: Section Title & Mission-Critical Eyebrow */}
-          <div className="mb-8 lg:mb-10 flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between border-b border-[#e2edf6] pb-5">
-            <div>
-              <div className="mb-1.5 flex items-center gap-2">
-                <span className="size-2 bg-[#0072bc] animate-pulse rounded-full" />
-                <span className="text-xs font-extrabold uppercase tracking-[0.16em] text-[#0072bc]">
-                  PRACTICE AREAS &amp; CAPABILITIES
-                </span>
-              </div>
-              <h2 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-[#062033] tracking-[-0.03em] leading-tight">
-                Different expertise.{" "}
-                <em className="font-normal italic text-[#0072bc] [font-family:var(--font-serif),Georgia,serif]">
-                  One connected approach.
-                </em>
-              </h2>
-            </div>
-
-            <div className="flex items-center gap-3">
-              <a
-                href="#specialized-practices"
-                className="hidden md:inline-flex items-center gap-1.5 bg-sky-50 hover:bg-sky-100 text-[#0072bc] border border-sky-200/90 px-3.5 py-1.5 font-bold text-xs rounded-full transition-colors"
-              >
-                <span>All Services</span>
-                <ChevronDown size={14} />
-              </a>
-            </div>
-          </div>
-        </div>
-
-        {/* 5-Card Stacking Deck Container */}
-        <div ref={containerRef} className="relative w-full">
-          {coreServicesList.map((service, i) => {
-            const targetScale = 1 - (count - 1 - i) * 0.025;
-            return (
-              <CorePracticeStackCard
-                key={service.id}
-                i={i}
-                totalCards={count}
-                isLast={i === count - 1}
-                service={service}
-                progress={scrollYProgress}
-                targetScale={targetScale}
-              />
-            );
-          })}
-        </div>
-      </section>
-
-      {/* ─────────────────────────────────────────────────────────────────────────────
-          2. INTERACTIVE ANTIGRAVITY PHYSICS PILL FIELD SANDBOX SECTION
-         ───────────────────────────────────────────────────────────────────────────── */}
-      <section
-        id="pill-field"
-        className="relative bg-[#f8fbfe] border-b border-[#e2edf6] py-10 md:py-14"
-      >
-        <div className={serviceContainer}>
-          <AntigravityPillField />
-        </div>
-      </section>
-    </>
+    <section
+      id="pill-field"
+      className="relative bg-[#f8fbfe] border-b border-[#e2edf6] py-10 md:py-14"
+    >
+      <div className={serviceContainer}>
+        <AntigravityPillField />
+      </div>
+    </section>
   );
 }

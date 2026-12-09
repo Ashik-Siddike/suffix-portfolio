@@ -25,7 +25,7 @@ export const blogPosts: BlogPost[] = [
     authorRole: "Principal Systems Architect",
     excerpt:
       "How unified general ledger automation eliminates month-end spreadsheet reconciliation and keeps multi-warehouse operations compliant.",
-    image: "/assets/products/flagship-erp.jpg",
+    image: "/assets/products/rupantar-erp/desktop-monitor-displaying-dashb-209cc0d4.jpg",
     sections: [
       {
         heading: "Why Manual Reconciliation Breaks at Scale",

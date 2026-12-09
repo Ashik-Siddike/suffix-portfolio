@@ -182,7 +182,7 @@ function IndustryCard({ item, index }: { item: IndustryTile; index: number }) {
             ? `0 22px 48px -10px ${item.glow}, 0 0 26px -4px ${item.glow}`
             : `0 10px 28px -8px ${item.glowSoft}, 0 0 14px -4px ${item.glowSoft}`,
         }}
-        className="group relative flex flex-col items-center justify-between text-center rounded-2xl border-[1.5px] p-5 sm:p-6 min-h-[190px] sm:min-h-[210px] transition-[border-color,box-shadow] duration-300 overflow-hidden cursor-pointer"
+        className="group relative flex h-full flex-col items-center justify-between text-center rounded-2xl border-[1.5px] p-5 sm:p-6 min-h-[210px] sm:min-h-[230px] transition-[border-color,box-shadow] duration-300 overflow-hidden cursor-pointer"
       >
         {/* Subtle colored ambient glow */}
         <div
@@ -217,7 +217,7 @@ function IndustryCard({ item, index }: { item: IndustryTile; index: number }) {
           >
             {item.title}
           </h3>
-          <p className="mt-1 mb-0 text-[11.5px] font-semibold text-[#64748b]">
+          <p className="mt-1 mb-0 min-h-[2.2rem] text-[11.5px] font-semibold text-[#64748b]">
             {item.subtitle}
           </p>
         </div>

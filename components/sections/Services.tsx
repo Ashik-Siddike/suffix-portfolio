@@ -19,7 +19,7 @@ const services = [
   {
     "icon": "smartphone",
     "title": "Mobile Apps",
-    "desc": "High-performance native and Flutter mobile apps with offline-first local SQLite sync, push notifications, and biometric authentication.",
+    "desc": "Native iOS, Android, and Flutter apps built with offline-first SQLite sync, push alerts, and biometric security.",
     "tags": [
       "iOS & Android"
     ],
@@ -236,7 +236,10 @@ export default function Services() {
                     <h3 className="text-lg xl:text-[19px] font-extrabold tracking-tight text-[#17162a] leading-snug mb-2.5">
                       {item.title}
                     </h3>
-                    <p className="text-[#28354a] text-[14.5px] sm:text-[15px] leading-[1.65] mb-6 font-medium">
+                    <p
+                      lang="en"
+                      className="text-[#28354a] text-[13px] sm:text-[13.5px] leading-[1.62] mb-6 font-medium text-justify [text-align-last:left] [word-spacing:-0.02em] hyphens-auto"
+                    >
                       {item.desc}
                     </p>
                   </div>

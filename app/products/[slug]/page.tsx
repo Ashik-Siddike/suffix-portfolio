@@ -7,7 +7,9 @@ import { site, siteUrl } from "@/lib/site";
 import ServiceShell from "@/components/services/ServiceShell";
 import { getProductMedia } from "@/components/products/productDataMap";
 
-// Nagorik-style Product Detail Components matching reference layout
+import ProductDetailEditorialV2 from "@/components/products/detail-v2/ProductDetailEditorialV2";
+
+/* PREVIOUS NAGORIK V1 IMPORTS — KEPT INTACT FOR INSTANT ROLLBACK
 import ProductDetailHeroNagorik from "@/components/products/detail/ProductDetailHeroNagorik";
 import ProductDetailAboutNagorik from "@/components/products/detail/ProductDetailAboutNagorik";
 import ProductDetailPillarsNagorik from "@/components/products/detail/ProductDetailPillarsNagorik";
@@ -21,6 +23,7 @@ import ProductDetailLeadFormNagorik from "@/components/products/detail/ProductDe
 import ProductDetailTeamNagorik from "@/components/products/detail/ProductDetailTeamNagorik";
 import ProductDetailFAQNagorik from "@/components/products/detail/ProductDetailFAQNagorik";
 import ProductDetailFinalCTANagorik from "@/components/products/detail/ProductDetailFinalCTANagorik";
+*/
 
 export const dynamicParams = false;
 
@@ -147,10 +150,20 @@ export default async function ProductDetailPage({
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
 
-      {/* 1. HERO SECTION: Green pill tag, bold title, dual buttons (dark + gold), editorial photo with floating badges */}
+      {/* NEW LEAN 5-IMAGE EDITORIAL V2 LAYOUT (7 Compact Sections, 5 Curated Visuals) */}
+      <ProductDetailEditorialV2
+        product={product}
+        lead={detail.lead}
+        audience={detail.audience}
+        modules={detail.modules}
+        profile={profile}
+        mediaConfig={mediaConfig}
+        questions={questions}
+      />
+
+      {/* PREVIOUS NAGORIK V1 LAYOUT — KEPT COMMENTED OUT FOR INSTANT ROLLBACK
       <ProductDetailHeroNagorik product={product} mediaConfig={mediaConfig} />
 
-      {/* 2. ABOUT SECTION: Product-specific GEO answer-first summary & visual stage */}
       <ProductDetailAboutNagorik
         product={product}
         aboutText={profile.aboutText}
@@ -158,7 +171,6 @@ export default async function ProductDetailPage({
         stageImage={mediaConfig.heroImage}
       />
 
-      {/* 3. SMARTER DECISIONS / 3 PILLARS: Checklist items & UI device render */}
       <ProductDetailPillarsNagorik
         product={product}
         mediaConfig={mediaConfig}
@@ -166,44 +178,30 @@ export default async function ProductDetailPage({
         pillarsSubtitle={profile.pillarsSubtitle}
       />
 
-      {/* 4. ECOSYSTEM PERSPECTIVE SWITCHER: Tailored dual-role tabs + workflow items + photo */}
       <ProductDetailEcosystemNagorik product={product} ecosystem={profile.ecosystem} />
 
-      {/* 5. HIGH-CONTRAST LIGHT/GLASS SECTION: "Why Choose Suffix [Product]" with 6 colorful glowing cards */}
       <ProductDetailWhyChooseNagorik product={product} whyChoose={profile.whyChoose} />
 
-      {/* 6. CAPABILITIES & MODULES: Left 4-photo collage and right vertical accordion with active yellow star badge */}
       <ProductDetailModulesNagorik
         product={product}
         modules={detail.modules}
         visualOverrides={profile.moduleVisualOverrides}
       />
 
-      {/* 7. 4 STEPS TO DEPLOY: 01-04 numbered steps tailored per product */}
       <ProductDetailStepsNagorik product={product} customSteps={profile.steps} />
 
-      {/* 8. WIDESCREEN VIDEO WALKTHROUGH TEASER (commented out per request)
-      {profile.showVideoTeaser !== false && (
-        <ProductDetailVideoTeaserNagorik product={product} />
-      )}
-      */}
-
-      {/* 9. PORTFOLIO / CASE STUDIES (shown only when relevant) */}
       {profile.showPortfolio !== false && (
         <ProductDetailPortfolioNagorik product={product} />
       )}
 
-      {/* 10. DARK LEAD CONSULTATION CARD: Golden/amber radial glow, advisor profile on left, clean white form card on right */}
       <ProductDetailLeadFormNagorik productName={product.name} />
 
-      {/* 11. DARK TEAM GOVERNANCE: 2 large structured cards for engineering and delivery excellence */}
       <ProductDetailTeamNagorik productName={product.name} techTags={profile.teamTags} />
 
-      {/* 12. FREQUENTLY ASKED QUESTIONS: Tailored per product */}
       <ProductDetailFAQNagorik product={product} questions={questions} />
 
-      {/* 13. FINAL CTA BANNER: Clean light card with team photo collage, checklist points, and dual action buttons */}
       <ProductDetailFinalCTANagorik product={product} />
+      */}
     </ServiceShell>
   );
 }

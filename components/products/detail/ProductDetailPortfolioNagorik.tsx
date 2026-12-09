@@ -189,7 +189,7 @@ export default function ProductDetailPortfolioNagorik({
       stat1: { val: "10,000+", label: "Active Profiles" },
       stat2: { val: "Sub-Minute", label: "GL Posting" },
       stat3: { val: "60+", label: "Scheduled Banks" },
-      image: "/assets/products/flagship-erp.jpg",
+      image: "/assets/products/rupantar-erp/desktop-monitor-displaying-dashb-209cc0d4.jpg",
     },
     {
       bg: "bg-[#def2eb]",

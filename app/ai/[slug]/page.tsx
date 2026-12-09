@@ -3,6 +3,9 @@ import { notFound } from "next/navigation";
 import ServiceShell from "@/components/services/ServiceShell";
 import { aiSolutionsCatalog, getAiSolution } from "@/lib/content/ai-iot-catalog";
 
+import ProductDetailEditorialV2 from "@/components/products/detail-v2/ProductDetailEditorialV2";
+
+/* PREVIOUS NAGORIK V1 IMPORTS — KEPT INTACT FOR INSTANT ROLLBACK
 import ProductDetailHeroNagorik from "@/components/products/detail/ProductDetailHeroNagorik";
 import ProductDetailAboutNagorik from "@/components/products/detail/ProductDetailAboutNagorik";
 import ProductDetailPillarsNagorik from "@/components/products/detail/ProductDetailPillarsNagorik";
@@ -14,6 +17,7 @@ import ProductDetailLeadFormNagorik from "@/components/products/detail/ProductDe
 import ProductDetailTeamNagorik from "@/components/products/detail/ProductDetailTeamNagorik";
 import ProductDetailFAQNagorik from "@/components/products/detail/ProductDetailFAQNagorik";
 import ProductDetailFinalCTANagorik from "@/components/products/detail/ProductDetailFinalCTANagorik";
+*/
 
 export const dynamicParams = false;
 
@@ -132,6 +136,18 @@ export default async function AiSolutionDetailPage({
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
+      {/* NEW LEAN 5-IMAGE EDITORIAL V2 LAYOUT (Matches Product Detail V2) */}
+      <ProductDetailEditorialV2
+        product={product}
+        lead={profile.aboutText ?? product.summary}
+        audience={["Enterprise Operations", "IT & Engineering Teams", "Executive Leadership"]}
+        modules={modules}
+        profile={profile}
+        mediaConfig={mediaConfig}
+        questions={profile.faqs}
+      />
+
+      {/* PREVIOUS NAGORIK V1 LAYOUT — KEPT COMMENTED OUT FOR INSTANT ROLLBACK
       <ProductDetailHeroNagorik product={product} mediaConfig={mediaConfig} />
       <ProductDetailAboutNagorik
         product={product}
@@ -157,6 +173,7 @@ export default async function AiSolutionDetailPage({
       <ProductDetailTeamNagorik productName={product.name} techTags={profile.teamTags} />
       <ProductDetailFAQNagorik product={product} questions={profile.faqs} />
       <ProductDetailFinalCTANagorik product={product} />
+      */}
     </ServiceShell>
   );
 }

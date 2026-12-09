@@ -32,7 +32,7 @@ const serviceProfileOverrides: Record<string, ServiceProfileOverride> = {
     seo: {
       title: "Custom Software Development Company in Bangladesh | ISO 27001 Enterprise Apps — Suffix IT",
       description:
-        "Suffix IT Limited delivers ISO 27001-certified custom software development in Dhaka, Bangladesh for local enterprises and global clients—covering bespoke web platforms, legacy system modernization, enterprise API integrations, and full-IP dedicated squads.",
+        "Suffix IT Limited delivers ISO 27001-certified custom software development for local enterprises and global clients—covering bespoke web platforms, legacy system modernization, enterprise API integrations, and full-IP dedicated squads.",
       keywords: [
         "custom software development company in Bangladesh",
         "enterprise software development Dhaka",
@@ -110,7 +110,7 @@ const serviceProfileOverrides: Record<string, ServiceProfileOverride> = {
     seo: {
       title: "Web & E-Commerce Development Agency in Bangladesh | Next.js, Headless CMS & CRO — Suffix IT",
       description:
-        "Suffix IT Limited is an ISO 27001-certified web and e-commerce development agency in Dhaka, Bangladesh—engineering 95+ Core Web Vitals Next.js corporate websites, Headless CMS portals, Shopify/WooCommerce replatforms, and SSLCommerz/bKash/ERP-connected online stores.",
+        "Suffix IT Limited is an ISO 27001-certified web and e-commerce development agency in global enterprises—engineering 95+ Core Web Vitals Next.js corporate websites, Headless CMS portals, Shopify/WooCommerce replatforms, and SSLCommerz/bKash/ERP-connected online stores.",
       keywords: [
         "web development company in Bangladesh",
         "corporate website development agency Dhaka",
@@ -132,9 +132,7 @@ const serviceProfileOverrides: Record<string, ServiceProfileOverride> = {
       description:
         "Whether you need an authoritative Next.js corporate website with a Headless CMS, a zero-SEO-loss replatform from sluggish WooCommerce/Magento, or an enterprise online store synced live with bKash, couriers, and multi-warehouse ERP stock, Suffix IT builds web platforms designed to convert on 4G mobile.",
       highlights: [
-        "Sub-second LCP & 95+ Google Core Web Vitals on mobile and desktop",
-        "Multi-gateway payment routing (SSLCommerz, bKash, Nagad, Stripe) & courier webhooks",
-        "Decoupled Headless CMS + real-time POS & Rupantar ERP inventory sync",
+
       ],
     },
     faqSubtitle:
@@ -144,7 +142,7 @@ const serviceProfileOverrides: Record<string, ServiceProfileOverride> = {
     seo: {
       title: "Mobile App Development Company in Bangladesh | Android, iOS, Flutter & Offline — Suffix IT",
       description:
-        "Suffix IT Limited is an ISO 27001-certified Android and iOS mobile app development company in Dhaka, Bangladesh—engineering Flutter, React Native, Kotlin, and Swift apps with offline SQLCipher sync, OWASP security, bKash/SSLCommerz payments, and Play Store/App Store launches.",
+        "Suffix IT Limited is an ISO 27001-certified Android and iOS mobile app development company in global enterprises—engineering Flutter, React Native, Kotlin, and Swift apps with offline SQLCipher sync, OWASP security, bKash/SSLCommerz payments, and Play Store/App Store launches.",
       keywords: [
         "mobile app development company in Bangladesh",
         "Android and iOS app development Dhaka",
@@ -222,7 +220,7 @@ const serviceProfileOverrides: Record<string, ServiceProfileOverride> = {
     seo: {
       title: "Technical SEO & GEO Agency in Bangladesh | Google & AI Search Growth — Suffix IT",
       description:
-        "Suffix IT Limited delivers engineering-led Technical SEO, E-Commerce SEO, Local SEO, and Generative Engine Optimization (GEO) in Dhaka, Bangladesh—shipping Core Web Vitals fixes, @graph JSON-LD schema, llms.txt, and E-E-A-T content to rank on Google, ChatGPT, and Perplexity.",
+        "Suffix IT Limited delivers engineering-led Technical SEO, E-Commerce SEO, Local SEO, and Generative Engine Optimization (GEO) in global enterprises—shipping Core Web Vitals fixes, @graph JSON-LD schema, llms.txt, and E-E-A-T content to rank on Google, ChatGPT, and Perplexity.",
       keywords: [
         "SEO agency in Bangladesh",
         "technical SEO company Dhaka",
@@ -378,7 +376,7 @@ const serviceProfileOverrides: Record<string, ServiceProfileOverride> = {
     seo: {
       title: "Enterprise System Integration & IT Consultancy in Bangladesh | API, ERP & SSO — Suffix IT",
       description:
-        "Suffix IT Limited delivers enterprise IT consultancy and system integration in Dhaka, Bangladesh—connecting legacy ERPs, banking/MFS switches, SSO identity layers, and biometric/POS/IoT hardware via zero-data-loss API gateways and Kafka/RabbitMQ queues.",
+        "Suffix IT Limited delivers enterprise IT consultancy and system integration in global enterprises—connecting legacy ERPs, banking/MFS switches, SSO identity layers, and biometric/POS/IoT hardware via zero-data-loss API gateways and Kafka/RabbitMQ queues.",
       keywords: [
         "system integration company in Bangladesh",
         "enterprise IT consultancy Dhaka",
@@ -436,8 +434,8 @@ const serviceProfileOverrides: Record<string, ServiceProfileOverride> = {
         id: "hardware-bridge-engineers",
         title: "Hardware-to-Cloud & SLA Observability Engineers",
         summary:
-          "Integrating ZKTeco/Hikvision biometrics, POS printers, factory weighbridges, barcode/RFID scanners, and Modbus gateways with 24/7 Prometheus/Grafana alerts.",
-        skills: ["TCP/IP & RS-485", "ZKTeco / Biometrics", "Modbus / MQTT", "Prometheus & Grafana", "DLQ Monitoring", "24/7 SLA"],
+          "Integrating biometric attendance devices, POS printers, factory weighbridges, barcode/RFID scanners, and Modbus gateways with 24/7 Prometheus/Grafana alerts.",
+        skills: ["TCP/IP & RS-485", "Biometric Devices", "Modbus / MQTT", "Prometheus & Grafana", "DLQ Monitoring", "24/7 SLA"],
         deliverable: "Continuous live sync observability and sub-15-minute incident triage.",
       },
     ],
@@ -456,7 +454,7 @@ const serviceProfileOverrides: Record<string, ServiceProfileOverride> = {
     seo: {
       title: "Dedicated Development Teams & IT Staff Augmentation in Bangladesh | ISO 27001 — Suffix IT",
       description:
-        "Scale faster with pre-vetted senior software engineers, Flutter/Next.js developers, DevOps, AI, and QA squads from Suffix IT Limited in Dhaka, Bangladesh—embedded in 48 hours with ISO 27001 security, 100% IP ownership, and a 7-day trial.",
+        "Scale faster with pre-vetted senior software engineers, Flutter/Next.js developers, DevOps, AI, and QA squads from Suffix IT Limited in global enterprises—embedded in 48 hours with ISO 27001 security, 100% IP ownership, and a 7-day trial.",
       keywords: [
         "IT staff augmentation Bangladesh",
         "dedicated software development team Dhaka",
@@ -534,7 +532,7 @@ const serviceProfileOverrides: Record<string, ServiceProfileOverride> = {
     seo: {
       title: "Call Center Outsourcing & Managed BPO Services in Bangladesh | 24/7 ISO 27001 — Suffix IT",
       description:
-        "Suffix IT Limited delivers BACCO-affiliated, ISO 27001-certified outsourced call center and BPO services in Dhaka, Bangladesh—24/7 Bangla & English inbound help desks, e-commerce COD confirmation, outbound telesales, voice blast, and omnichannel live chat.",
+        "Suffix IT Limited delivers BACCO-affiliated, ISO 27001-certified outsourced call center and BPO services in global enterprises—24/7 Bangla & English inbound help desks, e-commerce COD confirmation, outbound telesales, voice blast, and omnichannel live chat.",
       keywords: [
         "call center outsourcing company in Bangladesh",
         "managed BPO services Dhaka BACCO",
@@ -612,7 +610,7 @@ const serviceProfileOverrides: Record<string, ServiceProfileOverride> = {
     seo: {
       title: "Managed Bulk SMS, BTRC Masking & WebRTC Hosting Services in Bangladesh — Suffix IT",
       description:
-        "Suffix IT Limited delivers managed Bulk SMS marketing, BTRC Masking Sender ID registration, direct SMPP OTP routing, and BDIX-hosted private WebRTC video conferencing operations in Dhaka, Bangladesh under 24/7 ISO 20000-1 SLAs.",
+        "Suffix IT Limited delivers managed Bulk SMS marketing, BTRC Masking Sender ID registration, direct SMPP OTP routing, and BDIX-hosted private WebRTC video conferencing operations under 24/7 ISO 20000-1 SLAs.",
       keywords: [
         "managed bulk SMS service Bangladesh",
         "BTRC masking SMS registration service Dhaka",
@@ -690,7 +688,7 @@ const serviceProfileOverrides: Record<string, ServiceProfileOverride> = {
     seo: {
       title: "Managed Cloud & BDIX Hosting Solutions in Bangladesh | AWS, Azure & Private Cloud — Suffix IT",
       description:
-        "Suffix IT Limited delivers ISO 27001-certified enterprise cloud computing, Tier-3 aligned BDIX NVMe private hosting (< 5ms RTT), and managed AWS/Azure/GCP services in Dhaka, Bangladesh—with VAT-compliant BDT invoicing, FinOps, and 99.98% uptime SLAs.",
+        "Suffix IT Limited delivers ISO 27001-certified enterprise cloud computing, Tier-3 aligned BDIX NVMe private hosting (< 5ms RTT), and managed AWS/Azure/GCP services in global enterprises—with VAT-compliant BDT invoicing, FinOps, and 99.98% uptime SLAs.",
       keywords: [
         "managed cloud hosting Bangladesh",
         "enterprise BDIX VPS and private cloud Dhaka",
@@ -768,7 +766,7 @@ const serviceProfileOverrides: Record<string, ServiceProfileOverride> = {
     seo: {
       title: "Enterprise Storage, Immutable Backup & Disaster Recovery (DRaaS) in Bangladesh — Suffix IT",
       description:
-        "Suffix IT Limited delivers ransomware-proof 3-2-1-1-0 immutable backups, Veeam, Synology NAS, SAN/TrueNAS storage, and offsite BDIX Disaster Recovery (DRaaS) in Dhaka, Bangladesh—aligned with ISO 27001 and Bangladesh Bank ICT guidelines.",
+        "Suffix IT Limited delivers ransomware-proof 3-2-1-1-0 immutable backups, Veeam, Synology NAS, SAN/TrueNAS storage, and offsite BDIX Disaster Recovery (DRaaS) in global enterprises—aligned with ISO 27001 and Bangladesh Bank ICT guidelines.",
       keywords: [
         "enterprise data backup and recovery Bangladesh",
         "disaster recovery DRaaS provider Dhaka",
@@ -846,7 +844,7 @@ const serviceProfileOverrides: Record<string, ServiceProfileOverride> = {
     seo: {
       title: "IT Infrastructure Management, Networking & AMC Services in Bangladesh — Suffix IT",
       description:
-        "Suffix IT Limited delivers turnkey enterprise IT infrastructure in Dhaka, Bangladesh—Fluke-tested Cat6A/fiber cabling, Cisco/Aruba/Fortinet SD-WAN & Wi-Fi 6, VMware/Proxmox virtualization, Active Directory, and 24/7 AMC support.",
+        "Suffix IT Limited delivers turnkey enterprise IT infrastructure in global enterprises—Fluke-tested Cat6A/fiber cabling, Cisco/Aruba/Fortinet SD-WAN & Wi-Fi 6, VMware/Proxmox virtualization, Active Directory, and 24/7 AMC support.",
       keywords: [
         "IT infrastructure management company in Bangladesh",
         "turnkey server room and structured cabling Dhaka",
@@ -924,7 +922,7 @@ const serviceProfileOverrides: Record<string, ServiceProfileOverride> = {
     seo: {
       title: "IT & OT Cybersecurity, VAPT & SCADA Security Solutions in Bangladesh — Suffix IT",
       description:
-        "Suffix IT Limited delivers ISO 27001-certified IT & OT cybersecurity in Dhaka, Bangladesh—manual OWASP VAPT, SIEM/SOC monitoring, Fortinet/Palo Alto NGFW, IEC 62443 Purdue-model SCADA/PLC segmentation, and Bangladesh Bank compliance readiness.",
+        "Suffix IT Limited delivers ISO 27001-certified IT & OT cybersecurity in global enterprises—manual OWASP VAPT, SIEM/SOC monitoring, Fortinet/Palo Alto NGFW, IEC 62443 Purdue-model SCADA/PLC segmentation, and Bangladesh Bank compliance readiness.",
       keywords: [
         "cybersecurity company in Bangladesh",
         "VAPT penetration testing service Dhaka",
@@ -1002,7 +1000,7 @@ const serviceProfileOverrides: Record<string, ServiceProfileOverride> = {
     seo: {
       title: "Industrial IoT (IIoT) & Factory Automation Solutions in Bangladesh | Industry 4.0 — Suffix IT",
       description:
-        "Suffix IT Limited delivers Industrial IoT (IIoT) and automation solutions in Dhaka, Bangladesh—retrofitting legacy factory machines with Modbus/OPC-UA/MQTT/LoRaWAN gateways for real-time OEE, ETP & cold-chain monitoring, and ERP integration.",
+        "Suffix IT Limited delivers Industrial IoT (IIoT) and automation solutions in global enterprises—retrofitting legacy factory machines with Modbus/OPC-UA/MQTT/LoRaWAN gateways for real-time OEE, ETP & cold-chain monitoring, and ERP integration.",
       keywords: [
         "industrial IoT company in Bangladesh",
         "factory automation and Industry 4.0 Dhaka",
@@ -1080,7 +1078,7 @@ const serviceProfileOverrides: Record<string, ServiceProfileOverride> = {
     seo: {
       title: "Industrial Energy Monitoring System (EMS) in Bangladesh | ISO 50001, LEED & ESG — Suffix IT",
       description:
-        "Suffix IT Limited delivers Industrial Energy Monitoring (EMS / EnMS) in Dhaka, Bangladesh for RMG LEED factories, textiles, steel, and commercial facilities—unifying grid, genset & solar Modbus sub-meters to cut peak/PF penalties and automate ISO 50001 & ESG Scope 1/2 reporting.",
+        "Suffix IT Limited delivers Industrial Energy Monitoring (EMS / EnMS) for RMG LEED factories, textiles, steel, and commercial facilities—unifying grid, genset & solar Modbus sub-meters to cut peak/PF penalties and automate ISO 50001 & ESG Scope 1/2 reporting.",
       keywords: [
         "industrial energy monitoring system Bangladesh",
         "factory energy management system EMS Dhaka",
@@ -1158,7 +1156,7 @@ const serviceProfileOverrides: Record<string, ServiceProfileOverride> = {
     seo: {
       title: "Enterprise Video Conferencing & Boardroom AV Solution in Bangladesh | Private Cloud — Suffix IT",
       description:
-        "Suffix Video Conferencing by Suffix IT Limited delivers private-cloud, zero-download 1080p HD video conferencing, hybrid boardroom AV, and virtual classroom solutions in Dhaka, Bangladesh—replacing USD Zoom/Teams licenses with 100% data sovereignty.",
+        "Suffix Video Conferencing by Suffix IT Limited delivers private-cloud, zero-download 1080p HD video conferencing, hybrid boardroom AV, and virtual classroom solutions in global enterprises—replacing USD Zoom/Teams licenses with 100% data sovereignty.",
       keywords: [
         "enterprise video conferencing solution Bangladesh",
         "private cloud Zoom alternative Bangladesh",
@@ -1236,7 +1234,7 @@ const serviceProfileOverrides: Record<string, ServiceProfileOverride> = {
     seo: {
       title: "Learning Management System (LMS) Software in Bangladesh | Corporate, DRM & EdTech — Suffix IT",
       description:
-        "Suffix IT Limited builds enterprise Learning Management Systems (LMS) and EdTech e-learning platforms in Dhaka, Bangladesh—with SCORM/xAPI, Widevine/FairPlay anti-piracy video DRM, Bangla MCQ proctoring, bKash/SSLCommerz checkout, and embedded live classes.",
+        "Suffix IT Limited builds enterprise Learning Management Systems (LMS) and EdTech e-learning platforms in global enterprises—with SCORM/xAPI, Widevine/FairPlay anti-piracy video DRM, Bangla MCQ proctoring, bKash/SSLCommerz checkout, and embedded live classes.",
       keywords: [
         "learning management system LMS Bangladesh",
         "corporate training LMS software Dhaka",
@@ -1392,7 +1390,7 @@ const serviceProfileOverrides: Record<string, ServiceProfileOverride> = {
     seo: {
       title: "Data Center Power, Precision Cooling (PAC) & Online UPS in Bangladesh — Suffix IT",
       description:
-        "Suffix IT Limited delivers turnkey server room and data center power & precision cooling in Dhaka, Bangladesh—Vertiv/APC N+1 Online UPS, Precision AC (PAC), metered PDUs, FM-200 fire suppression, raised flooring, and 24/7 thermal telemetry.",
+        "Suffix IT Limited delivers turnkey server room and data center power & precision cooling in global enterprises—Vertiv/APC N+1 Online UPS, Precision AC (PAC), metered PDUs, FM-200 fire suppression, raised flooring, and 24/7 thermal telemetry.",
       keywords: [
         "data center precision cooling PAC Bangladesh",
         "server room power and cooling solution Dhaka",

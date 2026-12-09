@@ -46,10 +46,7 @@ export default function ServiceDetailTestimonialsNagorik({
           transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
           className="trans-test-header mb-14 max-w-2xl"
         >
-          <div className="inline-flex items-center gap-1.5 rounded-full border border-sky-200 bg-sky-50 px-3.5 py-1 text-xs font-bold text-[#0072bc] mb-3">
-            <Star size={12} className="fill-amber-400 text-amber-400" />
-            <span>Proven Enterprise Impact</span>
-          </div>
+
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black text-[#0f172a] tracking-tight">
             {headline}
           </h2>

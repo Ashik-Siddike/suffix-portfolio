@@ -35,7 +35,7 @@ export const aiSolutionsCatalog: Record<string, DedicatedSolutionEntry> = {
       { title: "Private VPC / On-Premise LLM & Guardrails", text: "Protect banking and corporate data with prompt-injection filters, PII redaction, zero public-model training retention, and optional private on-premise LLM deployment." },
     ],
     mediaConfig: {
-      heroImage: "/assets/products/ai-chatbot-real.jpg",
+      heroImage: "/assets/ai/ai-chatbot-dashboard.jpg",
       architectureImage: "/assets/products/hero-ai-chatbot-portrait-v2.png",
       version: "v2.4 Enterprise AI",
       releaseBadge: "Bilingual RAG Conversational AI",
@@ -74,7 +74,7 @@ export const aiSolutionsCatalog: Record<string, DedicatedSolutionEntry> = {
         operatingSystem: "Web Widget, WhatsApp Business API, Facebook Messenger, iOS/Android & On-Premise",
       },
       aboutText:
-        "AI Chatbot & Virtual Assistant by Suffix IT Limited is an enterprise conversational AI platform engineered in Dhaka, Bangladesh for e-commerce brands, banks, telecoms, hospitals, and corporate portals. Built on citation-enforced Retrieval-Augmented Generation (RAG), it understands Bangla, English, and Banglish naturally across Web, WhatsApp, and Facebook Messenger—answering queries in under 1.2 seconds, fetching live ERP/order data via secure APIs, and handing off escalations warmly to human agents.",
+        "AI Chatbot & Virtual Assistant by Suffix IT Limited is an enterprise conversational AI platform engineered for e-commerce brands, banks, telecoms, hospitals, and corporate portals. Built on citation-enforced Retrieval-Augmented Generation (RAG), it understands Bangla, English, and Banglish naturally across Web, WhatsApp, and Facebook Messenger—answering queries in under 1.2 seconds, fetching live ERP/order data via secure APIs, and handing off escalations warmly to human agents.",
       previewSummary:
         "See how Suffix IT's AI Chatbot answers Bangla, Banglish, and English queries from your verified docs, fetches real-time order and invoice data from ERP, and transfers complex chats with full summaries to live agents.",
       pillarsSubtitle:
@@ -134,7 +134,7 @@ export const aiSolutionsCatalog: Record<string, DedicatedSolutionEntry> = {
         },
         5: {
           badge: "Private LLM & ISO 27001",
-          card1Image: "/assets/products/flagship-erp.jpg",
+          card1Image: "/assets/products/rupantar-erp/desktop-monitor-displaying-dashb-209cc0d4.jpg",
           card1Caption: "PII Redaction, Prompt Guardrails & On-Premise Option",
           card2Role: "CISO & Enterprise Architect",
           card3Stat: "Zero Data Leakage",
@@ -239,7 +239,7 @@ export const aiSolutionsCatalog: Record<string, DedicatedSolutionEntry> = {
       },
     ],
     mediaConfig: {
-      heroImage: "/assets/products/ai-bi-real.jpg",
+      heroImage: "/assets/ai/ai-bi-dashboard.jpg",
       architectureImage: "/assets/products/hero-ai-bi-portrait-v2.png",
       version: "v3.0 Insights",
       releaseBadge: "AI-Powered Enterprise BI",
@@ -276,7 +276,7 @@ export const aiSolutionsCatalog: Record<string, DedicatedSolutionEntry> = {
         ],
       },
       aboutText:
-        "AI-Powered Business Intelligence by Suffix IT Limited (Dhaka, Bangladesh & global) leverages artificial intelligence, machine learning, and governed data analytics to transform raw ERP, POS, supply chain, and financial records into clear executive decisions. Running strictly over read-only analytical replicas with a verified semantic layer, it lets leaders query metrics in plain language, spot anomalies early, predict SKU demand and cashflow, and automate daily reporting—without manual spreadsheets or hallucinated numbers.",
+        "AI-Powered Business Intelligence by Suffix IT Limited (global enterprises & global) leverages artificial intelligence, machine learning, and governed data analytics to transform raw ERP, POS, supply chain, and financial records into clear executive decisions. Running strictly over read-only analytical replicas with a verified semantic layer, it lets leaders query metrics in plain language, spot anomalies early, predict SKU demand and cashflow, and automate daily reporting—without manual spreadsheets or hallucinated numbers.",
       previewSummary:
         "Unify multi-branch ERP, POS, field sales, and accounting data into governed conversational BI, machine learning forecasts, real-time margin alerts, and automated boardroom digests.",
       pillarsSubtitle:
@@ -315,7 +315,7 @@ export const aiSolutionsCatalog: Record<string, DedicatedSolutionEntry> = {
         },
         2: {
           badge: "24/7 Risk Radar",
-          card1Image: "/assets/products/flagship-erp.jpg",
+          card1Image: "/assets/products/rupantar-erp/desktop-monitor-displaying-dashb-209cc0d4.jpg",
           card1Caption: "Automated Margin Drop, Discount Spike & Credit-Limit Alerts",
           card2Role: "Chief Financial Officer",
           card3Stat: "Zero Blind Spots",
@@ -441,7 +441,7 @@ export const aiSolutionsCatalog: Record<string, DedicatedSolutionEntry> = {
       },
     ],
     mediaConfig: {
-      heroImage: "/assets/products/ai-call-center-real.jpg",
+      heroImage: "/assets/ai/ai-call-center-dashboard.jpg",
       architectureImage: "/assets/core product/Ezycomm Call Center Dashboard.png",
       version: "v3.2 Voice AI",
       releaseBadge: "AI-Powered Contact Center",
@@ -478,7 +478,7 @@ export const aiSolutionsCatalog: Record<string, DedicatedSolutionEntry> = {
         ],
       },
       aboutText:
-        "AI Call Center Software by Suffix IT Limited (Dhaka, Bangladesh & global) is an intelligent contact center automation and conversation-intelligence platform built for banks, telecoms, e-commerce brands, hospitals, ISPs, and BPOs. Powered natively by Suffix EzyComm or integrated with existing 096XX SIP trunks and PBXs, it combines Bangla, Banglish, and English AI voice bots for inbound and outbound calls with real-time agent assist, live sentiment alerts, instant CRM wrap-up notes, and 100% automated QA scoring.",
+        "AI Call Center Software by Suffix IT Limited (global enterprises & global) is an intelligent contact center automation and conversation-intelligence platform built for banks, telecoms, e-commerce brands, hospitals, ISPs, and BPOs. Powered natively by Suffix EzyComm or integrated with existing 096XX SIP trunks and PBXs, it combines Bangla, Banglish, and English AI voice bots for inbound and outbound calls with real-time agent assist, live sentiment alerts, instant CRM wrap-up notes, and 100% automated QA scoring.",
       previewSummary:
         "Handle tier-1 inbound inquiries and outbound COD/reminder calls with natural Bangla/English Voice AI while giving human agents live knowledge prompts, zero-typing call wrap-ups, and 100% automated QA coverage.",
       pillarsSubtitle:
@@ -538,7 +538,7 @@ export const aiSolutionsCatalog: Record<string, DedicatedSolutionEntry> = {
         },
         5: {
           badge: "096 SIP & On-Premise",
-          card1Image: "/assets/products/flagship-erp.jpg",
+          card1Image: "/assets/products/rupantar-erp/desktop-monitor-displaying-dashb-209cc0d4.jpg",
           card1Caption: "Searchable Stereo Transcripts Over EzyComm or Existing PBX",
           card2Role: "Telecom & Security Architect",
           card3Stat: "AES-256 Encrypted",
@@ -643,7 +643,7 @@ export const aiSolutionsCatalog: Record<string, DedicatedSolutionEntry> = {
       },
     ],
     mediaConfig: {
-      heroImage: "/assets/products/ai-agents-real.jpg",
+      heroImage: "/assets/ai/ai-agents-workflow-dashboard.jpg",
       architectureImage: "/assets/products/hero-ai-agents-portrait.jpg",
       version: "v2.4 Orchestrator",
       releaseBadge: "Guardrailed Agentic Automation",
@@ -680,7 +680,7 @@ export const aiSolutionsCatalog: Record<string, DedicatedSolutionEntry> = {
         ],
       },
       aboutText:
-        "AI Agents & Workflow Automation by Suffix IT Limited (Dhaka, Bangladesh & global) streamlines enterprise operations by combining autonomous AI agents—capable of reading unstructured documents, analyzing business context, and making rule-governed decisions—with resilient multi-system workflow orchestration across ERP, CRM, email, banking, and messaging. Built with deterministic financial guardrails, Human-in-the-Loop (HITL) approval gates, and private VPC or on-premise hosting, it cuts manual data entry by up to 90% while eliminating costly human errors.",
+        "AI Agents & Workflow Automation by Suffix IT Limited (global enterprises & global) streamlines enterprise operations by combining autonomous AI agents—capable of reading unstructured documents, analyzing business context, and making rule-governed decisions—with resilient multi-system workflow orchestration across ERP, CRM, email, banking, and messaging. Built with deterministic financial guardrails, Human-in-the-Loop (HITL) approval gates, and private VPC or on-premise hosting, it cuts manual data entry by up to 90% while eliminating costly human errors.",
       previewSummary:
         "Connect unstructured emails, PDFs, VAT challans, and payment slips straight into Rupantar ERP, SAP, Odoo, and CRM through guardrailed AI agents, 3-way matching, and 1-click human exception approvals.",
       pillarsSubtitle:
@@ -712,7 +712,7 @@ export const aiSolutionsCatalog: Record<string, DedicatedSolutionEntry> = {
         },
         1: {
           badge: "3-Way PO Matching",
-          card1Image: "/assets/products/flagship-erp.jpg",
+          card1Image: "/assets/products/rupantar-erp/desktop-monitor-displaying-dashb-209cc0d4.jpg",
           card1Caption: "Automated PO, Warehouse GRN & Vendor Bill Reconciliation",
           card2Role: "Financial Controller",
           card3Stat: "Zero Duplicate Bills",
@@ -740,7 +740,7 @@ export const aiSolutionsCatalog: Record<string, DedicatedSolutionEntry> = {
         },
         5: {
           badge: "Private & Audited",
-          card1Image: "/assets/products/flagship-erp.jpg",
+          card1Image: "/assets/products/rupantar-erp/desktop-monitor-displaying-dashb-209cc0d4.jpg",
           card1Caption: "Self-Hosted VPC Runtime & Step-by-Step Compliance Logs",
           card2Role: "CISO & Internal Auditor",
           card3Stat: "ISO 27001 Ready",
@@ -882,7 +882,7 @@ export const aiSolutionsCatalog: Record<string, DedicatedSolutionEntry> = {
         ],
       },
       aboutText:
-        "AI & IoT Consultancy by Suffix IT Limited (Dhaka, Bangladesh & global) helps manufacturing groups, RMG exporters, utilities, banks, telecoms, and multi-branch enterprises leverage Artificial Intelligence and Internet of Things (AIoT) technologies to automate workflows, gain predictive operational insights, and engineer smarter production systems. Backed by 10+ years of engineering delivery and ISO 9001, ISO 27001, and ISO 20000-1 certifications, our architects deliver vendor-neutral hardware/software blueprints, private LLM & OT-security designs, and 3-week live Proofs of Concept that transition cleanly into full-scale ROI.",
+        "AI & IoT Consultancy by Suffix IT Limited (global enterprises & global) helps manufacturing groups, RMG exporters, utilities, banks, telecoms, and multi-branch enterprises leverage Artificial Intelligence and Internet of Things (AIoT) technologies to automate workflows, gain predictive operational insights, and engineer smarter production systems. Backed by 10+ years of engineering delivery and ISO 9001, ISO 27001, and ISO 20000-1 certifications, our architects deliver vendor-neutral hardware/software blueprints, private LLM & OT-security designs, and 3-week live Proofs of Concept that transition cleanly into full-scale ROI.",
       previewSummary:
         "Go from executive AI/IoT ambition to an audited architecture blueprint, vendor-neutral hardware/LLM BOM, IEC 62443 security design, and a working 3-week Proof of Concept wired to your real data.",
       pillarsSubtitle:
@@ -928,7 +928,7 @@ export const aiSolutionsCatalog: Record<string, DedicatedSolutionEntry> = {
         },
         3: {
           badge: "IEC 62443 & ISO 27001",
-          card1Image: "/assets/products/flagship-erp.jpg",
+          card1Image: "/assets/products/rupantar-erp/desktop-monitor-displaying-dashb-209cc0d4.jpg",
           card1Caption: "Purdue Level 3.5 OT/IT Isolation & Guardrailed HITL AI",
           card2Role: "CISO & Compliance Director",
           card3Stat: "Zero PLC Exposure",
@@ -1087,7 +1087,7 @@ export const iotSolutionsCatalog: Record<string, DedicatedSolutionEntry> = {
         ],
       },
       aboutText:
-        "Vehicle Management System (VMS) by Suffix IT Limited (Dhaka, Bangladesh & global) is an end-to-end corporate fleet administration and IoT telematics platform built for manufacturing groups, distribution fleets, banks, NGOs, government agencies, and multi-branch enterprises. Bridging the gap between standalone GPS trackers and manual paper logbooks, it centralizes vehicle registers, digital trip requisitions, driver rosters, 3-way fuel and mileage (KM/L) audits, BRTA compliance renewals, preventive garage maintenance, and Rupantar ERP cost-center accounting in one unified dashboard.",
+        "Vehicle Management System (VMS) by Suffix IT Limited (global enterprises & global) is an end-to-end corporate fleet administration and IoT telematics platform built for manufacturing groups, distribution fleets, banks, NGOs, government agencies, and multi-branch enterprises. Bridging the gap between standalone GPS trackers and manual paper logbooks, it centralizes vehicle registers, digital trip requisitions, driver rosters, 3-way fuel and mileage (KM/L) audits, BRTA compliance renewals, preventive garage maintenance, and Rupantar ERP cost-center accounting in one unified dashboard.",
       previewSummary:
         "Replace paper logbooks, unverified fuel vouchers, and missed BRTA deadlines with digital trip dispatch, live 4G GPS/fuel telematics, preventive workshop schedules, and automated ERP cost-center posting.",
       pillarsSubtitle:
@@ -1147,7 +1147,7 @@ export const iotSolutionsCatalog: Record<string, DedicatedSolutionEntry> = {
         },
         5: {
           badge: "Driver & ERP GL Sync",
-          card1Image: "/assets/products/flagship-erp.jpg",
+          card1Image: "/assets/products/rupantar-erp/desktop-monitor-displaying-dashb-209cc0d4.jpg",
           card1Caption: "Driver Overtime/Allowances & Project Cost-Center GL Posting",
           card2Role: "Chief Financial Officer",
           card3Stat: "Cost-Per-KM Live",

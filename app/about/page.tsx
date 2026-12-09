@@ -380,7 +380,7 @@ export default function AboutPage() {
                     </div>
                     <div className="border-l border-[#e5eef8] pl-3 sm:pl-4">
                       <span className="block text-xl sm:text-2xl font-extrabold tracking-tight text-[#0072bc]">
-                        3× ISO
+                        ISO
                       </span>
                       <span className="mt-0.5 block text-[11px] sm:text-xs font-semibold text-[#5b7489]">
                         Certified Quality

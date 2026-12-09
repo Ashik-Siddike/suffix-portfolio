@@ -35,7 +35,7 @@ export default function AiPage() {
         name: "Enterprise AI Solutions — Suffix IT Limited",
         url: "https://suffixit.com/ai",
         description:
-          "Enterprise AI products, conversational RAG assistants, governed NL2SQL BI, voice AI contact center automation, IDP workflow agents, and AIoT consultancy by Suffix IT Limited in Dhaka, Bangladesh.",
+          "Enterprise AI products, conversational RAG assistants, governed NL2SQL BI, voice AI contact center automation, IDP workflow agents, and AIoT consultancy by Suffix IT Limited for global enterprises.",
         mainEntity: {
           "@type": "ItemList",
           itemListElement: [

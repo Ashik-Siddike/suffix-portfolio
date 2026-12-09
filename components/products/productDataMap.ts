@@ -27,8 +27,8 @@ export interface ProductMediaConfig {
 }
 
 export const defaultProductMedia: ProductMediaConfig = {
-  heroImage: "/assets/products/card-payroll-system.jpg",
-  architectureImage: "/assets/products/product-payroll-system-architecture.jpg",
+  heroImage: "/assets/products/rupantar-erp/desktop-monitor-displaying-dashb-209cc0d4.jpg",
+  architectureImage: "/assets/products/rupantar-erp/erp-devices-on-conference-table-33c31e0f.jpg",
   version: "v3.4 Enterprise Cloud",
   releaseBadge: "Production-Tested Architecture",
   tagline: "High-Performance Enterprise Software Built for Scalable Operations",
@@ -84,13 +84,13 @@ export const defaultProductMedia: ProductMediaConfig = {
       "Complete in-house compliance with local data residency laws",
     ],
   },
-  hardwareIntegrations: ["ZKTeco Biometric", "ESC/POS Thermal Printers", "Honeywell Barcode Scanners", "BEFTN Bank Gateways"],
+  hardwareIntegrations: ["Biometric Attendance", "ESC/POS Thermal Printers", "Barcode Scanners", "BEFTN Bank Gateways"],
 };
 
 export const productMediaRegistry: Record<string, ProductMediaConfig> = {
   "payroll-system": {
-    heroImage: "/assets/products/product-payroll-system-hero-3d.jpg",
-    architectureImage: "/assets/products/product-payroll-system-architecture.jpg",
+    heroImage: "/assets/products/payroll-system/corporate-workstation-displaying-f3864e98.jpg",
+    architectureImage: "/assets/products/payroll-system/corporate-accounting-suite-works-370a8333.jpg",
     version: "v3.4 Statutory Cloud",
     releaseBadge: "NBR Tax 2024-25 Slabs Compliant",
     tagline: "Automated Salary Engine, Biometric Synchronization & BEFTN Bank Disbursement",
@@ -106,7 +106,7 @@ export const productMediaRegistry: Record<string, ProductMediaConfig> = {
         badge: "Workforce Administration",
         summary: "Ditch manual attendance books and complex overtime spreadsheets with automated device synchronization.",
         points: [
-          "Direct TCP/IP sync with ZKTeco & biometric timeclocks across all branches",
+          "Direct TCP/IP sync with biometric timeclocks across all branches",
           "Automated late-in, early-out penalty rules and weekend overtime multipliers",
           "Comprehensive employee lifecycle archive with salary revision history",
         ],
@@ -157,15 +157,15 @@ export const productMediaRegistry: Record<string, ProductMediaConfig> = {
       ],
     },
     hardwareIntegrations: [
-      "ZKTeco Biometric Timeclocks",
+      "Biometric Timeclocks",
       "Realtime & Virdi Fingerprint Devices",
       "BEFTN / NPSB Electronic Bank Systems",
       "Rupantar ERP Accounting Core",
     ],
   },
   "rupantar-hcm": {
-    heroImage: "/assets/products/flagship-hcm.jpg",
-    architectureImage: "/assets/products/product-payroll-system-architecture.jpg",
+    heroImage: "/assets/products/rupantar-hcm/rupantar-hcm-hero-enterprise.jpg",
+    architectureImage: "/assets/products/rupantar-hcm/modern-corporate-lobby-and-works-65dd2514.jpg",
     version: "v4.1 Enterprise HCM",
     releaseBadge: "Full-Cycle HR & Talent Suite",
     tagline: "End-to-End Human Capital Management: Recruitment to Retirement",
@@ -221,11 +221,11 @@ export const productMediaRegistry: Record<string, ProductMediaConfig> = {
         "Direct internal network bridge to biometric hardware controllers",
       ],
     },
-    hardwareIntegrations: ["ZKTeco Biometric", "Facial Recognition Scanners", "RFID Proximity Cards", "Rupantar ERP Core"],
+    hardwareIntegrations: ["Biometric Attendance", "Facial Recognition Scanners", "RFID Proximity Cards", "Rupantar ERP Core"],
   },
   "rupantar-erp": {
-    heroImage: "/assets/products/flagship-erp.jpg",
-    architectureImage: "/assets/products/erp-bento.jpg",
+    heroImage: "/assets/products/rupantar-erp/desktop-monitor-displaying-dashb-209cc0d4.jpg",
+    architectureImage: "/assets/products/rupantar-erp/erp-devices-on-conference-table-33c31e0f.jpg",
     version: "v5.2 Unified Core",
     releaseBadge: "NBR-Compliant VAT & Supply Chain",
     tagline: "Unified Multi-Warehouse Inventory, Double-Entry General Ledger & NBR VAT",
@@ -274,8 +274,8 @@ export const productMediaRegistry: Record<string, ProductMediaConfig> = {
     hardwareIntegrations: ["Barcode Scanners", "Zebra Thermal Label Printers", "Electronic Weighing Scales", "Touch POS Terminals"],
   },
   "provident-fund": {
-    heroImage: "/assets/product-service/provident-fund-management.jpeg",
-    architectureImage: "/assets/products/product-provident-fund-light.jpg",
+    heroImage: "/assets/products/provident-fund/dual-screen-workstation-displayi-783b9f6c.jpg",
+    architectureImage: "/assets/products/provident-fund/laptop-displaying-financial-dash-c08f97ad.jpg",
     version: "v2.8 Trust Ledger",
     releaseBadge: "Auditable Trust Accounting",
     tagline: "Automated Employee Contributions, PF Loans & Pro-Rata Profit Distribution",
@@ -293,8 +293,8 @@ export const productMediaRegistry: Record<string, ProductMediaConfig> = {
     hardwareIntegrations: ["Rupantar HCM & Payroll", "Rupantar ERP Ledger", "Commercial Bank Portals"],
   },
   "rupantor-inventory": {
-    heroImage: "/assets/product-service/inventory-requisition-management.jpeg",
-    architectureImage: "/assets/products/card-rupantor-inventory.jpg",
+    heroImage: "/assets/products/rupantor-inventory/monitor-displaying-inventory-das-5df48ae1.jpg",
+    architectureImage: "/assets/products/rupantor-inventory/control-room-viewing-distributio-843fda8d.jpg",
     version: "v3.0 Realtime",
     releaseBadge: "Batch, Serial & Multi-Warehouse",
     tagline: "Live Stock Control, Digital Requisitions & Barcode-Verified Warehouse Transfers",
@@ -312,8 +312,8 @@ export const productMediaRegistry: Record<string, ProductMediaConfig> = {
     hardwareIntegrations: ["Handheld Barcode Scanners", "Zebra Label Printers", "Rupantar ERP Core"],
   },
   "field-force": {
-    heroImage: "/assets/product-service/field-force-management.jpeg",
-    architectureImage: "/assets/products/product-field-force-light.jpg",
+    heroImage: "/assets/products/field-force/modern-sales-war-room-display-37ac201a.jpg",
+    architectureImage: "/assets/products/field-force/boardroom-displaying-gps-route-t-f519ee29.jpg",
     version: "v2.8 Enterprise",
     releaseBadge: "Offline-First GPS & Beat Automation",
     tagline: "Live GPS Route Telemetry, Geo-Fenced Check-Ins & Offline Order Booking",
@@ -331,8 +331,8 @@ export const productMediaRegistry: Record<string, ProductMediaConfig> = {
     hardwareIntegrations: ["Android & iOS Smartphones", "Bluetooth Thermal Printers", "Rupantar ERP & ODMS"],
   },
   "smart-pos": {
-    heroImage: "/assets/product-service/smart-pos-retail-billing.jpeg",
-    architectureImage: "/assets/products/product-pos-light.jpg",
+    heroImage: "/assets/products/smart-pos/pos-terminal-and-display-checkout-04548a44.jpg",
+    architectureImage: "/assets/products/smart-pos/pos-terminal-and-ultrabook-displ-895c64ac.jpg",
     version: "v3.5 Retail",
     releaseBadge: "Sub-Second Counter Billing",
     tagline: "Fast Barcode Checkout, Offline Resilience & Real-Time Multi-Outlet Stock Sync",
@@ -350,8 +350,8 @@ export const productMediaRegistry: Record<string, ProductMediaConfig> = {
     hardwareIntegrations: ["ESC/POS Thermal Printers", "USB/Bluetooth Scanners", "Cash Drawers", "Weighing Scales"],
   },
   "odms": {
-    heroImage: "/assets/product-service/order-distributor-management.jpeg",
-    architectureImage: "/assets/products/odms-logistics.jpg",
+    heroImage: "/assets/products/odms/desktop-monitor-displaying-order-86c256c9.jpg",
+    architectureImage: "/assets/products/odms/logistics-control-office-oversee-dce50bc3.jpg",
     version: "v2.9 Distribution",
     releaseBadge: "Primary & Secondary Channel Sync",
     tagline: "Distributor Self-Service Ordering, Credit Guardrails & Live Depot Dispatch",
@@ -369,8 +369,8 @@ export const productMediaRegistry: Record<string, ProductMediaConfig> = {
     hardwareIntegrations: ["Field Force (FFMS)", "Rupantar ERP Core", "Warehouse Barcode Systems"],
   },
   "consumer-survey": {
-    heroImage: "/assets/product-service/consumer-contact-survey.jpeg",
-    architectureImage: "/assets/products/consumer-survey-new.jpg",
+    heroImage: "/assets/products/consumer-survey/modern-market-research-analytics-9f6b7679.jpg",
+    architectureImage: "/assets/products/consumer-survey/market-research-analytics-displa-d6d5a846.jpg",
     version: "v2.1 Insights",
     releaseBadge: "Omnichannel Field Research",
     tagline: "Offline Mobile Surveys, SMS/Voice Outreach & Real-Time NPS/CSAT Dashboards",
@@ -388,8 +388,8 @@ export const productMediaRegistry: Record<string, ProductMediaConfig> = {
     hardwareIntegrations: ["Android Field Tablets", "SMS & Voice Gateway", "EzyComm Contact Center"],
   },
   "ecommerce": {
-    heroImage: "/assets/products/card-ecommerce.jpg",
-    architectureImage: "/assets/products/product-ecommerce-light.jpg",
+    heroImage: "/assets/products/ecommerce/modern-digital-commerce-war-room-9ddd1c89.jpg",
+    architectureImage: "/assets/products/ecommerce/storefront-warehouse-sync-equipment-c6c8e541.jpg",
     version: "v3.8 Headless",
     releaseBadge: "Next.js Storefront & Omnichannel",
     tagline: "Sub-Second Storefronts, 1-Page Checkout & Real-Time Warehouse Inventory Lock",
@@ -407,8 +407,8 @@ export const productMediaRegistry: Record<string, ProductMediaConfig> = {
     hardwareIntegrations: ["Payment Gateways", "Courier Dispatch APIs", "Smart POS & Rupantar ERP"],
   },
   "hotel-booking": {
-    heroImage: "/assets/product-service/hotel-booking-system.jpeg",
-    architectureImage: "/assets/products/product-hotel-booking-light.jpg",
+    heroImage: "/assets/products/hotel-booking/hotel-reception-desk-monitor-dis-8111b787.jpg",
+    architectureImage: "/assets/products/hotel-booking/sleek-monitor-displaying-hotel-c-c2559001.jpg",
     version: "v2.7 Hospitality",
     releaseBadge: "Direct Booking & Cloud PMS",
     tagline: "Commission-Free Room Reservations, Front-Desk Folios & Automated Night Audit",
@@ -426,8 +426,8 @@ export const productMediaRegistry: Record<string, ProductMediaConfig> = {
     hardwareIntegrations: ["Payment Gateways", "Restaurant POS", "Keycard Encoders"],
   },
   "interconnect-billing": {
-    heroImage: "/assets/product-service/interconnect-telecom-billing.jpeg",
-    architectureImage: "/assets/products/product-icx-billing-light.jpg",
+    heroImage: "/assets/products/interconnect-billing/monitors-displaying-network-traf-f6ac788e.jpg",
+    architectureImage: "/assets/products/interconnect-billing/workstation-displaying-carrier-s-10650dbd.jpg",
     version: "v4.0 Carrier",
     releaseBadge: "High-Throughput CDR Mediation",
     tagline: "50M+ Daily CDR Mediation, Dynamic Prefix Rating & Automated Carrier Settlement",
@@ -445,8 +445,8 @@ export const productMediaRegistry: Record<string, ProductMediaConfig> = {
     hardwareIntegrations: ["Huawei & ZTE Switches", "Dialogic & SIP Gateways", "Enterprise Accounting"],
   },
   "bulk-sms-meeting": {
-    heroImage: "/assets/product-service/bulk-sms-web-meeting.jpeg",
-    architectureImage: "/assets/products/product-sms-meeting-light.jpg",
+    heroImage: "/assets/products/bulk-sms-meeting/monitor-and-smartphone-on-desk-49e13206.jpg",
+    architectureImage: "/assets/products/bulk-sms-meeting/hardware-software-composition-on-f8fcef18.jpg",
     version: "v2.4 Comms",
     releaseBadge: "SMPP OTP Gateway & WebRTC",
     tagline: "500k/min Transactional SMS Delivery Paired With Encrypted Browser Video Rooms",
@@ -464,8 +464,8 @@ export const productMediaRegistry: Record<string, ProductMediaConfig> = {
     hardwareIntegrations: ["Direct Telco SMPP", "REST APIs", "Desktop & Mobile Browsers"],
   },
   "call-center-software": {
-    heroImage: "/assets/core product/Ezycomm Call Center Dashboard.png",
-    architectureImage: "/assets/core product/Modern EzyComm Agent Dashboard.png",
+    heroImage: "/assets/products/call-center-software/monitor-displaying-agent-workspace-16f81463.jpg",
+    architectureImage: "/assets/products/call-center-software/modern-contact-center-floor-inte-60db9082.jpg",
     version: "v3.2 EzyComm",
     releaseBadge: "Omnichannel ACD, IVR & Voice Blast",
     tagline: "Smart Call Routing, WebRTC Browser Softphone & Automated Outbound Campaigns",
@@ -483,8 +483,8 @@ export const productMediaRegistry: Record<string, ProductMediaConfig> = {
     hardwareIntegrations: ["SIP Trunks & IP Phones", "WebRTC Headsets", "CRM & Rupantar ERP"],
   },
   "transformer-monitoring": {
-    heroImage: "/assets/product-service/transformer-monitoring-system.jpeg",
-    architectureImage: "/assets/core product/Suffix-IT-Plant-Dashboard.jpg.jpeg",
+    heroImage: "/assets/products/transformer-monitoring/workstation-monitor-displays-sca-a836f2f5.jpg",
+    architectureImage: "/assets/products/transformer-monitoring/command-room-with-monitors-and-3ad346a3.jpg",
     version: "v2.2 Edge IoT",
     releaseBadge: "24/7 Substation & Thermal Telemetry",
     tagline: "Real-Time Oil Temperature, Load Balancing & Instant Fault Alerts Across Substations",

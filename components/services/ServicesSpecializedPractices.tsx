@@ -276,17 +276,15 @@ export default function ServicesSpecializedPractices() {
                   key={tab.key}
                   type="button"
                   onClick={() => setActiveFilter(tab.key)}
-                  className={`flex items-center gap-2 px-3.5 py-1.5 text-xs font-bold transition-all cursor-pointer rounded-xl ${
-                    isActive
+                  className={`flex items-center gap-2 px-3.5 py-1.5 text-xs font-bold transition-all cursor-pointer rounded-xl ${isActive
                       ? "bg-[#0072bc] text-white shadow-md shadow-[#0072bc]/25"
                       : "bg-white/75 backdrop-blur-xs text-slate-700 border border-white/80 hover:border-[#0072bc]/50 hover:bg-white"
-                  }`}
+                    }`}
                 >
                   <span>{tab.label}</span>
                   <span
-                    className={`font-mono text-[10.5px] px-1.5 py-0.2 rounded-full ${
-                      isActive ? "bg-white/20 text-white" : "bg-slate-200/80 text-slate-600"
-                    }`}
+                    className={`font-mono text-[10.5px] px-1.5 py-0.2 rounded-full ${isActive ? "bg-white/20 text-white" : "bg-slate-200/80 text-slate-600"
+                      }`}
                   >
                     {tab.count}
                   </span>
@@ -412,29 +410,7 @@ export default function ServicesSpecializedPractices() {
             })}
           </div>
 
-          {/* Bottom Trust Banner */}
-          <div className="mt-10 lg:mt-12 flex flex-col sm:flex-row items-center justify-between gap-4 rounded-2xl border border-white/80 bg-white/65 backdrop-blur-md px-6 py-4 shadow-[inset_2px_1px_6px_rgba(255,255,255,0.7),0_10px_25px_rgba(0,0,0,0.05)]">
-            <div className="flex items-center gap-3.5">
-              <span className="grid size-10 place-items-center rounded-xl bg-white/85 text-[#0072bc] border border-white/90 shadow-2xs">
-                <Sparkles size={18} />
-              </span>
-              <div>
-                <h4 className="text-sm font-bold text-[#062033]">
-                  Need a customized hybrid deployment across multiple practices?
-                </h4>
-                <p className="text-xs text-slate-600">
-                  Our enterprise architects conduct technical discovery sprints to blueprint tailored solutions.
-                </p>
-              </div>
-            </div>
-            <Link
-              href="/contact"
-              className="shrink-0 inline-flex items-center gap-2 rounded-xl bg-[#0072bc] hover:bg-[#005a96] text-white px-5 py-2.5 text-xs font-bold shadow-md transition-all hover:shadow-lg"
-            >
-              <span>Schedule Architecture Audit</span>
-              <ArrowRight size={14} />
-            </Link>
-          </div>
+
         </div>
       </div>
     </section>

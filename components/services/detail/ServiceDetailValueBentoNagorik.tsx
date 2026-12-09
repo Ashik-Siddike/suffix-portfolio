@@ -154,7 +154,7 @@ export default function ServiceDetailValueBentoNagorik() {
           >
             <div className="relative size-full overflow-hidden rounded-[20px] bg-slate-900 min-h-[300px]">
               <Image
-                src="/assets/services/service-dedicated-teams-collaboration.jpg"
+                src="/assets/services/v2/software-engineering-studio-desk-77b403b8.jpg"
                 alt="Suffix IT Engineering Collaboration"
                 fill
                 className="object-cover opacity-85 transition-transform duration-700 group-hover:scale-105"

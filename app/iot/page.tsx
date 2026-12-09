@@ -35,7 +35,7 @@ export default function IotPage() {
         name: "Industrial IoT & Smart Hardware Solutions — Suffix IT Limited",
         url: "https://suffixit.com/iot",
         description:
-          "Industrial IoT, substation transformer monitoring, factory energy management, PLC automation, and corporate vehicle fleet telematics engineered by Suffix IT Limited in Dhaka, Bangladesh.",
+          "Industrial IoT, substation transformer monitoring, factory energy management, PLC automation, and corporate vehicle fleet telematics engineered by Suffix IT Limited for global enterprises.",
         mainEntity: {
           "@type": "ItemList",
           itemListElement: [

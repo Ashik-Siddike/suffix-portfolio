@@ -105,15 +105,6 @@ export default function ServiceDetailLeadFormNagorik({
             viewport={{ once: true, amount: 0.2 }}
             transition={{ duration: 0.75, ease: [0.16, 1, 0.3, 1] }}
           >
-            {/* Pill Badge */}
-            <div className="inline-flex items-center gap-2 rounded-full bg-white/95 border border-sky-200/90 px-3.5 py-1.5 text-xs font-bold text-[#0072bc] mb-5 shadow-xs backdrop-blur-md">
-              <span className="relative flex size-2">
-                <span className="absolute inline-flex size-full animate-ping rounded-full bg-[#0072bc] opacity-75" />
-                <span className="relative inline-flex size-2 rounded-full bg-[#0072bc]" />
-              </span>
-              <span>Enterprise Solutions Advisory</span>
-            </div>
-
             {/* Headline */}
             <h2 className="text-3xl sm:text-4xl lg:text-[46px] font-black text-[#0f172a] tracking-tight leading-[1.14]">
               Have an Idea?

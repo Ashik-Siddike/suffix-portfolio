@@ -269,7 +269,7 @@ export default function Products() {
                     background: shade.bg,
                     borderColor: isCurrent ? shade.to : shade.border,
                   }}
-                  className={`group relative overflow-hidden snap-center w-[290px] sm:w-[300px] lg:w-[238px] xl:w-[296px] 2xl:w-[310px] min-h-[370px] shrink-0 rounded-2xl p-5 xl:p-6 backdrop-blur-[16px] border text-[#17162a] flex flex-col justify-between transition-all duration-300 ease-out hover:-translate-y-2.5 hover:scale-[1.025] hover:shadow-[0_28px_56px_-12px_rgba(0,114,188,0.22)] ${isCurrent
+                  className={`group relative overflow-hidden snap-center w-[280px] sm:w-[290px] lg:w-[232px] xl:w-[276px] 2xl:w-[288px] min-h-[370px] shrink-0 rounded-2xl p-5 xl:p-6 backdrop-blur-[16px] border text-[#17162a] flex flex-col justify-between transition-all duration-300 ease-out hover:-translate-y-2.5 hover:scale-[1.025] hover:shadow-[0_28px_56px_-12px_rgba(0,114,188,0.22)] ${isCurrent
                     ? "shadow-[0_22px_45px_-10px_rgba(0,0,0,0.12)] scale-[1.01]"
                     : "shadow-[0_12px_32px_-8px_rgba(0,0,0,0.08)]"
                     }`}
@@ -289,21 +289,24 @@ export default function Products() {
 
                   {/* Card Content Top */}
                   <div className="relative z-10">
-                    {/* Header Row: Icon + Title */}
-                    <div className="flex items-start gap-3 mb-3.5">
+                    {/* Header Row: Icon + Fixed 2-Line Title Area */}
+                    <div className="flex items-start gap-3 mb-3.5 min-h-[2.85rem] xl:min-h-[3.1rem]">
                       <div
                         className="w-9 h-9 xl:w-10 xl:h-10 rounded-xl text-white flex items-center justify-center shadow-md shrink-0 transition-transform duration-300 group-hover:scale-110 group-hover:-rotate-3"
                         style={{ background: `linear-gradient(135deg, ${shade.from}, ${shade.to})` }}
                       >
                         <Icon name={prod.icon} size={19} />
                       </div>
-                      <h3 className="text-[17px] xl:text-[19px] font-extrabold tracking-tight text-[#17162a] leading-snug transition-colors duration-200 group-hover:text-[#004e89] m-0">
+                      <h3 className="text-[17px] xl:text-[18px] font-extrabold tracking-tight text-[#17162a] leading-[1.25] line-clamp-2 transition-colors duration-200 group-hover:text-[#004e89] m-0">
                         {prod.title}
                       </h3>
                     </div>
 
-                    {/* Description */}
-                    <p className="text-[#28354a] text-[13.5px] xl:text-[14.5px] leading-[1.65] mb-4 font-medium">
+                    {/* Description: Balanced 5-line height, clean complete sentences */}
+                    <p
+                      lang="en"
+                      className="text-[#28354a] text-[13.5px] xl:text-[14px] leading-[1.62] mb-4 font-medium text-justify hyphens-auto min-h-[7rem] xl:min-h-[7.2rem]"
+                    >
                       {prod.description}
                     </p>
 

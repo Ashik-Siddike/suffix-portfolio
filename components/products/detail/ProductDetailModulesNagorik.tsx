@@ -33,7 +33,7 @@ const moduleVisuals: Record<number, ModuleVisual> = {
     card1Caption: "Departmental Org Chart & Hierarchy",
     card2Image: "/assets/about/portrait-web.jpg",
     card2Role: "Branch Operations Manager",
-    card3Image: "/assets/services/service-dedicated-teams-collaboration.jpg",
+    card3Image: "/assets/services/v2/software-engineering-studio-desk-77b403b8.jpg",
     card3Stat: "64 Districts Synced",
   },
   2: {
@@ -47,7 +47,7 @@ const moduleVisuals: Record<number, ModuleVisual> = {
   },
   3: {
     badge: "Bank Advice & General Ledger",
-    card1Image: "/assets/products/flagship-erp.jpg",
+    card1Image: "/assets/products/rupantar-erp/desktop-monitor-displaying-dashb-209cc0d4.jpg",
     card1Caption: "Two-Way ERP & GL Reconciliation",
     card2Image: "/assets/about/portrait-cloud.jpg",
     card2Role: "Treasury Integration Architect",
@@ -66,7 +66,7 @@ const moduleVisuals: Record<number, ModuleVisual> = {
   5: {
     badge: "Biometric Hardware Integration",
     card1Image: "/assets/products/flagship-field-force.jpg",
-    card1Caption: "ZKTeco Timeclock & Overtime Telemetry",
+    card1Caption: "Biometric Timeclock & Overtime Telemetry",
     card2Image: "/assets/about/workspace-placeholder.jpg",
     card2Role: "Time & Attendance Supervisor",
     card3Image: "/assets/services/delivery-phase-2.jpg",

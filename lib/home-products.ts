@@ -48,9 +48,9 @@ const portfolioProducts: ProductItem[] = [
   {
     "id": "inventory",
     "category": "enterprise",
-    "title": "Inventory & Requisition Management",
+    "title": "Inventory & Requisitions",
     "icon": "store",
-    "description": "Connect stock records, internal requisitions and warehouse movements in one operational workflow.",
+    "description": "Connect multi-warehouse stock records, digital store requisitions, barcode-verified GRNs, and real-time FIFO valuation in one operational workflow.",
     "checklist": [
       "Stock visibility across warehouses",
       "Internal requisitions & approvals",
@@ -145,7 +145,7 @@ const portfolioProducts: ProductItem[] = [
     "category": "iot",
     "title": "Industrial Energy Monitoring",
     "icon": "cpu",
-    "description": "Bring power quality, load telemetry and energy billing information into a connected monitoring view.",
+    "description": "Bring real-time power quality, 3-phase load telemetry, power factor alerts, and automated energy billing insights into one connected monitoring view.",
     "checklist": [
       "Energy & load data collection",
       "Power quality monitoring",
@@ -323,7 +323,7 @@ export const homeProducts: ProductItem[] = [
         title: "Rupantar ERP Suite",
         icon: "layers",
         description:
-          "Unified enterprise resource planning: multi-warehouse inventory stock tracking, purchase procurement approvals, automated sales invoicing, and compliant double-entry general ledger.",
+          "Unified enterprise ERP for multi-warehouse inventory tracking, procurement approvals, automated invoicing, and double-entry general ledger accounting.",
         checklist: [
           "Real-time central inventory across all branches",
           "Procurement PO creation & 3-way matching",
@@ -343,7 +343,7 @@ export const homeProducts: ProductItem[] = [
         description:
           "End-to-end employee lifecycle, biometric attendance machines integration, automated statutory payroll, and employee self-service mobile app.",
         checklist: [
-          "Biometric device sync (ZKTeco/Hikvision)",
+          "Biometric device sync (TCP/IP & API)",
           "Provident fund & tax slab calculation",
           "Leave approval & shift roaster workflows",
         ],

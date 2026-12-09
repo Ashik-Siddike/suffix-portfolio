@@ -79,14 +79,12 @@ export const Card = ({
     if (!videoEl) return;
 
     if (isInView) {
-      videoEl.currentTime = 0;
       const playPromise = videoEl.play();
       if (playPromise !== undefined) {
         playPromise.catch(() => {});
       }
     } else {
       videoEl.pause();
-      videoEl.currentTime = 0;
     }
   }, [isInView]);
 
@@ -114,7 +112,7 @@ export const Card = ({
           backgroundColor: color,
           scale,
         }}
-        className='flex flex-col relative w-full min-w-0 max-w-full h-auto min-h-0 md:min-h-[580px] lg:h-[calc(100vh-96px)] lg:max-h-[700px] lg:min-h-[540px] rounded-2xl md:rounded-3xl p-4 sm:p-6 md:p-10 origin-top border border-white/90 shadow-[0_24px_60px_-15px_rgba(0,60,140,0.08),0_4px_16px_rgba(0,0,0,0.02)] backdrop-blur-xl overflow-hidden'
+        className='flex flex-col relative w-full min-w-0 max-w-full h-auto min-h-0 md:min-h-[580px] lg:h-[calc(100vh-96px)] lg:max-h-[700px] lg:min-h-[540px] rounded-2xl md:rounded-3xl p-4 sm:p-6 md:p-10 origin-top border border-white/90 shadow-[0_20px_50px_-15px_rgba(0,60,140,0.08)] overflow-hidden will-change-transform'
       >
         {/* Top brand gradient accent bar matching step accent */}
         <div
@@ -124,14 +122,13 @@ export const Card = ({
           }}
         />
 
-        {/* Subtle ambient lighting inside card */}
+        {/* Zero-cost radial ambient lighting (replaces heavy GPU blur-3xl) */}
         <div
-          className='absolute -top-32 -left-32 w-80 h-80 rounded-full blur-3xl pointer-events-none'
-          style={{ backgroundColor: `${activeAccent}14` }}
-        />
-        <div
-          className='absolute -bottom-32 -right-32 w-80 h-80 rounded-full blur-3xl pointer-events-none'
-          style={{ backgroundColor: `${color}40` }}
+          aria-hidden='true'
+          className='absolute inset-0 pointer-events-none'
+          style={{
+            backgroundImage: `radial-gradient(circle at 12% 10%, ${activeAccent}16 0%, transparent 45%), radial-gradient(circle at 88% 90%, ${color}55 0%, transparent 50%)`,
+          }}
         />
         <div className='absolute inset-0 bg-gradient-to-b from-white/50 via-transparent to-white/20 pointer-events-none' />
 

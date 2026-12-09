@@ -12,9 +12,9 @@ export type Service = {
 export const serviceDetails: Service[] = [
   {
     slug: "custom-software", name: "Custom Software Development", icon: "code", kind: "software", tone: "blue",
-    headline: ["Your Workflow.", "Engineered to Scale."],
+    headline: ["Built to Scale,", "Zero Lock-In"],
     summary: "ISO 27001-certified custom software development in Bangladesh for enterprises and global teams—covering bespoke web platforms, legacy system modernization, enterprise API integrations, and full-IP ownership with guaranteed SLAs.",
-    introduction: "Custom Software Development by Suffix IT Limited transforms complex business rules, disconnected spreadsheets, and aging legacy monoliths into secure, scalable digital platforms built in Dhaka, Bangladesh for local enterprises and global clients. Backed by ISO 9001, ISO 27001, and ISO 20000-1 certification, we deliver structured discovery blueprints, clean full-stack TypeScript/Java/Python/Node.js engineering, automated QA, and 100% source-code ownership.",
+    introduction: "Custom Software Development by Suffix IT Limited transforms complex business rules, disconnected spreadsheets, and aging legacy monoliths into secure, scalable digital platforms built for local enterprises and global clients. Backed by ISO 9001, ISO 27001, and ISO 20000-1 certification, we deliver structured discovery blueprints, clean full-stack TypeScript/Java/Python/Node.js engineering, automated QA, and 100% source-code ownership.",
     outcome: "Zero vendor lock-in, predictable Agile delivery, and software molded cleanly around your real operations.",
     benefits: [
       "Structured Discovery & SRS blueprints eliminate scope creep before code starts",
@@ -26,6 +26,8 @@ export const serviceDetails: Service[] = [
       { title: "Enterprise Web Platforms & Core Apps", text: "Replace manual spreadsheets and fragmented tools with high-concurrency business applications, approval portals, and multi-tenant SaaS platforms.", deliverables: ["SRS & architecture blueprint", "Role-based web portals", "Executive BI reporting"] },
       { title: "Legacy System Modernization", text: "Modernize aging .NET, PHP, Java, or on-premise desktop monoliths incrementally using the Strangler-Fig pattern and automated regression nets.", deliverables: ["Codebase & DB audit", "Zero-downtime migration", "Cloud-native microservices"] },
       { title: "Enterprise API & Hardware Integration", text: "Unify ERP, banking gateways, biometric hardware, payment rails, and third-party SaaS through resilient REST/GraphQL APIs and event queues.", deliverables: ["OpenAPI specifications", "Idempotent webhook sync", "End-to-end integration QA"] },
+      { title: "Multi-Tenant SaaS & RBAC Architecture", text: "Design tenant-isolated PostgreSQL schemas, fine-grained role-based access control, SSO federation, and metered billing for commercial software products.", deliverables: ["Tenant isolation & RBAC", "SSO / OIDC federation", "Usage-based billing engine"] },
+      { title: "Data Warehousing & Executive BI", text: "Build automated ETL pipelines, materialized reporting views, and real-time operational dashboards that surface KPIs without slowing transactional databases.", deliverables: ["Read-replica BI pipelines", "Custom KPI dashboards", "Scheduled PDF/Excel exports"] },
       { title: "Automated QA, DevOps & Post-Launch SLA", text: "Ship reliably with containerized Docker/Kubernetes pipelines, automated Playwright/unit tests, and guaranteed P1 incident-response SLAs.", deliverables: ["CI/CD & staging pipelines", "Automated regression suites", "24/7 SLA maintenance"] },
     ],
     questions: [
@@ -40,12 +42,12 @@ export const serviceDetails: Service[] = [
   },
   {
     slug: "web-ecommerce", name: "Web & E-Commerce Development", icon: "globe", kind: "web", tone: "mint",
-    headline: ["Faster Websites.", "Higher-Converting Stores."],
+    headline: ["Faster Websites,", "Higher-Converting Stores"],
     summary: "Enterprise web development and custom e-commerce engineering in Bangladesh—building sub-second Next.js corporate websites, headless CMS portals, Shopify Plus & WooCommerce replatforms, and ERP-connected online stores.",
-    introduction: "Web & E-Commerce Development by Suffix IT Limited pairs conversion-focused UX design with modern Next.js, React, Node.js, and Headless CMS engineering in Dhaka, Bangladesh. Whether launching a high-authority corporate website, replatforming a sluggish WooCommerce or Magento store, or wiring bKash, SSLCommerz, Stripe, Pathao/Steadfast couriers, and live ERP inventory sync, we engineer web platforms that score 95+ on Core Web Vitals and convert on 4G mobile networks.",
+    introduction: "Web & E-Commerce Development by Suffix IT Limited pairs conversion-focused UX design with modern Next.js, React, Node.js, and Headless CMS engineering for global enterprises. Whether launching a high-authority corporate website, replatforming a sluggish WooCommerce or Magento store, or wiring bKash, SSLCommerz, Stripe, Pathao/Steadfast couriers, and live ERP inventory sync, we engineer web platforms that score 95+ on Core Web Vitals and convert on 4G mobile networks.",
     outcome: "Sub-second LCP load speed, effortless CMS publishing, and frictionless checkout journeys that maximize ad ROAS.",
     benefits: [
-      "95+ Google Core Web Vitals (LCP, INP, CLS) engineered for Bangladesh 4G mobile networks",
+      "95+ Google Core Web Vitals (LCP, INP, CLS) engineered for high-speed global mobile networks",
       "Decoupled Headless CMS (Strapi, Sanity, Payload) so marketing teams launch campaigns fast",
       "Zero-SEO-loss replatforming from legacy WooCommerce, Magento, or Shopify monoliths",
       "ISO 27001 WAF security, SSLCommerz/bKash/Stripe payment rails, and live ERP/POS sync",
@@ -53,7 +55,9 @@ export const serviceDetails: Service[] = [
     capabilities: [
       { title: "Corporate Websites & Headless CMS Portals", text: "Engineer high-authority Next.js brand sites, multilingual investor portals, and editorial hubs backed by Strapi, Sanity, or custom CMS workflows.", deliverables: ["Figma UX & design system", "Next.js SSR/ISR frontend", "Headless CMS & SEO schema"] },
       { title: "Custom E-Commerce & Replatforming", text: "Build bespoke online stores or migrate slow WordPress/WooCommerce and Magento builds into high-concurrency headless storefronts without losing search rankings.", deliverables: ["Zero-loss 301 SEO migration", "1-page mobile checkout UX", "Flash-sale auto-scaling"] },
+      { title: "B2B Wholesale & Dealer Portals", text: "Launch tiered pricing catalogs, credit-limit checks, bulk CSV order pads, and automated VAT invoicing for distributors and enterprise buyers.", deliverables: ["Tiered B2B pricing rules", "Bulk SKU & PO ordering", "Dealer credit-limit sync"] },
       { title: "Payment, Courier & ERP/POS Integrations", text: "Connect SSLCommerz, bKash, Nagad, aamarpay, Stripe, Pathao/Steadfast/RedX webhooks, and live Rupantar ERP or SAP stock sync cleanly.", deliverables: ["Multi-gateway payment failover", "Courier & COD webhook sync", "Real-time POS/ERP stock lock"] },
+      { title: "Accessibility (WCAG 2.1) & Multilingual UX", text: "Deliver inclusive, keyboard-navigable interfaces with RTL/LTR support, localized currency formatting, and compliant contrast ratios across devices.", deliverables: ["WCAG 2.1 AA compliance", "Multi-currency & i18n", "Cross-browser QA matrix"] },
       { title: "Core Web Vitals, CRO & Security Hardening", text: "Optimize LCP/INP/CLS, implement server-side GTM/Meta CAPI/GA4 tracking, and harden sites with Cloudflare WAF, TLS 1.3, and automated backups.", deliverables: ["95+ Lighthouse optimization", "Server-side GTM & CAPI", "WAF, DDoS & SLA care"] },
     ],
     questions: [
@@ -68,9 +72,9 @@ export const serviceDetails: Service[] = [
   },
   {
     slug: "mobile-apps", name: "Android & iOS Mobile Apps", icon: "smartphone", kind: "mobile", tone: "lavender",
-    headline: ["Built for Real Devices.", "Engineered to Sync Anywhere."],
+    headline: ["Native Speed,", "Sync Anywhere"],
     summary: "ISO 27001-certified Android and iOS mobile app development in Bangladesh—building Flutter, React Native, Kotlin, and Swift apps with offline-first SQLCipher sync, OWASP security, bKash/SSLCommerz payments, and smooth Play Store/App Store launches.",
-    introduction: "Android & iOS Mobile App Development by Suffix IT Limited delivers production-grade consumer, fintech, e-commerce, and enterprise field apps from Dhaka, Bangladesh. Engineered in Flutter, React Native, native Kotlin, and Swift, our mobile apps combine 60fps UX, AES-encrypted offline SQLite sync for weak 4G zones, idempotent bKash/Nagad/card payments, OWASP MASVS security, and end-to-end Google Play & Apple App Store publishing with 100% source-code and store-account ownership.",
+    introduction: "Android & iOS Mobile App Development by Suffix IT Limited delivers production-grade consumer, fintech, e-commerce, and enterprise field apps from global enterprises. Engineered in Flutter, React Native, native Kotlin, and Swift, our mobile apps combine 60fps UX, AES-encrypted offline SQLite sync for weak 4G zones, idempotent bKash/Nagad/card payments, OWASP MASVS security, and end-to-end Google Play & Apple App Store publishing with 100% source-code and store-account ownership.",
     outcome: "Smooth 60fps performance across flagship and budget smartphones—even when mobile data drops.",
     benefits: [
       "Flutter, React Native, or native Kotlin/Swift chosen honestly for your hardware & budget",
@@ -82,6 +86,8 @@ export const serviceDetails: Service[] = [
       { title: "Cross-Platform Flutter & React Native Apps", text: "Ship crisp 60fps Android and iOS apps from a single shared codebase—cutting time-to-market by 40% for D2C commerce, booking, and SaaS platforms.", deliverables: ["Figma mobile design system", "Shared Flutter/RN codebase", "Push alerts & deep links"] },
       { title: "Native Kotlin, Swift & Enterprise Field Apps", text: "Engineer rugged field-force, logistics, healthcare, and IoT apps with background GPS, BLE/NFC hardware links, barcode scanning, and offline SQLCipher storage.", deliverables: ["Encrypted offline SQLite sync", "Anti-spoof GPS & camera proof", "Budget-Android optimization"] },
       { title: "bKash, Card Payments & ERP/API Backends", text: "Connect mobile frontends to scalable Node.js/Java/Python microservices, Rupantar ERP, and idempotent bKash, Nagad, SSLCommerz, or Stripe webhooks.", deliverables: ["Idempotent MFS/card flows", "Biometric & OAuth2/JWT auth", "Real-time API & WebSockets"] },
+      { title: "Real-Time Tracking, Maps & Push Telemetry", text: "Implement low-battery geofencing, live driver/delivery map sockets, and segmented FCM/APNs push notifications with deep-link attribution.", deliverables: ["Live WebSocket map tracking", "Geofence & route alerts", "Segmented push campaigns"] },
+      { title: "OWASP MASVS Mobile Security Hardening", text: "Protect mobile binaries against reverse engineering with SSL pinning, root/jailbreak detection, encrypted Keychain/Keystore tokens, and R8/ProGuard obfuscation.", deliverables: ["SSL pinning & anti-tamper", "Encrypted local keystore", "MASVS security audit"] },
       { title: "Store Compliance, QA & Managed Releases", text: "Eliminate Play Store and App Store rejections with compliant permission declarations, automated device-farm QA, Crashlytics telemetry, and CI/CD Fastlane releases.", deliverables: ["Play Store & App Store launch", "Managed Play / ABM enterprise", "Crash & SLA monitoring"] },
     ],
     questions: [
@@ -96,7 +102,7 @@ export const serviceDetails: Service[] = [
   },
   {
     slug: "iot-solutions", name: "Automation & IoT Solutions", icon: "cpu", kind: "iot", tone: "sky",
-    headline: ["Automate the Floor.", "Connect Every Asset."],
+    headline: ["Automate the Floor,", "Connect Every Asset"],
     summary: "End-to-end Industrial IoT (IIoT) and factory automation solutions in Bangladesh—retrofitting legacy machines with MQTT/Modbus/LoRaWAN edge gateways for real-time OEE, ETP & cold-chain telemetry, and direct ERP integration.",
     introduction: "Automation & IoT Solutions by Suffix IT Limited unites physical machinery, smart sensors, and automated software workflows for factories, utilities, cold-chain logistics, and smart facilities in Bangladesh and globally. By combining non-invasive legacy machine retrofits (Siemens, Schneider, Delta, Omron PLCs, Modbus, OPC-UA, LoRaWAN) with real-time MQTT cloud/on-premise dashboards and native Rupantar ERP integration, we eliminate manual shift logs, cut human error, reduce downtime, and turn live telemetry into automated decisions.",
     outcome: "Measurable OEE gains, predictive maintenance alerts, and closed-loop sensor-to-ERP automation.",
@@ -110,6 +116,8 @@ export const serviceDetails: Service[] = [
       { title: "Legacy Machine Retrofit & Edge Telemetry", text: "Attach non-destructive CT clamps, vibration transducers, and optical counters or poll Siemens/Delta/Schneider PLCs via RS-485 Modbus, OPC-UA, and MQTT edge gateways.", deliverables: ["Site & PLC protocol audit", "IP65 edge gateway setup", "Offline store-and-forward sync"] },
       { title: "Smart Factory OEE & ETP Compliance Dashboards", text: "Replace clipboard shift logs with live second-by-second OEE tracking, micro-stoppage root-cause alerts, and Effluent Treatment Plant (ETP) water/chemical audit logs.", deliverables: ["Live OEE & downtime TVs", "Automated ETP audit logs", "Predictive fault SMS alerts"] },
       { title: "Cold-Chain, Pharma & Utility LoRaWAN Networks", text: "Deploy low-power LoRaWAN/BLE wireless sensors across pharmaceutical cleanrooms, cold storage warehouses, and utility sub-meters with automated excursion alarms.", deliverables: ["LoRaWAN / BLE mesh setup", "21 CFR / audit-ready logs", "Instant SMS/app excursions"] },
+      { title: "Predictive Maintenance & Vibration Analytics", text: "Stream high-frequency motor current and triaxial vibration signatures to detect bearing wear, imbalance, and overheating days before unplanned line stoppages.", deliverables: ["Vibration & thermal baselines", "Anomaly threshold rules", "Automated CMMS work orders"] },
+      { title: "Fleet GPS, Fuel & Asset Tracking Telemetry", text: "Monitor commercial vehicles, cold-chain reefers, and heavy equipment with CAN-bus fuel sensors, route geofencing, and tamper-proof GSM/LTE-M trackers.", deliverables: ["CAN-bus fuel & RPM logs", "Route & geofence alerts", "Fleet utilization reports"] },
       { title: "Workflow Automation & ISA-95 ERP Integration", text: "Automate repetitive triggers—pushing live production counts, batch yields, and equipment alarms directly into Rupantar ERP, SAP, or maintenance work-order queues.", deliverables: ["Closed-loop ERP/MES APIs", "Auto maintenance work orders", "TLS 1.3 OT security hardening"] },
     ],
     questions: [
@@ -124,7 +132,7 @@ export const serviceDetails: Service[] = [
   },
   {
     slug: "cloud-hosting", name: "Cloud & Hosting Solutions", icon: "cloud", kind: "cloud", tone: "blue",
-    headline: ["Sub-5ms Local BDIX.", "Global Cloud Scale."],
+    headline: ["Sub-5ms Local BDIX,", "Global Cloud Scale"],
     summary: "ISO 27001-certified enterprise cloud computing, BDIX NVMe private hosting, and managed AWS/Azure/GCP services in Bangladesh—with VAT-compliant BDT invoicing, data residency, zero-downtime migrations, and 99.98% uptime SLAs.",
     introduction: "Cloud & Hosting Solutions by Suffix IT Limited powers secure, scalable, and high-performance digital infrastructure for Bangladesh enterprises and global apps from Dhaka. Whether you need sub-5ms Tier-3 aligned BDIX NVMe private cloud with local data residency and BDT Mushak invoicing, or FinOps-optimized managed AWS, Azure, and Google Cloud Kubernetes clusters, our certified cloud engineers manage security hardening, auto-scaling, and 24/7 NOC monitoring end-to-end.",
     outcome: "Predictable cloud economics, sub-5ms domestic BDIX latency, and 99.98% uptime backed by 24/7 Dhaka DevOps.",
@@ -135,9 +143,11 @@ export const serviceDetails: Service[] = [
       "Zero-downtime blue-green/CDC migrations, Cloudflare WAF & < 15-min P1 NOC response",
     ],
     capabilities: [
-      { title: "Managed BDIX Private Cloud & NVMe Hosting", text: "Host ERPs, local e-commerce, banking portals, and corporate apps inside Tier-3 aligned Dhaka data centers with 1Gbps BDIX peering, local data residency, and flat BDT billing.", deliverables: ["NVMe KVM & private clusters", "Sub-5ms BDIX routing", "VAT-compliant BDT billing"] },
+      { title: "Managed BDIX Private Cloud & NVMe Hosting", text: "Host ERPs, local e-commerce, banking portals, and corporate apps inside Tier-3 aligned local data centers with 1Gbps BDIX peering, local data residency, and flat BDT billing.", deliverables: ["NVMe KVM & private clusters", "Sub-5ms BDIX routing", "VAT-compliant BDT billing"] },
       { title: "Managed AWS, Azure, GCP & Hybrid Cloud", text: "Architect multi-AZ VPCs, Docker/Kubernetes (EKS/AKS) clusters, Terraform Infrastructure-as-Code, and hybrid setups pairing local PII databases with global CDN edge caching.", deliverables: ["Multi-AZ Terraform IaC", "Auto-scaling Kubernetes", "Hybrid local + global cloud"] },
       { title: "Zero-Downtime Cloud & Server Migrations", text: "Migrate legacy on-premise servers, cPanel hosts, or live SQL databases safely via off-peak blue-green cutovers and CDC replication with zero lost transactions.", deliverables: ["Dependency & sizing audit", "Blue-green / CDC cutover", "Verified rollback runbooks"] },
+      { title: "Database Clustering & High-Availability Failover", text: "Configure PostgreSQL Patroni, MySQL InnoDB Cluster, and Redis Sentinel with automated read-replicas, point-in-time recovery, and sub-minute failover.", deliverables: ["HA database clustering", "Automated PITR backups", "Read-replica query routing"] },
+      { title: "CI/CD Pipelines & Container Registry Management", text: "Standardize GitHub Actions, GitLab CI, and ArgoCD GitOps workflows with automated vulnerability scanning, canary deployments, and instant rollbacks.", deliverables: ["GitOps & ArgoCD pipelines", "Container image scanning", "Canary release automation"] },
       { title: "24/7 Managed DevOps, WAF Security & FinOps", text: "Protect workloads with Cloudflare WAF/DDoS defense, TLS 1.3 automation, OS kernel patching, Prometheus/Grafana alerts, and monthly cloud spend rightsizing.", deliverables: ["24/7 NOC observability", "OS hardening & SSL auto-renew", "Monthly FinOps cost audits"] },
     ],
     questions: [
@@ -152,7 +162,7 @@ export const serviceDetails: Service[] = [
   },
   {
     slug: "storage-backup", name: "Storage & Backup Solutions", icon: "database", kind: "backup", tone: "mint",
-    headline: ["Ransomware-Proof Backups.", "Verified 15-Minute Recovery."],
+    headline: ["Immutable Backups,", "15-Minute Recovery"],
     summary: "ISO 27001-certified enterprise data storage, 3-2-1-1-0 immutable backups, Veeam/Synology/SAN architecture, and Disaster Recovery (DRaaS) in Bangladesh—protecting ERPs and databases from ransomware, hardware failure, and outages.",
     introduction: "Storage & Backup Solutions by Suffix IT Limited protects mission-critical corporate databases, ERPs, virtual machines, and file servers in Bangladesh against ransomware, hardware faults, and site disasters. Built around the 3-2-1-1-0 golden rule—combining enterprise SAN/NAS arrays (Dell, HPE, Synology, TrueNAS ZFS), Veeam Hardened Immutable Repositories (WORM/S3 Object Lock), local Dhaka offsite DRaaS replication, and quarterly sandbox restore drills—we turn backups into guaranteed business continuity aligned with ISO 27001 and Bangladesh Bank ICT Security Guidelines.",
     outcome: "Zero ransomware backup compromise, verified RTO/RPO recovery drills, and audit-ready data availability.",
@@ -165,7 +175,9 @@ export const serviceDetails: Service[] = [
     capabilities: [
       { title: "Enterprise SAN, Synology NAS & TrueNAS ZFS Storage", text: "Size and deploy high-IOPS Fibre Channel/iSCSI SANs, RAID-6 Synology RackStation NAS, and TrueNAS ZFS arrays with Btrfs snapshots and Online-UPS power protection.", deliverables: ["Capacity & IOPS sizing", "RAID-6 SAN/NAS deployment", "AES-256 encryption at rest"] },
       { title: "3-2-1-1-0 Ransomware-Proof Immutable Backups", text: "Orchestrate Veeam Hardened Linux Repositories and S3 Object-Locked immutable vaults isolated from your primary Active Directory with strict off-domain MFA.", deliverables: ["WORM immutable vaults", "Off-domain RBAC & MFA", "Automated SQL/ERP backups"] },
-      { title: "Offsite BDIX Replication & Disaster Recovery (DRaaS)", text: "Replicate live VMware, Hyper-V, Proxmox, Oracle, MS SQL, and PostgreSQL workloads to a secondary Dhaka DR site for fast failover without international bandwidth lag.", deliverables: ["RTO / RPO BIA design", "Encrypted offsite DRaaS", "Instant VM failover runbooks"] },
+      { title: "Offsite BDIX Replication & Disaster Recovery (DRaaS)", text: "Replicate live VMware, Hyper-V, Proxmox, Oracle, MS SQL, and PostgreSQL workloads to a secondary DR site for fast failover without international bandwidth lag.", deliverables: ["RTO / RPO BIA design", "Encrypted offsite DRaaS", "Instant VM failover runbooks"] },
+      { title: "Microsoft 365 & Google Workspace Vaulting", text: "Protect Exchange mailboxes, SharePoint, OneDrive, and Google Drive from accidental deletion or account compromise with automated daily cloud-to-cloud snapshots.", deliverables: ["M365 & Workspace backups", "Granular item-level restore", "Long-term legal retention"] },
+      { title: "Cold Archiving & Compliance Tiering", text: "Automatically tier aging CCTV footage, medical DICOM files, and multi-year financial ledgers to low-cost object storage with lifecycle policies.", deliverables: ["Automated lifecycle tiering", "WORM compliance archiving", "Fast index & retrieval"] },
       { title: "Automated Restore Drills & Compliance Auditing", text: "Eliminate silent backup corruption via automated sandbox testing (SureBackup), signed quarterly disaster recovery reports, and 24/7 backup failure NOC alerts.", deliverables: ["Quarterly sandbox restore tests", "ISO 27001 / BB ICT audit logs", "24/7 backup job monitoring"] },
     ],
     questions: [
@@ -180,7 +192,7 @@ export const serviceDetails: Service[] = [
   },
   {
     slug: "erp-consulting", name: "ERP Consulting & Implementation", icon: "target", kind: "erp", tone: "lavender",
-    headline: ["Fix the Process First.", "Deploy ERP Without Failure."],
+    headline: ["Streamline Process,", "Deploy Without Failure"],
     summary: "Enterprise ERP consulting, Business Process Re-Engineering (BPR), data cleansing, NBR VAT/Mushak localization, and phased implementation in Bangladesh—for Rupantar ERP, Odoo, SAP, and legacy ERP rescue.",
     introduction: "ERP Consulting & Implementation by Suffix IT Limited helps manufacturing plants, RMG groups, trading houses, and multi-company enterprises in Bangladesh avoid the 55–75% ERP failure trap. Our senior Dhaka functional consultants lead As-Is/To-Be Business Process Re-Engineering (BPR), Chart of Accounts & NBR VAT (Mushak-6.1/6.2/6.3/9.1) localization, master-data cleansing, exception-driven UAT, and phased go-lives with 3–6 months of dedicated hypercare.",
     outcome: "High departmental adoption, audit-ready Mushak/GL books, and zero parallel Excel spreadsheets.",
@@ -194,7 +206,9 @@ export const serviceDetails: Service[] = [
       { title: "Business Process Re-Engineering (BPR) & Gap Analysis", text: "Audit finance, procurement, Back-to-Back LC, BOM/subcontracting, and inventory handovers across departments to design clean To-Be SOPs before touching software.", deliverables: ["As-Is / To-Be process maps", "Fit-gap & TCO assessment", "Phased ERP blueprint"] },
       { title: "NBR VAT, Mushak & Statutory Localization", text: "Configure Chart of Accounts, cost centers, Mushak-6.1/6.2/6.3/9.1 registers, VDS/TDS rules, and Bonded Warehouse reconciliation across Rupantar ERP or global ERPs.", deliverables: ["Localized CoA & tax rules", "Mushak & bond audit templates", "Multi-company consolidation"] },
       { title: "Master-Data Cleansing & Opening-Balance Migration", text: "Deduplicate SKU codes, BOMs, vendor/dealer lists, and physical opening stock balances—running parallel shadow closings to verify 100% financial parity before cutover.", deliverables: ["Cleansed SKU & ledger masters", "ETL migration validation", "Parallel trial-balance sign-off"] },
-      { title: "Exception-Driven UAT, Change Management & Rescue", text: "Stress-test real operational exceptions (partial shipments, returns, fabric rejections), train floor and finance teams in Bangla/English, and rescue stalled ERP projects.", deliverables: ["Real-world UAT scripts", "Role-based user manuals", "3–6 month Dhaka hypercare"] },
+      { title: "Custom Approval Workflows & Role Governance", text: "Model multi-tier purchase requisitions, credit-limit overrides, and capex sign-offs with maker-checker audit trails and mobile approval notifications.", deliverables: ["Maker-checker approval matrix", "Credit & budget controls", "Immutable audit trail"] },
+      { title: "Legacy ERP, POS & Biometric Integration", text: "Connect existing e-commerce storefronts, retail POS terminals, weighbridges, and attendance hardware into a single unified financial ledger.", deliverables: ["API & middleware bridges", "Automated GL journal sync", "Hardware & POS connectors"] },
+      { title: "Exception-Driven UAT, Change Management & Rescue", text: "Stress-test real operational exceptions (partial shipments, returns, fabric rejections), train floor and finance teams, and rescue stalled ERP projects.", deliverables: ["Real-world UAT scripts", "Role-based user manuals", "3–6 month hypercare SLA"] },
     ],
     questions: [
       { q: "Why do most ERP implementations fail in Bangladesh, and how does Suffix IT prevent it?", a: "Most ERP projects fail due to rushing software setup without Business Process Re-Engineering (BPR), migrating dirty Excel master data, ignoring Bangladesh NBR Mushak VAT compliance, or treating staff training as a one-day formality. Suffix IT prevents failure through structured As-Is/To-Be BPR, strict data cleansing, real-world exception UAT, phased rollouts, and 3–6 months of Dhaka hypercare." },
@@ -208,9 +222,9 @@ export const serviceDetails: Service[] = [
   },
   {
     slug: "seo", name: "Technical SEO & GEO Growth", icon: "megaphone", kind: "seo", tone: "sky",
-    headline: ["Rank #1 on Google.", "Get Cited by AI Search."],
+    headline: ["Rank #1 on Google,", "Get Cited by AI Search"],
     summary: "Engineering-led Technical SEO, E-Commerce SEO, Local SEO, and Generative Engine Optimization (GEO) in Bangladesh—shipping real Core Web Vitals code fixes, JSON-LD entity schema, llms.txt, and BOFU content that ranks on Google, ChatGPT, Perplexity, and AI Overviews.",
-    introduction: "Technical SEO & GEO Growth by Suffix IT Limited bridges the gap between SEO strategy and real software engineering in Dhaka, Bangladesh. Instead of handing you a 50-page PDF audit that never gets built, our full-stack SEO engineers deploy Core Web Vitals optimizations, clean Next.js/WordPress/Shopify rendering, `@graph` JSON-LD entity schema, `llms.txt` AI discovery files, and human-edited E-E-A-T content—driving measurable organic leads across Google Search, Google AI Overviews, ChatGPT, and Perplexity.",
+    introduction: "Technical SEO & GEO Growth by Suffix IT Limited bridges the gap between SEO strategy and real software engineering for global enterprises. Instead of handing you a 50-page PDF audit that never gets built, our full-stack SEO engineers deploy Core Web Vitals optimizations, clean Next.js/WordPress/Shopify rendering, `@graph` JSON-LD entity schema, `llms.txt` AI discovery files, and human-edited E-E-A-T content—driving measurable organic leads across Google Search, Google AI Overviews, ChatGPT, and Perplexity.",
     outcome: "Real code shipped—not unused PDF audits—turning organic search and AI answers into compounding pipeline.",
     benefits: [
       "Engineering-led Technical SEO: we fix Core Web Vitals, crawl bloat & JS rendering directly in code",
@@ -221,8 +235,10 @@ export const serviceDetails: Service[] = [
     capabilities: [
       { title: "Technical SEO & Core Web Vitals Engineering", text: "Fix JavaScript/React/Next.js crawlability, LCP/INP/CLS speed bottlenecks, broken canonicals, XML sitemaps, hreflang, and server log crawl waste directly in production code.", deliverables: ["Full technical & crawl audit", "95+ Core Web Vitals fixes", "Clean canonical & index rules"] },
       { title: "Generative Engine Optimization (GEO / AEO)", text: "Engineer your brand entity to win Share of Answer inside ChatGPT Search, Perplexity, Gemini, and Google AI Overviews via `@graph` JSON-LD, `llms.txt`, and claim-led BOFU hubs.", deliverables: ["Entity @graph JSON-LD schema", "Official llms.txt architecture", "AI citation & SoA tracking"] },
-      { title: "E-Commerce & Local Bangladesh SEO", text: "Resolve multi-thousand SKU faceted filter bloat on WooCommerce, Shopify, and custom stores while capturing high-intent Dhaka/Bangladesh Google Business Profile Map Pack searches.", deliverables: ["Category & SKU schema SEO", "GBP Map Pack optimization", "Faceted filter index control"] },
-      { title: "Human E-E-A-T Content & GA4 Attribution", text: "Publish subject-matter-expert comparison guides, localized commercial landing pages, and digital PR authority backed by monthly Search Console, GA4, and pipeline ROI dashboards.", deliverables: ["BOFU keyword & topic clusters", "Human-edited E-E-A-T copy", "Live GA4 & GSC ROI reports"] },
+      { title: "E-Commerce & Multi-Region Store SEO", text: "Resolve multi-thousand SKU faceted filter bloat on WooCommerce, Shopify, and custom stores while capturing high-intent local and global Map Pack searches.", deliverables: ["Category & SKU schema SEO", "GBP Map Pack optimization", "Faceted filter index control"] },
+      { title: "Programmatic Landing Pages & Topic Clusters", text: "Build scalable, high-converting comparison pages, integration hubs, and localized service matrices with clean internal linking and zero thin-content penalties.", deliverables: ["Topic cluster architecture", "Programmatic template SEO", "Internal link equity map"] },
+      { title: "Digital PR & High-Authority Link Acquisition", text: "Earn editorial placements, industry directory citations, and data-driven backlinks that strengthen domain authority without risky PBNs or spam.", deliverables: ["Competitor link gap audit", "Editorial outreach campaigns", "Toxic link disavow hygiene"] },
+      { title: "Human E-E-A-T Content & GA4 Attribution", text: "Publish subject-matter-expert comparison guides, commercial landing pages, and digital PR authority backed by monthly Search Console, GA4, and pipeline ROI dashboards.", deliverables: ["BOFU keyword & topic clusters", "Human-edited E-E-A-T copy", "Live GA4 & GSC ROI reports"] },
     ],
     questions: [
       { q: "How is Suffix IT's SEO & GEO service different from typical SEO agencies in Dhaka?", a: "Most SEO agencies only hand over spreadsheet audits and cannot touch Next.js, React, or server code—leaving critical speed and schema fixes undeployed. Because Suffix IT is an ISO-certified software engineering firm, our team implements Technical SEO, Core Web Vitals, JSON-LD `@graph` schema, and GEO architecture directly in production alongside human E-E-A-T content." },
@@ -236,9 +252,9 @@ export const serviceDetails: Service[] = [
   },
   {
     slug: "dedicated-teams", name: "Dedicated Teams & Staff Augmentation", icon: "handshake", kind: "team", tone: "mint",
-    headline: ["Vetted Senior Squads.", "Embedded in 48 Hours."],
+    headline: ["Vetted Senior Squads,", "Embedded in 48 Hours"],
     summary: "ISO 27001-certified IT staff augmentation and dedicated software development teams in Bangladesh—embedding vetted senior full-stack, mobile, AI, DevOps, and QA engineers directly into your Slack, Jira, and GitHub with 100% IP ownership.",
-    introduction: "Dedicated Teams & Staff Augmentation by Suffix IT Limited gives CTOs, startups, and global enterprises immediate access to pre-vetted senior software engineers, cloud architects, AI/ML specialists, and QA squads in Dhaka, Bangladesh—without 3-month hiring cycles, EOR payroll complexity, or freelance attrition risk. Backed by ISO 9001, ISO 27001, and ISO 20000-1 controls, our engineers embed directly into your daily sprints with core-hour EU/UK/US/MENA overlap, Work-Made-for-Hire IP assignment, and a 7-day risk-free trial.",
+    introduction: "Dedicated Teams & Staff Augmentation by Suffix IT Limited gives CTOs, startups, and global enterprises immediate access to pre-vetted senior software engineers, cloud architects, AI/ML specialists, and QA squads in global enterprises—without 3-month hiring cycles, EOR payroll complexity, or freelance attrition risk. Backed by ISO 9001, ISO 27001, and ISO 20000-1 controls, our engineers embed directly into your daily sprints with core-hour EU/UK/US/MENA overlap, Work-Made-for-Hire IP assignment, and a 7-day risk-free trial.",
     outcome: "Zero hiring overhead, zero attrition shock, and senior engineers shipping production PRs in your repo from Week 1.",
     benefits: [
       "48-hour candidate shortlists screened for both system architecture and proactive English",
@@ -261,6 +277,16 @@ export const serviceDetails: Service[] = [
         title: "AI, Data, DevOps & Cloud Architects",
         text: "Augment your team with LLM/RAG AI engineers, AWS/Azure/GCP Kubernetes architects, and Terraform infrastructure specialists automating CI/CD and zero-downtime releases.",
         deliverables: ["Terraform & Kubernetes IaC", "RAG & AI agent pipelines", "99.98% cloud observability"],
+      },
+      {
+        title: "UI/UX Product Designers & Design Systems",
+        text: "Pair engineering pods with senior Figma product designers who build accessible component libraries, interactive prototypes, and developer-ready design tokens.",
+        deliverables: ["Figma design systems", "Interactive user flows", "WCAG accessibility specs"],
+      },
+      {
+        title: "Dedicated Scrum Masters & Technical PMs",
+        text: "Keep distributed sprints predictable with experienced technical delivery leads managing backlog grooming, velocity tracking, and transparent stakeholder demos.",
+        deliverables: ["Sprint & velocity governance", "Weekly stakeholder demos", "Risk & dependency tracking"],
       },
       {
         title: "Dedicated QA Automation & Performance Engineers",
@@ -301,24 +327,26 @@ export const serviceDetails: Service[] = [
   },
   {
     slug: "system-integration", name: "Consultancy & System Integration", icon: "layers", kind: "cloud", tone: "blue",
-    headline: ["Disconnected Silos.", "One Real-Time Enterprise Bus."],
+    headline: ["Connected Systems,", "Real-Time Enterprise Bus"],
     summary: "Enterprise IT consultancy and system integration in Bangladesh—connecting legacy ERPs, core banking switches, biometric & POS hardware, SSO identity layers, and cloud SaaS via zero-data-loss API gateways and event queues.",
-    introduction: "Consultancy & System Integration by Suffix IT Limited unites fragmented legacy databases, ERPs (SAP, Oracle, Odoo, Rupantar), banking payment rails, and physical factory/retail hardware into one resilient enterprise bus in Dhaka, Bangladesh. Using API Gateways, Change Data Capture (CDC), RabbitMQ/Kafka message queues, Dead-Letter Queues (DLQ), and Anti-Corruption Layers (ACL), we guarantee idempotent, zero-data-loss synchronization without locking legacy tables.",
+    introduction: "Consultancy & System Integration by Suffix IT Limited unites fragmented legacy databases, ERPs (SAP, Oracle, Odoo, Rupantar), banking payment rails, and physical factory/retail hardware into one resilient enterprise bus for global enterprises. Using API Gateways, Change Data Capture (CDC), RabbitMQ/Kafka message queues, Dead-Letter Queues (DLQ), and Anti-Corruption Layers (ACL), we guarantee idempotent, zero-data-loss synchronization without locking legacy tables.",
     outcome: "Zero manual re-entry, zero dropped transactions, and full identity auditability across every connected system.",
     benefits: [
       "Event-driven Kafka/RabbitMQ queues + idempotency keys eliminate duplicate or dropped syncs",
       "Anti-Corruption Layers (ACL) & CDC bridge legacy SQL/SOAP ERPs without table locking",
       "Unified OAuth 2.0 / OIDC SSO (Keycloak, Entra ID) preserves user audit trails end-to-end",
-      "Hardware-to-cloud bridges for ZKTeco biometrics, POS terminals, barcode/RFID & Modbus IoT",
+      "Hardware-to-cloud bridges for Biometric Attendances, POS terminals, barcode/RFID & Modbus IoT",
     ],
     capabilities: [
       { title: "Enterprise IT Advisory & Integration Blueprinting", text: "Audit existing databases, legacy SOAP/SQL monoliths, network topologies, and security gaps to architect a decoupled integration roadmap with zero single points of failure.", deliverables: ["System & data-flow audit", "API & ACL architecture spec", "Risk & rollback playbook"] },
       { title: "API Gateways, Middleware & Event-Driven Queues", text: "Engineer high-throughput REST/GraphQL gateways, RabbitMQ/Kafka event brokers, Dead-Letter Queues (DLQ), and circuit breakers with automated replay and monitoring.", deliverables: ["Hardened API gateway", "Idempotent message queues", "DLQ alerting & replay UI"] },
       { title: "ERP, Banking, MFS & Legacy Database Sync", text: "Synchronize SAP, Oracle, Odoo, Rupantar ERP, ISO 8583 / local payment switches (bKash, Nagad, SSLCommerz, BEFTN), and e-commerce stores via log-based CDC and ETL.", deliverables: ["Bi-directional ERP bridges", "Banking & MFS reconciliation", "Zero-lock CDC pipelines"] },
+      { title: "Automated Reconciliation & Exception Dashboards", text: "Eliminate manual CSV matching with real-time settlement-to-ledger reconciliation, mismatch alerting, and one-click retry queues for finance and ops teams.", deliverables: ["Automated settlement match", "Mismatch alert workflows", "Audit-ready recon logs"] },
+      { title: "B2B EDI, HL7/FHIR & Industry Protocol Bridges", text: "Translate domain-specific payloads including retail EDI, healthcare HL7/FHIR, and logistics carrier webhooks into clean, validated internal JSON schemas.", deliverables: ["HL7 / FHIR / EDI parsers", "Schema validation layer", "Partner sandbox testing"] },
       { title: "SSO Identity & Hardware-to-Software Integration", text: "Implement centralized SSO (Keycloak, Azure Entra ID) alongside real-time TCP/IP and serial connectors for biometric devices, weighbridges, POS printers, and industrial sensors.", deliverables: ["OAuth2/OIDC SSO federation", "Biometric & POS SDK bridges", "24/7 SLA sync observability"] },
     ],
     questions: [
-      { q: "What systems can Suffix IT connect under Consultancy & System Integration?", a: "We integrate legacy ERPs (SAP, Oracle, Tally, Odoo, Rupantar ERP), core banking and payment switches (SSLCommerz, bKash, Nagad, BEFTN), e-commerce storefronts, CRMs, Active Directory/SSO providers, and physical hardware including ZKTeco/Hikvision biometrics, barcode/RFID scanners, weighbridges, and Modbus IoT gateways." },
+      { q: "What systems can Suffix IT connect under Consultancy & System Integration?", a: "We integrate legacy ERPs (SAP, Oracle, Tally, Odoo, Rupantar ERP), core banking and payment switches (SSLCommerz, bKash, Nagad, BEFTN), e-commerce storefronts, CRMs, Active Directory/SSO providers, and physical hardware including biometric attendance devices, barcode/RFID scanners, weighbridges, and Modbus IoT gateways." },
       { q: "How do you guarantee zero data loss when a legacy ERP or network link goes offline?", a: "We never rely on fragile direct database triggers. Instead, we decouple systems using persistent RabbitMQ or Apache Kafka message queues, unique `idempotency_key` deduplication, exponential-backoff retries, and Dead-Letter Queues (DLQ) with instant NOC alerts so failed payloads are inspected and replayed cleanly with zero lost orders or duplicate entries." },
       { q: "How do you sync legacy ERPs or on-premise SQL databases without crashing or locking them?", a: "We deploy an Anti-Corruption Layer (ACL) paired with log-based Change Data Capture (CDC) or rate-limited proxy middleware—translating modern JSON/REST events into legacy schemas safely without heavy table-locking polling scripts." },
       { q: "Can you unify login and security (SSO) across both modern web apps and older internal tools?", a: "Yes. We implement centralized Identity Providers (Keycloak, Microsoft Entra ID/Azure AD, or Okta) behind an API Gateway that validates OAuth 2.0 / OIDC JWT tokens at the edge and forwards authenticated user context headers downstream for clean end-to-end audit trails." },
@@ -329,7 +357,7 @@ export const serviceDetails: Service[] = [
   },
   {
     slug: "call-center-services", name: "Call Center & Voice Services", icon: "phone", kind: "team", tone: "blue",
-    headline: ["24/7 Trained Agents.", "Guaranteed SLA & QA."],
+    headline: ["24/7 Trained Agents,", "Guaranteed SLA & QA"],
     summary: "BACCO-affiliated, ISO 27001-certified outsourced call center and BPO services in Bangladesh—operating 24/7 Bangla & English inbound help desks, e-commerce COD order confirmation, outbound telemarketing, voice blasts, and omnichannel live chat.",
     introduction: "Call Center & Voice Services by Suffix IT Limited provides turnkey managed contact center and BPO operations from our redundant Gulshan, Dhaka hub. Combining trained Bangla and English customer-care agents with our proprietary EzyComm ACD/IVR telephony platform, ISO 27001:2022 data protection, and shadow-trained reserve rosters, we deliver strict 80/20 pickup SLAs, higher First Contact Resolution (FCR), and lower e-commerce COD return losses—without you building a call center floor from scratch.",
     outcome: "Zero facility CAPEX, 100% recorded QA transparency, and measurable CSAT and FCR lift from Week 1.",
@@ -340,10 +368,12 @@ export const serviceDetails: Service[] = [
       "Shadow-trained reserve agent bench buffers churn while guaranteeing 80/20 pickup SLAs",
     ],
     capabilities: [
-      { title: "24/7 Inbound Help Desk & Technical Support", text: "Operate branded Bangla and English customer care, billing inquiries, and Tier-1/Tier-2 tech support desks backed by strict 80% in 20-second answer SLAs and live wallboards.", deliverables: ["Dedicated or shared BPO seats", "Bilingual SOP & knowledge base", "Live SLA & FCR scorecards"] },
+      { title: "24/7 Inbound Help Desk & Technical Support", text: "Operate branded multilingual customer care, billing inquiries, and Tier-1/Tier-2 tech support desks backed by strict 80% in 20-second answer SLAs and live wallboards.", deliverables: ["Dedicated or shared BPO seats", "Multilingual SOP & KB", "Live SLA & FCR scorecards"] },
       { title: "E-Commerce COD Verification & Retention Desks", text: "Verify Cash-on-Delivery (COD) addresses and intent rapidly before courier booking to cut fake returns, while converting inbound inquiries and abandoned carts into orders.", deliverables: ["Rapid COD order confirmation", "Courier exception follow-ups", "Customer win-back calling"] },
-      { title: "Outbound Telesales, Surveys & Voice Blasts", text: "Run compliant outbound lead qualification, appointment setting, payment reminders, telephone surveys, and 10k+/hr automated Bangla/English Voice Blast & IVR campaigns.", deliverables: ["Predictive dialer campaigns", "Managed 10k/hr voice blasts", "Daily conversion & CDR logs"] },
-      { title: "Omnichannel Chat, Social Inbox & ISO 27001 QA", text: "Unify Facebook Messenger, WhatsApp, email, and live web chat alongside voice inside your Zendesk, Freshdesk, Salesforce, or EzyComm CRM—with 100% AES-256 call recording.", deliverables: ["Voice + WhatsApp + Messenger", "100% recorded QA calibration", "ISO 27001 PII masking"] },
+      { title: "Outbound Telesales, Surveys & Voice Blasts", text: "Run compliant outbound lead qualification, appointment setting, payment reminders, telephone surveys, and 10k+/hr automated Voice Blast & IVR campaigns.", deliverables: ["Predictive dialer campaigns", "Managed 10k/hr voice blasts", "Daily conversion & CDR logs"] },
+      { title: "Smart IVR, ACD Routing & Queue Callback", text: "Design multi-level interactive voice response trees, VIP skills-based routing, and automated queue callbacks that slash caller drop-off during peak hours.", deliverables: ["Custom IVR & ACD flows", "VIP & skill-based routing", "Auto queue-callback rules"] },
+      { title: "CRM Ticketing & ERP Order-Status Sync", text: "Screen-pop live customer order history, warranty status, and billing ledgers directly inside agent consoles via Zendesk, Freshdesk, or Rupantar ERP APIs.", deliverables: ["Live CRM screen-pop", "2-way ticket & ERP sync", "Automated CSAT triggers"] },
+      { title: "Omnichannel Chat, Social Inbox & ISO 27001 QA", text: "Unify Facebook Messenger, WhatsApp, email, and live web chat alongside voice inside your CRM—with 100% AES-256 call recording and QA calibration.", deliverables: ["Voice + WhatsApp + Messenger", "100% recorded QA calibration", "ISO 27001 PII masking"] },
     ],
     questions: [
       { q: "How is Call Center & Voice Services different from licensing EzyComm Call Center Software?", a: "With EzyComm software you run your own internal agents; with Call Center & Voice Services, Suffix IT operates the entire managed BPO contact center for you—providing trained Bangla/English agents, supervisors, QA auditors, redundant Gulshan floor infrastructure, 096XX SIP lines, and EzyComm telephony under one predictable monthly SLA." },
@@ -357,9 +387,9 @@ export const serviceDetails: Service[] = [
   },
   {
     slug: "bulk-sms", name: "Bulk SMS & WebRTC Services", icon: "message-square", kind: "team", tone: "lavender",
-    headline: ["Managed A2P Messaging.", "BDIX-Hosted WebRTC."],
+    headline: ["Managed A2P Messaging,", "BDIX-Hosted WebRTC"],
     summary: "End-to-end managed Bulk SMS operations, BTRC Masking registration, SMPP carrier routing, and BDIX-hosted private WebRTC video conferencing management in Bangladesh—engineered for sub-3-second OTPs and crystal-clear HD collaboration.",
-    introduction: "Bulk SMS & WebRTC Services by Suffix IT Limited provides fully managed enterprise messaging and real-time video infrastructure operations from Dhaka, Bangladesh. Rather than leaving your IT team to wrestle with BTRC Masking paperwork, congested SMS routes, or local ISP CGNAT video drops, our telecom engineers manage direct SMPP carrier binds with automatic failover, Bangla Unicode campaign execution, and BDIX-connected SFU + coturn TURN/STUN WebRTC servers under 24/7 ISO 20000-1 SLAs.",
+    introduction: "Bulk SMS & WebRTC Services by Suffix IT Limited provides fully managed enterprise messaging and real-time video infrastructure operations from global enterprises. Rather than leaving your IT team to wrestle with BTRC Masking paperwork, congested SMS routes, or local ISP CGNAT video drops, our telecom engineers manage direct SMPP carrier binds with automatic failover, Bangla Unicode campaign execution, and BDIX-connected SFU + coturn TURN/STUN WebRTC servers under 24/7 ISO 20000-1 SLAs.",
     outcome: "Zero BTRC filing friction, sub-3-second OTP reliability, and zero-lag private video rooms managed 24/7.",
     benefits: [
       "Done-for-you BTRC 11-character Masking Sender ID registration across GP, Robi, BL & Teletalk",
@@ -368,10 +398,12 @@ export const serviceDetails: Service[] = [
       "Hands-on API integration into banking apps, ERPs, telehealth portals & e-commerce stores",
     ],
     capabilities: [
-      { title: "BTRC Masking Filing & Managed SMS Campaigns", text: "Handle complete Trade License/TIN/MNO Brand Sender ID approvals (3–7 working days), DND scrubbing, Bangla Unicode optimization, and scheduled promotional/billing campaigns.", deliverables: ["BTRC Masking approvals", "Managed campaign execution", "Live DLR & ROI audit logs"] },
+      { title: "BTRC Masking Filing & Managed SMS Campaigns", text: "Handle complete Trade License/TIN/MNO Brand Sender ID approvals (3–7 working days), DND scrubbing, Unicode optimization, and scheduled promotional/billing campaigns.", deliverables: ["BTRC Masking approvals", "Managed campaign execution", "Live DLR & ROI audit logs"] },
       { title: "Managed SMPP Aggregator & Priority OTP Routing", text: "Operate dedicated Transmitter/Receiver/Transceiver SMPP binds and REST endpoints with isolated OTP priority queues and automated carrier-congestion failover.", deliverables: ["Direct MNO SMPP routing", "< 3s priority OTP delivery", "Webhook & ERP integration"] },
-      { title: "Managed BDIX WebRTC SFU & TURN/STUN Hosting", text: "Deploy, harden, and maintain private-cloud Mediasoup/Jitsi/FreeSWITCH SFU video servers and local Dhaka coturn relays for low-jitter HD audio/video behind strict firewalls.", deliverables: ["BDIX SFU & coturn hosting", "SSL/TLS & lobby hardening", "MOS voice/video QoS alerts"] },
-      { title: "24/7 Telecom NOC Monitoring & API Support", text: "Proactively monitor SMS queue depth, operator DLR drops, WebRTC bandwidth, and automated recording storage with 99.95% uptime SLAs and responsive Dhaka engineers.", deliverables: ["24/7 NOC route monitoring", "Auto-scaling media nodes", "ISO 27001 encrypted logs"] },
+      { title: "Transactional Webhooks & ERP/CRM Triggers", text: "Trigger automated order confirmations, invoice alerts, and payment receipts directly from Rupantar ERP, WooCommerce, or custom backends via REST webhooks.", deliverables: ["REST & webhook templates", "Rate-limit & retry queues", "Delivery receipt callbacks"] },
+      { title: "Managed BDIX WebRTC SFU & TURN/STUN Hosting", text: "Deploy, harden, and maintain private-cloud Mediasoup/Jitsi/FreeSWITCH SFU video servers and local coturn relays for low-jitter HD audio/video behind strict firewalls.", deliverables: ["BDIX SFU & coturn hosting", "SSL/TLS & lobby hardening", "MOS voice/video QoS alerts"] },
+      { title: "DND Compliance, Opt-Out & Campaign Analytics", text: "Enforce regulatory quiet-hour windows, automated opt-out suppression lists, and real-time click/delivery attribution across every campaign.", deliverables: ["DND & opt-out scrubbing", "Quiet-hour scheduling", "Granular DLR analytics"] },
+      { title: "24/7 Telecom NOC Monitoring & API Support", text: "Proactively monitor SMS queue depth, operator DLR drops, WebRTC bandwidth, and automated recording storage with 99.95% uptime SLAs and responsive engineers.", deliverables: ["24/7 NOC route monitoring", "Auto-scaling media nodes", "ISO 27001 encrypted logs"] },
     ],
     questions: [
       { q: "How is Bulk SMS & WebRTC Services different from buying the Bulk SMS & WebRTC software product?", a: "Our product provides the licensed or self-hosted software platform; our managed service handles the complete ongoing operations—BTRC Masking approvals, direct SMPP carrier routing and failover, campaign scheduling, API integration, and 24/7 BDIX WebRTC SFU/TURN server hosting and maintenance." },
@@ -385,7 +417,7 @@ export const serviceDetails: Service[] = [
   },
   {
     slug: "it-infrastructure", name: "IT Infrastructure Management", icon: "cloud", kind: "cloud", tone: "sky",
-    headline: ["Resilient Networks.", "Zero-Downtime Offices."],
+    headline: ["Resilient Networks,", "Zero-Downtime Offices"],
     summary: "Turnkey enterprise IT infrastructure design, deployment, and AMC management in Bangladesh—covering structured Cat6A/fiber cabling, Cisco/Aruba/Fortinet SD-WAN & Wi-Fi 6, VMware/Proxmox virtualization, Active Directory, and 24/7 MSP support.",
     introduction: "IT Infrastructure Management by Suffix IT Limited designs, deploys, and manages reliable corporate networks, server rooms, virtualization clusters, and multi-branch connectivity across Bangladesh. From Fluke-tested Cat6A/fiber cabling and RF heat-mapped Wi-Fi 6 to Dual-ISP FortiGate/Cisco SD-WAN failover, Dell/HPE Proxmox/VMware HA clusters, Active Directory governance, and proactive Annual Maintenance Contracts (AMC), we keep headquarters, factories, and regional branches online without interruption.",
     outcome: "Cleanly documented VLAN networks, automatic dual-ISP failover, and predictable 24/7 infrastructure continuity.",
@@ -399,7 +431,9 @@ export const serviceDetails: Service[] = [
       { title: "Turnkey Server Rooms & Structured Cabling", text: "Build clean, standards-compliant server rooms with raised floors, labeled patch racks, Fluke-certified Cat6/Cat6A copper, OTDR-tested fiber backbones, and as-built CAD diagrams.", deliverables: ["Site survey & full BOQ", "Fluke & OTDR test certs", "As-built rack & cable maps"] },
       { title: "Enterprise LAN, VLANs, SD-WAN & Wi-Fi 6", text: "Eliminate flat-network bottlenecks with Cisco, HPE Aruba, Ruckus, and Fortinet core switching, strict VLAN isolation (Finance/CCTV/Guest), Dual-ISP SD-WAN, and high-density Wi-Fi 6.", deliverables: ["RF Wi-Fi 6 heat-mapping", "Dual-ISP SD-WAN failover", "VLAN & VPN segmentation"] },
       { title: "Server Virtualization & Active Directory / Entra ID", text: "Consolidate workloads on Dell PowerEdge or HPE ProLiant HA clusters (VMware vSphere, Proxmox VE, Hyper-V) paired with centralized Active Directory / Microsoft Entra ID policies.", deliverables: ["HA VMware / Proxmox clusters", "VMware-to-Proxmox migration", "AD / Entra ID GPO governance"] },
-      { title: "Managed IT Services (MSP) & Preventive AMC", text: "Ensure year-round business continuity with 24/7 SNMP/Prometheus NOC alerts, quarterly firmware and physical rack audits, rapid hardware swaps, and on-site Dhaka engineers.", deliverables: ["24/7 remote NOC monitoring", "Quarterly preventive audits", "Guaranteed on-site AMC SLA"] },
+      { title: "Branch-to-HQ VPN & Zero-Trust NAC", text: "Connect remote factories, warehouses, and retail outlets over encrypted IPsec/WireGuard tunnels with 802.1X port authentication and device posture checks.", deliverables: ["Site-to-site VPN mesh", "802.1X NAC enforcement", "Centralized firewall rules"] },
+      { title: "IP Telephony (VoIP), Access Control & CCTV", text: "Deploy PoE-powered IP-PBX voice systems, biometric door access controllers, and NVR surveillance networks on dedicated, firewalled management VLANs.", deliverables: ["PoE VoIP & IP-PBX setup", "Biometric access control", "Isolated CCTV NVR VLANs"] },
+      { title: "Managed IT Services (MSP) & Preventive AMC", text: "Ensure year-round business continuity with 24/7 SNMP/Prometheus NOC alerts, quarterly firmware and physical rack audits, rapid hardware swaps, and on-site engineers.", deliverables: ["24/7 remote NOC monitoring", "Quarterly preventive audits", "Guaranteed on-site AMC SLA"] },
     ],
     questions: [
       { q: "What is covered under Suffix IT's Turnkey IT Infrastructure Management in Bangladesh?", a: "We deliver complete end-to-end corporate and factory IT infrastructure—site surveys, Bill of Quantities (BOQ), Fluke-tested Cat6A and fiber cabling, server room racks, Cisco/Aruba/Fortinet switching and Wi-Fi 6, Dual-ISP SD-WAN, Dell/HPE server virtualization, Active Directory, and ongoing Annual Maintenance Contracts (AMC)." },
@@ -413,7 +447,7 @@ export const serviceDetails: Service[] = [
   },
   {
     slug: "it-ot-security", name: "IT & OT Security Solutions", icon: "shield-check", kind: "backup", tone: "blue",
-    headline: ["Defend Corporate IT.", "Isolate Industrial OT."],
+    headline: ["Defend Corporate IT,", "Isolate Industrial OT"],
     summary: "ISO 27001-certified IT and Operational Technology (OT) cybersecurity in Bangladesh—delivering manual OWASP VAPT, SIEM/SOC threat monitoring, Fortinet/Palo Alto NGFW, Purdue-model SCADA/PLC segmentation, and Bangladesh Bank compliance readiness.",
     introduction: "IT & OT Security Solutions by Suffix IT Limited protects corporate networks, cloud apps, and mission-critical industrial plants (SCADA, PLCs, substations, manufacturing lines) across Bangladesh from ransomware and targeted cyber threats. Combining manual evidence-verified VAPT, Zero-Trust NGFW & SIEM monitoring, ISA/IEC 62443 Purdue-model IDMZ segmentation, and passive OT network defense, we help banks, enterprises, and factories harden both IT confidentiality and OT plant availability.",
     outcome: "Zero IT-to-OT ransomware crossover, developer-ready VAPT remediation, and audit-ready ISO 27001 / BB ICT posture.",
@@ -427,6 +461,8 @@ export const serviceDetails: Service[] = [
       { title: "Manual VAPT (Web, API, Mobile & Cloud)", text: "Uncover real business-logic flaws, authentication bypasses, and OWASP Top 10 / API Top 10 / MASVS gaps through manual penetration testing with developer-ready fix guides.", deliverables: ["Manual VAPT & PoC report", "Developer patch verification", "Re-test & closure certificate"] },
       { title: "Industrial OT, SCADA & PLC Defense (IEC 62443)", text: "Segment factory networks using Purdue-model Zones & Conduits, protocol-aware DPI industrial firewalls (Modbus/TCP, PROFINET, OPC-UA), passive OT monitoring, and JIT MFA vendor access.", deliverables: ["Purdue IDMZ architecture", "Protocol-aware OT firewalls", "Passive OT NDR monitoring"] },
       { title: "Zero-Trust NGFW, EDR & SIEM Threat Monitoring", text: "Deploy Fortinet/Palo Alto next-gen firewalls, east-west micro-segmentation, EDR endpoint protection, and 24/7 Wazuh/Elastic/Sentinel SIEM alerting to stop ransomware lateral movement.", deliverables: ["NGFW & zero-trust rules", "Centralized SIEM correlation", "Incident response runbooks"] },
+      { title: "Cloud Security Posture & DevSecOps (CSPM)", text: "Eliminate misconfigured S3 buckets, over-privileged IAM roles, and exposed Kubernetes secrets using automated CI/CD SAST/DAST gates and cloud posture checks.", deliverables: ["IAM & VPC hardening", "CI/CD SAST/DAST gates", "Container security scanning"] },
+      { title: "Phishing Simulations & Security Awareness", text: "Train finance, HR, and executive teams against targeted spear-phishing, BEC wire fraud, and credential harvesting with quarterly simulated drills and metrics.", deliverables: ["Simulated phishing drills", "Role-based security training", "Executive risk scorecards"] },
       { title: "ISO 27001 & Bangladesh Bank ICT Readiness", text: "Close technical and policy gaps against ISO 27001:2022, NIST, and Bangladesh Bank Cybersecurity Framework mandates—preparing clean evidence trails for external audits.", deliverables: ["ISMS gap & risk assessment", "Hardened GPO & MFA baseline", "Audit-ready evidence packs"] },
     ],
     questions: [
@@ -441,7 +477,7 @@ export const serviceDetails: Service[] = [
   },
   {
     slug: "industrial-energy-monitoring", name: "Industrial Energy Monitoring", icon: "cpu", kind: "iot", tone: "mint",
-    headline: ["Cut Peak Penalties.", "Prove Green Compliance."],
+    headline: ["Cut Peak Penalties,", "Prove Green Compliance"],
     summary: "Smart Industrial Energy Monitoring System (EMS / EnMS) in Bangladesh for RMG LEED factories, textiles, steel, and commercial plants—tracking grid, genset & solar sub-meters via Modbus for peak-demand control, PF savings, kWh/unit costing, and ISO 50001 / ESG Scope 1 & 2 reporting.",
     introduction: "Industrial Energy Monitoring by Suffix IT Limited transforms raw electrical, gas, steam, and solar sub-meter readings into real-time cost savings and audit-ready sustainability reports for factories in Bangladesh and globally. Connecting multi-function energy meters, diesel/gas gensets, and rooftop solar inverters over RS-485 Modbus, OPC-UA, and MQTT, our EMS pinpoints idle baseload waste, stops utility Maximum Demand (MD) and Power Factor penalties, calculates energy intensity (kWh per kg or piece), and automates ISO 50001, LEED, and ESG Scope 1 & 2 carbon accounting.",
     outcome: "10–18% lower factory energy bills, zero low-PF surcharges, and automated LEED / ISO 50001 / ESG audits.",
@@ -455,6 +491,8 @@ export const serviceDetails: Service[] = [
       { title: "Grid, Genset, Solar PV & Departmental Sub-Metering", text: "Poll incoming utility feeders, diesel/gas generators, rooftop solar inverters, air compressors, chillers, and production lines over RS-485 Modbus RTU/TCP, OPC-UA, and LoRaWAN.", deliverables: ["SEU energy audit & BOQ", "Modbus / LoRaWAN gateways", "Live Single-Line Diagrams"] },
       { title: "Peak Demand (MD) & Power Factor Penalty Control", text: "Monitor rolling 15/30-minute Maximum Demand thresholds, phase imbalance, THD harmonics, and feeder Power Factor in real time—triggering instant SMS/APFC alerts before utility penalties hit.", deliverables: ["Rolling MD threshold alarms", "Feeder PF & APFC insights", "Off-peak load-shifting views"] },
       { title: "Energy Intensity (kWh/Unit) & Waste Diagnostics", text: "Bind live energy consumption to shift outputs from ERP/MES to compute exact kWh/kg or kWh/piece, uncovering phantom night/weekend baseloads and leaking air compressors.", deliverables: ["SEC (kWh/kg & piece) KPIs", "Idle & baseload heatmaps", "Genset fuel-to-kWh ratio"] },
+      { title: "Steam, Compressed Air & Chiller Flow Analytics", text: "Track boiler steam pressure, compressed-air CFM leaks, and HVAC chiller COP efficiency alongside electrical feeders to cut total plant utility waste.", deliverables: ["Steam & air leak telemetry", "Chiller COP dashboards", "Utility cost-per-shift logs"] },
+      { title: "Automated Load Shedding & Breaker Trip Alerts", text: "Send instant Telegram/SMS escalations on transformer overheating, earth-fault trips, or feeder overloads so maintenance teams intervene before downtime.", deliverables: ["Real-time fault SMS/alerts", "Transformer thermal logs", "Breaker trip root-cause"] },
       { title: "ISO 50001, LEED, ESG Carbon & Cost-Center Billing", text: "Automate USGBC LEED Energy & Atmosphere logs, ISO 50001 baselines, Scope 1 & Scope 2 CO2e carbon footprints for global apparel buyers, and department/tenant energy bills in Rupantar ERP.", deliverables: ["ISO 50001 & LEED audit packs", "ESG Scope 1 & 2 CO2e logs", "Automated ERP energy billing"] },
     ],
     questions: [
@@ -469,7 +507,7 @@ export const serviceDetails: Service[] = [
   },
   {
     slug: "video-conferencing", name: "Suffix Video Conferencing", icon: "video", kind: "team", tone: "sky",
-    headline: ["Sovereign HD Meetings.", "Zero Travel Friction."],
+    headline: ["Sovereign HD Meetings,", "Zero Travel Friction"],
     summary: "Private-cloud enterprise video conferencing and hybrid boardroom solutions in Bangladesh—delivering zero-download 1080p HD browser meetings, Active Directory SSO, local encrypted recordings, and Zoom/Teams replacement with full data sovereignty.",
     introduction: "Suffix Video Conferencing by Suffix IT Limited enables real-time live audio, 1080p HD video, screen sharing, and interactive collaboration across offices, remote teams, classrooms, and boardrooms—without paying recurring USD per-seat Zoom or Teams fees. Deployed on your own on-premise server or BDIX private cloud in Bangladesh, it guarantees 100% data residency for banks, ministries, universities, and corporations while integrating seamlessly with boardroom PTZ cameras, SIP/H.323 hardware, and LMS/ERP portals.",
     outcome: "Crisp low-latency virtual meetings, zero overseas data leakage, and major travel and USD license savings.",
@@ -481,9 +519,11 @@ export const serviceDetails: Service[] = [
     ],
     capabilities: [
       { title: "Branded Private-Cloud Virtual Meeting Rooms", text: "Host unlimited executive reviews, client presentations, and team standups on your own subdomain (meet.yourorg.com) with 1080p HD video, screen sharing, whiteboards, polls, and breakout rooms.", deliverables: ["White-label meeting portal", "Zero-install WebRTC browser", "Breakout rooms & polls"] },
-      { title: "Sovereign Security, AD SSO & Local Recordings", text: "Keep confidential board discussions and recordings strictly inside Bangladesh with Active Directory/LDAP/MFA authentication, waiting-room host approvals, and AES-256 local storage.", deliverables: ["AD / LDAP / OIDC SSO", "BDIX or on-premise SFU", "Encrypted local recordings"] },
+      { title: "Sovereign Security, AD SSO & Local Recordings", text: "Keep confidential board discussions and recordings strictly inside your private infrastructure with Active Directory/LDAP/MFA authentication, waiting-room host approvals, and AES-256 storage.", deliverables: ["AD / LDAP / OIDC SSO", "BDIX or on-premise SFU", "Encrypted local recordings"] },
       { title: "Hybrid Boardroom AV & SIP/H.323 Bridging", text: "Integrate conference-room PTZ tracking cameras, beamforming ceiling/table mics, chairman/delegate units, DSP echo cancellation, and legacy SIP/H.323 codecs into one-tap meetings.", deliverables: ["Boardroom acoustic & AV spec", "PTZ & beamforming setup", "SIP/H.323 gateway bridge"] },
-      { title: "Virtual Classrooms, Telehealth & Portal Embedding", text: "Embed live video sessions directly into university LMS platforms (Moodle, Canvas, Suffix LMS), hospital telehealth portals, or corporate HR/interview apps with automated attendance logs.", deliverables: ["LMS & telehealth SDK embed", "Automated attendance reports", "24/7 Dhaka SLA support"] },
+      { title: "Large-Scale Townhalls & RTMP Live Streaming", text: "Broadcast all-hands meetings, AGMs, and training webinars to 1,000+ view-only participants with moderated Q&A and low-latency HLS/RTMP restreaming.", deliverables: ["1,000+ viewer townhall mode", "Moderated Q&A & hand-raise", "RTMP / HLS broadcast bridge"] },
+      { title: "AI Meeting Transcription & Action-Item Summaries", text: "Generate searchable post-meeting transcripts, speaker diarization, and structured action-item summaries stored securely on your own servers.", deliverables: ["Automated meeting transcripts", "Speaker-labeled summaries", "Private-cloud AI indexing"] },
+      { title: "Virtual Classrooms, Telehealth & Portal Embedding", text: "Embed live video sessions directly into university LMS platforms (Moodle, Canvas, Suffix LMS), hospital telehealth portals, or corporate HR/interview apps with automated attendance logs.", deliverables: ["LMS & telehealth SDK embed", "Automated attendance reports", "24/7 SLA support"] },
     ],
     questions: [
       { q: "Why choose Suffix Video Conferencing over public Zoom or Microsoft Teams in Bangladesh?", a: "Public platforms bill recurring USD per-seat fees and route confidential audio/video and recordings through overseas clouds. Suffix Video Conferencing runs on your own private cloud or BDIX data center in BDT—delivering lower domestic latency, 100% data residency, zero app installs for guests, and complete control over recordings and user access." },
@@ -497,7 +537,7 @@ export const serviceDetails: Service[] = [
   },
   {
     slug: "learning-management", name: "Learning Management System (LMS)", icon: "monitor", kind: "software", tone: "lavender",
-    headline: ["DRM-Protected Courses.", "Measurable Learning ROI."],
+    headline: ["DRM-Protected Courses,", "Measurable Learning ROI"],
     summary: "Custom enterprise LMS, corporate training, and EdTech e-learning platform development in Bangladesh—featuring SCORM/xAPI compliance, Widevine/FairPlay anti-piracy DRM, Bangla MCQ exam proctoring, bKash/SSLCommerz enrollment, and embedded live classes.",
     introduction: "Learning Management System (LMS) Solutions by Suffix IT Limited empowers corporations, banks, RMG groups, universities, and EdTech academies across Bangladesh to deliver structured training and monetized courses at scale. Whether deploying an enterprise SCORM/xAPI corporate academy synced with Rupantar HCM or a high-concurrency EdTech platform with Widevine/FairPlay video DRM, dynamic watermarking, Bangla/math MCQ exam proctoring, bKash/Nagad instant checkout, and embedded WebRTC live classes, we engineer fast 4G-friendly learning ecosystems with 100% ownership.",
     outcome: "Zero Telegram video piracy, automated compliance training audits, and frictionless mobile learning across 64 districts.",
@@ -509,9 +549,11 @@ export const serviceDetails: Service[] = [
     ],
     capabilities: [
       { title: "Corporate Onboarding, SCORM/xAPI & Compliance LMS", text: "Map multi-branch company hierarchies (Division → Department → Role), assign mandatory ISO/safety/banking modules, track completion rates, and issue QR-verifiable certificates.", deliverables: ["SCORM & xAPI course player", "HRIS / Rupantar HCM sync", "Audit-ready training logs"] },
-      { title: "Anti-Piracy Video DRM & Low-Bandwidth Streaming", text: "Protect paid lectures from IDM downloaders and Telegram leaks using Google Widevine/Apple FairPlay DRM, mobile screen-capture blocks, dynamic phone/ID watermarks, and adaptive 4G HLS bitrates.", deliverables: ["Widevine & FairPlay DRM", "Dynamic user watermarking", "Adaptive 4G/offline mobile"] },
-      { title: "Bangla/Math MCQ Exams, Proctoring & Merit Lists", text: "Run concurrent high-stakes admission, BCS, or certification exams with Bangla Unicode, LaTeX math symbols, negative marking, randomized banks, webcam/tab-switch proctoring, and instant merit rankings.", deliverables: ["Timed Bangla/LaTeX exams", "Webcam & tab proctoring", "Auto merit & analytics"] },
-      { title: "Live WebRTC Classes, Moodle & bKash Monetization", text: "Embed zero-download Suffix Video Conferencing or Zoom live classes alongside automated bKash, Nagad, and SSLCommerz subscription checkouts—or customize and harden enterprise Moodle instances.", deliverables: ["Embedded live classes", "bKash / SSLCommerz checkout", "Custom or Moodle enterprise"] },
+      { title: "Anti-Piracy Video DRM & Low-Bandwidth Streaming", text: "Protect paid lectures from IDM downloaders and unauthorized leaks using Google Widevine/Apple FairPlay DRM, mobile screen-capture blocks, dynamic phone/ID watermarks, and adaptive 4G HLS bitrates.", deliverables: ["Widevine & FairPlay DRM", "Dynamic user watermarking", "Adaptive 4G/offline mobile"] },
+      { title: "Multilingual & LaTeX MCQ Exams, Proctoring & Merit Lists", text: "Run concurrent high-stakes admission or certification exams with Unicode, LaTeX math symbols, negative marking, randomized banks, webcam/tab-switch proctoring, and instant merit rankings.", deliverables: ["Timed LaTeX & rich exams", "Webcam & tab proctoring", "Auto merit & analytics"] },
+      { title: "Skill Matrices, Competency Paths & Micro-Credentials", text: "Build role-based learning paths, prerequisite trees, and automated renewal reminders for technical certifications and annual compliance recertification.", deliverables: ["Role competency matrices", "Prerequisite learning paths", "Expiry & renewal alerts"] },
+      { title: "Cohort Analytics, Dropout Risk & Instructor Dashboards", text: "Monitor video watch-time heatmaps, quiz difficulty indices, and early-warning engagement drops across cohorts with exportable accreditation reports.", deliverables: ["Watch-time & quiz analytics", "At-risk learner alerts", "Accreditation-ready exports"] },
+      { title: "Live WebRTC Classes, Moodle & Payment Monetization", text: "Embed zero-download Suffix Video Conferencing or Zoom live classes alongside automated bKash, Nagad, SSLCommerz, and Stripe subscription checkouts—or customize enterprise Moodle instances.", deliverables: ["Embedded live classes", "Multi-gateway checkout", "Custom or Moodle enterprise"] },
     ],
     questions: [
       { q: "Who uses Suffix IT's Learning Management System (LMS) in Bangladesh?", a: "We build and deploy LMS platforms for corporate HR & bank training academies, RMG compliance and safety programs, universities and colleges, and commercial EdTech/coaching brands scaling across all 64 districts." },
@@ -525,7 +567,7 @@ export const serviceDetails: Service[] = [
   },
   {
     slug: "hospital-management", name: "Hospital Management System (HMS)", icon: "building-2", kind: "software", tone: "blue",
-    headline: ["One Patient Record.", "Zero Billing Leakage."],
+    headline: ["One Patient Record,", "Zero Billing Leakage"],
     summary: "End-to-end Hospital Management Software (HMS / HIS) and Diagnostic Center ERP in Bangladesh—unifying OPD/IPD admissions, HL7/ASTM pathology analyzer interfacing, PACS/DICOM radiology, pharmacy FEFO expiry, doctor referral commissions, and hybrid cloud/local uptime.",
     introduction: "Hospital Management System (HMS) by Suffix IT Limited connects every clinical, diagnostic, and financial department of private hospitals, clinics, and diagnostic centers across Bangladesh on one unified patient record. From keyboard-fast morning OPD queues and consolidated IPD cabin/OT billing to direct Sysmex/Mindray/Roche lab analyzer interfacing (ASTM/HL7), PACS/DICOM imaging, FEFO pharmacy inventory, automated doctor referral commission ledgers, and hybrid local-plus-cloud resilience, we eliminate duplicate data entry and revenue leakage.",
     outcome: "Faster morning patient flow, zero manual lab transcription errors, and 100% reconciled IPD and pharmacy revenue.",
@@ -537,8 +579,10 @@ export const serviceDetails: Service[] = [
     ],
     capabilities: [
       { title: "OPD Appointments, IPD Admissions & EMR", text: "Manage keyboard-fast patient registration, doctor chamber tokens, cabin/ward/ICU bed maps, nursing notes, digital prescriptions, and structured discharge summaries on one EMR.", deliverables: ["Single-ID patient EMR", "OPD token & chamber queue", "IPD bed, OT & discharge flow"] },
-      { title: "Pathology LIS, Analyzer Interfacing & PACS", text: "Print sample barcodes, pull hematology/biochemistry readings directly from Sysmex, Mindray, Roche, or Erba analyzers into technician verify queues, and link DICOM X-ray/MRI/CT reports.", deliverables: ["ASTM/HL7 Lab Bridge sync", "Barcode sample & SMS alerts", "PACS / DICOM report portal"] },
-      { title: "Unified IPD Billing, bKash & Referral Commissions", text: "Aggregate cabin rent, OT consumables, nursing, pharmacy, and lab charges dynamically onto one IPD bill with advance-deposit alerts, bKash/card checkout, and transparent doctor referral (PC) ledgers.", deliverables: ["Itemized IPD & due billing", "Automated doctor PC ledger", "Rupantar ERP GL accounting"] },
+      { title: "Pathology LIS, Analyzer Interfacing & PACS", text: "Print sample barcodes, pull hematology/biochemistry readings directly from lab analyzers into technician verify queues, and link DICOM X-ray/MRI/CT reports.", deliverables: ["ASTM/HL7 Lab Bridge sync", "Barcode sample & SMS alerts", "PACS / DICOM report portal"] },
+      { title: "Unified IPD Billing, MFS & Referral Commissions", text: "Aggregate cabin rent, OT consumables, nursing, pharmacy, and lab charges dynamically onto one IPD bill with advance-deposit alerts, MFS/card checkout, and transparent doctor referral ledgers.", deliverables: ["Itemized IPD & due billing", "Automated doctor PC ledger", "Rupantar ERP GL accounting"] },
+      { title: "OT Scheduling, Anesthesia & CSSD Tracking", text: "Coordinate operation-theater slots, surgeon/anesthetist rosters, surgical consumable kits, and CSSD sterilization cycles with zero double-bookings.", deliverables: ["OT slot & roster planner", "Surgical kit consumption", "CSSD sterilization logs"] },
+      { title: "Patient Portal, Telemedicine & QR Lab Reports", text: "Let patients book appointments online, join embedded video consults, and download QR-verified lab reports and prescriptions from their phones.", deliverables: ["QR-verified lab reports", "Online booking & telehealth", "Automated SMS/WhatsApp alerts"] },
       { title: "In-House Pharmacy POS, FEFO Expiry & Hybrid Sync", text: "Track strip-to-box medicine units, flag 3–6 month short-expiry batches early, deduct stock live from OPD/IPD prescriptions, and keep counters running locally during internet hiccups.", deliverables: ["FEFO expiry & batch alerts", "Strip/box POS inventory", "Hybrid local + cloud sync"] },
     ],
     questions: [
@@ -553,7 +597,7 @@ export const serviceDetails: Service[] = [
   },
   {
     slug: "power-cooling", name: "Infrastructure Power & Cooling", icon: "settings", kind: "cloud", tone: "mint",
-    headline: ["N+1 Precision Cooling.", "Uninterrupted Clean Power."],
+    headline: ["N+1 Precision Cooling,", "Uninterrupted Clean Power"],
     summary: "Turnkey data center and server room power, Precision Air Conditioning (PAC), N+1 Online UPS (Vertiv/APC), intelligent PDUs, FM-200 fire suppression, and 24/7 environmental monitoring in Bangladesh.",
     introduction: "Infrastructure Power & Cooling by Suffix IT Limited protects mission-critical server rooms, banks, telecom hubs, and data centers in Bangladesh against Dhaka's extreme 80%+ monsoon humidity, dust, voltage spikes, and load shedding. Moving facilities beyond failure-prone domestic split ACs, we engineer ASHRAE-compliant Vertiv/APC Precision Air Conditioning (PAC), N+1/2N double-conversion Online UPS with climate-controlled VRLA/Li-ion battery banks, metered PDUs, FM-200 clean-agent fire suppression, and 24/7 IoT thermal/leak telemetry.",
     outcome: "Zero thermal throttling, zero condensation short-circuits, and tested N+1 power failover year-round.",
@@ -567,7 +611,9 @@ export const serviceDetails: Service[] = [
       { title: "Precision Air Conditioning (PAC) & Airflow Design", text: "Calculate exact kW/BTU heat loads and deploy 24/7 continuous-duty Vertiv Liebert / APC Uniflair PAC or In-Row cooling with G4/F7 dust filtration, humidity regulation, and vapor-barrier room sealing.", deliverables: ["kW / BTU thermal sizing", "N+1 PAC / In-Row setup", "Hot/cold aisle & RH control"] },
       { title: "N+1 / 2N Online UPS, Intelligent PDUs & Earthing", text: "Engineer pure-sine-wave double-conversion Online UPS systems, isolated clean earthing, metered/switched rack PDUs, ATS/generator sync, and temperature-controlled battery banks.", deliverables: ["N+1 / 2N UPS architecture", "Metered PDUs & clean ground", "Load-bank failover tests"] },
       { title: "Raised Flooring, FM-200 / Novec 1230 & Leak Detection", text: "Build complete data-center white space featuring anti-static raised flooring, cable trays, NFPA-compliant clean-agent FM-200 / Novec 1230 fire suppression, and under-floor water-leak detection ropes.", deliverables: ["Anti-static raised floor", "FM-200 / Novec 1230 system", "Under-floor leak sensors"] },
-      { title: "24/7 Environmental IoT Telemetry & Preventive AMC", text: "Monitor rack hot-spots, RH%, UPS battery internal impedance, and breaker trips 24/7 via SNMP/Modbus SMS alerts—backed by quarterly load-bank drills and Dhaka AMC engineers.", deliverables: ["Live rack & UPS telemetry", "Quarterly battery/PAC AMC", "24/7 emergency Dhaka SLA"] },
+      { title: "Hot/Cold Aisle Containment & Thermal Balancing", text: "Eliminate bypass airflow and rack hot-spots with rigid aisle containment doors, blanking panels, and CFD-verified perforated floor tile placement.", deliverables: ["Aisle containment setup", "Rack blanking & sealing", "Thermal imaging balance"] },
+      { title: "Biometric Access Control & Rack-Level CCTV", text: "Secure physical server rooms with dual-factor biometric/RFID mantraps, cabinet-door magnetic contacts, and motion-triggered IP surveillance.", deliverables: ["Biometric rack access", "Cabinet door sensors", "24/7 NVR audit logs"] },
+      { title: "24/7 Environmental IoT Telemetry & Preventive AMC", text: "Monitor rack hot-spots, RH%, UPS battery internal impedance, and breaker trips 24/7 via SNMP/Modbus SMS alerts—backed by quarterly load-bank drills and on-site AMC engineers.", deliverables: ["Live rack & UPS telemetry", "Quarterly battery/PAC AMC", "24/7 emergency SLA"] },
     ],
     questions: [
       { q: "Why do regular split 'Comfort ACs' keep failing or causing water damage in Bangladesh server rooms?", a: "Domestic split ACs are built for 8–10 hour human cooling, waste 35% capacity dehumidifying, and burn out compressors under 24/7 load. In Dhaka's 80%+ humidity, they cause either ESD static shock (< 40% RH) or dew-point condensation dripping onto live servers and PDUs. Precision Air Conditioners (PAC) maintain SHR > 0.90 dry cooling and strict 45–55% RH year-round." },

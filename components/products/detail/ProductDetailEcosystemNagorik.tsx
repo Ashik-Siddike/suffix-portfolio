@@ -28,7 +28,7 @@ export default function ProductDetailEcosystemNagorik({
   const hrItems = [
     {
       title: "Biometric Attendance & Shift Rostering",
-      desc: "Direct TCP/IP sync with ZKTeco devices, late-in and early-out auto penalties, and multi-shift factory rotations.",
+      desc: "Direct TCP/IP sync with biometric devices, late-in and early-out auto penalties, and multi-shift factory rotations.",
     },
     {
       title: "Configurable Salary Components",

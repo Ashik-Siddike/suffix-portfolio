@@ -8,7 +8,8 @@ import { getServiceMedia } from "@/components/services/serviceDataMap";
 // Nagorik-style Service Detail Components matching reference layout
 import ServiceDetailHeroNagorik from "@/components/services/detail/ServiceDetailHeroNagorik";
 import ServiceDetailAboutNagorik from "@/components/services/detail/ServiceDetailAboutNagorik";
-import ServiceDetailTalentMatrixNagorik from "@/components/services/detail/ServiceDetailTalentMatrixNagorik";
+import ServiceCapabilitiesWorkbench from "@/components/services/detail/ServiceCapabilitiesWorkbench";
+// import ServiceDetailTalentMatrixNagorik from "@/components/services/detail/ServiceDetailTalentMatrixNagorik";
 import ServiceDetailWhyChooseNagorik from "@/components/services/detail/ServiceDetailWhyChooseNagorik";
 import ServiceDetailTestimonialsNagorik from "@/components/services/detail/ServiceDetailTestimonialsNagorik";
 import Tech from "@/components/sections/Tech";
@@ -154,11 +155,14 @@ export default async function ServiceDetailPage({
         aboutCard={profile.aboutCard}
       />
 
-      {/* 3. TALENT & CAPABILITY MATRIX: Interactive role selector + dynamic tech stack preview card */}
-      <ServiceDetailTalentMatrixNagorik
+      {/* 2B. CAPABILITIES & DELIVERABLES WORKBENCH (Sticky Preview + Hover Expand) */}
+      <ServiceCapabilitiesWorkbench service={service} mediaConfig={mediaConfig} />
+
+      {/* 3. TALENT & CAPABILITY MATRIX: Commented out as requested */}
+      {/* <ServiceDetailTalentMatrixNagorik
         service={service}
         customRoles={profile.talentRoles}
-      />
+      /> */}
 
       {/* 4. WHY CHOOSE SUFFIX IT: 6 glowing cards in Suffix IT theme palette */}
       <ServiceDetailWhyChooseNagorik

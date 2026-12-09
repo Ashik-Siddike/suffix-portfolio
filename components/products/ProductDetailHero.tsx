@@ -174,7 +174,7 @@ export default function ProductDetailHero({
                   <div className="flex items-center gap-1.5">
                     <span className="size-2 rounded-full bg-emerald-500 animate-ping" />
                     <span className="text-[10px] font-bold uppercase tracking-wider text-emerald-700">
-                      ZKTeco Sync
+                      Biometric Sync
                     </span>
                   </div>
                   <div className="text-xs font-extrabold text-[#062033]">

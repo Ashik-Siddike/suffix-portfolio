@@ -37,7 +37,7 @@ export default function ProductDetailFAQNagorik({
     },
     {
       q: "Does this integrate with our biometric timeclocks and electronic bank portals?",
-      a: "Absolutely. We support native TCP/IP direct sync with ZKTeco, Realtime, Virdi, and RFID devices. For payroll disbursement, our automated engine generates standardized electronic bank advice files compatible with major commercial and international banking portals.",
+      a: "Absolutely. We support native TCP/IP direct sync with biometric and RFID devices. For payroll disbursement, our automated engine generates standardized electronic bank advice files compatible with major commercial and international banking portals.",
     },
     {
       q: "How are statutory taxes and Provident Fund (PF) regulations maintained?",
@@ -73,10 +73,7 @@ export default function ProductDetailFAQNagorik({
           transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
           className="mb-8 sm:mb-10"
         >
-          <div className="inline-flex items-center gap-2 rounded-full bg-slate-200/60 px-3.5 py-1 text-xs font-semibold text-slate-700 mb-3">
-            <HelpCircle size={14} className="text-[#0072bc]" />
-            <span>Got Questions?</span>
-          </div>
+
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black text-[#0f172a] tracking-tight">
             Frequently Asked Questions
           </h2>
@@ -192,11 +189,10 @@ export default function ProductDetailFAQNagorik({
                     delay: idx * 0.06,
                     ease: [0.16, 1, 0.3, 1],
                   }}
-                  className={`rounded-2xl border transition-all duration-200 overflow-hidden ${
-                    isOpen
+                  className={`rounded-2xl border transition-all duration-200 overflow-hidden ${isOpen
                       ? "border-[#0072bc]/40 bg-sky-50/30 shadow-sm"
                       : "border-slate-200/80 bg-white/80 hover:border-slate-300 hover:bg-white"
-                  }`}
+                    }`}
                 >
                   <button
                     type="button"
@@ -208,11 +204,10 @@ export default function ProductDetailFAQNagorik({
                       {item.q}
                     </span>
                     <span
-                      className={`flex size-8 shrink-0 items-center justify-center rounded-full transition-colors ${
-                        isOpen
+                      className={`flex size-8 shrink-0 items-center justify-center rounded-full transition-colors ${isOpen
                           ? "bg-[#0072bc] text-white shadow-sm shadow-[#0072bc]/25"
                           : "bg-slate-100 text-slate-600 hover:bg-sky-50 hover:text-[#0072bc]"
-                      }`}
+                        }`}
                     >
                       {isOpen ? <Minus size={16} /> : <Plus size={16} />}
                     </span>

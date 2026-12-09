@@ -23,7 +23,7 @@
 //     {
 //       icon: Cpu,
 //       title: "Direct Hardware Interfacing",
-//       lead: "Native TCP/IP and serial device drivers for ZKTeco biometric timeclocks, ESC/POS thermal printers, and barcode scanners.",
+//       lead: "Native TCP/IP and serial device drivers for Biometric Timeclocks, ESC/POS thermal printers, and barcode scanners.",
 //       tech: "Sub-50ms Hardware Drivers",
 //     },
 //     {

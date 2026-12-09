@@ -101,7 +101,7 @@ export default function ServiceDetailFinalCTANagorik({
             >
               <div className="relative mx-auto aspect-[4/3] w-full max-w-[500px] overflow-hidden rounded-[24px] border border-slate-200 bg-slate-100 shadow-xl">
                 <Image
-                  src="/assets/services/service-dedicated-teams-collaboration.jpg"
+                  src="/assets/services/v2/software-engineering-studio-desk-77b403b8.jpg"
                   alt="Suffix IT Team Collaboration"
                   fill
                   className="object-cover"

@@ -300,11 +300,6 @@ export default function ServiceDetailWhyChooseNagorik({
           transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
           className="trans-why-header mb-16 text-center max-w-2xl mx-auto"
         >
-          <div className="inline-flex items-center gap-1.5 rounded-full border border-sky-200 bg-white px-3.5 py-1 text-xs font-bold text-[#0072bc] mb-3 shadow-xs">
-            <Sparkles size={12} className="text-[#0072bc]" />
-            <span>Enterprise Scale &amp; Performance</span>
-          </div>
-
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black text-[#0f172a] tracking-tight">
             Why Leading Brands Choose Suffix IT
           </h2>

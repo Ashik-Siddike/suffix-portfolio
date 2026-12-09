@@ -76,7 +76,7 @@ export default function ProductDetailFinalCTANagorik({
                 </div>
                 <div className="flex items-center gap-2.5 text-sm font-semibold text-slate-700">
                   <CheckCircle2 size={16} className="text-emerald-500 shrink-0" />
-                  <span>Direct ZKTeco biometric sync &amp; electronic bank advice</span>
+                  <span>Direct Biometric Attendance sync &amp; electronic bank advice</span>
                 </div>
                 <div className="flex items-center gap-2.5 text-sm font-semibold text-slate-700">
                   <CheckCircle2 size={16} className="text-emerald-500 shrink-0" />
@@ -117,7 +117,7 @@ export default function ProductDetailFinalCTANagorik({
                 className="relative mx-auto aspect-[4/3] w-full max-w-[500px] overflow-hidden rounded-[26px] border border-slate-200 bg-slate-100 shadow-2xl will-change-transform group"
               >
                 <Image
-                  src="/assets/services/service-dedicated-teams-collaboration.jpg"
+                  src="/assets/services/v2/software-engineering-studio-desk-77b403b8.jpg"
                   alt="Suffix IT Team Collaboration"
                   fill
                   className="object-cover transition-transform duration-700 group-hover:scale-105"

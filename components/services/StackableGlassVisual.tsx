@@ -107,16 +107,6 @@ export default function StackableGlassVisual({
       style={{ perspective: "1400px" }}
     >
       <style jsx>{`
-        /* Authentic Liquid Glass Beveled Border */
-        .liquid-glass-card {
-          width: 214.83px;
-          height: 320px;
-          border-radius: 55px;
-          position: absolute;
-          transform-style: preserve-3d;
-          transition: box-shadow 0.25s ease;
-        }
-
         /* Ambient subtle zero-G float drift */
         @keyframes subtleDrift {
           0%, 100% { transform: translateY(0px) rotate(0deg); }
@@ -159,7 +149,7 @@ export default function StackableGlassVisual({
             Logo Opacity: 0.12 (Deepest, Lowest Opacity - Ethereal Core Watermark)
            ───────────────────────────────────────────────────────────── */}
         <div
-          className="liquid-glass-card overflow-hidden flex items-center justify-center"
+          className="absolute w-[214.83px] h-[320px] rounded-[55px] [transform-style:preserve-3d] transition-shadow duration-250 overflow-hidden flex items-center justify-center"
           style={{
             zIndex: 1,
             transform: `translate3d(
@@ -224,7 +214,7 @@ export default function StackableGlassVisual({
             Full-Card Specular Reflection Across Entire Surface
            ───────────────────────────────────────────────────────────── */}
         <div
-          className="liquid-glass-card overflow-hidden flex items-center justify-center"
+          className="absolute w-[214.83px] h-[320px] rounded-[55px] [transform-style:preserve-3d] transition-shadow duration-250 overflow-hidden flex items-center justify-center"
           style={{
             zIndex: 2,
             transform: `translate3d(
@@ -310,7 +300,7 @@ export default function StackableGlassVisual({
             Full-Card Specular Reflection Beam Across the Surface
            ───────────────────────────────────────────────────────────── */}
         <div
-          className="liquid-glass-card overflow-hidden flex items-center justify-center"
+          className="absolute w-[214.83px] h-[320px] rounded-[55px] [transform-style:preserve-3d] transition-shadow duration-250 overflow-hidden flex items-center justify-center"
           style={{
             zIndex: 3,
             transform: `translate3d(
@@ -396,7 +386,7 @@ export default function StackableGlassVisual({
             FULL-CARD SPECULAR LIGHT SWEEP ACROSS ENTIRE SURFACE
            ───────────────────────────────────────────────────────────── */}
         <div
-          className="liquid-glass-card overflow-hidden flex items-center justify-center"
+          className="absolute w-[214.83px] h-[320px] rounded-[55px] [transform-style:preserve-3d] transition-shadow duration-250 overflow-hidden flex items-center justify-center"
           style={{
             zIndex: 4,
             transform: `translate3d(

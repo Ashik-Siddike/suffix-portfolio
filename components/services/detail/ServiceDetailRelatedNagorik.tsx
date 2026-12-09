@@ -24,10 +24,6 @@ export default function ServiceDetailRelatedNagorik({
           className="trans-related-header mb-14 flex flex-wrap items-end justify-between gap-6"
         >
           <div>
-            <div className="inline-flex items-center gap-1.5 rounded-full border border-sky-200 bg-sky-50 px-3.5 py-1 text-xs font-bold text-[#0072bc] mb-3">
-              <Sparkles size={12} className="text-[#0072bc]" />
-              <span>Integrated Practices</span>
-            </div>
             <h2 className="text-3xl sm:text-4xl font-black text-[#0f172a] tracking-tight">
               Expertise That Connects
             </h2>

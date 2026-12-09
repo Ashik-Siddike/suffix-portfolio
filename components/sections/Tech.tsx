@@ -151,11 +151,22 @@ const techCategories: TechCategory[] = [
         detail: "Enterprise portals & CRM engines",
         usedIn: "ERP · CRM",
         icon: (
-          <img
-            src="/assets/Tech-we-use/Laravel-Logo.wine.png"
-            alt="Laravel"
-            className="w-9 h-9 object-contain"
-          />
+          <svg
+            viewBox="0 0 24 24"
+            className="w-5 h-5"
+            fill="none"
+            stroke="#FF2D20"
+            strokeWidth="1.6"
+            strokeLinecap="round"
+            strokeLinejoin="round"
+            aria-hidden="true"
+          >
+            <path d="M4 6.5l4-2.2 4 2.2v4.6l4-2.2 4 2.2v4.6l-4 2.2-4-2.2-4 2.2-4-2.2V6.5z" />
+            <path d="M4 6.5l4 2.2 4-2.2" />
+            <path d="M8 8.7v4.6" />
+            <path d="M12 11.1l4 2.2 4-2.2" />
+            <path d="M16 13.3v4.6" />
+          </svg>
         ),
       },
       {

@@ -7,13 +7,6 @@ import { motion } from "motion/react";
 import {
   ArrowUpRight,
   Sparkles,
-  CheckCircle2,
-  ShieldCheck,
-  Activity,
-  Users,
-  ChevronRight,
-  Zap,
-  Lock,
 } from "lucide-react";
 import type { Service } from "@/lib/services";
 import type { ServiceMediaConfig } from "../serviceDataMap";
@@ -128,25 +121,9 @@ export default function ServiceDetailHeroNagorik({
 
             <div className="order-3 lg:order-none">
               {/* Authoritative Subtitle */}
-              <p className="mt-1 sm:mt-2 mb-3 max-w-[490px] text-xs sm:text-[13.5px] leading-relaxed text-[#334155] font-normal">
+              <p className="mt-1 sm:mt-2 mb-5 max-w-[490px] text-xs sm:text-[13.5px] leading-relaxed text-[#334155] font-normal">
                 {service.summary} Engineered by senior specialists with guaranteed enterprise SLAs and 100% intellectual property ownership.
               </p>
-
-              {/* Tech Stack Tag Cloud */}
-              <div className="mb-4 flex flex-wrap gap-1.5 max-w-[490px]">
-                {(mediaConfig.techStack?.length
-                  ? mediaConfig.techStack
-                  : ["TypeScript", "Next.js", "Node.js", "PostgreSQL", "Docker", "AWS"]
-                ).map((tech) => (
-                  <span
-                    key={tech}
-                    className="inline-flex items-center gap-1.5 rounded-lg border border-sky-100 bg-white/80 px-2 py-0.5 text-[11px] font-semibold text-slate-700 shadow-2xs backdrop-blur-xs"
-                  >
-                    <span className="size-1 rounded-full bg-[#0072bc]" />
-                    <span>{tech}</span>
-                  </span>
-                ))}
-              </div>
 
               {/* Dual Action Buttons (Zero Yellow - 100% Royal Blue Luxury) */}
               <div className="flex flex-wrap items-center gap-2.5">
@@ -171,22 +148,6 @@ export default function ServiceDetailHeroNagorik({
                   />
                   <span>Explore Architecture</span>
                 </a>
-              </div>
-
-              {/* Key Trust Indicators Bar */}
-              <div className="mt-3.5 flex flex-wrap items-center gap-4 text-[11px] font-semibold text-slate-600 pt-2.5 border-t border-slate-200/70">
-                <div className="flex items-center gap-1.5">
-                  <CheckCircle2 size={13} className="text-emerald-500 shrink-0" />
-                  <span>Senior Full-Stack Engineers</span>
-                </div>
-                <div className="flex items-center gap-1.5">
-                  <ShieldCheck size={13} className="text-[#0072bc] shrink-0" />
-                  <span>Enterprise SLA</span>
-                </div>
-                <div className="flex items-center gap-1.5">
-                  <span className="size-1.5 rounded-full bg-emerald-500 animate-pulse shrink-0" />
-                  <span>100% Code IP Rights</span>
-                </div>
               </div>
             </div>
           </motion.div>
@@ -309,84 +270,6 @@ export default function ServiceDetailHeroNagorik({
                         <ArrowUpRight className="size-4 text-white transition-transform duration-300 group-hover/disc:-translate-y-0.5 group-hover/disc:translate-x-0.5" />
                       </Link>
                     </div>
-                  </div>
-                </div>
-
-                {/* ─── BENTO CARD 2: REAL-TIME PIPELINE & LATENCY ─── */}
-                <div className="relative overflow-hidden rounded-[18px] p-3 bg-white/70 backdrop-blur-xl border border-white/85 shadow-[inset_1px_1px_4px_rgba(255,255,255,0.8),0_10px_25px_rgba(0,114,188,0.06)] hover:bg-white/90 hover:border-white transition-all group/bento">
-                  <div className="flex items-center justify-between pb-1 border-b border-slate-100">
-                    <div className="flex items-center gap-1.5">
-                      <div className="size-5 rounded-md bg-[#0072bc]/10 flex items-center justify-center">
-                        <Activity size={12} className="text-[#0072bc]" />
-                      </div>
-                      <span className="text-[9px] font-bold uppercase tracking-wider text-slate-500">
-                        Pipeline
-                      </span>
-                    </div>
-                    <span className="size-1.5 rounded-full bg-emerald-500 animate-pulse" />
-                  </div>
-                  <div className="mt-2">
-                    <div className="text-base sm:text-lg font-black text-[#0f172a] tracking-tight">
-                      {mediaConfig.metrics?.[0]?.value || "< 15ms"}
-                    </div>
-                    <div className="text-[10.5px] font-bold text-[#0072bc] mt-0.5">
-                      {mediaConfig.metrics?.[0]?.label || "Query Latency"}
-                    </div>
-                    <p className="mt-0.5 text-[9.5px] text-slate-500 leading-tight">
-                      {mediaConfig.metrics?.[0]?.sublabel || "Sub-second execution"}
-                    </p>
-                  </div>
-                </div>
-
-                {/* ─── BENTO CARD 3: SECURITY & COMPLIANCE FORTRESS ─── */}
-                <div className="relative overflow-hidden rounded-[18px] p-3 bg-white/70 backdrop-blur-xl border border-white/85 shadow-[inset_1px_1px_4px_rgba(255,255,255,0.8),0_10px_25px_rgba(0,114,188,0.06)] hover:bg-white/90 hover:border-white transition-all group/bento">
-                  <div className="flex items-center justify-between pb-1 border-b border-slate-100">
-                    <div className="flex items-center gap-1.5">
-                      <div className="size-5 rounded-md bg-emerald-500/10 flex items-center justify-center">
-                        <ShieldCheck size={12} className="text-emerald-600" />
-                      </div>
-                      <span className="text-[9px] font-bold uppercase tracking-wider text-slate-500">
-                        Security
-                      </span>
-                    </div>
-                    <Lock size={10} className="text-emerald-600" />
-                  </div>
-                  <div className="mt-2">
-                    <div className="text-base sm:text-lg font-black text-[#0f172a] tracking-tight">
-                      {mediaConfig.metrics?.[1]?.value || "99.99%"}
-                    </div>
-                    <div className="text-[10.5px] font-bold text-emerald-700 mt-0.5">
-                      {mediaConfig.metrics?.[1]?.label || "Enterprise SLA"}
-                    </div>
-                    <p className="mt-0.5 text-[9.5px] text-slate-500 leading-tight">
-                      {mediaConfig.metrics?.[1]?.sublabel || "ISO 27001 Standards"}
-                    </p>
-                  </div>
-                </div>
-
-                {/* ─── BENTO CARD 4: DEDICATED SQUAD VELOCITY ─── */}
-                <div className="relative overflow-hidden rounded-[18px] p-3 bg-white/70 backdrop-blur-xl border border-white/85 shadow-[inset_1px_1px_4px_rgba(255,255,255,0.8),0_10px_25px_rgba(0,114,188,0.06)] hover:bg-white/90 hover:border-white transition-all group/bento">
-                  <div className="flex items-center justify-between pb-1 border-b border-slate-100">
-                    <div className="flex items-center gap-1.5">
-                      <div className="size-5 rounded-md bg-sky-500/10 flex items-center justify-center">
-                        <Users size={12} className="text-sky-600" />
-                      </div>
-                      <span className="text-[9px] font-bold uppercase tracking-wider text-slate-500">
-                        Squad
-                      </span>
-                    </div>
-                    <Zap size={10} className="text-sky-500" />
-                  </div>
-                  <div className="mt-2">
-                    <div className="text-base sm:text-lg font-black text-[#0f172a] tracking-tight">
-                      {mediaConfig.metrics?.[3]?.value || "100%"}
-                    </div>
-                    <div className="text-[10.5px] font-bold text-sky-700 mt-0.5">
-                      {mediaConfig.metrics?.[3]?.label || "Code IP Rights"}
-                    </div>
-                    <p className="mt-0.5 text-[9.5px] text-slate-500 leading-tight">
-                      {mediaConfig.metrics?.[3]?.sublabel || "Zero lock-in & full Git"}
-                    </p>
                   </div>
                 </div>
               </div>

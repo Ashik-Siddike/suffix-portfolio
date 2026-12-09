@@ -24,7 +24,7 @@ interface ProductDetailHeroProps {
   mediaConfig: ProductMediaConfig;
 }
 
-const getHeadlineTagline = (slug: string) => {
+export const getHeadlineTagline = (slug: string) => {
   if (slug.includes("payroll")) {
     return {
       accent: "Audit-Ready Payroll, NBR Tax & BEFTN.",
@@ -37,10 +37,10 @@ const getHeadlineTagline = (slug: string) => {
   if (slug.includes("hcm")) {
     return {
       accent: "Zero-Error HR, Payroll & Compliance.",
-      sub: "Centralize employee records, ZKTeco biometric attendance, leave & shifts, NBR TDS tax, Provident Fund, and 1-click bank/MFS disbursement.",
+      sub: "Centralize employee records, Biometric Attendance attendance, leave & shifts, NBR TDS tax, Provident Fund, and 1-click bank/MFS disbursement.",
       statNumber: "10k+",
       statLabel: "Active Records / Run",
-      statSub: "ZKTeco, NBR Tax & Bank Advice",
+      statSub: "Biometric, NBR Tax & Bank Advice",
     };
   }
   if (slug.includes("field")) {
@@ -266,7 +266,7 @@ export default function ProductDetailHeroNagorik({
     : [
         "100% Statutory Tax Slabs Automated",
         "Electronic Bank Advice Export",
-        "ZKTeco Biometric Timeclock Sync",
+        "Biometric Timeclock Sync",
         "Immutable Audit Trail & Permissions",
       ];
 

@@ -58,7 +58,7 @@ const flagshipProducts: FlagshipProduct[] = [
       "Granular role-based permissions & audit trail",
     ],
     tone: "mint",
-    image: "/assets/products/flagship-erp.jpg",
+    image: "/assets/products/rupantar-erp/desktop-monitor-displaying-dashb-209cc0d4.jpg",
     architecture: {
       stack: "Next.js 16 + Node.js Microservices",
       throughput: "10,000+ Transactions / Sec Sub-second GL",
@@ -112,7 +112,7 @@ const flagshipProducts: FlagshipProduct[] = [
       { label: "Statutory Tax", value: "100% Auto" },
     ],
     features: [
-      "Direct ZKTeco & IP biometric timeclock hardware sync",
+      "Direct IP biometric timeclock hardware sync",
       "Configurable salary structures (Basic, Allowances, PF, Tax)",
       "Employee self-service portal for leave & payslips",
       "BEFTN / NPSB compliant automated bank advice export",

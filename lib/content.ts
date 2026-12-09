@@ -53,7 +53,7 @@ export const stats = [
     label: "Office Space",
   },
   {
-    value: 15,
+    value: 30,
     suffix: "+",
     label: "Ready-Made Products",
   },
@@ -63,7 +63,7 @@ export const stats = [
     label: "Completed Projects",
   },
   {
-    value: 50,
+    value: 100,
     suffix: "+",
     label: "Satisfied Clients",
   },

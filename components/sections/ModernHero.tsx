@@ -53,7 +53,7 @@ export default function ModernHero() {
       <div className={styles.container}>
         <div className={styles.topline}>
           <span><span className={styles.statusDot} /> Your ambition. Our engineering.</span>
-          <span className={styles.location}>Dhaka, Bangladesh <span>↗</span> Built for the world</span>
+          <span className={styles.location}>Enterprise Engineering <span>↗</span> Built for the world</span>
         </div>
 
         <div className={styles.layout}>

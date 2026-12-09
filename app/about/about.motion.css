@@ -20,3 +20,10 @@
 .animate-float-gentle {
   animation: float-gentle 5s ease-in-out infinite;
 }
+
+
+/* Justify all About page body paragraphs cleanly without stretching centered card subtitles */
+main p:not([class*="text-center"]) {
+  text-align: justify;
+  hyphens: auto;
+}

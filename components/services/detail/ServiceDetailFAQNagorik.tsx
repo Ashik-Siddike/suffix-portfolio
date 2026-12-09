@@ -24,19 +24,19 @@ export default function ServiceDetailFAQNagorik({
     service.questions && service.questions.length > 0
       ? service.questions
       : [
-          {
-            q: `What is included in Suffix IT's ${service.name} service?`,
-            a: service.summary,
-          },
-          {
-            q: "Can you integrate with our existing software and infrastructure?",
-            a: "Yes. We review your current applications, APIs, and security requirements during discovery to ensure seamless integration.",
-          },
-          {
-            q: "Who owns the source code and deliverables?",
-            a: "You retain 100% ownership of all custom source code, configurations, and documentation upon milestone sign-off.",
-          },
-        ];
+        {
+          q: `What is included in Suffix IT's ${service.name} service?`,
+          a: service.summary,
+        },
+        {
+          q: "Can you integrate with our existing software and infrastructure?",
+          a: "Yes. We review your current applications, APIs, and security requirements during discovery to ensure seamless integration.",
+        },
+        {
+          q: "Who owns the source code and deliverables?",
+          a: "You retain 100% ownership of all custom source code, configurations, and documentation upon milestone sign-off.",
+        },
+      ];
 
   return (
     <section className="sec-trans-section relative !py-8 sm:!py-10 md:!py-12 bg-[#f8fbff] border-b border-sky-100">
@@ -49,10 +49,7 @@ export default function ServiceDetailFAQNagorik({
           transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1] }}
           className="trans-faq-header mb-14"
         >
-          <div className="inline-flex items-center gap-2 rounded-full bg-white border border-sky-200 px-3.5 py-1 text-xs font-bold text-[#0072bc] mb-3 shadow-sm">
-            <HelpCircle size={14} className="text-[#0072bc]" />
-            <span>Got Questions?</span>
-          </div>
+
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black text-[#0f172a] tracking-tight">
             Frequently Asked Questions
           </h2>
@@ -167,11 +164,10 @@ export default function ServiceDetailFAQNagorik({
               return (
                 <div
                   key={idx}
-                  className={`rounded-2xl border transition-all duration-200 overflow-hidden ${
-                    isOpen
+                  className={`rounded-2xl border transition-all duration-200 overflow-hidden ${isOpen
                       ? "border-[#0072bc]/40 bg-sky-50/25 shadow-sm"
                       : "border-slate-200/80 bg-white hover:border-slate-300"
-                  }`}
+                    }`}
                 >
                   <button
                     type="button"
@@ -183,11 +179,10 @@ export default function ServiceDetailFAQNagorik({
                       {item.q}
                     </span>
                     <span
-                      className={`flex size-8 shrink-0 items-center justify-center rounded-full transition-colors ${
-                        isOpen
+                      className={`flex size-8 shrink-0 items-center justify-center rounded-full transition-colors ${isOpen
                           ? "bg-[#0072bc] text-white shadow-sm shadow-[#0072bc]/25"
                           : "bg-slate-100 text-slate-600 hover:bg-sky-50 hover:text-[#0072bc]"
-                      }`}
+                        }`}
                     >
                       {isOpen ? <Minus size={16} /> : <Plus size={16} />}
                     </span>

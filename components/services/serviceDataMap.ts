@@ -41,10 +41,10 @@ export const defaultServiceMedia: ServiceMediaConfig = {
 export const serviceMediaRegistry: Record<string, ServiceMediaConfig> = {
   "dedicated-teams": {
     heroImage: "/assets/product-service/bpo-staffing.jpeg",
-    spotlightImage: "/assets/services/service-dedicated-teams-collaboration.jpg",
+    spotlightImage: "/assets/services/v2/developer-workstation-on-slate-desk-95df207c.jpg",
     capabilityImages: [
       "/assets/services/service-dedicated-teams-hero-3d.jpg",
-      "/assets/services/service-dedicated-teams-collaboration.jpg",
+      "/assets/services/v2/software-engineering-studio-desk-77b403b8.jpg",
       "/assets/services/dedicated-team-collaboration.webp",
       "/assets/about/workspace-placeholder.jpg",
     ],
@@ -63,8 +63,8 @@ export const serviceMediaRegistry: Record<string, ServiceMediaConfig> = {
     categoryTag: "Staff Augmentation & Dedicated Squads",
   },
   "web-ecommerce": {
-    heroImage: "/assets/services/service-ecommerce-hero-3d.jpg",
-    spotlightImage: "/assets/services/service-ecommerce-conversion-architecture.jpg",
+    heroImage: "/assets/services/v2/digital-commerce-desk-with-devices-7e7c9420.jpg",
+    spotlightImage: "/assets/services/v2/digital-commerce-desk-performanc-15be819f.jpg",
     capabilityImages: [
       "/assets/services/service-ecommerce-hero-3d.jpg",
       "/assets/services/service-ecommerce-conversion-architecture.jpg",
@@ -86,8 +86,8 @@ export const serviceMediaRegistry: Record<string, ServiceMediaConfig> = {
     categoryTag: "Omnichannel Web & Commerce",
   },
   "custom-software": {
-    heroImage: "/assets/product-service/custom-software.jpeg",
-    spotlightImage: "/assets/product-service/custom-software.jpeg",
+    heroImage: "/assets/services/v2/software-engineering-studio-desk-77b403b8.jpg",
+    spotlightImage: "/assets/services/v2/developer-workstation-on-slate-desk-95df207c.jpg",
     capabilityImages: [
       "/assets/product-service/custom-software.jpeg",
       "/assets/product-service/custom-software.jpeg",
@@ -109,8 +109,8 @@ export const serviceMediaRegistry: Record<string, ServiceMediaConfig> = {
     categoryTag: "Core Enterprise Backbone",
   },
   "mobile-apps": {
-    heroImage: "/assets/product-service/android-ios-apps.jpeg",
-    spotlightImage: "/assets/product-service/android-ios-apps.jpeg",
+    heroImage: "/assets/services/v2/smartphones-and-laptop-on-desk-fe249343.jpg",
+    spotlightImage: "/assets/services/v2/ruggedized-tablet-and-smartphone-e5816694.jpg",
     capabilityImages: [
       "/assets/product-service/android-ios-apps.jpeg",
       "/assets/product-service/android-ios-apps.jpeg",
@@ -132,8 +132,8 @@ export const serviceMediaRegistry: Record<string, ServiceMediaConfig> = {
     categoryTag: "Field & Consumer Mobility",
   },
   "cloud-hosting": {
-    heroImage: "/assets/product-service/cloud-hosting.jpeg",
-    spotlightImage: "/assets/services/services-hero-cinematic.jpg",
+    heroImage: "/assets/services/v2/enterprise-data-center-corridor-8363c25d.jpg",
+    spotlightImage: "/assets/services/v2/devops-workstation-displaying-cl-fe743572.jpg",
     capabilityImages: [
       "/assets/product-service/cloud-hosting.jpeg",
       "/assets/services/services-hero-cinematic.jpg",
@@ -155,8 +155,8 @@ export const serviceMediaRegistry: Record<string, ServiceMediaConfig> = {
     categoryTag: "Cloud Architecture & Hosting",
   },
   "storage-backup": {
-    heroImage: "/assets/product-service/storage-backup.jpeg",
-    spotlightImage: "/assets/product-service/storage-backup.jpeg",
+    heroImage: "/assets/services/v2/server-storage-arrays-in-room-644699d0.jpg",
+    spotlightImage: "/assets/services/v2/it-governance-desk-with-monitors-60e1dc9c.jpg",
     capabilityImages: [
       "/assets/product-service/storage-backup.jpeg",
       "/assets/product-service/storage-backup.jpeg",
@@ -178,8 +178,8 @@ export const serviceMediaRegistry: Record<string, ServiceMediaConfig> = {
     categoryTag: "Enterprise Data Protection",
   },
   "erp-consulting": {
-    heroImage: "/assets/services/core-erp-consulting.jpg",
-    spotlightImage: "/assets/services/erp-consulting.jpg",
+    heroImage: "/assets/services/v2/boardroom-prepared-for-architect-2ac83e36.jpg",
+    spotlightImage: "/assets/services/v2/workspace-with-laptop-and-tablet-8175464d.jpg",
     capabilityImages: [
       "/assets/services/core-erp-consulting.jpg",
       "/assets/services/erp-consulting.jpg",
@@ -224,8 +224,8 @@ export const serviceMediaRegistry: Record<string, ServiceMediaConfig> = {
     categoryTag: "Cybersecurity & Infrastructure",
   },
   "iot-solutions": {
-    heroImage: "/assets/product-service/ai-iot-consulting.jpeg",
-    spotlightImage: "/assets/product-service/industrial-energy-monitoring.jpeg",
+    heroImage: "/assets/services/v2/factory-automation-control-room-df27e54d.jpg",
+    spotlightImage: "/assets/services/v2/iot-gateway-enclosure-and-laptop-cdc32120.jpg",
     capabilityImages: [
       "/assets/product-service/ai-iot-consulting.jpeg",
       "/assets/product-service/industrial-energy-monitoring.jpeg",
@@ -247,8 +247,8 @@ export const serviceMediaRegistry: Record<string, ServiceMediaConfig> = {
     categoryTag: "Smart Industrial Telemetry",
   },
   "seo": {
-    heroImage: "/assets/product-service/seo-growth.jpeg",
-    spotlightImage: "/assets/services/seo.jpg",
+    heroImage: "/assets/services/v2/desk-with-monitor-displaying-met-dd221273.jpg",
+    spotlightImage: "/assets/services/v2/digital-commerce-desk-with-devices-cf78d1fa.jpg",
     capabilityImages: [
       "/assets/product-service/seo-growth.jpeg",
       "/assets/services/seo.jpg",
@@ -317,7 +317,7 @@ export const serviceMediaRegistry: Record<string, ServiceMediaConfig> = {
   },
   "call-center-services": {
     heroImage: "/assets/core product/Modern EzyComm Agent Dashboard.png",
-    spotlightImage: "/assets/core product/Ezycomm Agent Profile Dashboard.png",
+    spotlightImage: "/assets/services/v2/ip-phone-and-headset-on-bfe6090d.jpg",
     capabilityImages: [
       "/assets/core product/Modern EzyComm Agent Dashboard.png",
       "/assets/core product/Ezycomm Agent Profile Dashboard.png",
@@ -339,7 +339,7 @@ export const serviceMediaRegistry: Record<string, ServiceMediaConfig> = {
     categoryTag: "Managed Call Center & Voice Services",
   },
   "industrial-energy-monitoring": {
-    heroImage: "/assets/product-service/industrial-energy-monitoring.jpeg",
+    heroImage: "/assets/services/v2/energy-meters-mounted-in-panel-6d17b105.jpg",
     spotlightImage: "/assets/core product/Suffix-IT-Plant-Dashboard.jpg.jpeg",
     capabilityImages: [
       "/assets/product-service/industrial-energy-monitoring.jpeg",
@@ -362,8 +362,8 @@ export const serviceMediaRegistry: Record<string, ServiceMediaConfig> = {
     categoryTag: "Industrial Energy Telemetry",
   },
   "video-conferencing": {
-    heroImage: "/assets/product-service/video-conferencing.jpeg",
-    spotlightImage: "/assets/products/video-conferencing-new.jpg",
+    heroImage: "/assets/services/v2/executive-boardroom-with-video-c-36504cc9.jpg",
+    spotlightImage: "/assets/services/v2/glass-huddle-pod-displaying-screen-33368d73.jpg",
     capabilityImages: [
       "/assets/product-service/video-conferencing.jpeg",
       "/assets/products/video-conferencing-new.jpg",
@@ -385,8 +385,8 @@ export const serviceMediaRegistry: Record<string, ServiceMediaConfig> = {
     categoryTag: "Enterprise Video Collaboration",
   },
   "bulk-sms": {
-    heroImage: "/assets/product-service/bulk-sms-web-meeting.jpeg",
-    spotlightImage: "/assets/products/bulk-sms-meeting-new.jpg",
+    heroImage: "/assets/services/v2/monitor-and-smartphone-on-desk-d1110407.jpg",
+    spotlightImage: "/assets/products/bulk-sms-meeting/smartphone-displaying-banking-ot-eec21509.jpg",
     capabilityImages: [
       "/assets/product-service/bulk-sms-web-meeting.jpeg",
       "/assets/products/bulk-sms-meeting-new.jpg",
@@ -408,8 +408,8 @@ export const serviceMediaRegistry: Record<string, ServiceMediaConfig> = {
     categoryTag: "Managed Messaging & WebRTC Services",
   },
   "hospital-management": {
-    heroImage: "/assets/colapsing-card/Hospital_workstation_displaying__20261027094755.jpg",
-    spotlightImage: "/assets/services/bento-ip-ownership.jpg",
+    heroImage: "/assets/services/v2/hospital-reception-desk-with-mon-241fcaf7.jpg",
+    spotlightImage: "/assets/services/v2/tablet-displaying-medical-record-a8442d3b.jpg",
     capabilityImages: [
       "/assets/colapsing-card/Hospital_workstation_displaying__20261027094755.jpg",
       "/assets/services/bento-ip-ownership.jpg",
@@ -431,8 +431,8 @@ export const serviceMediaRegistry: Record<string, ServiceMediaConfig> = {
     categoryTag: "Healthcare & Hospital Systems",
   },
   "learning-management": {
-    heroImage: "/assets/services/custom-software.jpg",
-    spotlightImage: "/assets/services/bento-agile-sprints.jpg",
+    heroImage: "/assets/services/v2/corporate-training-studio-desk-m-193a40ad.jpg",
+    spotlightImage: "/assets/services/v2/laptop-showing-video-lesson-modules-edd13c2b.jpg",
     capabilityImages: [
       "/assets/services/custom-software.jpg",
       "/assets/services/bento-agile-sprints.jpg",
@@ -454,8 +454,8 @@ export const serviceMediaRegistry: Record<string, ServiceMediaConfig> = {
     categoryTag: "Digital Learning & Training",
   },
   "power-cooling": {
-    heroImage: "/assets/services/storage-backup.jpg",
-    spotlightImage: "/assets/services/core-storage-backup.jpg",
+    heroImage: "/assets/services/v2/monitor-displaying-data-center-m-3830ea66.jpg",
+    spotlightImage: "/assets/services/v2/enterprise-data-center-corridor-8363c25d.jpg",
     capabilityImages: [
       "/assets/services/storage-backup.jpg",
       "/assets/services/core-storage-backup.jpg",
