@@ -164,7 +164,7 @@ export const productMediaRegistry: Record<string, ProductMediaConfig> = {
     ],
   },
   "rupantar-hcm": {
-    heroImage: "/assets/products/rupantar-hcm/rupantar-hcm-hero-enterprise.jpg",
+    heroImage: "/assets/products/rupantar-hcm/hcm-payroll-dashboard-hero.jpg",
     architectureImage: "/assets/products/rupantar-hcm/modern-corporate-lobby-and-works-65dd2514.jpg",
     version: "v4.1 Enterprise HCM",
     releaseBadge: "Full-Cycle HR & Talent Suite",
