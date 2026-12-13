@@ -58,13 +58,17 @@ export default function PageEffects() {
     const revealSelector = ".rv, .rv-up, .rv-left, .rv-right, .rv-zoom, .rv-flip, .rv-stagger";
 
     const triggerSection = (container: HTMLElement) => {
-      container.classList.add("in");
-      container
-        .querySelectorAll<HTMLElement>(revealSelector)
-        .forEach((child) => {
-          child.classList.add("in");
-        });
-      container.querySelectorAll<HTMLElement>("[data-c]").forEach(countUp);
+      frames.add(
+        requestAnimationFrame(() => {
+          container.classList.add("in");
+          container
+            .querySelectorAll<HTMLElement>(revealSelector)
+            .forEach((child) => {
+              child.classList.add("in");
+            });
+          container.querySelectorAll<HTMLElement>("[data-c]").forEach(countUp);
+        })
+      );
     };
 
     const allSections = document.querySelectorAll<HTMLElement>(

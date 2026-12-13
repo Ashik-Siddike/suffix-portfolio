@@ -6,6 +6,7 @@ import { AnimatePresence, motion } from "framer-motion";
 import {
   ArrowRight,
   BarChart3,
+  CheckCircle2,
   Cpu,
   Database,
   Layers,
@@ -118,11 +119,18 @@ export default function ServiceCapabilitiesWorkbench({
                         >
                           <CapIcon size={17} />
                         </span>
-                        <div
-                          className={`text-sm font-bold leading-snug transition-colors duration-200 ${isActive ? "text-[#061c32]" : "text-[#1e293b]"
-                            }`}
-                        >
-                          {cap.title}
+                        <div className="min-w-0">
+                          <div
+                            className={`text-sm font-bold leading-snug transition-colors duration-200 ${isActive ? "text-[#061c32]" : "text-[#1e293b]"
+                              }`}
+                          >
+                            {cap.title}
+                          </div>
+                          {cap.deliverables?.[0] && (
+                            <div className="mt-0.5 truncate text-[11px] font-semibold text-[#0072bc]/80">
+                              {cap.deliverables.slice(0, 2).join(" · ")}
+                            </div>
+                          )}
                         </div>
                       </div>
                       <ArrowRight
@@ -202,6 +210,24 @@ export default function ServiceCapabilitiesWorkbench({
                 >
                   {currentItem.text}
                 </p>
+                {currentItem.deliverables?.length > 0 && (
+                  <div className="mt-4 border-t border-[#e5eef8] pt-4">
+                    <div className="text-[11px] font-extrabold uppercase tracking-[0.12em] text-[#0072bc]">
+                      Key Deliverables
+                    </div>
+                    <ul className="!m-0 !mt-2.5 grid list-none grid-cols-1 gap-2 p-0 sm:grid-cols-3">
+                      {currentItem.deliverables.map((d) => (
+                        <li
+                          key={d}
+                          className="flex items-start gap-2 rounded-xl border border-[#dce9f6] bg-[#f7fbff] px-3 py-2 text-xs font-semibold leading-snug text-[#1e293b]"
+                        >
+                          <CheckCircle2 size={14} className="mt-0.5 shrink-0 text-[#0072bc]" />
+                          <span>{d}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                )}
               </div>
             </div>
           </div>

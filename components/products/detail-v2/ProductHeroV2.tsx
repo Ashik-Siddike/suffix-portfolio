@@ -230,7 +230,7 @@ export default function ProductHeroV2({
                 priority
                 draggable={false}
                 sizes="(max-width: 1024px) 100vw, 960px"
-                className="object-cover object-center"
+                className="object-contain object-center"
               />
             </div>
           </LaptopLidShowcase>

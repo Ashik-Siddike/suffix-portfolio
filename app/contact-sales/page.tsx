@@ -222,7 +222,7 @@ function ContactSalesContent() {
               </div>
 
               <a
-                href="https://maps.google.com/?q=Rupayan+Millennium+Square,+North+Badda,+Dhaka"
+                href="https://maps.google.com/?q=Suffix+IT,+North+Badda,+Dhaka"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-1.5 rounded-full border border-[#0072bc]/25 bg-white px-4 py-2 text-xs font-bold text-[#0072bc] hover:bg-[#0072bc] hover:text-white transition-colors"
@@ -269,7 +269,7 @@ function ContactSalesContent() {
             <div className="relative w-full h-[340px] sm:h-[400px] bg-slate-100">
               <iframe
                 title="Suffix IT Limited Headquarters"
-                src="https://maps.google.com/maps?q=Rupayan+Millennium+Square,+North+Badda,+Dhaka&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                src="https://maps.google.com/maps?q=Suffix+IT,+North+Badda,+Dhaka&t=&z=16&ie=UTF8&iwloc=&output=embed"
                 width="100%"
                 height="100%"
                 style={{ border: 0 }}

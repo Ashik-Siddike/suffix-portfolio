@@ -54,7 +54,7 @@ export function LaptopLidShowcase({
             transformOrigin: "bottom center",
             transformStyle: "preserve-3d",
           }}
-          className="relative mx-auto w-[94%] sm:w-[92%]"
+          className="relative mx-auto w-[98%] sm:w-[96%]"
         >
           {/* Outer Anodized Aluminum Lid Bezel */}
           <div className="relative rounded-t-[18px] sm:rounded-t-[24px] border-[2px] border-[#334155] bg-[#090f1a] p-2.5 pt-4 sm:p-3.5 sm:pt-5 shadow-[0_-10px_40px_-15px_rgba(6,28,50,0.3)]">
@@ -68,8 +68,8 @@ export function LaptopLidShowcase({
               </span>
             </div>
 
-            {/* Inner 16:10 Crisp Glass Display */}
-            <div className="relative aspect-[16/10] w-full overflow-hidden rounded-[10px] sm:rounded-[14px] bg-[#061c32] ring-1 ring-white/10">
+            {/* Inner 16:9 Crisp Glass Display */}
+            <div className="relative aspect-[16/9] w-full overflow-hidden rounded-[10px] sm:rounded-[14px] bg-[#061c32] ring-1 ring-white/10">
               {children}
 
               {/* Subtle Anti-Reflective Glass Sheen */}

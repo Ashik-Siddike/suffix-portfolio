@@ -377,6 +377,34 @@ export default function ProductDetailEditorialV2({
             </p>
           </div>
 
+          {product.slug === "transformer-monitoring" && (
+            <div className="mt-8 grid grid-cols-2 gap-3.5 sm:grid-cols-3 lg:grid-cols-6">
+              {[
+                { label: "Current", value: "3-Phase CT", desc: "R/Y/B line current & overload guard" },
+                { label: "Voltage", value: "HT / LT Bus", desc: "Phase-to-phase & sag/swell tracking" },
+                { label: "Frequency", value: "50 / 60 Hz", desc: "Grid stability & harmonic drift" },
+                { label: "Power Factor", value: "PF & APFC", desc: "Real-time reactive penalty control" },
+                { label: "Active & Reactive Energy", value: "kWh / kVARh", desc: "Demand & big-data load profiling" },
+                { label: "Oil Level & Temp", value: "OTI / WTI", desc: "Dielectric health & leak alarms" },
+              ].map((param) => (
+                <div
+                  key={param.label}
+                  className="rounded-2xl border border-[#cfe0f2] bg-white p-4 shadow-[0_10px_24px_-16px_rgba(6,28,50,0.14)] transition-all duration-200 hover:-translate-y-0.5 hover:border-[#0072bc]/50"
+                >
+                  <div className="text-[11px] font-extrabold uppercase tracking-wider text-[#0072bc]">
+                    {param.value}
+                  </div>
+                  <div className="mt-1 text-sm font-extrabold text-[#061c32] leading-snug">
+                    {param.label}
+                  </div>
+                  <p className="!mt-1 !mb-0 text-[11px] leading-relaxed text-[#475569]">
+                    {param.desc}
+                  </p>
+                </div>
+              ))}
+            </div>
+          )}
+
           <div className="mt-8 grid grid-cols-1 gap-6 lg:grid-cols-12 lg:items-start lg:gap-8">
             {/* Left Selector Rail (Natural vertical stack; expands concise description on hover) */}
             <div

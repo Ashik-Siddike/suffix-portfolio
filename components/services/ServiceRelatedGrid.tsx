@@ -43,9 +43,9 @@ export default function ServiceRelatedGrid({ services }: ServiceRelatedGridProps
 
             {/* Middle: Title & Summary */}
             <div>
-              <div className="text-[11px] font-mono font-bold text-[#0072bc] uppercase tracking-wider mb-1">
+              {/* <div className="text-[11px] font-mono font-bold text-[#0072bc] uppercase tracking-wider mb-1">
                 Practice // 0{idx + 1}
-              </div>
+              </div> */}
               <h3 className="text-xl font-bold text-[#062033] tracking-tight group-hover:text-[#0072bc] transition-colors leading-snug">
                 {item.name}
               </h3>

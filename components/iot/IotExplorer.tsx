@@ -157,27 +157,15 @@ export default function IotExplorer() {
                 </Link>
               </div>
 
-              <div className="mt-7 flex flex-wrap items-center gap-x-6 gap-y-2 text-xs font-semibold text-[#062b43]/75">
-                <span className="inline-flex items-center gap-1.5">
-                  <CheckCircle2 size={14} className="text-[#0072bc]" />
-                  Modbus RTU &amp; MQTT Ready
-                </span>
-                <span className="inline-flex items-center gap-1.5">
-                  <CheckCircle2 size={14} className="text-[#0072bc]" />
-                  SMS &amp; Email Fault Alerts
-                </span>
-                <span className="inline-flex items-center gap-1.5">
-                  <CheckCircle2 size={14} className="text-[#0072bc]" />
-                  Cloud or On-Premise SCADA
-                </span>
-              </div>
+
             </div>
 
             <div className="lg:col-span-5">
               <div className="relative overflow-hidden rounded-[28px] border border-[#0072bc]/18 bg-white p-3 shadow-[0_24px_60px_-18px_rgba(0,114,188,0.22)]">
                 <div className="relative aspect-[4/3] overflow-hidden rounded-[20px] bg-slate-900">
                   <Image
-                    src="/assets/core product/Suffix-IT-Plant-Dashboard.jpg.jpeg"
+                    src="/assets/services/Industrial_equipment_and_cargo_t…_fb97b27f.jpg
+"
                     alt="Suffix IT Industrial IoT & Plant Telemetry Dashboard"
                     fill
                     priority

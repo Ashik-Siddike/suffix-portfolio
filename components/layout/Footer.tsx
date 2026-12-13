@@ -125,7 +125,7 @@ export default function Footer() {
               <li><Link href="/products/call-center-software">EzyComm Call Center</Link></li>
               <li><Link href="/services/video-conferencing">Video Conferencing</Link></li>
               <li className="pt-0.5">
-                <Link href="/products" className="!text-sky-300 hover:!text-white !font-semibold inline-flex items-center gap-1">
+                <Link href="/products" className="!text-sky-300 hover:!text-white !font-semibold inline-flex items-center gap-1 whitespace-nowrap">
                   View more products <span aria-hidden="true">&rarr;</span>
                 </Link>
               </li>
@@ -139,7 +139,7 @@ export default function Footer() {
               <li><Link href="/contact-sales?solution=ai-chatbot">AI Chatbot &amp; Virtual Assistant</Link></li>
               <li><Link href="/contact-sales?solution=ai-bi">AI Business Intelligence (AI BI)</Link></li>
               <li className="pt-0.5">
-                <Link href="/#ai-solutions" className="!text-sky-300 hover:!text-white !font-semibold inline-flex items-center gap-1">
+                <Link href="/#ai-solutions" className="!text-sky-300 hover:!text-white !font-semibold inline-flex items-center gap-1 whitespace-nowrap">
                   View more AI products <span aria-hidden="true">&rarr;</span>
                 </Link>
               </li>
@@ -149,7 +149,7 @@ export default function Footer() {
               <li><Link href="/products/transformer-monitoring">Smart Transformer Monitoring</Link></li>
               <li><Link href="/services/industrial-energy-monitoring">Industrial Energy Monitoring</Link></li>
               <li className="pt-0.5">
-                <Link href="/services/iot-solutions" className="!text-sky-300 hover:!text-white !font-semibold inline-flex items-center gap-1">
+                <Link href="/services/iot-solutions" className="!text-sky-300 hover:!text-white !font-semibold inline-flex items-center gap-1 whitespace-nowrap">
                   View more IoT services <span aria-hidden="true">&rarr;</span>
                 </Link>
               </li>
@@ -169,7 +169,7 @@ export default function Footer() {
               <li><Link href="/services/bulk-sms">Bulk SMS &amp; WebRTC Services</Link></li>
               <li><Link href="/services/call-center-services">Call Center &amp; Voice Services</Link></li>
               <li className="pt-0.5">
-                <Link href="/services" className="!text-sky-300 hover:!text-white !font-semibold inline-flex items-center gap-1">
+                <Link href="/services" className="!text-sky-300 hover:!text-white !font-semibold inline-flex items-center gap-1 whitespace-nowrap">
                   View more services <span aria-hidden="true">&rarr;</span>
                 </Link>
               </li>
