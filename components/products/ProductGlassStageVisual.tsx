@@ -408,7 +408,7 @@ export default function ProductGlassStageVisual({
             <span className="size-1.5 rounded-full bg-emerald-500 animate-pulse" />
           </div>
           <small className="block text-[9.5px] font-bold text-[#0072bc]">
-            NBR VAT 9.1 &amp; Multi-Branch GL
+            statutory compliance 9.1 &amp; Multi-Branch GL
           </small>
           {/* Micro Activity Equalizer */}
           <div className="mt-1 flex items-end gap-0.5 h-2 w-20">

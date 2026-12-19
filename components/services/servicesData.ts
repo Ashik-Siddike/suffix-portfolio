@@ -203,18 +203,18 @@ export const coreServicesList: ServiceItem[] = [
     categoryLabel: "Enterprise Systems",
     badge: "Statutory Tax Compliant",
     summary:
-      "Full-lifecycle strategic consulting to configure, audit, and scale Rupantar ERP across enterprise supply chains, automated VAT & tax reconciliation, and multi-branch general ledgers.",
+      "Full-lifecycle strategic consulting to configure, audit, and scale Rupantar ERP across enterprise supply chains, automated Statutory Compliance reconciliation, and multi-branch general ledgers.",
     image: "/assets/services/core-erp-consulting.jpg",
     icon: Layers,
     color: "rgb(189, 211, 247)",
     accentColor: "#1e50b4",
-    capabilities: ["Supply Chain Audits", "Rupantar ERP Modules", "VAT & Tax Reconciliation", "Staff Enablement"],
+    capabilities: ["Supply Chain Audits", "Rupantar ERP Modules", "Statutory Compliance Reconciliation", "Staff Enablement"],
     metric: { value: "100% Tax", label: "Statutory Tax Compliant" },
     highlights: ["Automated tax invoicing", "Multi-warehouse ledger", "Double-entry balance sheets"],
-    deliverable: "Automated VAT & Tax Engine · Multi-Branch GL · Supply Chain ERP",
+    deliverable: "Automated Statutory Compliance Engine · Multi-Branch GL · Supply Chain ERP",
     items: [
       {
-        title: "Automated VAT & Tax Compliance",
+        title: "Automated Statutory Compliance Compliance",
         desc: "Automated real-time tax invoice generation, sub-form reconciliation, and statutory audit readiness.",
       },
       {
@@ -460,7 +460,7 @@ export const navbarServicesList: ServiceItem[] = [
     categoryLabel: "Enterprise & Industry",
     badge: "Rupantar ERP",
     summary:
-      "End-to-end ERP selection, configuration, statutory VAT/tax alignment, and rollout across multi-branch operations.",
+      "End-to-end ERP selection, configuration, statutory Statutory Compliance alignment, and rollout across multi-branch operations.",
     image: "/assets/services/core-erp-consulting.jpg",
     icon: Layers,
     capabilities: ["Process Audits", "ERP Configuration", "Statutory Tax Sync", "Team Training"],

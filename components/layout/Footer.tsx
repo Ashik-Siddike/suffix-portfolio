@@ -146,7 +146,7 @@ export default function Footer() {
             </ul>
             <h4 className="ft-title mt-4">IOT SOLUTION</h4>
             <ul className="ft-quick-links">
-              <li><Link href="/products/transformer-monitoring">Smart Transformer Monitoring</Link></li>
+              <li><Link href="/products/transformer-monitoring">Transformer Monitoring</Link></li>
               <li><Link href="/services/industrial-energy-monitoring">Industrial Energy Monitoring</Link></li>
               <li className="pt-0.5">
                 <Link href="/services/iot-solutions" className="!text-sky-300 hover:!text-white !font-semibold inline-flex items-center gap-1 whitespace-nowrap">

@@ -1187,7 +1187,7 @@ export default function TechGravityShowcase() {
       {/* Top Header (Centered Eyebrow + Title) & Top-Right Physics Controls */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-20">
         <div className="relative flex flex-col items-center text-center mb-5 sm:mb-6">
-          <div className="lg:absolute lg:right-0 lg:top-0 flex items-center gap-2 mb-3 lg:mb-0">
+          <div className="hidden lg:flex lg:absolute lg:right-0 lg:top-0 items-center gap-2">
             <button
               type="button"
               onClick={toggleZeroG}
@@ -1233,10 +1233,10 @@ export default function TechGravityShowcase() {
         </div>
 
         {/* Main 2-Column Layout: Left Stacked Vertical Categories | Right Physics Arena */}
-        <div className="grid gap-6 lg:grid-cols-[0.76fr_1.24fr] lg:items-center min-h-[300px] sm:min-h-[330px]">
-          {/* Left Column: Vertical Column Category Switcher with Embedded Background Progress */}
-          <div className="flex flex-col gap-3 text-left pr-0 lg:pr-4 max-w-[380px] w-full mx-auto lg:mx-0">
-            <div className="flex flex-col gap-2">
+        <div className="grid gap-5 lg:gap-6 lg:grid-cols-[0.76fr_1.24fr] lg:items-center lg:min-h-[330px]">
+          {/* Left Column: 2-Column Compact Grid on Mobile, Vertical Stack on Desktop */}
+          <div className="flex flex-col gap-3 text-left pr-0 lg:pr-4 max-w-full lg:max-w-[380px] w-full mx-auto lg:mx-0">
+            <div className="grid grid-cols-2 lg:flex lg:flex-col gap-2">
               {techGroups.map((group, idx) => {
                 const isActive = idx === activeIndex;
                 return (
@@ -1248,7 +1248,7 @@ export default function TechGravityShowcase() {
                       setIsClickPaused(true);
                       setLoaderTick((t) => t + 1);
                     }}
-                    className={`group relative overflow-hidden flex items-center justify-between rounded-2xl px-5 py-2.5 text-left text-[14.5px] sm:text-[15.5px] font-bold tracking-tight transition-all duration-200 cursor-pointer ${isActive
+                    className={`group relative overflow-hidden flex items-center justify-between rounded-xl lg:rounded-2xl px-3.5 py-2.5 lg:px-5 text-left text-[12.5px] sm:text-[13.5px] lg:text-[15.5px] font-bold tracking-tight transition-all duration-200 cursor-pointer ${isActive
                       ? "text-[#004e89] shadow-[0_14px_30px_-8px_rgba(0,28,68,0.38)]"
                       : "bg-white/12 text-white/95 hover:bg-white/20 border border-white/20"
                       }`}
@@ -1284,7 +1284,7 @@ export default function TechGravityShowcase() {
                       <span>{group.label}</span>
                     </span>
                     {isActive && isPaused && (
-                      <span className="relative z-10 text-[10px] font-bold uppercase tracking-wider text-[#0072bc]/80 bg-[#e8f3fc] px-2 py-0.5 rounded-full">
+                      <span className="hidden lg:inline-flex relative z-10 text-[10px] font-bold uppercase tracking-wider text-[#0072bc]/80 bg-[#e8f3fc] px-2 py-0.5 rounded-full">
                         Paused
                       </span>
                     )}
@@ -1293,8 +1293,8 @@ export default function TechGravityShowcase() {
               })}
             </div>
 
-            {/* Slingshot Micro Hint */}
-            <div className="flex items-center gap-2.5 pt-1 text-xs font-medium text-sky-100/90">
+            {/* Slingshot Micro Hint (Desktop Only) */}
+            <div className="hidden lg:flex items-center gap-2.5 pt-1 text-xs font-medium text-sky-100/90">
               <span className="grid size-5 shrink-0 place-items-center rounded-full bg-white/20 text-xs text-white">
                 ✦
               </span>
@@ -1302,8 +1302,37 @@ export default function TechGravityShowcase() {
             </div>
           </div>
 
-          {/* Right Column: Physics Pill Arena */}
-          <div className="flex flex-col">
+          {/* Mobile/Tablet: Clean Scroll-Friendly Pill Cloud (Zero Touch Scroll-Trapping) */}
+          <div className="lg:hidden rounded-2xl border border-white/20 bg-white/10 p-4 backdrop-blur-md">
+            <AnimatePresence mode="wait">
+              <motion.ul
+                key={currentGroup.id}
+                initial={{ opacity: 0, y: 8 }}
+                animate={{ opacity: 1, y: 0 }}
+                exit={{ opacity: 0, y: -6 }}
+                transition={{ duration: 0.22, ease: "easeOut" }}
+                aria-label={`${currentGroup.label} technologies`}
+                className="flex flex-wrap items-center justify-center gap-2 list-none m-0 p-0"
+              >
+                {currentGroup.pills.map((pill) => (
+                  <li
+                    key={`${currentGroup.id}-mob-${pill.id}`}
+                    className="inline-flex items-center gap-2 rounded-full bg-white py-1.5 pr-3.5 pl-2 border border-white/95 shadow-[0_4px_12px_rgba(0,35,80,0.14)]"
+                  >
+                    <span className="grid size-6 shrink-0 place-items-center rounded-full bg-[#f0f7fe] p-1">
+                      {pill.icon}
+                    </span>
+                    <span className="text-[12.5px] font-extrabold text-[#061c32] tracking-tight whitespace-nowrap">
+                      {pill.name}
+                    </span>
+                  </li>
+                ))}
+              </motion.ul>
+            </AnimatePresence>
+          </div>
+
+          {/* Right Column: Physics Pill Arena (Desktop Only) */}
+          <div className="hidden lg:flex flex-col">
             <div
               ref={arenaRef}
               tabIndex={-1}

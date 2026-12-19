@@ -185,13 +185,13 @@ export default function SalesTeamLeadership({ stacked = false, showHeading = tru
             <div
               key={exec.id}
               className={`exec-card ${isLeft ? "exec-card-left" : "exec-card-right"
-                } group relative flex ${stacked ? "flex-row items-stretch gap-3.5 p-4 sm:p-5" : "flex-col sm:flex-row items-center sm:items-stretch gap-5 p-5 sm:p-6"} rounded-2xl bg-gradient-to-br from-white via-white to-sky-50/30 border border-slate-200/80 shadow-[0_4px_20px_-4px_rgba(0,104,181,0.06),0_2px_6px_rgba(0,0,0,0.02)] transition-all duration-300 hover:border-sky-300 hover:shadow-[0_16px_36px_-10px_rgba(0,104,181,0.18)] hover:-translate-y-0.5 will-change-transform`}
+                } group relative flex ${stacked ? "flex-col sm:flex-row items-start sm:items-stretch gap-3.5 p-4 sm:p-5" : "flex-col sm:flex-row items-center sm:items-stretch gap-5 p-5 sm:p-6"} rounded-2xl bg-gradient-to-br from-white via-white to-sky-50/30 border border-slate-200/80 shadow-[0_4px_20px_-4px_rgba(0,104,181,0.06),0_2px_6px_rgba(0,0,0,0.02)] transition-all duration-300 hover:border-sky-300 hover:shadow-[0_16px_36px_-10px_rgba(0,104,181,0.18)] hover:-translate-y-0.5 will-change-transform`}
             >
               {/* Top ambient hover accent line */}
               <div className="absolute top-0 inset-x-8 h-[2px] bg-gradient-to-r from-transparent via-[#0068B5] to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 rounded-full" />
 
               {/* Portrait thumbnail */}
-              <div className={`exec-portrait-container relative ${stacked ? "w-20 sm:w-24 min-h-[130px]" : "w-32 h-36 sm:w-36 sm:h-auto min-h-[148px]"} rounded-2xl overflow-hidden bg-slate-100 shrink-0 border border-slate-200/90 shadow-xs ring-1 ring-slate-900/5 group-hover:ring-2 group-hover:ring-[#0068B5]/30 transition-all`}>
+              <div className={`exec-portrait-container relative ${stacked ? "w-24 h-28 sm:w-24 sm:h-auto sm:min-h-[130px]" : "w-32 h-36 sm:w-36 sm:h-auto min-h-[148px]"} rounded-2xl overflow-hidden bg-slate-100 shrink-0 border border-slate-200/90 shadow-xs ring-1 ring-slate-900/5 group-hover:ring-2 group-hover:ring-[#0068B5]/30 transition-all`}>
                 <Image
                   src={exec.image}
                   alt={exec.name}

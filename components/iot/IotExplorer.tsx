@@ -27,7 +27,7 @@ const iotProducts: IotEntry[] = [
     href: "/products/transformer-monitoring",
     product: {
       slug: "transformer-monitoring",
-      name: "Smart Transformer Monitoring",
+      name: "Transformer Monitoring",
       category: "Industrial IoT",
       kind: "iot",
       tone: "sky",

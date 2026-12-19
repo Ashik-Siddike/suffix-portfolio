@@ -77,7 +77,7 @@ function CorePracticeStackCard({
 
   return (
     <div
-      className={`w-full overflow-hidden flex items-start justify-center sticky ${isLast ? "min-h-0 h-auto pb-8 md:pb-14" : "min-h-[105vh] md:min-h-screen"
+      className={`w-full overflow-hidden flex items-start justify-center sticky ${isLast ? "min-h-0 h-auto pb-8 md:pb-14" : "min-h-[78vh] md:min-h-screen"
         }`}
       style={{
         // Keep cards comfortably below the 80px navbar with responsive clearance
@@ -92,7 +92,7 @@ function CorePracticeStackCard({
           x: smoothX,
           willChange: "transform",
         }}
-        className="flex flex-col relative w-[92%] max-w-[1220px] 2xl:max-w-[1260px] h-auto min-h-[560px] lg:min-h-[580px] rounded-3xl p-5 sm:p-6 md:p-7 lg:p-8 origin-top border border-white shadow-[0_20px_50px_-15px_rgba(0,60,140,0.13),0_4px_16px_rgba(0,0,0,0.03)] overflow-hidden"
+        className="flex flex-col relative w-[92%] max-w-[1220px] 2xl:max-w-[1260px] h-auto min-h-[460px] sm:min-h-[520px] lg:min-h-[580px] rounded-3xl p-5 sm:p-6 md:p-7 lg:p-8 origin-top border border-white shadow-[0_20px_50px_-15px_rgba(0,60,140,0.13),0_4px_16px_rgba(0,0,0,0.03)] overflow-hidden"
       >
         {/* Top brand gradient accent bar */}
         <div

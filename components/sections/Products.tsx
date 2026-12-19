@@ -48,7 +48,25 @@ export default function Products() {
 
   // ─────────────────────────────────────────────────────────────
   // HORIZONTAL SCROLL ENGINE (PINNED STICKY SYNCHRONIZATION)
-  const needsHorizontalScroll = totalCards > 4;
+  const [hasHorizontalOverflow, setHasHorizontalOverflow] = useState(false);
+  const needsHorizontalScroll = totalCards > 4 && hasHorizontalOverflow;
+
+  // Measure whether cards actually overflow the viewport (prevents dead-scroll on 4K/50" displays)
+  useEffect(() => {
+    const measureOverflow = () => {
+      if (window.innerWidth < 768 || totalCards <= 4) {
+        setHasHorizontalOverflow(false);
+        return;
+      }
+      const estimatedTrackWidth = totalCards * 370 + Math.max(0, totalCards - 1) * 20 + 96;
+      const trackWidth = trackRef.current?.scrollWidth || estimatedTrackWidth;
+      setHasHorizontalOverflow(trackWidth > window.innerWidth + 16);
+    };
+
+    measureOverflow();
+    window.addEventListener("resize", measureOverflow, { passive: true });
+    return () => window.removeEventListener("resize", measureOverflow);
+  }, [totalCards, displayedProducts]);
 
   // ─────────────────────────────────────────────────────────────
   // The outer container is tall enough to allow smooth vertical scrolling

@@ -103,18 +103,6 @@ const partners: PartnerItem[] = [
     shadow: "rgba(0, 103, 197, 0.26)",
     glowSoft: "rgba(0, 103, 197, 0.20)",
   },
-  {
-    name: "Hikvision",
-    summary: "AI video analytics, biometric access control & industrial vision.",
-    logo: "/assets/Partnership/hikevision.79eef723.png",
-    accent: "#E11D48",
-    accentDark: "#9f1239",
-    tint: "#fff1f4",
-    tintStrong: "#ffe0e7",
-    border: "rgba(225, 29, 72, 0.25)",
-    shadow: "rgba(225, 29, 72, 0.22)",
-    glowSoft: "rgba(225, 29, 72, 0.16)",
-  },
 ];
 
 const easeOutLuxury = [0.22, 1, 0.36, 1] as const;

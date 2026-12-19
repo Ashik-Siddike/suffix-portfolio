@@ -43,9 +43,9 @@ const flagshipProducts: FlagshipProduct[] = [
     slug: "rupantar-erp",
     category: "ERP & Operations",
     badge: "Core Enterprise Backbone",
-    subtitle: "Unified supply chain, multi-warehouse inventory & VAT accounting.",
+    subtitle: "Unified supply chain, multi-warehouse inventory & Compliance accounting.",
     description:
-      "Eliminate operational disconnects between your sales, warehouses, and finance. Rupantar ERP provides automated double-entry accounting, real-time stock reordering, multi-branch procurement, and NBR-compliant tax reconciliation in one auditable ecosystem.",
+      "Eliminate operational disconnects between your sales, warehouses, and finance. Rupantar ERP provides automated double-entry accounting, real-time stock reordering, multi-branch procurement, and Statutory-compliant tax reconciliation in one auditable ecosystem.",
     metrics: [
       { label: "Inventory Accuracy", value: "99.98%" },
       { label: "Reconciliation", value: "3x Faster" },
@@ -53,7 +53,7 @@ const flagshipProducts: FlagshipProduct[] = [
     ],
     features: [
       "Real-time stock ledger & automated reorder levels",
-      "NBR-compliant automated VAT & tax calculation",
+      "Statutory-compliant automated Statutory Compliance calculation",
       "Multi-currency financial general ledger & balance sheet",
       "Granular role-based permissions & audit trail",
     ],
@@ -62,7 +62,7 @@ const flagshipProducts: FlagshipProduct[] = [
     architecture: {
       stack: "Next.js 16 + Node.js Microservices",
       throughput: "10,000+ Transactions / Sec Sub-second GL",
-      security: "NBR VAT Audit Certified & ISO 27001",
+      security: "statutory compliance Audit Certified & ISO 27001",
       database: "PostgreSQL Multi-AZ Cluster",
     },
   },

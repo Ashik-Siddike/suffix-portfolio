@@ -6,6 +6,7 @@ import "./globals.css";
 import { site, siteUrl } from "@/lib/site";
 import RouteScrollReset from "@/components/animations/RouteScrollReset";
 import PageEffects from "@/components/animations/PageEffects";
+import DevToolsGuard from "@/components/common/DevToolsGuard";
 
 // Poppins from Google Fonts + self-hosted Instrument Serif italic.
 const poppins = Poppins({
@@ -29,7 +30,11 @@ export const metadata: Metadata = {
   applicationName: site.shortName,
   alternates: { canonical: "/" },
   robots: { index: true, follow: true },
-  icons: { icon: site.logo },
+  icons: {
+    icon: "/android-chrome-192x192.png",
+    shortcut: "/android-chrome-192x192.png",
+    apple: "/android-chrome-192x192.png",
+  },
   openGraph: {
     type: "website",
     url: "/",
@@ -59,6 +64,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <body suppressHydrationWarning>
         <RouteScrollReset />
         <PageEffects />
+        <DevToolsGuard />
         {children}
         <Link className="btn p fab" href="/contact">
           Book A Demo

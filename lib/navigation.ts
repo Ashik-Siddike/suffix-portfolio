@@ -45,7 +45,7 @@ export const navigation: NavigationItem[] = [
     id: "iot", label: "IoT", href: "/iot", sectionHash: "#iot",
     description: "Connected industrial devices, remote telemetry and automated monitoring.",
     children: [
-      { label: "Smart Transformer Monitoring", href: "/products/transformer-monitoring", icon: "monitor", description: "Real-time transformer telemetry & protection" },
+      { label: "Transformer Monitoring", href: "/products/transformer-monitoring", icon: "monitor", description: "Real-time transformer telemetry & protection" },
       { label: "Industrial Energy Monitoring", href: "/services/industrial-energy-monitoring", icon: "bolt", description: "Power quality, load telemetry & billing" },
       { label: "Automation & IoT", href: "/services/iot-solutions", icon: "bot", description: "Smart hardware, sensors & telematics" },
       { label: "Vehicle Management", href: "/iot/vehicle-management", icon: "compass", description: "Fleet tracking, trip records & maintenance" },

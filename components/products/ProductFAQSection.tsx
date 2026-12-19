@@ -40,7 +40,7 @@ export default function ProductFAQSection({
               </span>
             </h2>
             <p className="mt-4 text-sm text-[#17162a]/70 leading-relaxed max-w-md">
-              Need technical answers regarding biometric timeclock compatibility, legacy Excel data migration, or NBR tax regulations?
+              Need technical answers regarding biometric timeclock compatibility, legacy Excel data migration, or Statutory tax regulations?
             </p>
 
             <Link

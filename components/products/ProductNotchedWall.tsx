@@ -34,7 +34,7 @@ const col3Products = [
 const col4Products = [
   productDetails[7], // 4. Interconnect Telecom Billing
   productDetails[9], // 8. Automated Payroll System
-  productDetails[11], // 12. Smart Transformer Monitoring
+  productDetails[11], // 12. Transformer Monitoring
 ];
 
 interface ProductNotchedWallProps {

@@ -31,7 +31,7 @@ const defaultProducts: ProductCardData[] = [
     name: "Rupantar ERP",
     category: "ERP & Operations",
     badge: "erp",
-    headline: "Unified supply chain,\nmulti-warehouse stock &\nNBR VAT finance core.",
+    headline: "Unified supply chain,\nmulti-warehouse stock &\nstatutory compliance finance core.",
     metric: "99.98% Stock Accuracy",
     version: "v4.2 Multi-GL",
   },
@@ -79,7 +79,7 @@ const defaultProducts: ProductCardData[] = [
     category: "ERP & People",
     badge: "pf",
     headline: "Automated trust records,\ncompounding interest &\nstatutory pension audit.",
-    metric: "100% NBR Rule Compliant",
+    metric: "100% Statutory Rule Compliant",
     version: "v2.1 Statutory",
   },
   {

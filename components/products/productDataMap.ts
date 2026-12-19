@@ -27,7 +27,7 @@ export interface ProductMediaConfig {
 }
 
 export const defaultProductMedia: ProductMediaConfig = {
-  heroImage: "/assets/products/rupantar-erp/desktop-monitor-displaying-dashb-209cc0d4.jpg",
+  heroImage: "/assets/products/rupantar-erp/rupantar-erp-dashboard-3x2.jpg",
   architectureImage: "/assets/products/rupantar-erp/erp-devices-on-conference-table-33c31e0f.jpg",
   version: "v3.4 Enterprise Cloud",
   releaseBadge: "Production-Tested Architecture",
@@ -55,7 +55,7 @@ export const defaultProductMedia: ProductMediaConfig = {
       summary: "Eliminate spreadsheet formula errors with instant salary disbursements and automated GL posting.",
       points: [
         "1-click BEFTN & electronic banking export",
-        "Automated NBR tax slab deductions & allowances",
+        "Automated Statutory tax slab deductions & allowances",
         "Direct journal auto-posting to Rupantar ERP",
       ],
     },
@@ -89,15 +89,15 @@ export const defaultProductMedia: ProductMediaConfig = {
 
 export const productMediaRegistry: Record<string, ProductMediaConfig> = {
   "payroll-system": {
-    heroImage: "/assets/products/payroll-system/corporate-workstation-displaying-f3864e98.jpg",
-    architectureImage: "/assets/products/payroll-system/corporate-accounting-suite-works-370a8333.jpg",
+    heroImage: "/assets/products/payroll-system/payroll-dashboard-3x2.jpg",
+    architectureImage: "/assets/products/payroll-system/architecture.jpg",
     version: "v3.4 Statutory Cloud",
-    releaseBadge: "NBR Tax 2024-25 Slabs Compliant",
+    releaseBadge: "Statutory Tax 2024-25 Slabs Compliant",
     tagline: "Automated Salary Engine, Biometric Synchronization & BEFTN Bank Disbursement",
     telemetry: [
       { value: "10,000+", label: "Concurrent Employees", sub: "Full payroll computed in < 3 seconds" },
       { value: "1-Click", label: "BEFTN Bank Advice", sub: "Compatible with all 60+ scheduled banks" },
-      { value: "100%", label: "NBR Tax Compliance", sub: "Automated withholding, slabs & certificates" },
+      { value: "100%", label: "Statutory Tax Compliance", sub: "Automated withholding, slabs & certificates" },
       { value: "99.99%", label: "Ledger Accuracy", sub: "Zero manual spreadsheet formulas" },
     ],
     personas: [
@@ -138,7 +138,7 @@ export const productMediaRegistry: Record<string, ProductMediaConfig> = {
         points: [
           "Audit logs capturing user ID, timestamp, and previous vs updated salary values",
           "Provident Fund (PF) and Gratuity contribution schedules with interest calculation",
-          "Ready-to-submit NBR withholding tax return summaries (Monthly & Annual)",
+          "Ready-to-submit Statutory withholding tax return summaries (Monthly & Annual)",
         ],
       },
     ],
@@ -165,7 +165,7 @@ export const productMediaRegistry: Record<string, ProductMediaConfig> = {
   },
   "rupantar-hcm": {
     heroImage: "/assets/products/rupantar-hcm/hcm-payroll-dashboard-hero.jpg",
-    architectureImage: "/assets/products/rupantar-hcm/modern-corporate-lobby-and-works-65dd2514.jpg",
+    architectureImage: "/assets/products/rupantar-hcm/architecture.jpg",
     version: "v4.1 Enterprise HCM",
     releaseBadge: "Full-Cycle HR & Talent Suite",
     tagline: "End-to-End Human Capital Management: Recruitment to Retirement",
@@ -193,7 +193,7 @@ export const productMediaRegistry: Record<string, ProductMediaConfig> = {
         points: [
           "Multi-branch compensation matrices with custom currency conversions",
           "Integrated Provident Fund trust accounting and loan advances",
-          "Statutory tax withholding reports conforming to NBR directives",
+          "Statutory tax withholding reports conforming to Statutory directives",
         ],
       },
       {
@@ -224,16 +224,16 @@ export const productMediaRegistry: Record<string, ProductMediaConfig> = {
     hardwareIntegrations: ["Biometric Attendance", "Facial Recognition Scanners", "RFID Proximity Cards", "Rupantar ERP Core"],
   },
   "rupantar-erp": {
-    heroImage: "/assets/products/rupantar-erp/desktop-monitor-displaying-dashb-209cc0d4.jpg",
-    architectureImage: "/assets/products/rupantar-erp/erp-devices-on-conference-table-33c31e0f.jpg",
+    heroImage: "/assets/products/rupantar-erp/rupantar-erp-dashboard-3x2.jpg",
+    architectureImage: "/assets/products/rupantar-erp/architecture.jpg",
     version: "v5.2 Unified Core",
-    releaseBadge: "NBR-Compliant VAT & Supply Chain",
-    tagline: "Unified Multi-Warehouse Inventory, Double-Entry General Ledger & NBR VAT",
+    releaseBadge: "Statutory-Compliant Compliance & Supply Chain",
+    tagline: "Unified Multi-Warehouse Inventory, Double-Entry General Ledger & statutory compliance",
     telemetry: [
       { value: "99.98%", label: "Inventory Accuracy", sub: "Real-time ledger & automated reorder" },
       { value: "3x", label: "Faster Reconciliation", sub: "Automated double-entry GL matching" },
       { value: "Unlimited", label: "Multi-Warehouse", sub: "Inter-branch stock transfer & routing" },
-      { value: "100%", label: "NBR Mushak Compliant", sub: "Automated VAT 6.3, 6.7 & 9.1 generation" },
+      { value: "100%", label: "Statutory statutory audit Compliant", sub: "Automated Compliance 6.3, 6.7 & 9.1 generation" },
     ],
     personas: [
       {
@@ -274,8 +274,8 @@ export const productMediaRegistry: Record<string, ProductMediaConfig> = {
     hardwareIntegrations: ["Barcode Scanners", "Zebra Thermal Label Printers", "Electronic Weighing Scales", "Touch POS Terminals"],
   },
   "provident-fund": {
-    heroImage: "/assets/products/provident-fund/dual-screen-workstation-displayi-783b9f6c.jpg",
-    architectureImage: "/assets/products/provident-fund/laptop-displaying-financial-dash-c08f97ad.jpg",
+    heroImage: "/assets/products/provident-fund/provident-fund-dashboard-3x2.jpg",
+    architectureImage: "/assets/products/provident-fund/architecture.jpg",
     version: "v2.8 Trust Ledger",
     releaseBadge: "Auditable Trust Accounting",
     tagline: "Automated Employee Contributions, PF Loans & Pro-Rata Profit Distribution",
@@ -293,8 +293,8 @@ export const productMediaRegistry: Record<string, ProductMediaConfig> = {
     hardwareIntegrations: ["Rupantar HCM & Payroll", "Rupantar ERP Ledger", "Commercial Bank Portals"],
   },
   "rupantor-inventory": {
-    heroImage: "/assets/products/rupantor-inventory/monitor-displaying-inventory-das-5df48ae1.jpg",
-    architectureImage: "/assets/products/rupantor-inventory/control-room-viewing-distributio-843fda8d.jpg",
+    heroImage: "/assets/products/rupantor-inventory/inventory-dashboard-3x2.jpg",
+    architectureImage: "/assets/products/rupantor-inventory/architecture.jpg",
     version: "v3.0 Realtime",
     releaseBadge: "Batch, Serial & Multi-Warehouse",
     tagline: "Live Stock Control, Digital Requisitions & Barcode-Verified Warehouse Transfers",
@@ -312,8 +312,8 @@ export const productMediaRegistry: Record<string, ProductMediaConfig> = {
     hardwareIntegrations: ["Handheld Barcode Scanners", "Zebra Label Printers", "Rupantar ERP Core"],
   },
   "field-force": {
-    heroImage: "/assets/products/field-force/modern-sales-war-room-display-37ac201a.jpg",
-    architectureImage: "/assets/products/field-force/boardroom-displaying-gps-route-t-f519ee29.jpg",
+    heroImage: "/assets/products/field-force/field-force-dashboard-3x2.jpg",
+    architectureImage: "/assets/products/field-force/architecture.jpg",
     version: "v2.8 Enterprise",
     releaseBadge: "Offline-First GPS & Beat Automation",
     tagline: "Live GPS Route Telemetry, Geo-Fenced Check-Ins & Offline Order Booking",
@@ -331,8 +331,8 @@ export const productMediaRegistry: Record<string, ProductMediaConfig> = {
     hardwareIntegrations: ["Android & iOS Smartphones", "Bluetooth Thermal Printers", "Rupantar ERP & ODMS"],
   },
   "smart-pos": {
-    heroImage: "/assets/products/smart-pos/pos-terminal-and-display-checkout-04548a44.jpg",
-    architectureImage: "/assets/products/smart-pos/pos-terminal-and-ultrabook-displ-895c64ac.jpg",
+    heroImage: "/assets/products/smart-pos/smart-pos-dashboard-3x2.jpg",
+    architectureImage: "/assets/products/smart-pos/architecture.jpg",
     version: "v3.5 Retail",
     releaseBadge: "Sub-Second Counter Billing",
     tagline: "Fast Barcode Checkout, Offline Resilience & Real-Time Multi-Outlet Stock Sync",
@@ -350,8 +350,8 @@ export const productMediaRegistry: Record<string, ProductMediaConfig> = {
     hardwareIntegrations: ["ESC/POS Thermal Printers", "USB/Bluetooth Scanners", "Cash Drawers", "Weighing Scales"],
   },
   "odms": {
-    heroImage: "/assets/products/odms/desktop-monitor-displaying-order-86c256c9.jpg",
-    architectureImage: "/assets/products/odms/logistics-control-office-oversee-dce50bc3.jpg",
+    heroImage: "/assets/products/odms/odms-dashboard-3x2.jpg",
+    architectureImage: "/assets/products/odms/architecture.jpg",
     version: "v2.9 Distribution",
     releaseBadge: "Primary & Secondary Channel Sync",
     tagline: "Distributor Self-Service Ordering, Credit Guardrails & Live Depot Dispatch",
@@ -369,8 +369,8 @@ export const productMediaRegistry: Record<string, ProductMediaConfig> = {
     hardwareIntegrations: ["Field Force (FFMS)", "Rupantar ERP Core", "Warehouse Barcode Systems"],
   },
   "consumer-survey": {
-    heroImage: "/assets/products/consumer-survey/modern-market-research-analytics-9f6b7679.jpg",
-    architectureImage: "/assets/products/consumer-survey/market-research-analytics-displa-d6d5a846.jpg",
+    heroImage: "/assets/products/consumer-survey/consumer-survey-dashboard-3x2.jpg",
+    architectureImage: "/assets/products/consumer-survey/architecture.jpg",
     version: "v2.1 Insights",
     releaseBadge: "Omnichannel Field Research",
     tagline: "Offline Mobile Surveys, SMS/Voice Outreach & Real-Time NPS/CSAT Dashboards",
@@ -388,7 +388,7 @@ export const productMediaRegistry: Record<string, ProductMediaConfig> = {
     hardwareIntegrations: ["Android Field Tablets", "SMS & Voice Gateway", "EzyComm Contact Center"],
   },
   "ecommerce": {
-    heroImage: "/assets/products/ecommerce/modern-digital-commerce-war-room-9ddd1c89.jpg",
+    heroImage: "/assets/products/ecommerce/ecommerce-dashboard-3x2.jpg",
     architectureImage: "/assets/products/ecommerce/storefront-warehouse-sync-equipment-c6c8e541.jpg",
     version: "v3.8 Headless",
     releaseBadge: "Next.js Storefront & Omnichannel",
@@ -407,7 +407,7 @@ export const productMediaRegistry: Record<string, ProductMediaConfig> = {
     hardwareIntegrations: ["Payment Gateways", "Courier Dispatch APIs", "Smart POS & Rupantar ERP"],
   },
   "hotel-booking": {
-    heroImage: "/assets/products/hotel-booking/hotel-reception-desk-monitor-dis-8111b787.jpg",
+    heroImage: "/assets/products/hotel-booking/hotel-booking-dashboard-3x2.jpg",
     architectureImage: "/assets/products/hotel-booking/sleek-monitor-displaying-hotel-c-c2559001.jpg",
     version: "v2.7 Hospitality",
     releaseBadge: "Direct Booking & Cloud PMS",
@@ -445,7 +445,7 @@ export const productMediaRegistry: Record<string, ProductMediaConfig> = {
     hardwareIntegrations: ["Huawei & ZTE Switches", "Dialogic & SIP Gateways", "Enterprise Accounting"],
   },
   "bulk-sms-meeting": {
-    heroImage: "/assets/products/bulk-sms-meeting/monitor-and-smartphone-on-desk-49e13206.jpg",
+    heroImage: "/assets/products/bulk-sms-meeting/bulk-sms-dashboard-3x2.jpg",
     architectureImage: "/assets/products/bulk-sms-meeting/hardware-software-composition-on-f8fcef18.jpg",
     version: "v2.4 Comms",
     releaseBadge: "SMPP OTP Gateway & WebRTC",
@@ -484,7 +484,7 @@ export const productMediaRegistry: Record<string, ProductMediaConfig> = {
   },
   "transformer-monitoring": {
     heroImage: "/assets/products/transformer-monitoring/workstation-monitor-displays-sca-a836f2f5.jpg",
-    architectureImage: "/assets/products/transformer-monitoring/command-room-with-monitors-and-3ad346a3.jpg",
+    architectureImage: "/assets/products/transformer-monitoring/architecture.jpg",
     version: "v2.2 Edge IoT",
     releaseBadge: "24/7 Substation & Thermal Telemetry",
     tagline: "Real-Time Oil Temperature, Load Balancing & Instant Fault Alerts Across Substations",

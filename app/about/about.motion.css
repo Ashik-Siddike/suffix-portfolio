@@ -23,7 +23,7 @@
 
 
 /* Justify all About page body paragraphs cleanly without stretching centered card subtitles */
-main p:not([class*="text-center"]) {
+main[data-about-page] p:not([class*="text-center"]) {
   text-align: justify;
   hyphens: auto;
 }

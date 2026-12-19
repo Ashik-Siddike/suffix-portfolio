@@ -12,12 +12,24 @@ import ServiceCapabilitiesWorkbench from "@/components/services/detail/ServiceCa
 // import ServiceDetailTalentMatrixNagorik from "@/components/services/detail/ServiceDetailTalentMatrixNagorik";
 import ServiceDetailWhyChooseNagorik from "@/components/services/detail/ServiceDetailWhyChooseNagorik";
 import ServiceDetailTestimonialsNagorik from "@/components/services/detail/ServiceDetailTestimonialsNagorik";
-import Tech from "@/components/sections/Tech";
+// import Tech from "@/components/sections/Tech";
 // import ServiceDetailEngagementNagorik from "@/components/services/detail/ServiceDetailEngagementNagorik";
 import ServiceDetailFAQNagorik from "@/components/services/detail/ServiceDetailFAQNagorik";
 import ServiceDetailLeadFormNagorik from "@/components/services/detail/ServiceDetailLeadFormNagorik";
 import ServiceDetailRelatedNagorik from "@/components/services/detail/ServiceDetailRelatedNagorik";
-import ServiceDetailFinalCTANagorik from "@/components/services/detail/ServiceDetailFinalCTANagorik";
+
+const TECH_STACK_SLUGS = new Set([
+  "custom-software",
+  "web-ecommerce",
+  "mobile-apps",
+  "cloud-hosting",
+  "erp-consulting",
+  "dedicated-teams",
+  "system-integration",
+  "learning-management",
+  "hospital-management",
+  "iot-solutions",
+]);
 
 export const dynamicParams = false;
 
@@ -168,34 +180,29 @@ export default async function ServiceDetailPage({
       <ServiceDetailWhyChooseNagorik
         service={service}
         whyChoose={profile.whyChoose}
+        capabilityImages={mediaConfig.capabilityImages}
       />
 
-      {/* 5. TESTIMONIALS & STATS BENTO */}
+      {/* 5. TECH WE USE: Commented out on individual service pages — shown on /services only */}
+      {/* {TECH_STACK_SLUGS.has(service.slug) && <Tech />} */}
+
+      {/* 6. TESTIMONIALS & STATS BENTO */}
       <ServiceDetailTestimonialsNagorik
         service={service}
         testimonial={profile.testimonial}
       />
 
-      {/* 7. TECH WE USE: Modern stack dual marquee with colored tech logos (from Homepage) */}
-      <Tech />
-
-      {/* 8. 4 FLEXIBLE ENGAGEMENT MODELS: Commented out to keep service detail pages focused */}
-      {/* <ServiceDetailEngagementNagorik /> */}
-
-      {/* 9. FREQUENTLY ASKED QUESTIONS: Advisor profile on left + expandable FAQ accordion on right */}
+      {/* 7. FREQUENTLY ASKED QUESTIONS */}
       <ServiceDetailFAQNagorik
         service={service}
         faqSubtitle={profile.faqSubtitle}
       />
 
-      {/* 10. STRATEGIC CONSULTATION LEAD FORM: Suffix IT brand gradient + clean white form card */}
+      {/* 8. STRATEGIC CONSULTATION LEAD FORM */}
       <ServiceDetailLeadFormNagorik serviceName={service.name} />
 
-      {/* 11. EXPERTISE THAT CONNECTS: Related service practices */}
+      {/* 9. EXPERTISE THAT CONNECTS: Related service practices */}
       <ServiceDetailRelatedNagorik services={related} />
-
-      {/* 12. FINAL CTA BANNER: Clean light card with team photo collage, checklist points, and dual action buttons */}
-      <ServiceDetailFinalCTANagorik service={service} />
     </ServiceShell>
   );
 }

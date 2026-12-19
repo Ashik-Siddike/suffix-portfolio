@@ -300,7 +300,7 @@ export default function ContactPage() {
               </div>
 
               {/* Live Dhaka Clock (GMT+6) */}
-              <div className="flex items-center gap-3">
+              <div className="flex flex-wrap items-center gap-2.5 sm:gap-3">
                 <div className="inline-flex items-center gap-2 rounded-full border border-sky-200 bg-white px-4 py-1.5 text-xs font-semibold text-slate-700 shadow-xs">
                   {isDayTime ? (
                     <Sun className="size-3.5 text-amber-500 animate-spin-slow" />

@@ -44,9 +44,9 @@ const guarantees: GuaranteePillar[] = [
     title: "ISO 27001 Security & Tax Compliance",
     tagline: "Bank-Grade Protection",
     description:
-      "Engineered under strict ISO 27001 information security governance. Automatic statutory compliance with configurable VAT/tax auto-reconciliation and AES-256 at-rest encryption.",
+      "Engineered under strict ISO 27001 information security governance. Automatic statutory compliance with configurable Statutory Compliance auto-reconciliation and AES-256 at-rest encryption.",
     badge: "ISO 27001 Certified",
-    points: ["Automated VAT & tax filing", "AES-256 database encryption", "Routine penetration audits"],
+    points: ["Automated Statutory Compliance filing", "AES-256 database encryption", "Routine penetration audits"],
   },
   {
     icon: Headset,

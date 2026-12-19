@@ -1290,7 +1290,7 @@ export default function MetroHero({
                 <div className="space-y-2 mb-5">
                   {[
                     "Multi-Warehouse Inventory & Supply Chain",
-                    "Automated VAT & General Ledger Accounting",
+                    "Automated Compliance & General Ledger Accounting",
                     "Live Field Force Telemetry & Offline Sync",
                   ].map((f) => (
                     <div key={f} className="flex items-center gap-2 text-xs font-bold text-[#0f172a]">

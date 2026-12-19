@@ -3,6 +3,7 @@
 import React, { useEffect, useRef, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
+import EyebrowTitle from "@/components/ui/EyebrowTitle";
 import { motion, useInView, useReducedMotion } from "motion/react";
 import {
   Activity,
@@ -136,7 +137,7 @@ function SpotlightSurface({
    1. STORY JOURNEY MILESTONES + EDITORIAL VISION & MISSION (Light + Deep Navy Contrast)
    ───────────────────────────────────────────────────────────────────────────── */
 const journeyMilestones = [
-  { year: "2017", label: "Founded in Dhaka", note: "Started with enterprise software & ICT engineering" },
+  { year: "2017", label: "Company Founded", note: "Started with enterprise software & ICT engineering" },
   { year: "2019", label: "Rupantar Product Suite", note: "Launched ERP, HCM, Payroll & Field Force platforms" },
   { year: "2022", label: "ISO Triple Certified", note: "ISO 9001, ISO 27001 & ISO 20000-1 standards" },
   { year: "Now", label: "AI, IoT & Global Scale", note: "Enterprise AI agents, industrial telemetry & cloud" },
@@ -153,8 +154,12 @@ export function AboutVisionMissionSection() {
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true, amount: 0.25 }}
         transition={{ duration: 0.65, ease: easeOutLuxury }}
-        className="relative overflow-hidden rounded-[26px] border border-[#d4e5f7] bg-gradient-to-br from-[#f6faff] via-white to-[#edf6ff] p-6 sm:p-7 shadow-[0_18px_44px_-22px_rgba(0,114,188,0.20)]"
+        className="relative overflow-hidden rounded-[28px] border border-[#cfe0f2] bg-gradient-to-br from-[#f6faff] via-white to-[#eaf3fe] p-7 sm:p-9 shadow-[0_22px_50px_-22px_rgba(0,114,188,0.22)]"
       >
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute inset-x-0 top-0 h-1 bg-gradient-to-r from-[#0072bc] via-[#38bdf8] to-[#0072bc]"
+        />
         {/* Self-drawing horizontal timeline connector line on desktop */}
         <motion.div
           aria-hidden="true"
@@ -162,10 +167,10 @@ export function AboutVisionMissionSection() {
           whileInView={{ scaleX: 1 }}
           viewport={{ once: true, amount: 0.35 }}
           transition={{ duration: 0.95, delay: 0.12, ease: easeOutLuxury }}
-          className="pointer-events-none absolute left-10 right-10 top-[39px] hidden h-[2px] origin-left bg-gradient-to-r from-[#0072bc]/35 via-[#38bdf8]/60 to-[#0072bc]/35 lg:block"
+          className="pointer-events-none absolute left-12 right-12 top-[68px] hidden h-[2px] origin-left bg-gradient-to-r from-[#0072bc]/35 via-[#38bdf8]/65 to-[#0072bc]/35 lg:block"
         />
 
-        <div className="relative z-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-5">
+        <div className="relative z-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 lg:gap-6">
           {journeyMilestones.map((item, idx) => (
             <motion.div
               key={item.year}
@@ -173,9 +178,9 @@ export function AboutVisionMissionSection() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, amount: 0.3 }}
               transition={{ duration: 0.55, delay: prefersReduced ? 0 : 0.14 + idx * 0.14, ease: easeOutLuxury }}
-              className="group relative"
+              className="group relative rounded-2xl border border-[#dce9f6]/80 bg-white/80 p-5 shadow-[0_10px_24px_-18px_rgba(6,28,50,0.16)] backdrop-blur-sm transition-all duration-300 hover:-translate-y-1 hover:border-[#0072bc]/45 hover:bg-white hover:shadow-[0_18px_36px_-16px_rgba(0,114,188,0.24)]"
             >
-              <div className="flex items-center gap-2.5">
+              <div className="flex items-center gap-3">
                 <motion.span
                   initial={prefersReduced ? { scale: 1 } : { scale: 0 }}
                   whileInView={{ scale: 1 }}
@@ -186,19 +191,19 @@ export function AboutVisionMissionSection() {
                     damping: 18,
                     delay: prefersReduced ? 0 : 0.18 + idx * 0.14,
                   }}
-                  className="relative flex size-6 shrink-0 items-center justify-center rounded-full bg-white ring-2 ring-[#0072bc]/25 shadow-sm transition-transform duration-300 group-hover:scale-110"
+                  className="relative flex size-7 shrink-0 items-center justify-center rounded-full bg-white ring-2 ring-[#0072bc]/30 shadow-sm transition-transform duration-300 group-hover:scale-110"
                 >
-                  <span className="size-2.5 rounded-full bg-gradient-to-br from-[#0072bc] to-[#38bdf8]" />
+                  <span className="size-3 rounded-full bg-gradient-to-br from-[#0072bc] to-[#38bdf8]" />
                 </motion.span>
-                <span className="inline-flex items-center justify-center rounded-full border border-[#0072bc]/20 bg-white px-3 py-0.5 text-xs font-extrabold tracking-tight text-[#0072bc] shadow-sm">
+                <span className="inline-flex items-center justify-center rounded-xl border border-[#0072bc]/20 bg-[#eef7ff] px-4 py-1 text-xl sm:text-2xl font-black tracking-tight text-[#0072bc] tabular-nums">
                   {item.year}
                 </span>
                 <span className="h-px flex-1 bg-gradient-to-r from-[#0072bc]/25 to-transparent lg:hidden" />
               </div>
-              <h3 className="mt-3.5 text-[15.5px] font-extrabold tracking-tight text-[#061c32]">
+              <h3 className="mt-4 text-lg sm:text-[19px] font-extrabold tracking-tight text-[#061c32] leading-snug">
                 {item.label}
               </h3>
-              <p className="mt-1.5 text-[12.5px] leading-[1.65] text-[#4b657a]">
+              <p className="mt-2 text-sm sm:text-[14.5px] leading-[1.68] text-[#334155]">
                 {item.note}
               </p>
             </motion.div>
@@ -435,12 +440,11 @@ export function AboutTrustedSection() {
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true, amount: 0.2 }}
             transition={{ duration: 0.7, ease: easeOutLuxury }}
-            className="max-w-2xl"
+            className="mx-auto max-w-2xl text-center"
           >
-            <span className="inline-flex items-center gap-2 rounded-full border border-[#0072bc]/20 bg-white/95 px-3.5 py-1.5 text-[11px] font-extrabold uppercase tracking-[0.16em] text-[#0072bc] shadow-sm">
-              <span className="size-1.5 rounded-full bg-[#0072bc]" />
-              Trusted All Over
-            </span>
+            <div className="flex justify-center">
+              <EyebrowTitle text="Trusted All Over" />
+            </div>
             <h2
               id="trusted-title"
               className="mt-4 text-[clamp(30px,4.2vw,50px)] font-extrabold leading-[1.08] tracking-[-0.035em] text-[#061c32]"
@@ -688,13 +692,12 @@ export function AboutFullSpectrumSection() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.2 }}
           transition={{ duration: 0.7, ease: easeOutLuxury }}
-          className="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-6 mb-12 md:mb-14"
+          className="flex flex-col items-center text-center gap-5 mb-12 md:mb-14"
         >
-          <div className="max-w-2xl">
-            <span className="inline-flex items-center gap-2 rounded-full border border-[#0068B5]/20 bg-white/95 px-3.5 py-1.5 text-[11px] font-extrabold uppercase tracking-[0.16em] text-[#0068B5] shadow-sm backdrop-blur-md">
-              <span className="size-1.5 rounded-full bg-[#0068B5]" />
-              Full-Spectrum Technology Partner
-            </span>
+          <div className="mx-auto max-w-3xl text-center">
+            <div className="flex justify-center">
+              <EyebrowTitle text="Full-Spectrum Technology Partner" />
+            </div>
             <h2
               id="spectrum-title"
               className="mt-4 text-[clamp(30px,4.3vw,52px)] font-extrabold leading-[1.08] tracking-[-0.035em] text-[#061c32]"
@@ -1084,13 +1087,12 @@ export function AboutLifeSection() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.2 }}
           transition={{ duration: 0.65, ease: easeOutLuxury }}
-          className="mb-10 md:mb-12 flex flex-col lg:flex-row lg:items-end lg:justify-between gap-6"
+          className="mb-10 md:mb-12 flex flex-col items-center text-center gap-5"
         >
-          <div className="max-w-2xl">
-            <span className="inline-flex items-center gap-2 rounded-full border border-[#0072bc]/20 bg-white/95 px-3.5 py-1.5 text-[11px] font-extrabold uppercase tracking-[0.16em] text-[#0072bc] shadow-sm">
-              <Users size={13} />
-              Life at Suffix IT
-            </span>
+          <div className="mx-auto max-w-3xl text-center">
+            <div className="flex justify-center">
+              <EyebrowTitle text="Life at Suffix IT" />
+            </div>
             <h2
               id="culture-title"
               className="mt-4 text-[clamp(30px,4.4vw,52px)] font-extrabold leading-[1.08] tracking-[-0.035em] text-[#061c32]"

@@ -327,7 +327,7 @@ export const homeProducts: ProductItem[] = [
         checklist: [
           "Real-time central inventory across all branches",
           "Procurement PO creation & 3-way matching",
-          "Automated VAT & Tax compliance invoicing",
+          "Automated Statutory Compliance compliance invoicing",
         ],
         techTags: ["Multi-Warehouse", "Sales & Billing", "Procurement PO", "General Ledger"],
         actionLabel: "View Product Details",

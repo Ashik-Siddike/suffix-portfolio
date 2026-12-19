@@ -16,6 +16,33 @@ export interface ServiceTestimonialProfile {
   company: string;
 }
 
+const REAL_SERVICE_REVIEWS = [
+  {
+    quote:
+      "Suffix IT — a reliable partner we have been working with in great satisfaction since 2015. Suffix is always delivering honest, rock-solid work of good quality.",
+    author: "Md. Ahsanul Moyeen",
+    role: "Senior Manager",
+    company: "CrossWorld Telecom Ltd.",
+    image: "/assets/testimonials/md-ahsanul-moyeen.jpg",
+  },
+  {
+    quote:
+      "Suffix IT Essentials makes it easy for small businesses and startups to build stronger customer relationships with an all-in-one sales and support solution that is easy to use.",
+    author: "Md. Ashif Imran Rana",
+    role: "Chief Technical Officer",
+    company: "Mother Telecommunication",
+    image: "/assets/testimonials/md-ashif-imran-rana.jpg",
+  },
+  {
+    quote:
+      "Suffix IT brings together an all-in-one software platform. It measures, analyzes, and improves customer satisfaction — a leading company for Customer Support & Service Software.",
+    author: "Kazi Anowarul Rafique",
+    role: "Head of Operations",
+    company: "New Generation Telecom Ltd.",
+    image: "/assets/testimonials/kazi-anowarul-rafique.jpg",
+  },
+];
+
 export default function ServiceDetailTestimonialsNagorik({
   service,
   testimonial,
@@ -29,12 +56,9 @@ export default function ServiceDetailTestimonialsNagorik({
   const subheadline =
     testimonial?.subheadline ??
     `Real feedback from enterprise directors and technology officers who scale ${service?.name ?? "their operations"} with Suffix IT.`;
-  const quoteText =
-    testimonial?.quote ??
-    "Suffix IT delivered a resilient, well-documented architecture on schedule. Their engineering discipline and post-launch SLA support made the rollout seamless across our teams.";
-  const authorName = testimonial?.author ?? "Tariqul Hasan";
-  const authorRole = testimonial?.role ?? "VP of Technology & Operations";
-  const authorCompany = testimonial?.company ?? "Enterprise Client";
+  const seed = (service?.slug ?? "").split("").reduce((acc, ch) => acc + ch.charCodeAt(0), 0);
+  const leftReview = REAL_SERVICE_REVIEWS[seed % REAL_SERVICE_REVIEWS.length];
+  const rightReview = REAL_SERVICE_REVIEWS[(seed + 1) % REAL_SERVICE_REVIEWS.length];
   return (
     <section className="sec-trans-section relative !py-8 sm:!py-10 md:!py-12 bg-white border-b border-slate-100 overflow-hidden">
       <div className="mx-auto max-w-[1240px] px-4 sm:px-6 lg:px-8">
@@ -75,23 +99,23 @@ export default function ServiceDetailTestimonialsNagorik({
               </div>
 
               <p className="text-base sm:text-lg font-medium text-[#0f172a] leading-relaxed">
-                &ldquo;{quoteText}&rdquo;
+                &ldquo;{leftReview.quote}&rdquo;
               </p>
             </div>
 
             <div className="mt-8 flex items-center gap-4 pt-6 border-t border-slate-200/60">
               <div className="relative size-12 overflow-hidden rounded-full border border-sky-200 bg-slate-200">
                 <Image
-                  src="/assets/about/portrait-cloud.jpg"
-                  alt="Client Director"
+                  src={leftReview.image}
+                  alt={leftReview.author}
                   fill
                   className="object-cover"
                 />
               </div>
               <div>
-                <div className="text-sm font-bold text-[#0f172a]">{authorName}</div>
-                <div className="text-xs text-[#0072bc] font-semibold">{authorRole}</div>
-                <div className="text-[11px] text-slate-500">{authorCompany}</div>
+                <div className="text-sm font-bold text-[#0f172a]">{leftReview.author}</div>
+                <div className="text-xs text-[#0072bc] font-semibold">{leftReview.role}</div>
+                <div className="text-[11px] text-slate-500">{leftReview.company}</div>
               </div>
             </div>
           </motion.div>
@@ -153,23 +177,23 @@ export default function ServiceDetailTestimonialsNagorik({
               </div>
 
               <p className="text-base sm:text-lg font-medium text-[#0f172a] leading-relaxed">
-                &ldquo;Their team integrated our 80+ retail outlets directly with our online cart in real time. We eliminated stock discrepancies completely and now dispatch online orders within 2 hours.&rdquo;
+                &ldquo;{rightReview.quote}&rdquo;
               </p>
             </div>
 
             <div className="mt-8 flex items-center gap-4 pt-6 border-t border-slate-200/60">
               <div className="relative size-12 overflow-hidden rounded-full border border-sky-200 bg-slate-200">
                 <Image
-                  src="/assets/about/portrait-support.jpg"
-                  alt="Retail Director"
+                  src={rightReview.image}
+                  alt={rightReview.author}
                   fill
                   className="object-cover"
                 />
               </div>
               <div>
-                <div className="text-sm font-bold text-[#0f172a]">Tariqul Hassan</div>
-                <div className="text-xs text-[#0072bc] font-semibold">Chief Operating Officer</div>
-                <div className="text-[11px] text-slate-500">Crossworld Retail Group</div>
+                <div className="text-sm font-bold text-[#0f172a]">{rightReview.author}</div>
+                <div className="text-xs text-[#0072bc] font-semibold">{rightReview.role}</div>
+                <div className="text-[11px] text-slate-500">{rightReview.company}</div>
               </div>
             </div>
           </motion.div>

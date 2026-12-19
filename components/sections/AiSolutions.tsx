@@ -10,17 +10,17 @@ const aiMetrics = [
   {
     stat: "70%",
     tag: "/ Faster Development",
-    title: "Intelligent Coding",
+    title: "Development Cycle Improvement",
   },
   {
     stat: "99.9%",
-    tag: "/ Defect-Free Releases",
-    title: "Bulletproof QA",
+    tag: "/ Faster Delivery",
+    title: "Release Cycle Improvement",
   },
   {
-    stat: "40%",
+    stat: "80%",
     tag: "/ Higher Efficiency",
-    title: "Peak Performance",
+    title: "Engineering Productivity",
   },
   {
     stat: "90%",
@@ -95,17 +95,17 @@ export default function AiSolutions() {
                   delay: 0.16 + idx * 0.08,
                   ease: easeOutSmooth,
                 }}
-                className="rounded-2xl border border-[#d6e6f7] bg-white/95 p-5 sm:p-6 shadow-[0_10px_28px_-14px_rgba(0,114,188,0.14)] hover:border-[#0072bc]/45 hover:shadow-[0_16px_36px_-14px_rgba(0,114,188,0.22)] hover:-translate-y-0.5 transition-[border-color,box-shadow,transform] duration-200 flex flex-col justify-center"
+                className="rounded-2xl border border-[#d6e6f7] bg-white/95 px-4 sm:px-5 py-5 sm:py-6 shadow-[0_10px_28px_-14px_rgba(0,114,188,0.14)] hover:border-[#0072bc]/45 hover:shadow-[0_16px_36px_-14px_rgba(0,114,188,0.22)] hover:-translate-y-0.5 transition-[border-color,box-shadow,transform] duration-200 flex flex-col justify-center"
               >
-                <div className="flex items-baseline gap-2.5 pb-3 border-b border-slate-100">
-                  <span className="text-4xl sm:text-[42px] font-light tracking-tight text-[#0072bc] leading-none tabular-nums">
+                <div className="flex flex-nowrap items-baseline gap-2 pb-3 border-b border-slate-100">
+                  <span className="text-3xl sm:text-[38px] xl:text-[42px] font-light tracking-tight text-[#0072bc] leading-none tabular-nums shrink-0">
                     {item.stat}
                   </span>
-                  <span className="text-xs font-semibold text-slate-500">
+                  <span className="text-[11px] sm:text-xs font-semibold text-slate-500 whitespace-nowrap">
                     {item.tag}
                   </span>
                 </div>
-                <h3 className="mt-3 text-lg font-extrabold tracking-tight text-[#061c32]">
+                <h3 className="mt-3 text-[15px] xl:text-[16.5px] font-extrabold tracking-tight text-[#061c32] leading-snug">
                   {item.title}
                 </h3>
               </motion.div>

@@ -82,7 +82,7 @@ export default function ProductDarkBreakout({
           </h2>
 
           <p className="mt-5 text-base sm:text-[17px] text-slate-300/80 leading-relaxed max-w-2xl">
-            Financial calculations and employee data demand bulletproof integrity. Our architecture eliminates data tampering, automates NBR tax reconciliation, and delivers sub-second execution at scale.
+            Financial calculations and employee data demand bulletproof integrity. Our architecture eliminates data tampering, automates Statutory tax reconciliation, and delivers sub-second execution at scale.
           </p>
         </div>
 

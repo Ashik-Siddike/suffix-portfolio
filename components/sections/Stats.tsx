@@ -68,10 +68,16 @@ export default function Stats() {
   return (
     <section id="stats" className={styles.section} aria-labelledby="milestones-title">
       <div className={`w ${styles.layout}`}>
-        <div className={`${styles.intro} section-heading rv`}>
+        <div className={`${styles.intro} section-heading rv flex flex-col items-center text-center`}>
           <EyebrowTitle text="Our milestones" />
-          <h2 id="milestones-title" className={styles.heading}>
-            Milestones we’ve achieved <span>over the years.</span>
+          <h2
+            id="milestones-title"
+            className={`${styles.heading} text-center !text-[clamp(1.5rem,2.25vw,2.15rem)] leading-[1.2]`}
+          >
+            <span className="block sm:whitespace-nowrap text-center" style={{ color: "inherit" }}>
+              Milestones we’ve achieved
+            </span>
+            <span className="block sm:whitespace-nowrap text-center">over the years.</span>
           </h2>
         </div>
         <div className={`${styles.metrics} rv-stagger`}>

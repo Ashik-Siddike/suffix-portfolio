@@ -52,7 +52,7 @@ const challengeMatrix: ChallengeItem[] = [
       "Unified real-time stock sync across all branches, automated 3-way procurement matching, and compliant double-entry general ledger accounts.",
     outcomeMetric: "Zero Error",
     outcomeLabel: "Multi-branch ledger reconciliation",
-    techTags: ["NBR VAT 9.1", "Mushak 6.3", "Double-Entry Ledger", "Central Stock Sync"],
+    techTags: ["statutory compliance 9.1", "statutory audit", "Double-Entry Ledger", "Central Stock Sync"],
     targetServiceHref: "/services/erp-consulting",
   },
   {
@@ -134,15 +134,15 @@ const challengeMatrix: ChallengeItem[] = [
     icon: ShieldCheck,
     iconColor: "#7c3aed",
     iconBg: "bg-[#f4effc]",
-    challengeTitle: "Manual Statutory Tax Filing & VAT Audit Penalties",
+    challengeTitle: "Manual Statutory Tax Filing & Compliance Audit Penalties",
     symptom:
-      "Calculating multi-rate tax and VAT invoices by hand exposes finance teams to costly statutory fines and prolonged audit scrutiny.",
-    solutionTitle: "Automated VAT & Statutory Tax Reconciliation",
+      "Calculating multi-rate tax and automated invoices by hand exposes finance teams to costly statutory fines and prolonged audit scrutiny.",
+    solutionTitle: "Automated Compliance & Statutory Tax Reconciliation",
     solutionText:
-      "One-click tax invoice generation, automated sales and purchase VAT reconciliation, and certified statutory audit exports.",
+      "One-click tax invoice generation, automated sales and purchase Compliance reconciliation, and certified statutory audit exports.",
     outcomeMetric: "100% Tax",
     outcomeLabel: "Statutory tax compliance verified",
-    techTags: ["Automated VAT", "Tax Reconciliation", "Audit Trail", "Financial Ledger"],
+    techTags: ["Automated Compliance", "Tax Reconciliation", "Audit Trail", "Financial Ledger"],
     targetServiceHref: "/services/erp-consulting",
   },
 ];

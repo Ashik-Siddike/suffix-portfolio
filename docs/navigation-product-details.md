@@ -1,6 +1,6 @@
 # Navigation and product detail pages
 
-The user supplied the old site navigation HTML on 10 November 2026. It identifies eight core software products, Smart Transformer Monitoring under IoT, and the original service offerings. Payroll System and Rupantor Inventory were missing from the new site's initial product collection; both are restored. The existing HCM, POS and SMS/meeting entries remain available.
+The user supplied the old site navigation HTML on 10 November 2026. It identifies eight core software products, Transformer Monitoring under IoT, and the original service offerings. Payroll System and Rupantor Inventory were missing from the new site's initial product collection; both are restored. The existing HCM, POS and SMS/meeting entries remain available.
 
 ## Implementation
 

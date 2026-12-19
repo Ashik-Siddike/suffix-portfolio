@@ -17,7 +17,7 @@
 //     {
 //       icon: Workflow,
 //       title: "Custom Business Logic & Slabs",
-//       lead: "We tailor approval hierarchies, multi-currency ledgers, and NBR statutory tax calculations around your exact SOPs.",
+//       lead: "We tailor approval hierarchies, multi-currency ledgers, and Statutory statutory tax calculations around your exact SOPs.",
 //       tech: "Configurable Rule Engines",
 //     },
 //     {

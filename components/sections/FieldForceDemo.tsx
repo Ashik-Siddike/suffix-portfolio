@@ -62,9 +62,9 @@ export default function FieldForceDemo() {
   return (
     <div>
       {/* Core Products Capsule Switcher */}
-      <div className="mb-5 md:mb-7 flex justify-center px-2 sm:px-0">
+      <div className="mb-5 md:mb-7 flex justify-center px-1 sm:px-0">
         <div
-          className="inline-flex flex-nowrap max-w-full overflow-x-auto no-scrollbar justify-start sm:justify-center items-center gap-1 sm:gap-1.5 rounded-full border-[1.5px] border-[#0072bc]/25 bg-gradient-to-b from-[#eaf3fc] to-[#f4f9ff] p-1 sm:p-1.5 shadow-[0_12px_32px_-8px_rgba(0,114,188,0.22),0_0_0_4px_rgba(0,114,188,0.06),inset_0_1px_0_rgba(255,255,255,0.9)] backdrop-blur-md"
+          className="grid grid-cols-3 w-full max-w-[440px] sm:w-auto sm:max-w-none sm:inline-flex sm:flex-nowrap justify-center items-stretch sm:items-center gap-1.5 rounded-2xl sm:rounded-full border-[1.5px] border-[#0072bc]/25 bg-gradient-to-b from-[#eaf3fc] to-[#f4f9ff] p-1.5 shadow-[0_12px_32px_-8px_rgba(0,114,188,0.22),0_0_0_4px_rgba(0,114,188,0.06),inset_0_1px_0_rgba(255,255,255,0.9)] backdrop-blur-md"
           role="tablist"
           aria-label="Core Products"
         >
@@ -77,7 +77,7 @@ export default function FieldForceDemo() {
                 role="tab"
                 aria-selected={isSelected}
                 onClick={() => handleProductSelect(idx)}
-                className={`group relative shrink-0 whitespace-nowrap inline-flex items-center gap-1.5 sm:gap-2 rounded-full px-2.5 sm:px-5 py-2 sm:py-2.5 text-[11px] sm:text-[13px] font-bold transition-all duration-200 cursor-pointer ${
+                className={`group relative min-w-0 inline-flex items-center justify-center rounded-xl sm:rounded-full px-2 sm:px-5 py-2 sm:py-2.5 text-[11px] sm:text-[13px] font-bold leading-tight transition-all duration-200 cursor-pointer ${
                   isSelected
                     ? "text-white"
                     : "text-[#1e3a5f] bg-white/80 border border-[#0072bc]/10 hover:text-[#005a96] hover:bg-white hover:border-[#0072bc]/30 hover:shadow-[0_4px_12px_-4px_rgba(0,114,188,0.18)]"
@@ -87,13 +87,13 @@ export default function FieldForceDemo() {
                   <motion.span
                     layoutId="coreProductActivePill"
                     transition={{ type: "spring", stiffness: 420, damping: 32 }}
-                    className="absolute inset-0 rounded-full bg-gradient-to-r from-[#004e89] via-[#0072bc] to-[#0284c7] shadow-[0_8px_22px_-4px_rgba(0,114,188,0.55),0_2px_6px_rgba(0,78,137,0.28)] ring-1 ring-inset ring-white/35"
+                    className="absolute inset-0 rounded-xl sm:rounded-full bg-gradient-to-r from-[#004e89] via-[#0072bc] to-[#0284c7] shadow-[0_8px_22px_-4px_rgba(0,114,188,0.55),0_2px_6px_rgba(0,78,137,0.28)] ring-1 ring-inset ring-white/35"
                     aria-hidden="true"
                   />
                 )}
-                <span className="relative z-10 inline-flex items-center gap-1.5 sm:gap-2">
+                <span className="relative z-10 inline-flex flex-col sm:flex-row items-center justify-center gap-1 sm:gap-2 text-center">
                   <span
-                    className={`inline-flex items-center justify-center w-5 h-5 sm:w-6 sm:h-6 rounded-full transition-colors duration-200 ${
+                    className={`inline-flex shrink-0 items-center justify-center w-6 h-6 rounded-full transition-colors duration-200 ${
                       isSelected
                         ? "bg-white/25 text-white"
                         : "bg-[#0072bc]/12 text-[#0072bc] group-hover:bg-[#0072bc]/18"
@@ -101,7 +101,7 @@ export default function FieldForceDemo() {
                   >
                     {productIcons[prod.id]}
                   </span>
-                  <span>{prod.shortName}</span>
+                  <span className="sm:whitespace-nowrap">{prod.shortName}</span>
                 </span>
               </button>
             );

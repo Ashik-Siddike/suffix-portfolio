@@ -21,7 +21,7 @@ export default function ServiceRelatedGrid({ services }: ServiceRelatedGridProps
           <Link
             key={item.slug}
             href={`/services/${item.slug}`}
-            className="group relative overflow-hidden rounded-[26px] bg-white border border-slate-200/70 p-5 sm:p-6 shadow-[0_4px_20px_-4px_rgba(0,114,188,0.06)] hover:shadow-[0_16px_36px_-6px_rgba(0,114,188,0.18)] hover:-translate-y-1.5 transition-all duration-300 flex flex-col justify-between"
+            className="group relative overflow-hidden rounded-[26px] bg-white border-[1.5px] border-[#0072bc]/20 p-5 sm:p-6 shadow-[0_10px_30px_-8px_rgba(0,114,188,0.14),0_0_0_1px_rgba(0,114,188,0.05)] hover:border-[#0072bc]/50 hover:shadow-[0_20px_44px_-10px_rgba(0,114,188,0.28),0_0_26px_-4px_rgba(56,189,248,0.24)] hover:-translate-y-1.5 transition-all duration-300 flex flex-col justify-between"
           >
             {/* Top Image Preview Thumbnail with Aspect */}
             <div className="relative aspect-[16/9] w-full overflow-hidden rounded-2xl bg-[#07162c] mb-5">
@@ -33,12 +33,6 @@ export default function ServiceRelatedGrid({ services }: ServiceRelatedGridProps
                 className="object-cover object-center transition-transform duration-700 ease-out group-hover:scale-108"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-slate-950/70 via-transparent to-transparent pointer-events-none" />
-
-              {/* Category pill */}
-              <div className="absolute top-3 left-3 flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-slate-950/75 backdrop-blur-md text-[10.5px] font-mono font-bold text-sky-300 border border-white/20">
-                <Sparkles size={10} />
-                <span>{media.categoryTag}</span>
-              </div>
             </div>
 
             {/* Middle: Title & Summary */}

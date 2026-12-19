@@ -94,9 +94,9 @@ const aiProducts: AiEntry[] = [
 ];
 
 const aiEngineeringMetrics = [
-  { stat: "70%", tag: "/ Faster Delivery", title: "Intelligent Coding" },
+  { stat: "70%", tag: "/ Faster Delivery", title: "Development Cycle Improvement" },
   { stat: "99.9%", tag: "/ Defect-Free", title: "Automated QA" },
-  { stat: "40%", tag: "/ Efficiency Gain", title: "Peak Performance" },
+  { stat: "80%", tag: "/ Efficiency Gain", title: "Engineering Productivity" },
   { stat: "90%", tag: "/ Faster Rollout", title: "Zero-Downtime Ops" },
 ];
 

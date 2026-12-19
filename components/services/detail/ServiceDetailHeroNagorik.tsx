@@ -76,7 +76,7 @@ export default function ServiceDetailHeroNagorik({
   }, []);
 
   return (
-    <section className="sec-trans-section relative overflow-hidden !pt-3 !pb-4 sm:!pt-4 sm:!pb-5 md:!pt-4 md:!pb-6 bg-gradient-to-b from-[#f0f7ff] via-white to-slate-50/50 border-b border-sky-100/80">
+    <section className="sec-trans-section relative overflow-hidden !pt-6 !pb-8 sm:!pt-8 sm:!pb-10 md:!pt-10 md:!pb-12 bg-gradient-to-b from-[#edf6ff] via-[#f7fbff] to-[#f4f9fe] border-b border-sky-100/80">
       {/* ─────────────────────────────────────────────────────────────
           1. AMBIENT BACKGROUND GLOWS & GRID
           ───────────────────────────────────────────────────────────── */}
@@ -111,43 +111,65 @@ export default function ServiceDetailHeroNagorik({
             transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
             className="contents lg:block"
           >
+            {/* Service Category Eyebrow */}
+            <div className="order-1 lg:order-none mb-3 inline-flex items-center gap-2 rounded-full border border-[#0072bc]/20 bg-white/90 px-3.5 py-1 text-[11px] font-bold uppercase tracking-[0.12em] text-[#0072bc] shadow-2xs backdrop-blur-sm">
+              <span className="size-1.5 rounded-full bg-[#0072bc]" />
+              <span>{mediaConfig.categoryTag || "Enterprise Engineering"}</span>
+            </div>
+
             {/* Monolithic Title clearly stating Service + Purpose */}
-            <h1 className="order-1 lg:order-none !m-0 text-[24px] sm:text-[clamp(24px,3vw,40px)] font-black leading-[1.1] tracking-[-0.035em] text-[#0f172a]">
+            <h1 className="order-1 lg:order-none !m-0 text-[26px] sm:text-[clamp(28px,3.2vw,44px)] font-black leading-[1.1] tracking-[-0.03em] text-[#0f172a]">
               {displayTitle}
-              <span className="block mt-1 bg-gradient-to-r from-[#0072bc] via-[#0284c7] to-[#38bdf8] bg-clip-text text-transparent">
+              <span className="block mt-1.5 bg-gradient-to-r from-[#0072bc] via-[#0284c7] to-[#38bdf8] bg-clip-text text-transparent">
                 {service.headline[0]} {service.headline[1]}
               </span>
             </h1>
 
             <div className="order-3 lg:order-none">
               {/* Authoritative Subtitle */}
-              <p className="mt-1 sm:mt-2 mb-5 max-w-[490px] text-xs sm:text-[13.5px] leading-relaxed text-[#334155] font-normal">
+              <p className="mt-3 sm:mt-4 mb-6 max-w-[520px] text-sm sm:text-[15px] leading-[1.75] text-[#334155] font-normal text-justify">
                 {service.summary} Engineered by senior specialists with guaranteed enterprise SLAs and 100% intellectual property ownership.
               </p>
 
               {/* Dual Action Buttons (Zero Yellow - 100% Royal Blue Luxury) */}
-              <div className="flex flex-wrap items-center gap-2.5">
+              <div className="flex flex-wrap items-center gap-3">
                 <Link
                   href="/contact"
-                  className="group inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-[#0072bc] to-[#0284c7] hover:from-[#005a96] hover:to-[#0072bc] text-white px-5 py-2.5 text-xs sm:text-[13px] font-bold shadow-md shadow-[#0072bc]/25 hover:shadow-lg hover:shadow-[#0072bc]/35 hover:-translate-y-0.5 transition-all duration-300 cursor-pointer"
+                  className="group inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-[#0072bc] to-[#0284c7] hover:from-[#005a96] hover:to-[#0072bc] text-white px-6 py-3 text-xs sm:text-sm font-bold shadow-md shadow-[#0072bc]/25 hover:shadow-lg hover:shadow-[#0072bc]/35 hover:-translate-y-0.5 transition-all duration-300 cursor-pointer"
                 >
                   <span>Request Project Proposal</span>
                   <ArrowUpRight
-                    size={14}
+                    size={15}
                     className="transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
                   />
                 </Link>
 
                 <a
                   href="#tech"
-                  className="group inline-flex items-center gap-2 rounded-full bg-white/95 hover:bg-white text-slate-800 hover:text-[#0072bc] border border-slate-200/90 hover:border-[#0072bc]/30 px-5 py-2.5 text-xs sm:text-[13px] font-bold shadow-2xs hover:shadow-sm hover:-translate-y-0.5 backdrop-blur-md transition-all duration-300 cursor-pointer"
+                  className="group inline-flex items-center gap-2 rounded-full bg-white/95 hover:bg-white text-slate-800 hover:text-[#0072bc] border border-slate-200/90 hover:border-[#0072bc]/30 px-6 py-3 text-xs sm:text-sm font-bold shadow-2xs hover:shadow-sm hover:-translate-y-0.5 backdrop-blur-md transition-all duration-300 cursor-pointer"
                 >
                   <Sparkles
-                    size={13}
+                    size={14}
                     className="text-[#0072bc] transition-transform duration-300 group-hover:rotate-12"
                   />
                   <span>Explore Architecture</span>
                 </a>
+              </div>
+
+              {/* Compact Enterprise Trust Bar */}
+              <div className="mt-6 flex flex-wrap items-center gap-x-5 gap-y-2 border-t border-sky-200/60 pt-4 text-[11.5px] font-semibold text-slate-600">
+                <span className="inline-flex items-center gap-1.5">
+                  <span className="size-1.5 rounded-full bg-emerald-500" />
+                  ISO 9001 · 27001 · 20000-1
+                </span>
+                <span className="inline-flex items-center gap-1.5">
+                  <span className="size-1.5 rounded-full bg-[#0072bc]" />
+                  100% IP Ownership
+                </span>
+                <span className="inline-flex items-center gap-1.5">
+                  <span className="size-1.5 rounded-full bg-[#0284c7]" />
+                  Guaranteed Enterprise SLA
+                </span>
               </div>
             </div>
           </motion.div>
@@ -161,33 +183,9 @@ export default function ServiceDetailHeroNagorik({
             transition={{ duration: 0.85, ease: [0.16, 1, 0.3, 1], delay: 0.1 }}
             className="order-2 lg:order-none relative"
           >
-            {/* ─── 3D Sphere 1: Top-Right Gradient Orb ─── */}
+            {/* Subtle Architectural Ambient Glow */}
             <div
-              className="pointer-events-none absolute size-[135px] sm:size-[155px] rounded-full z-0 transition-transform duration-700"
-              style={{
-                top: "-16px",
-                right: "-12px",
-                backgroundImage: "linear-gradient(135deg, #0072bc, #38bdf8)",
-                border: "2px solid rgba(255, 255, 255, 0.75)",
-                boxShadow:
-                  "inset 10px 0px 22px #ffffff, 0 16px 36px rgba(0, 114, 188, 0.28)",
-                animation: "ani 24s ease-in-out infinite",
-              }}
-              aria-hidden="true"
-            />
-
-            {/* ─── 3D Sphere 2: Bottom-Left Smaller Gradient Orb ─── */}
-            <div
-              className="pointer-events-none absolute size-[85px] sm:size-[100px] rounded-full z-0 transition-transform duration-700"
-              style={{
-                bottom: "-12px",
-                left: "-12px",
-                backgroundImage: "linear-gradient(90deg, #0284c7, #38bdf8)",
-                border: "2px solid rgba(255, 255, 255, 0.75)",
-                boxShadow:
-                  "inset 8px 0px 16px #ffffff, 0 12px 28px rgba(0, 114, 188, 0.22)",
-                animation: "ani 20s ease-in-out infinite reverse",
-              }}
+              className="pointer-events-none absolute -inset-4 rounded-[32px] bg-gradient-to-tr from-[#0072bc]/15 via-sky-300/15 to-transparent blur-2xl z-0"
               aria-hidden="true"
             />
 
@@ -236,40 +234,15 @@ export default function ServiceDetailHeroNagorik({
                       className="object-cover transition-transform duration-700 ease-out group-hover:scale-[1.03]"
                     />
 
-                    {/* Gradient Overlay for Text Contrast */}
-                    <div
-                      aria-hidden="true"
-                      className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/60 via-black/15 to-black/20"
-                    />
-
-                    {/* Top Row Badges */}
-                    <div className="absolute inset-x-2.5 top-2.5 flex items-center justify-between z-10 pointer-events-none">
-                      <span className="rounded-full border border-white/35 bg-black/60 px-2.5 py-0.5 text-[10px] font-semibold tracking-wide text-white shadow-sm backdrop-blur-md">
-                        {mediaConfig.categoryTag || `${service.name} Engine`}
-                      </span>
-                      <span className="flex items-center gap-1.5 rounded-full bg-emerald-500/90 border border-emerald-400 px-2.5 py-0.5 text-[9.5px] font-bold text-white shadow-sm backdrop-blur-md">
-                        <span className="size-1.5 rounded-full bg-white animate-pulse" />
-                        <span>99.98% SLA Active</span>
-                      </span>
-                    </div>
-
-                    {/* Bottom Row Badges */}
-                    <div className="absolute inset-x-2.5 bottom-2.5 flex items-center justify-between z-10">
-                      <span className="flex items-center gap-1.5 rounded-full bg-white/95 px-2.5 py-0.5 text-[10px] font-bold text-slate-900 shadow-sm backdrop-blur-md">
-                        <span className="size-1.5 animate-ping rounded-full bg-emerald-500" />
-                        <span>PRODUCTION READY</span>
-                      </span>
-
-                      {/* Nested Action Disc */}
-                      <Link
-                        href="/contact"
-                        aria-label={`Request proposal for ${service.name}`}
-                        className="group/disc flex items-center justify-center rounded-full bg-[#0072bc] text-white shadow-[0_8px_25px_rgba(0,114,188,0.4)] transition-all duration-300 hover:scale-110 hover:bg-[#005a96] cursor-pointer"
-                        style={{ width: DISC, height: DISC }}
-                      >
-                        <ArrowUpRight className="size-4 text-white transition-transform duration-300 group-hover/disc:-translate-y-0.5 group-hover/disc:translate-x-0.5" />
-                      </Link>
-                    </div>
+                    {/* Nested Action Disc */}
+                    <Link
+                      href="/contact"
+                      aria-label={`Request proposal for ${service.name}`}
+                      className="group/disc absolute bottom-2.5 right-2.5 z-10 flex items-center justify-center rounded-full bg-[#0072bc] text-white shadow-[0_8px_25px_rgba(0,114,188,0.4)] transition-all duration-300 hover:scale-110 hover:bg-[#005a96] cursor-pointer"
+                      style={{ width: DISC, height: DISC }}
+                    >
+                      <ArrowUpRight className="size-4 text-white transition-transform duration-300 group-hover/disc:-translate-y-0.5 group-hover/disc:translate-x-0.5" />
+                    </Link>
                   </div>
                 </div>
               </div>

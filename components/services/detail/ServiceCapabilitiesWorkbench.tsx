@@ -45,11 +45,11 @@ export default function ServiceCapabilitiesWorkbench({
   return (
     <section
       id="service-capabilities"
-      className="scroll-mt-20 border-b border-[#d8e6f4] bg-gradient-to-b from-[#f4f9fe] to-[#eef5fc] py-14 sm:py-16"
+      className="scroll-mt-20 border-b border-[#d8e6f4] bg-gradient-to-b from-[#f4f9fe] to-[#eef5fc] py-8 sm:py-10 md:py-12"
     >
       <div className="mx-auto max-w-[1280px] px-4 sm:px-6 lg:px-8">
-        <div className="max-w-2xl">
-          <div className="mb-3">
+        <div className="mx-auto max-w-2xl text-center">
+          <div className="mb-3 flex justify-center">
             <EyebrowTitle text="CAPABILITIES" />
           </div>
           <h2 className="!m-0 text-[clamp(1.75rem,3vw,2.5rem)] font-extrabold leading-[1.14] tracking-[-0.025em] text-[#061c32]">
@@ -169,9 +169,10 @@ export default function ServiceCapabilitiesWorkbench({
             className="lg:col-span-7 lg:sticky lg:top-24 lg:self-start"
           >
             <div className="flex w-full flex-col overflow-hidden rounded-[24px] border border-[#c5dcf2] bg-white shadow-[0_22px_50px_-20px_rgba(6,28,50,0.18)]">
-              <div className="relative aspect-[16/10] w-full overflow-hidden border-b border-[#e5eef8] bg-[#082038]">
+              <div className="relative aspect-[16/9] w-full overflow-hidden border-b border-[#e5eef8] bg-[#082038]">
                 {items.map((cap, idx) => {
                   const img =
+                    mediaConfig.capabilityImages?.[idx] ||
                     fallbackImages[idx % fallbackImages.length] ||
                     mediaConfig.heroImage;
                   const isCurrent = idx === activeIdx;

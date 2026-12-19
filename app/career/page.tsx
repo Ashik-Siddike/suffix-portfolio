@@ -72,8 +72,8 @@ const openRoles = [
     location: "Hybrid / Global",
     experience: "3+ years",
     description:
-      "Work directly with enterprise clients to audit supply chain workflows, general ledger accounts, and statutory VAT & tax compliance.",
-    skills: ["ERP Systems", "Supply Chain", "Financial Accounting", "VAT/Tax Audit"],
+      "Work directly with enterprise clients to audit supply chain workflows, general ledger accounts, and statutory Statutory Compliance compliance.",
+    skills: ["ERP Systems", "Supply Chain", "Financial Accounting", "Statutory Compliance Audit"],
   },
 ];
 

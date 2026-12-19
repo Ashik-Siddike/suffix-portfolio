@@ -68,8 +68,8 @@ export function LaptopLidShowcase({
               </span>
             </div>
 
-            {/* Inner 16:9 Crisp Glass Display */}
-            <div className="relative aspect-[16/9] w-full overflow-hidden rounded-[10px] sm:rounded-[14px] bg-[#061c32] ring-1 ring-white/10">
+            {/* Inner Dynamic Crisp Glass Display (Auto-matches any image aspect ratio with zero gaps) */}
+            <div className="relative w-full overflow-hidden rounded-[10px] sm:rounded-[14px] bg-[#061c32] ring-1 ring-white/10">
               {children}
 
               {/* Subtle Anti-Reflective Glass Sheen */}

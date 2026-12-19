@@ -3,7 +3,6 @@ import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
-import PageEffects from "@/components/animations/PageEffects";
 import ServiceMotion from "./ServiceMotion";
 import "@/app/services/service.css";
 import { serviceContainer, serviceHeading } from "./service-styles";
@@ -23,7 +22,7 @@ export function ServiceCTA({ title = "Let's build your next chapter.", text = "T
                 <span className="size-2 rounded-full bg-emerald-400 animate-pulse" />
                 <span>Technical Architecture Scoping · Fast 24h Response</span>
               </div>
-              <h2 className={serviceHeading}>{title}</h2>
+              <h2 className={`${serviceHeading} !text-white`}>{title}</h2>
               <p className="mt-4 max-w-[500px] text-sm sm:text-base leading-[1.8] text-white/90">{text}</p>
             </div>
             <div className="flex flex-col sm:items-end justify-center gap-4">
@@ -58,7 +57,6 @@ export default function ServiceShell({ children }: { children: ReactNode }) {
         </main>
       </ServiceMotion>
       <Footer />
-      <PageEffects />
     </>
   );
 }

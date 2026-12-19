@@ -16,6 +16,7 @@ function ClientCard({ client }: { client: ClientItem }) {
         width={140}
         height={60}
         className="client-marquee-logo"
+        style={client.scale ? { transform: `scale(${client.scale})` } : undefined}
       />
     </div>
   );

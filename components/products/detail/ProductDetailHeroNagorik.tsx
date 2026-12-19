@@ -27,20 +27,20 @@ interface ProductDetailHeroProps {
 export const getHeadlineTagline = (slug: string) => {
   if (slug.includes("payroll")) {
     return {
-      accent: "Audit-Ready Payroll, NBR Tax & BEFTN.",
+      accent: "Audit-Ready Payroll, Statutory Compliance & Bank Advice.",
       sub: "Automate gross-to-net salaries, Income Tax Act 2023 monthly TDS, retroactive arrears, prorated festival bonuses, split cost-center GL, and 1-click bank/MFS advice.",
       statNumber: "100%",
-      statLabel: "NBR Tax & GL Accuracy",
+      statLabel: "Compliance & GL Accuracy",
       statSub: "TDS 2023, Arrears & BEFTN",
     };
   }
   if (slug.includes("hcm")) {
     return {
       accent: "Zero-Error HR, Payroll & Compliance.",
-      sub: "Centralize employee records, Biometric Attendance attendance, leave & shifts, NBR TDS tax, Provident Fund, and 1-click bank/MFS disbursement.",
+      sub: "Centralize employee records, Biometric Attendance attendance, leave & shifts, statutory tax, Provident Fund, and 1-click bank/MFS disbursement.",
       statNumber: "10k+",
       statLabel: "Active Records / Run",
-      statSub: "Biometric, NBR Tax & Bank Advice",
+      statSub: "Biometric, Statutory Compliance & Bank Advice",
     };
   }
   if (slug.includes("field")) {
@@ -63,20 +63,20 @@ export const getHeadlineTagline = (slug: string) => {
   }
   if (slug.includes("provident")) {
     return {
-      accent: "NBR Trust Accounting & PF Governance.",
+      accent: "Statutory Trust Accounting & PF Governance.",
       sub: "Centralize employee & employer PF contributions, FDR investment profit splits, PF loans, vesting rules, and member exit settlements.",
       statNumber: "100%",
       statLabel: "Audit Reconciled",
-      statSub: "NBR Recognized Trust Ledger",
+      statSub: "Audit-Recognized Trust Ledger",
     };
   }
   if (slug.includes("smart-pos") || slug.includes("pos")) {
     return {
-      accent: "Offline Barcode POS & NBR VAT Billing.",
+      accent: "Offline Barcode POS & statutory compliance Billing.",
       sub: "Power supershops, fashion boutiques, and pharmacies with sub-50ms offline checkout, bKash/Nagad/card split payments, and live multi-branch stock sync.",
       statNumber: "< 50ms",
       statLabel: "Barcode Checkout",
-      statSub: "Offline, NBR VAT & ESC/POS",
+      statSub: "Offline, statutory compliance & ESC/POS",
     };
   }
   if (slug.includes("inventory")) {
@@ -118,7 +118,7 @@ export const getHeadlineTagline = (slug: string) => {
   if (slug === "ai-agents") {
     return {
       accent: "Autonomous IDP Agents & Guardrailed ERP Flows.",
-      sub: "Automate Bangla/English invoice & Mushak OCR, 3-way PO-GRN matching, human-in-the-loop approvals, and cross-system ERP, CRM, and email workflows with full audit trails.",
+      sub: "Automate Bangla/English invoice & statutory audit OCR, 3-way PO-GRN matching, human-in-the-loop approvals, and cross-system ERP, CRM, and email workflows with full audit trails.",
       statNumber: "90%",
       statLabel: "Less Manual Entry",
       statSub: "IDP OCR, HITL & ERP Sync",
@@ -163,7 +163,7 @@ export const getHeadlineTagline = (slug: string) => {
   if (slug.includes("odms")) {
     return {
       accent: "Primary & Secondary Distributor Control.",
-      sub: "Streamline 24/7 dealer self-service orders, automated credit-limit holds, trade schemes & claim settlements, NBR Mushak-6.3 challans, and live FFMS/ERP sync.",
+      sub: "Streamline 24/7 dealer self-service orders, automated credit-limit holds, trade schemes & claim settlements, Statutory statutory audit challans, and live FFMS/ERP sync.",
       statNumber: "3x",
       statLabel: "Faster Order-to-Cash",
       statSub: "Credit Control, Schemes & ePOD",
@@ -199,19 +199,19 @@ export const getHeadlineTagline = (slug: string) => {
   if (slug.includes("hotel")) {
     return {
       accent: "0% Commission Booking Engine & Hotel PMS.",
-      sub: "Centralize hotel and resort reservations, visual room calendars, OTA sync, bKash/SSLCommerz deposits, restaurant folios, housekeeping, and NBR VAT night audits.",
+      sub: "Centralize hotel and resort reservations, visual room calendars, OTA sync, bKash/SSLCommerz deposits, restaurant folios, housekeeping, and statutory compliance night audits.",
       statNumber: "0%",
       statLabel: "Direct Booking Fee",
-      statSub: "PMS, OTA Sync & VAT Ready",
+      statSub: "PMS, OTA Sync & Compliance Ready",
     };
   }
   if (slug.includes("erp")) {
     return {
       accent: "Unified Multi-Company Enterprise ERP.",
-      sub: "Built for Bangladesh & global enterprises — real-time double-entry GL, NBR VAT (Mushak) compliance, multi-warehouse inventory, and procurement control.",
+      sub: "Built for Bangladesh & global enterprises — real-time double-entry GL, statutory compliance, multi-warehouse inventory, and procurement control.",
       statNumber: "99.98%",
       statLabel: "Ledger Accuracy",
-      statSub: "NBR VAT, Multi-GL & Audit Ready",
+      statSub: "statutory compliance, Multi-GL & Audit Ready",
     };
   }
   return {

@@ -3,6 +3,7 @@
 import Image from "next/image";
 import { useEffect, useRef, type CSSProperties } from "react";
 import { recognition } from "@/lib/about";
+import EyebrowTitle from "@/components/ui/EyebrowTitle";
 import styles from "@/app/about/about.styles";
 import stampStyles from "./AboutRecognition.module.css";
 
@@ -189,7 +190,9 @@ export default function AboutRecognition() {
       <div className={styles.container}>
         <div className={stampStyles.heading} data-about-reveal="heading" data-about-fx="blur-rise">
           <div>
-            <span className={stampStyles.eyebrow}><span />Standards &amp; industry connections</span>
+            <div className="mb-3">
+              <EyebrowTitle text="Standards & industry connections" />
+            </div>
             <h2 id="recognition-title">Quality, security<br /><em>and service.</em></h2>
           </div>
           <p>Explore the management standards and industry connections featured by Suffix IT, bringing quality, information security and IT service management into focus.</p>

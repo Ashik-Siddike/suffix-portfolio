@@ -138,7 +138,7 @@ export default function SpatialRebuildHero() {
   return (
     <section
       id="hero"
-      className="relative min-h-screen lg:min-h-[640px] lg:h-[calc(100vh-64px)] lg:max-h-[860px] w-full overflow-x-clip lg:overflow-hidden bg-gradient-to-b from-[#f8fcff] via-[#f0f7fc] to-white border-b border-sky-100 flex items-center justify-center py-10 sm:py-12 lg:py-6 select-none"
+      className="relative min-h-screen lg:min-h-[640px] lg:h-[calc(100vh-64px)] lg:max-h-[860px] 2xl:max-h-[980px] min-[2400px]:max-h-[1120px] w-full overflow-x-clip lg:overflow-hidden bg-gradient-to-b from-[#f8fcff] via-[#f0f7fc] to-white border-b border-sky-100 flex items-center justify-center py-10 sm:py-12 lg:py-6 select-none"
     >
       {/* ─────────────────────────────────────────────────────────────
           1. BACKGROUND EFFECTS (ShapeGrid + HeroCurves + BentCircuit)
@@ -231,7 +231,7 @@ export default function SpatialRebuildHero() {
             </h1>
 
             {/* Authoritative Subtitle */}
-            <p className="order-3 lg:order-none relative z-30 mt-2 mb-4 sm:mt-3 sm:mb-5 text-[12.5px] sm:text-[15.5px] leading-[1.7] text-[#1e293b] max-w-[500px] font-medium text-center">
+            <p className="order-3 lg:order-none relative z-30 mt-2 mb-4 sm:mt-3 sm:mb-5 text-[12.5px] sm:text-[15.5px] leading-[1.7] text-[#1e293b] max-w-[500px] font-medium text-center lg:text-left">
               Suffix IT builds enterprise AI assistants, business intelligence, ERP, automated HR &amp; payroll, fintech integrations, and mobile platforms for forward-thinking organizations worldwide.
             </p>
 

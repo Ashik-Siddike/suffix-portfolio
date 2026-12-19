@@ -22,7 +22,6 @@ const salesTeam = [
     id: "sales-support",
     name: "Suffix IT Official Desk",
     role: "Corporate Inquiry & Support",
-    specialty: "Official Company Line · Demos, Pricing & RFPs",
     phone: site.phone,
     phoneHref: site.phoneHref,
     email: site.inquiryEmail,
@@ -34,7 +33,6 @@ const salesTeam = [
     id: "sales-1",
     name: "Engr. Tanvir Morshed",
     role: "Head of Business Development",
-    specialty: "Enterprise ERP, HCM & AI Automation",
     phone: site.phone,
     phoneHref: site.phoneHref,
     email: "sales@suffixit.com",
@@ -46,7 +44,7 @@ const salesTeam = [
     id: "sales-2",
     name: "Kazi Rafsanul Haque",
     role: "Lead Solution Architect",
-    specialty: "AI Systems, IoT & Cloud Architecture",
+
     phone: site.phone,
     phoneHref: site.phoneHref,
     email: site.email,
@@ -119,7 +117,7 @@ function ContactSalesContent() {
                   key={person.id}
                   className="group rounded-3xl border border-[#0072bc]/15 bg-gradient-to-br from-white via-[#fafdff] to-[#f0f7fe] p-5 sm:p-6 shadow-[0_14px_36px_-12px_rgba(0,114,188,0.14)] hover:border-[#0072bc]/35 hover:shadow-[0_20px_44px_-12px_rgba(0,114,188,0.22)] transition-all duration-300"
                 >
-                  <div className="flex items-start gap-4">
+                  <div className="flex flex-col sm:flex-row items-start gap-4">
                     <div className="relative w-24 h-28 sm:w-28 sm:h-32 shrink-0 overflow-hidden rounded-2xl border border-white shadow-md">
                       <Image
                         src={person.image}
@@ -139,9 +137,7 @@ function ContactSalesContent() {
                           <p className="text-xs font-bold text-[#0072bc] mt-0.5">
                             {person.role}
                           </p>
-                          <p className="text-[11px] text-slate-600 mt-1">
-                            {person.specialty}
-                          </p>
+
                         </div>
                         <ContactQRCode
                           name={person.name}

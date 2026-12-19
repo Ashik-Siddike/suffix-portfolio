@@ -16,8 +16,8 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
-    slug: "automating-nbr-vat-and-erp-accounting-in-bangladesh",
-    title: "Automating NBR VAT & Multi-Branch ERP Accounting for Growing Enterprises",
+    slug: "automating-statutory-compliance-and-erp-accounting-in-bangladesh",
+    title: "Automating statutory compliance & Multi-Branch ERP Accounting for Growing Enterprises",
     category: "Enterprise ERP",
     date: "November 2026",
     readTime: "5 min read",
@@ -33,7 +33,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         heading: "Built-In Statutory Compliance",
-        body: "With automated VAT mushak generation, configurable tax slabs, and role-based approval chains, finance teams spend less time auditing manual entries and more time analyzing margin performance across branches.",
+        body: "With automated Compliance statutory audit generation, configurable tax slabs, and role-based approval chains, finance teams spend less time auditing manual entries and more time analyzing margin performance across branches.",
       },
     ],
   },

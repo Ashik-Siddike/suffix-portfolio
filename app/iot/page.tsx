@@ -5,10 +5,10 @@ import IotExplorer from "@/components/iot/IotExplorer";
 export const metadata: Metadata = {
   title: "Industrial IoT, Smart Energy & Fleet Telematics Solutions in Bangladesh | Suffix IT Limited",
   description:
-    "Explore Suffix IT's Industrial IoT & Connected Hardware Suite in Bangladesh: Smart Transformer Monitoring, Industrial Energy Monitoring (EMS), Automation & IoT (PLC/SCADA), and Vehicle Management System.",
+    "Explore Suffix IT's Industrial IoT & Connected Hardware Suite in Bangladesh: Transformer Monitoring, Industrial Energy Monitoring (EMS), Automation & IoT (PLC/SCADA), and Vehicle Management System.",
   keywords: [
     "Industrial IoT solutions Bangladesh",
-    "smart transformer monitoring Bangladesh",
+    "transformer monitoring Bangladesh",
     "industrial energy monitoring system Dhaka",
     "vehicle management system Bangladesh",
     "fleet telematics and fuel monitoring software",
@@ -42,7 +42,7 @@ export default function IotPage() {
             {
               "@type": "ListItem",
               position: 1,
-              name: "Smart Transformer Monitoring System",
+              name: "Transformer Monitoring System",
               url: "https://suffixit.com/products/transformer-monitoring",
             },
             {

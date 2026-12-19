@@ -6,128 +6,32 @@ import { cn } from "@/lib/utils";
 import EyebrowTitle from "@/components/ui/EyebrowTitle";
 import { TextHoverEffect } from "@/components/ui/TextHoverEffect";
 
-export const testimonials = [
+const realTestimonials = [
   {
-    tempId: 0,
-    testimonial: "My favorite solution in the market. We work 5x faster with Suffix IT.",
-    by: "Alex, CEO at TechCorp",
-    imgSrc: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150&auto=format&fit=crop&q=80",
+    testimonial:
+      "Suffix IT Essentials makes it easy for small businesses and startups to build stronger customer relationships with an all-in-one sales and support solution that is easy to use.",
+    by: "Md. Ashif Imran Rana, Chief Technical Officer, Mother Telecommunication",
+    imgSrc: "/assets/testimonials/md-ashif-imran-rana.jpg",
   },
   {
-    tempId: 1,
-    testimonial: "I'm confident our enterprise telemetry is safe with Suffix IT. Zero data discrepancies.",
-    by: "Dan, CTO at SecureNet",
-    imgSrc: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&auto=format&fit=crop&q=80",
+    testimonial:
+      "Suffix IT — a reliable partner we have been working with in great satisfaction since 2015. Suffix is always delivering honest, rock-solid work of good quality.",
+    by: "Md. Ahsanul Moyeen, Senior Manager, CrossWorld Telecom Ltd.",
+    imgSrc: "/assets/testimonials/md-ahsanul-moyeen.jpg",
   },
   {
-    tempId: 2,
-    testimonial: "The field sales app transformed our operations. Transparent order tracking across all regions.",
-    by: "Stephanie, COO at InnovateCo",
-    imgSrc: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=150&auto=format&fit=crop&q=80",
-  },
-  {
-    tempId: 3,
-    testimonial: "Suffix IT's ERP modules make financial planning seamless. Can't recommend them enough!",
-    by: "Marie, CFO at FuturePlanning",
-    imgSrc: "https://images.unsplash.com/photo-1580489944761-15a19d654956?w=150&auto=format&fit=crop&q=80",
-  },
-  {
-    tempId: 4,
-    testimonial: "If I could give 11 stars, I'd give 12. Their dedicated engineering team is exceptionally proactive.",
-    by: "Andre, Head of Engineering at Apex Systems",
-    imgSrc: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=150&auto=format&fit=crop&q=80",
-  },
-  {
-    tempId: 5,
-    testimonial: "Transitioning to Rupantar HCM streamlined our factory payroll of 3,500+ staff effortlessly.",
-    by: "Jeremy, Product Manager at TimeWise",
-    imgSrc: "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=150&auto=format&fit=crop&q=80",
-  },
-  {
-    tempId: 6,
-    testimonial: "Took some convincing, but now that we're on Suffix IT, we're never going back.",
-    by: "Pam, Operations Director at BrandBuilders",
-    imgSrc: "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=150&auto=format&fit=crop&q=80",
-  },
-  {
-    tempId: 7,
-    testimonial: "I would be lost without Suffix IT's real-time analytics. The operational ROI is easily 100X.",
-    by: "Daniel, Data Architect at AnalyticsPro",
-    imgSrc: "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=150&auto=format&fit=crop&q=80",
-  },
-  {
-    tempId: 8,
-    testimonial: "Their architectural leadership delivered our custom modules ahead of schedule. Truly the best.",
-    by: "Fernando, Lead Architect at UserFirst",
-    imgSrc: "https://images.unsplash.com/photo-1560250097-0b93528c311a?w=150&auto=format&fit=crop&q=80",
-  },
-  {
-    tempId: 9,
-    testimonial: "We switched 5 years ago and never looked back. 99.9% uptime quarter after quarter.",
-    by: "Andy, DevOps Engineer at CloudMasters",
-    imgSrc: "https://images.unsplash.com/photo-1522075469751-3a6694fb2f61?w=150&auto=format&fit=crop&q=80",
-  },
-  {
-    tempId: 10,
-    testimonial: "I've been searching for an enterprise partner like Suffix IT for YEARS. Outstanding work!",
-    by: "Pete, Sales Director at RevenueRockets",
-    imgSrc: "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=150&auto=format&fit=crop&q=80",
-  },
-  {
-    tempId: 11,
-    testimonial: "It's so simple and intuitive, our field agents got up to speed on FFMS in 10 minutes flat.",
-    by: "Marina, HR Lead at TalentForge",
-    imgSrc: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150&auto=format&fit=crop&q=80",
-  },
-  {
-    tempId: 12,
-    testimonial: "Suffix IT's 24/7 SLA and customer support is unparalleled. Always standing by whenever we deploy.",
-    by: "Olivia, Customer Success Director at ClientCare",
-    imgSrc: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=150&auto=format&fit=crop&q=80",
-  },
-  {
-    tempId: 13,
-    testimonial: "The efficiency gains across our distribution network since implementing Suffix IT are off the charts!",
-    by: "Raj, Supply Chain Head at Streamline",
-    imgSrc: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&auto=format&fit=crop&q=80",
-  },
-  {
-    tempId: 14,
-    testimonial: "Suffix IT revolutionized how we handle automated billing and ticketing. It's a game-changer!",
-    by: "Lila, Workflow Specialist at ProcessPro",
-    imgSrc: "https://images.unsplash.com/photo-1580489944761-15a19d654956?w=150&auto=format&fit=crop&q=80",
-  },
-  {
-    tempId: 15,
-    testimonial: "The scalability of their microservice architecture grows with our business seamlessly.",
-    by: "Trevor, Growth Director at GrowthGurus",
-    imgSrc: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=150&auto=format&fit=crop&q=80",
-  },
-  {
-    tempId: 16,
-    testimonial: "Continuous innovation and proactive feature releases keep us one step ahead of the curve.",
-    by: "Naomi, Tech Lead at FutureTech",
-    imgSrc: "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=150&auto=format&fit=crop&q=80",
-  },
-  {
-    tempId: 17,
-    testimonial: "The ROI we've seen with Suffix IT is incredible. It has paid for itself multiple times over.",
-    by: "Victor, Financial Controller at ProfitPeak",
-    imgSrc: "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=150&auto=format&fit=crop&q=80",
-  },
-  {
-    tempId: 18,
-    testimonial: "Their platform is robust, secure, and user-friendly. The perfect balance for enterprise.",
-    by: "Yuki, VP Product at BalancedTech",
-    imgSrc: "https://images.unsplash.com/photo-1560250097-0b93528c311a?w=150&auto=format&fit=crop&q=80",
-  },
-  {
-    tempId: 19,
-    testimonial: "We've evaluated many tech partners, but Suffix IT stands far ahead in engineering quality.",
-    by: "Zoe, Managing Director at ReliableSystems",
-    imgSrc: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=150&auto=format&fit=crop&q=80",
+    testimonial:
+      "Suffix IT brings together an all-in-one software platform. It measures, analyzes, and improves customer satisfaction — a leading company for Customer Support & Service Software.",
+    by: "Kazi Anowarul Rafique, Head of Operations, New Generation Telecom Ltd.",
+    imgSrc: "/assets/testimonials/kazi-anowarul-rafique.jpg",
   },
 ];
+
+// Repeat the 3 real client reviews across 9 cards so the staggered carousel stays full and loops smoothly
+export const testimonials = Array.from({ length: 9 }, (_, idx) => ({
+  tempId: idx,
+  ...realTestimonials[idx % realTestimonials.length],
+}));
 
 interface TestimonialCardProps {
   position: number;

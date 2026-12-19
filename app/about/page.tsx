@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
+import EyebrowTitle from "@/components/ui/EyebrowTitle";
 import {
   // ArrowDown,
   ArrowUpRight,
@@ -80,7 +81,7 @@ export default function AboutPage() {
       <ScrollProgress />
       <Header />
       <AboutMotion>
-        <main id="main" className={styles.page}>
+        <main id="main" data-about-page className={styles.page}>
           {/* 1. MONUMENTAL EDITORIAL HERO — ABOUT SUFFIX IT */}
           <section
             className="relative isolate overflow-hidden bg-gradient-to-b from-[#e8f3fc] via-[#f2f8ff] to-white !pt-6 !pb-10 md:!pt-9 md:!pb-14 border-b border-[#dce9f6]"
@@ -294,12 +295,9 @@ export default function AboutPage() {
             aria-labelledby="story-title"
           >
             <div className={styles.container}>
-              <div className="mb-6 md:mb-8 flex items-center justify-between gap-4">
-                <span className="inline-flex items-center gap-2 rounded-full border border-[#0072bc]/20 bg-[#f0f7fe] px-3.5 py-1.5 text-[11px] font-extrabold uppercase tracking-[0.16em] text-[#0072bc]">
-                  <span className="size-1.5 rounded-full bg-[#0072bc]" />
-                  Our Story &amp; Vision
-                </span>
-                <span className="hidden text-xs font-semibold text-[#60778a] md:block">
+              <div className="mb-6 md:mb-8 flex flex-col items-center text-center gap-2">
+                <EyebrowTitle text="Our Story & Vision" />
+                <span className="text-xs font-semibold text-[#60778a]">
                   Software, AI, IoT &amp; long-term partnership.
                 </span>
               </div>
@@ -360,10 +358,7 @@ export default function AboutPage() {
 
                 {/* Right: Story Narrative + Editorial Proof Points + Actions — Horizontal Slide */}
                 <div className="lg:col-span-6" data-about-reveal data-about-fx="slide-right">
-                  <span className="inline-flex items-center gap-2 text-[11px] font-extrabold uppercase tracking-[0.16em] text-[#0072bc]">
-                    <span className="h-[2px] w-6 rounded-full bg-[#0072bc]" />
-                    Who We Are
-                  </span>
+                  <EyebrowTitle text="Who We Are" />
                   <p className="mt-4 text-[15.5px] sm:text-[16.5px] leading-[1.85] text-[#355269] font-medium">
                     {about.story}
                   </p>
@@ -445,9 +440,9 @@ export default function AboutPage() {
                 data-about-fx="slide-left"
               >
                 <div>
-                  <span className={styles.eyebrow}>
-                    <i /> The principles behind our work
-                  </span>
+                  <div className="mb-3">
+                    <EyebrowTitle text="The principles behind our work" />
+                  </div>
                   <h2 className={styles.heading} id="values-title">
                     How we think.
                     <br />
@@ -478,7 +473,7 @@ export default function AboutPage() {
             className={styles.careers}
             aria-labelledby="careers-title"
           >
-            <div className={`${styles.container} ${styles.careerGrid}`}>
+            <div className={styles.careerGrid}>
               <div className={styles.careerVisual} data-about-reveal="image" data-about-fx="diagonal-unmask">
                 <Photo
                   src={about.images.team}
@@ -495,9 +490,9 @@ export default function AboutPage() {
                 </div>
               </div>
               <div className={styles.careerCopy} data-about-reveal="heading" data-about-fx="slide-right">
-                <span className={styles.eyebrow}>
-                  <i /> Careers at Suffix IT
-                </span>
+                <div className="mb-3">
+                  <EyebrowTitle text="Careers at Suffix IT" />
+                </div>
                 <h2 className={styles.heading} id="careers-title">
                   Build software.
                   <br />

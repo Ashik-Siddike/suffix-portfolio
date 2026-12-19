@@ -600,7 +600,7 @@ function Navigation({ pathname }: { pathname: string }) {
                 href="/contact-sales"
                 onClick={navigate}
                 aria-current={isContactUsPage ? "page" : undefined}
-                className={`btn-demo-reflect relative flex min-h-12 items-center justify-center rounded-full px-4 py-3 text-sm font-extrabold ${
+                className={`btn-demo-reflect relative flex min-h-12 items-center justify-center rounded-full px-3.5 py-3 text-[13px] sm:text-sm font-extrabold whitespace-nowrap ${
                   isContactUsPage
                     ? "bg-gradient-to-r from-[#0072bc] to-[#0284c7] text-white shadow-[inset_0_1px_0_rgba(255,255,255,0.38),0_0_22px_rgba(0,114,188,0.45)] hover:!text-white"
                     : "border-[1.5px] border-[#0072bc]/35 bg-[#f0f7fe] text-[#005a96]"
@@ -612,14 +612,14 @@ function Navigation({ pathname }: { pathname: string }) {
                 href="/contact"
                 onClick={navigate}
                 aria-current={pathname === "/contact" ? "page" : undefined}
-                className={`btn-demo-reflect relative flex min-h-12 items-center justify-between rounded-full px-5 py-3 text-sm font-extrabold ${
+                className={`btn-demo-reflect relative flex min-h-12 items-center justify-center gap-1.5 rounded-full px-3.5 py-3 text-[13px] sm:text-sm font-extrabold whitespace-nowrap ${
                   isContactUsPage
                     ? "border-[1.5px] border-[#0072bc]/35 bg-[#f0f7fe] text-[#005a96]"
                     : "bg-gradient-to-r from-[#0072bc] to-[#0284c7] text-white shadow-[inset_0_1px_0_rgba(255,255,255,0.38),0_0_22px_rgba(0,114,188,0.45)] hover:!text-white"
                 }`}
               >
                 Book A Demo
-                <ArrowUpRight size={18} />
+                <ArrowUpRight size={16} />
               </Link>
             </div>
           </div>

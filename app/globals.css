@@ -60,7 +60,35 @@ button {
 }
 
 html {
-   scroll-padding-top: 80px
+   scroll-padding-top: 80px;
+   overflow-x: clip;
+}
+
+/* Proportional Large-Display & 4K Presentation Scaling (MacBook HDMI 50"+ TV / Ultrawide)
+   Leaves <=1919px phones, tablets, and standard laptops 100% untouched at 16px root. */
+@media (min-width: 1920px) {
+   html {
+      font-size: 17.5px;
+   }
+   .max-w-\[1220px\] { max-width: 76.25rem !important; }
+   .max-w-\[1240px\] { max-width: 77.5rem !important; }
+   .max-w-\[1280px\] { max-width: 80rem !important; }
+   .max-w-\[1300px\] { max-width: 81.25rem !important; }
+   .max-w-\[1320px\] { max-width: 82.5rem !important; }
+   .max-w-\[1360px\] { max-width: 85rem !important; }
+   .max-w-\[1380px\] { max-width: 86.25rem !important; }
+}
+
+@media (min-width: 2400px) {
+   html {
+      font-size: 20px;
+   }
+}
+
+@media (min-width: 3200px) {
+   html {
+      font-size: 22px;
+   }
 }
 
 body {
@@ -79,16 +107,18 @@ a {
    text-decoration: none
 }
 
-.w {
-   max-width: 1240px;
-   margin: auto;
-   padding: 0 24px;
-}
-
-@media(min-width: 1536px) {
+@layer components {
    .w {
-      max-width: 1280px;
-      padding: 0 32px;
+      max-width: 77.5rem;
+      margin: auto;
+      padding: 0 24px;
+   }
+
+   @media(min-width: 1536px) {
+      .w {
+         max-width: 80rem;
+         padding: 0 32px;
+      }
    }
 }
 

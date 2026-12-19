@@ -39,7 +39,7 @@ export default function ServiceDetailFAQNagorik({
       ];
 
   return (
-    <section className="sec-trans-section relative !py-8 sm:!py-10 md:!py-12 bg-[#f8fbff] border-b border-sky-100">
+    <section className="sec-trans-section relative !py-8 sm:!py-10 md:!py-12 bg-[#f8fbff] border-b border-sky-100 overflow-x-clip">
       <div className="mx-auto max-w-[1240px] px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
         <motion.div
@@ -67,7 +67,7 @@ export default function ServiceDetailFAQNagorik({
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true, amount: 0.15 }}
             transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
-            className="trans-faq-left sticky top-28 rounded-3xl border border-sky-100 bg-white p-6 sm:p-7 shadow-[0_20px_50px_-12px_rgba(0,114,188,0.08)] relative overflow-hidden"
+            className="trans-faq-left relative lg:sticky lg:top-28 rounded-3xl border border-sky-100 bg-white p-6 sm:p-7 shadow-[0_20px_50px_-12px_rgba(0,114,188,0.08)] overflow-hidden"
           >
             {/* Top accent line */}
             <div className="absolute top-0 inset-x-0 h-1.5 bg-gradient-to-r from-[#0072bc] via-[#0ea5e9] to-[#38bdf8]" />
@@ -164,6 +164,7 @@ export default function ServiceDetailFAQNagorik({
               return (
                 <div
                   key={idx}
+                  onMouseEnter={() => setOpenIndex(idx)}
                   className={`rounded-2xl border transition-all duration-200 overflow-hidden ${isOpen
                       ? "border-[#0072bc]/40 bg-sky-50/25 shadow-sm"
                       : "border-slate-200/80 bg-white hover:border-slate-300"
@@ -188,11 +189,17 @@ export default function ServiceDetailFAQNagorik({
                     </span>
                   </button>
 
-                  {isOpen && (
-                    <div className="px-5 sm:px-6 pb-6 pt-1 text-sm sm:text-base leading-relaxed text-[#334155] border-t border-slate-100/80">
-                      {item.a}
+                  <div
+                    className={`grid transition-[grid-template-rows,opacity] duration-350 ease-[cubic-bezier(0.22,1,0.36,1)] ${
+                      isOpen ? "grid-rows-[1fr] opacity-100" : "grid-rows-[0fr] opacity-0"
+                    }`}
+                  >
+                    <div className="overflow-hidden">
+                      <div className="px-5 sm:px-6 pb-6 pt-2 text-sm sm:text-base leading-relaxed text-[#334155] border-t border-slate-100/80">
+                        {item.a}
+                      </div>
                     </div>
-                  )}
+                  </div>
                 </div>
               );
             })}

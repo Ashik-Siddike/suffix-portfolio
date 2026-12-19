@@ -39,6 +39,7 @@ import type {
 import type { ProductMediaConfig } from "@/components/products/productDataMap";
 import ProductHeroV2 from "./ProductHeroV2";
 import EyebrowTitle from "@/components/ui/EyebrowTitle";
+import RupantarErpModulesExplorer from "./RupantarErpModulesExplorer";
 
 export interface ProductDetailEditorialV2Props {
   product: Product;
@@ -183,16 +184,17 @@ export default function ProductDetailEditorialV2({
           SECTION 2: EXECUTIVE OVERVIEW, DEPLOYMENT TOPOLOGY & 3 CORE PILLARS
           (Image #2 of 5 · Preserves 100% of aboutText, previewSummary, ALL Cloud/On-Prem Specs & Pillars)
           ───────────────────────────────────────────────────────────────────── */}
-      <section className="border-b border-[#e3edf7] bg-white py-14 sm:py-16">
+      <section className="border-b border-[#e3edf7] bg-white py-8 sm:py-10">
         <div className="mx-auto max-w-[1280px] px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 gap-8 border-b border-[#e5eef8] pb-12 lg:grid-cols-12 lg:gap-10 lg:items-stretch">
+          <div className="mb-5 flex justify-center">
+            <EyebrowTitle text="OVERVIEW" />
+          </div>
+
+          <div className="grid grid-cols-1 gap-6 border-b border-[#e5eef8] pb-8 lg:grid-cols-12 lg:gap-8 lg:items-stretch">
             {/* Left: Answer-First GEO Definition + Executive Preview Callout */}
             <div className="lg:col-span-7 flex flex-col justify-between">
               <div>
-                <div className="text-center">
-                  <div className="mb-3 flex justify-center">
-                    <EyebrowTitle text="OVERVIEW" />
-                  </div>
+                <div className="text-left">
                   <h2 className="!m-0 text-[clamp(1.75rem,3vw,2.45rem)] font-extrabold leading-[1.12] tracking-[-0.025em] text-[#061c32]">
                     About {product.name}
                     <span
@@ -204,7 +206,7 @@ export default function ProductDetailEditorialV2({
                   </h2>
                 </div>
 
-                <p lang="en" className="!mt-4 !mb-0 max-w-[68ch] text-[15px] sm:text-base leading-[1.8] text-[#334155] text-justify hyphens-auto">
+                <p lang="en" className="!mt-5 !mb-0 text-[15px] sm:text-base leading-[1.8] text-[#334155] text-justify hyphens-auto">
                   {profile.aboutText ?? product.summary}
                 </p>
 
@@ -249,7 +251,7 @@ export default function ProductDetailEditorialV2({
             </div>
 
             {/* Right: Light Contact-Style Architectural Infrastructure Console */}
-            <div className="lg:col-span-5 lg:self-start relative overflow-hidden flex flex-col gap-5 rounded-[24px] border border-[#cfe0f2] bg-gradient-to-br from-[#ffffff] via-[#f4f9ff] to-[#eaf3fe] p-6 sm:p-7 text-[#061c32] shadow-[0_20px_48px_-20px_rgba(0,114,188,0.2)]">
+            <div className="lg:col-span-5 h-full relative overflow-hidden flex flex-col justify-between gap-5 rounded-[24px] border border-[#cfe0f2] bg-gradient-to-br from-[#ffffff] via-[#f4f9ff] to-[#eaf3fe] p-6 sm:p-7 text-[#061c32] shadow-[0_20px_48px_-20px_rgba(0,114,188,0.2)]">
               <div
                 aria-hidden="true"
                 className="pointer-events-none absolute inset-x-0 top-0 h-1 bg-gradient-to-r from-[#0072bc] via-[#38bdf8] to-[#0072bc]"
@@ -351,236 +353,252 @@ export default function ProductDetailEditorialV2({
       </section>
 
       {/* ─────────────────────────────────────────────────────────────────────
-          SECTION 3: INTERACTIVE 6-MODULE COMMAND WORKBENCH
-          (Image #3 of 5 · Smooth Motion Crossfade · Zero Dummy Portrait Overlap)
+          SECTION 3: INTERACTIVE MODULE COMMAND WORKBENCH
           ───────────────────────────────────────────────────────────────────── */}
-      <section
-        id="modules-workbench"
-        className="scroll-mt-20 border-b border-[#d8e6f4] bg-gradient-to-b from-[#f4f9fe] to-[#eef5fc] py-14 sm:py-16"
-      >
-        <div className="mx-auto max-w-[1280px] px-4 sm:px-6 lg:px-8">
-          <div className="mx-auto max-w-2xl text-center">
-            <div className="mb-3 flex justify-center">
-              <EyebrowTitle text="CAPABILITIES" />
-            </div>
-            <h2 className="!m-0 text-[clamp(1.75rem,3vw,2.5rem)] font-extrabold leading-[1.14] tracking-[-0.025em] text-[#061c32]">
-              {product.name}{" "}
-              <span
-                style={serifStyle}
-                className="italic font-normal text-[#0072bc]"
-              >
-                Capabilities &amp; Modules
-              </span>
-            </h2>
-            <p className="!mt-2.5 !mb-0 text-sm sm:text-[15px] leading-[1.7] text-[#334155]">
-              Every operational module engineered around real approval hierarchies, regulatory rules, and multi-branch execution.
-            </p>
-          </div>
-
-          {product.slug === "transformer-monitoring" && (
-            <div className="mt-8 grid grid-cols-2 gap-3.5 sm:grid-cols-3 lg:grid-cols-6">
-              {[
-                { label: "Current", value: "3-Phase CT", desc: "R/Y/B line current & overload guard" },
-                { label: "Voltage", value: "HT / LT Bus", desc: "Phase-to-phase & sag/swell tracking" },
-                { label: "Frequency", value: "50 / 60 Hz", desc: "Grid stability & harmonic drift" },
-                { label: "Power Factor", value: "PF & APFC", desc: "Real-time reactive penalty control" },
-                { label: "Active & Reactive Energy", value: "kWh / kVARh", desc: "Demand & big-data load profiling" },
-                { label: "Oil Level & Temp", value: "OTI / WTI", desc: "Dielectric health & leak alarms" },
-              ].map((param) => (
-                <div
-                  key={param.label}
-                  className="rounded-2xl border border-[#cfe0f2] bg-white p-4 shadow-[0_10px_24px_-16px_rgba(6,28,50,0.14)] transition-all duration-200 hover:-translate-y-0.5 hover:border-[#0072bc]/50"
+      {product.slug === "rupantar-erp" ? (
+        <RupantarErpModulesExplorer />
+      ) : (
+        <section
+          id="modules-workbench"
+          className="scroll-mt-20 border-b border-[#d8e6f4] bg-gradient-to-b from-[#f4f9fe] to-[#eef5fc] py-8 sm:py-10"
+        >
+          <div className="mx-auto max-w-[1280px] px-4 sm:px-6 lg:px-8">
+            <div className="mx-auto max-w-2xl text-center">
+              <div className="mb-3 flex justify-center">
+                <EyebrowTitle text="CAPABILITIES" />
+              </div>
+              <h2 className="!m-0 text-[clamp(1.75rem,3vw,2.5rem)] font-extrabold leading-[1.14] tracking-[-0.025em] text-[#061c32]">
+                {product.name}{" "}
+                <span
+                  style={serifStyle}
+                  className="italic font-normal text-[#0072bc]"
                 >
-                  <div className="text-[11px] font-extrabold uppercase tracking-wider text-[#0072bc]">
-                    {param.value}
-                  </div>
-                  <div className="mt-1 text-sm font-extrabold text-[#061c32] leading-snug">
-                    {param.label}
-                  </div>
-                  <p className="!mt-1 !mb-0 text-[11px] leading-relaxed text-[#475569]">
-                    {param.desc}
-                  </p>
-                </div>
-              ))}
+                  Capabilities &amp; Modules
+                </span>
+              </h2>
+              <p className="!mt-2.5 !mb-0 text-sm sm:text-[15px] leading-[1.7] text-[#334155]">
+                Every operational module engineered around real approval hierarchies, regulatory rules, and multi-branch execution.
+              </p>
             </div>
-          )}
 
-          <div className="mt-8 grid grid-cols-1 gap-6 lg:grid-cols-12 lg:items-start lg:gap-8">
-            {/* Left Selector Rail (Natural vertical stack; expands concise description on hover) */}
-            <div
-              role="tablist"
-              aria-label={`${product.name} modules`}
-              className="lg:col-span-5 flex flex-col gap-2.5"
-            >
-              {safeModules.map((mod, idx) => {
-                const isActive = idx === activeModuleIdx;
-                const modOverride = profile.moduleVisualOverrides?.[idx % 6];
-                const ModIcon = moduleIcons[idx % moduleIcons.length];
-                return (
-                  <button
-                    key={mod.title}
-                    type="button"
-                    role="tab"
-                    aria-selected={isActive}
-                    onMouseEnter={() => setActiveModuleIdx(idx)}
-                    onFocus={() => setActiveModuleIdx(idx)}
-                    onClick={() => setActiveModuleIdx(idx)}
-                    className="group relative w-full rounded-2xl px-4 py-3.5 text-left cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0072bc]"
+            {product.slug === "transformer-monitoring" && (
+              <div className="mt-8 grid grid-cols-2 gap-3.5 sm:grid-cols-3 lg:grid-cols-6">
+                {[
+                  { label: "Current", value: "3-Phase CT", desc: "R/Y/B line current & overload guard" },
+                  { label: "Voltage", value: "HT / LT Bus", desc: "Phase-to-phase & sag/swell tracking" },
+                  { label: "Frequency", value: "50 / 60 Hz", desc: "Grid stability & harmonic drift" },
+                  { label: "Power Factor", value: "PF & APFC", desc: "Real-time reactive penalty control" },
+                  { label: "Active & Reactive Energy", value: "kWh / kVARh", desc: "Demand & big-data load profiling" },
+                  { label: "Oil Level & Temp", value: "OTI / WTI", desc: "Dielectric health & leak alarms" },
+                ].map((param) => (
+                  <div
+                    key={param.label}
+                    className="rounded-2xl border border-[#cfe0f2] bg-white p-4 shadow-[0_10px_24px_-16px_rgba(6,28,50,0.14)] transition-all duration-200 hover:-translate-y-0.5 hover:border-[#0072bc]/50"
                   >
-                    {/* Inactive Subtle Surface */}
-                    <span
-                      aria-hidden="true"
-                      className={`absolute inset-0 rounded-2xl border transition-opacity duration-200 ${isActive
-                        ? "opacity-0 border-transparent"
-                        : "opacity-100 border-[#d4e4f4] bg-white/80 group-hover:border-[#89c4f4] group-hover:bg-white"
-                        }`}
-                    />
+                    <div className="text-[11px] font-extrabold uppercase tracking-wider text-[#0072bc]">
+                      {param.value}
+                    </div>
+                    <div className="mt-1 text-sm font-extrabold text-[#061c32] leading-snug">
+                      {param.label}
+                    </div>
+                    <p className="!mt-1 !mb-0 text-[11px] leading-relaxed text-[#475569]">
+                      {param.desc}
+                    </p>
+                  </div>
+                ))}
+              </div>
+            )}
 
-                    {/* Gliding Active Spring Highlight */}
-                    {isActive && (
-                      <motion.span
-                        layoutId="v2-module-active-surface"
-                        transition={{
-                          type: "spring",
-                          stiffness: 420,
-                          damping: 34,
-                        }}
+            <div className="mt-8 grid grid-cols-1 gap-6 lg:grid-cols-12 lg:items-start lg:gap-8">
+              {/* Left Selector Rail (Natural vertical stack; expands concise description on hover) */}
+              <div
+                role="tablist"
+                aria-label={`${product.name} modules`}
+                className="lg:col-span-5 flex flex-col gap-2.5"
+              >
+                {safeModules.map((mod, idx) => {
+                  const isActive = idx === activeModuleIdx;
+                  const modOverride = profile.moduleVisualOverrides?.[idx] ?? profile.moduleVisualOverrides?.[idx % 6];
+                  const ModIcon = moduleIcons[idx % moduleIcons.length];
+                  return (
+                    <button
+                      key={mod.title}
+                      type="button"
+                      role="tab"
+                      aria-selected={isActive}
+                      onMouseEnter={() => setActiveModuleIdx(idx)}
+                      onFocus={() => setActiveModuleIdx(idx)}
+                      onClick={() => setActiveModuleIdx(idx)}
+                      className="group relative w-full rounded-2xl px-4 py-3.5 text-left cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0072bc]"
+                    >
+                      {/* Inactive Subtle Surface */}
+                      <span
                         aria-hidden="true"
-                        className="absolute inset-0 rounded-2xl border-2 border-[#0072bc] bg-gradient-to-r from-white via-[#f8fbff] to-[#eef6ff] shadow-[0_16px_36px_-14px_rgba(0,114,188,0.34)]"
+                        className={`absolute inset-0 rounded-2xl border transition-opacity duration-200 ${isActive
+                          ? "opacity-0 border-transparent"
+                          : "opacity-100 border-[#d4e4f4] bg-white/80 group-hover:border-[#89c4f4] group-hover:bg-white"
+                          }`}
                       />
-                    )}
 
-                    <div className="relative z-10">
-                      <div className="flex items-center justify-between gap-3">
-                        <div className="flex items-center gap-3.5 min-w-0">
-                          <span
-                            className={`inline-flex size-9 shrink-0 items-center justify-center rounded-xl transition-all duration-200 ${isActive
-                              ? "scale-105 bg-[#0072bc] text-white shadow-[0_6px_14px_-4px_rgba(0,114,188,0.55)]"
-                              : "bg-[#eaf3fc] text-[#0072bc] group-hover:bg-[#d8ebfb]"
-                              }`}
-                          >
-                            <ModIcon size={17} />
-                          </span>
-                          <div className="min-w-0">
-                            <div
-                              className={`text-sm font-bold leading-snug transition-colors duration-200 ${isActive ? "text-[#061c32]" : "text-[#1e293b]"
+                      {/* Gliding Active Spring Highlight */}
+                      {isActive && (
+                        <motion.span
+                          layoutId="v2-module-active-surface"
+                          transition={{
+                            type: "spring",
+                            stiffness: 420,
+                            damping: 34,
+                          }}
+                          aria-hidden="true"
+                          className="absolute inset-0 rounded-2xl border-2 border-[#0072bc] bg-gradient-to-r from-white via-[#f8fbff] to-[#eef6ff] shadow-[0_16px_36px_-14px_rgba(0,114,188,0.34)]"
+                        />
+                      )}
+
+                      <div className="relative z-10">
+                        <div className="flex items-center justify-between gap-3">
+                          <div className="flex items-center gap-3.5 min-w-0">
+                            <span
+                              className={`inline-flex size-9 shrink-0 items-center justify-center rounded-xl transition-all duration-200 ${isActive
+                                ? "scale-105 bg-[#0072bc] text-white shadow-[0_6px_14px_-4px_rgba(0,114,188,0.55)]"
+                                : "bg-[#eaf3fc] text-[#0072bc] group-hover:bg-[#d8ebfb]"
                                 }`}
                             >
-                              {mod.title}
-                            </div>
-                            {modOverride?.badge && (
+                              <ModIcon size={17} />
+                            </span>
+                            <div className="min-w-0">
                               <div
-                                className={`mt-0.5 text-[11px] font-semibold transition-colors duration-200 ${isActive ? "text-[#0072bc]" : "text-[#475569]"
+                                className={`text-sm font-bold leading-snug transition-colors duration-200 ${isActive ? "text-[#061c32]" : "text-[#1e293b]"
                                   }`}
                               >
-                                {modOverride.badge}
+                                {mod.title}
                               </div>
-                            )}
+                              {modOverride?.badge && (
+                                <div
+                                  className={`mt-0.5 text-[11px] font-semibold transition-colors duration-200 ${isActive ? "text-[#0072bc]" : "text-[#475569]"
+                                    }`}
+                                >
+                                  {modOverride.badge}
+                                </div>
+                              )}
+                            </div>
                           </div>
+                          <ArrowRight
+                            size={16}
+                            className={`shrink-0 transition-all duration-200 ${isActive
+                              ? "translate-x-1 text-[#0072bc]"
+                              : "text-[#94a3b8] group-hover:translate-x-0.5 group-hover:text-[#0072bc]"
+                              }`}
+                          />
                         </div>
-                        <ArrowRight
-                          size={16}
-                          className={`shrink-0 transition-all duration-200 ${isActive
-                            ? "translate-x-1 text-[#0072bc]"
-                            : "text-[#94a3b8] group-hover:translate-x-0.5 group-hover:text-[#0072bc]"
+
+                        {/* Inline Expandable Description on Active/Hover */}
+                        <AnimatePresence initial={false}>
+                          {isActive && (
+                            <motion.div
+                              initial={{ height: 0, opacity: 0 }}
+                              animate={{ height: "auto", opacity: 1 }}
+                              exit={{ height: 0, opacity: 0 }}
+                              transition={{ duration: 0.2, ease: [0.16, 1, 0.3, 1] }}
+                              className="overflow-hidden"
+                            >
+                              <p className="!mt-2.5 !mb-0 pl-[50px] text-xs leading-relaxed text-[#334155] line-clamp-2">
+                                {mod.text}
+                              </p>
+                            </motion.div>
+                          )}
+                        </AnimatePresence>
+                      </div>
+                    </button>
+                  );
+                })}
+              </div>
+
+              {/* Right Sticky Active Module Inspector Window */}
+              <div
+                role="tabpanel"
+                className="lg:col-span-7 lg:sticky lg:top-24 lg:self-start"
+              >
+                <div className="flex w-full flex-col overflow-hidden rounded-[24px] border border-[#c5dcf2] bg-white shadow-[0_22px_50px_-20px_rgba(6,28,50,0.18)]">
+                  {/* Realistic Studio Device Mockup Stage */}
+                  <div className="relative w-full overflow-hidden border-b border-[#d8e6f4] bg-gradient-to-br from-[#e7f2fe] via-[#f4f9ff] to-[#dbeafa] p-4 sm:p-6">
+                    <div className="relative mx-auto w-full overflow-hidden rounded-[14px] border-[2.5px] border-[#1e293b] bg-[#061c32] shadow-[0_24px_48px_-16px_rgba(6,28,50,0.45)]">
+                      {/* Sleek Device Top Chrome Bar with Official Suffix IT S Logo */}
+                      <div className="flex items-center justify-between border-b border-white/10 bg-[#081a2e] px-3.5 py-2">
+                        <div className="flex items-center gap-1.5">
+                          <span className="size-2 rounded-full bg-rose-400/80" />
+                          <span className="size-2 rounded-full bg-amber-400/80" />
+                          <span className="size-2 rounded-full bg-emerald-400/80" />
+                        </div>
+                        <div className="flex items-center gap-1.5 rounded-md bg-white/10 px-2.5 py-0.5 text-[10px] font-semibold text-sky-200">
+                          <Image
+                            src="/assets/logo-s-mark.png"
+                            alt="Suffix IT"
+                            width={12}
+                            height={12}
+                            className="h-3 w-auto object-contain"
+                          />
+                          <span>app.suffixit.com/{product.slug}</span>
+                        </div>
+                        <div className="w-8" />
+                      </div>
+
+                      <div className="relative aspect-[16/9] w-full overflow-hidden bg-[#061c32]">
+                    {safeModules.map((mod, idx) => {
+                      const modOverride = profile.moduleVisualOverrides?.[idx] ?? profile.moduleVisualOverrides?.[idx % 6];
+                      const modImg =
+                        modOverride?.card1Image ||
+                        mediaConfig.architectureImage ||
+                        mediaConfig.heroImage;
+                      const isCurrent = idx === activeModuleIdx;
+                      return (
+                        <div
+                          key={`mod-img-${mod.title}`}
+                          aria-hidden={!isCurrent}
+                          className={`absolute inset-0 size-full transition-opacity duration-300 ease-out ${isCurrent
+                            ? "z-10 opacity-100"
+                            : "z-0 opacity-0 pointer-events-none"
                             }`}
-                        />
+                        >
+                          <Image
+                            src={modImg}
+                            alt={modOverride?.card1Caption ?? mod.title}
+                            fill
+                            sizes="(max-width: 1024px) 100vw, 55vw"
+                            className="object-cover"
+                          />
+                        </div>
+                      );
+                    })}
                       </div>
-
-                      {/* Inline Expandable Description on Active/Hover */}
-                      <AnimatePresence initial={false}>
-                        {isActive && (
-                          <motion.div
-                            initial={{ height: 0, opacity: 0 }}
-                            animate={{ height: "auto", opacity: 1 }}
-                            exit={{ height: 0, opacity: 0 }}
-                            transition={{ duration: 0.2, ease: [0.16, 1, 0.3, 1] }}
-                            className="overflow-hidden"
-                          >
-                            <p className="!mt-2.5 !mb-0 pl-[50px] text-xs leading-relaxed text-[#334155] line-clamp-2">
-                              {mod.text}
-                            </p>
-                          </motion.div>
-                        )}
-                      </AnimatePresence>
                     </div>
-                  </button>
-                );
-              })}
-            </div>
+                  </div>
 
-            {/* Right Sticky Active Module Inspector Window */}
-            <div
-              role="tabpanel"
-              className="lg:col-span-7 lg:sticky lg:top-24 lg:self-start"
-            >
-              <div className="flex w-full flex-col overflow-hidden rounded-[24px] border border-[#c5dcf2] bg-white shadow-[0_22px_50px_-20px_rgba(6,28,50,0.18)]">
-                {/* IMAGE #3 OF 5: Pre-mounted stacked layers for instant, zero-flicker crossfade */}
-                <div className="relative aspect-[16/10] w-full overflow-hidden border-b border-[#e5eef8] bg-[#082038]">
-                  {safeModules.map((mod, idx) => {
-                    const modOverride = profile.moduleVisualOverrides?.[idx % 6];
-                    const modImg =
-                      modOverride?.card1Image ||
-                      mediaConfig.architectureImage ||
-                      mediaConfig.heroImage;
-                    const isCurrent = idx === activeModuleIdx;
-                    return (
-                      <div
-                        key={`mod-img-${mod.title}`}
-                        aria-hidden={!isCurrent}
-                        className={`absolute inset-0 size-full transition-opacity duration-300 ease-out ${isCurrent
-                          ? "z-10 opacity-100"
-                          : "z-0 opacity-0 pointer-events-none"
-                          }`}
-                      >
-                        <Image
-                          src={modImg}
-                          alt={modOverride?.card1Caption ?? mod.title}
-                          fill
-                          sizes="(max-width: 1024px) 100vw, 55vw"
-                          className="object-cover"
-                        />
-                      </div>
-                    );
-                  })}
-                  <div
-                    aria-hidden="true"
-                    className="pointer-events-none absolute inset-0 z-20 bg-gradient-to-t from-[#061c32]/75 via-transparent to-transparent"
-                  />
-                  {currentOverride?.card1Caption && (
-                    <div className="absolute bottom-3.5 left-4 right-4 z-30 text-white">
-                      <span className="text-xs sm:text-sm font-semibold">
-                        {currentOverride.card1Caption}
-                      </span>
+                  {/* Full Uncut Module Specification (Fixed min-height prevents image box jitter) */}
+                  <div className="shrink-0 min-h-[136px] sm:min-h-[144px] p-6 sm:p-7 flex flex-col justify-center">
+                    <div
+                      key={`mod-copy-${activeModuleIdx}`}
+                      className="transition-opacity duration-200"
+                    >
+                      <h3 className="!m-0 text-xl sm:text-[22px] font-extrabold tracking-tight text-[#061c32]">
+                        {currentModule.title}
+                      </h3>
+
+                      <p lang="en" className="!mt-2.5 !mb-0 text-sm sm:text-[15px] leading-[1.78] text-[#334155] text-justify hyphens-auto">
+                        {currentModule.text}
+                      </p>
                     </div>
-                  )}
-                </div>
-
-                {/* Full Uncut Module Specification (Fixed min-height prevents image box jitter) */}
-                <div className="shrink-0 min-h-[136px] sm:min-h-[144px] p-6 sm:p-7 flex flex-col justify-center">
-                  <div
-                    key={`mod-copy-${activeModuleIdx}`}
-                    className="transition-opacity duration-200"
-                  >
-                    <h3 className="!m-0 text-xl sm:text-[22px] font-extrabold tracking-tight text-[#061c32]">
-                      {currentModule.title}
-                    </h3>
-
-                    <p lang="en" className="!mt-2.5 !mb-0 text-sm sm:text-[15px] leading-[1.78] text-[#334155] text-justify hyphens-auto">
-                      {currentModule.text}
-                    </p>
                   </div>
                 </div>
               </div>
             </div>
           </div>
-        </div>
-      </section>
+        </section>
+      )}
 
       {/* ─────────────────────────────────────────────────────────────────────
           SECTION 3B: CORE CAPABILITIES & ARCHITECTURE
           ───────────────────────────────────────────────────────────────────── */}
-      <section className="border-b border-[#e3edf7] bg-white py-14 sm:py-16">
+      <section className="border-b border-[#e3edf7] bg-white py-8 sm:py-10">
         <div className="mx-auto max-w-[1280px] px-4 sm:px-6 lg:px-8">
           {/* Bottom Half: Section Title + IMAGE #2 OF 5 (Left) + 3 Core Pillars (Right) */}
           <div className="mt-0">
@@ -642,22 +660,24 @@ export default function ProductDetailEditorialV2({
                       key={pillar.title}
                       className="rounded-2xl border border-[#d6e5f5] bg-white p-5 shadow-[0_10px_26px_-18px_rgba(6,28,50,0.14)] transition-all duration-200 hover:border-[#0072bc]/60 hover:shadow-[0_16px_32px_-16px_rgba(0,114,188,0.18)]"
                     >
-                      <div className="flex flex-wrap items-center justify-between gap-2">
-                        <div className="flex items-center gap-3">
-                          <span className="inline-flex size-8 shrink-0 items-center justify-center rounded-xl bg-[#eaf3fc] text-[#0072bc]">
-                            <PillarIcon size={16} />
-                          </span>
-                          <h3 className="!m-0 text-base font-bold text-[#061c32]">
+                      <div className="flex items-start gap-3.5">
+                        <span className="mt-0.5 inline-flex size-9 shrink-0 items-center justify-center rounded-xl bg-[#eaf3fc] text-[#0072bc]">
+                          <PillarIcon size={17} />
+                        </span>
+                        <div className="min-w-0 flex-1">
+                          <h3 className="!m-0 text-base font-bold leading-snug text-[#061c32]">
                             {pillar.title}
                           </h3>
+                          {pillar.highlight && (
+                            <div className="mt-1 text-xs font-extrabold tracking-tight text-[#0072bc] capitalize">
+                              {pillar.highlight}
+                            </div>
+                          )}
+                          <p lang="en" className="!mt-2 !mb-0 text-xs sm:text-sm leading-[1.72] text-[#334155] text-justify hyphens-auto">
+                            {pillar.desc}
+                          </p>
                         </div>
-                        <span className="text-xs font-bold text-[#0072bc]">
-                          {pillar.highlight}
-                        </span>
                       </div>
-                      <p lang="en" className="!mt-2.5 !mb-0 pl-11 text-xs sm:text-sm leading-[1.72] text-[#334155] text-justify hyphens-auto">
-                        {pillar.desc}
-                      </p>
                     </div>
                   );
                 })}
@@ -672,7 +692,7 @@ export default function ProductDetailEditorialV2({
           (Image #4 of 5 · Tall Portrait Left Frame Aligned With Vertical Rail Right · Zero Numbers)
           ───────────────────────────────────────────────────────────────────── */}
       {ecosystem && (
-        <section className="border-b border-[#e3edf7] bg-white py-14 sm:py-16">
+        <section className="border-b border-[#e3edf7] bg-[#f8fbff] py-8 sm:py-10">
           <div className="mx-auto max-w-[1280px] px-4 sm:px-6 lg:px-8">
             <div className="flex flex-col items-center gap-5 text-center">
               <div className="mx-auto max-w-2xl text-center">
@@ -837,7 +857,7 @@ export default function ProductDetailEditorialV2({
           SECTION 5: ASYMMETRIC BENTO ADVANTAGE MATRIX + INTERACTIVE ROLLOUT TRACK
           (Zero pills, zero nested inner cards, zero numbers · 100% copy preserved)
           ───────────────────────────────────────────────────────────────────── */}
-      <section className="border-b border-[#d8e6f4] bg-[#f5f9fe] py-14 sm:py-16">
+      <section className="border-b border-[#d8e6f4] bg-[#f5f9fe] py-8 sm:py-10">
         <div className="mx-auto max-w-[1280px] px-4 sm:px-6 lg:px-8">
           <div className="mx-auto max-w-2xl text-center">
             <div className="mb-3 flex justify-center">
@@ -852,7 +872,7 @@ export default function ProductDetailEditorialV2({
                 {product.name}
               </span>
             </h2>
-            <p className="!mt-2.5 !mb-0 text-sm sm:text-[15px] leading-[1.7] text-[#334155]">
+            <p className="!mt-2.5 !mb-0 align-center text-center text-sm sm:text-[15px] leading-[1.7] text-[#334155]">
               Built for statutory compliance, operational speed, and long-term ownership without recurring per-user surprises.
             </p>
           </div>
@@ -949,32 +969,63 @@ export default function ProductDetailEditorialV2({
                       const borderClasses = `${idx % 2 === 0 ? "md:border-r md:border-[#e2ecf7]" : ""
                         } ${idx < 2 ? "md:border-b md:border-[#e2ecf7]" : ""}`;
 
+                      const hoverThemes = [
+                        {
+                          card: "hover:from-[#eef7ff] hover:via-[#f6faff] hover:to-[#e0f1fe] hover:ring-[#0072bc]/35 hover:shadow-[0_24px_48px_-16px_rgba(0,114,188,0.24)]",
+                          dot: "#0072bc",
+                          icon: "bg-[#eef6fd] text-[#0072bc] group-hover:bg-[#0072bc] group-hover:shadow-[0_8px_18px_-6px_rgba(0,114,188,0.5)]",
+                          tag: "text-[#0072bc] group-hover:text-[#035b96]",
+                          title: "group-hover:text-[#004f85]",
+                        },
+                        {
+                          card: "hover:from-[#ecfdf5] hover:via-[#f4fdf9] hover:to-[#d1fae5] hover:ring-[#059669]/35 hover:shadow-[0_24px_48px_-16px_rgba(5,150,105,0.22)]",
+                          dot: "#059669",
+                          icon: "bg-[#ecfdf5] text-[#059669] group-hover:bg-[#059669] group-hover:shadow-[0_8px_18px_-6px_rgba(5,150,105,0.45)]",
+                          tag: "text-[#059669] group-hover:text-[#047857]",
+                          title: "group-hover:text-[#065f46]",
+                        },
+                        {
+                          card: "hover:from-[#eef2ff] hover:via-[#f5f7ff] hover:to-[#e0e7ff] hover:ring-[#4f46e5]/35 hover:shadow-[0_24px_48px_-16px_rgba(79,70,229,0.22)]",
+                          dot: "#4f46e5",
+                          icon: "bg-[#eef2ff] text-[#4f46e5] group-hover:bg-[#4f46e5] group-hover:shadow-[0_8px_18px_-6px_rgba(79,70,229,0.45)]",
+                          tag: "text-[#4f46e5] group-hover:text-[#4338ca]",
+                          title: "group-hover:text-[#3730a3]",
+                        },
+                        {
+                          card: "hover:from-[#ecfeff] hover:via-[#f4feff] hover:to-[#cffafe] hover:ring-[#0891b2]/35 hover:shadow-[0_24px_48px_-16px_rgba(8,145,178,0.22)]",
+                          dot: "#0891b2",
+                          icon: "bg-[#ecfeff] text-[#0891b2] group-hover:bg-[#0891b2] group-hover:shadow-[0_8px_18px_-6px_rgba(8,145,178,0.45)]",
+                          tag: "text-[#0891b2] group-hover:text-[#0e7490]",
+                          title: "group-hover:text-[#155e75]",
+                        },
+                      ];
+                      const theme = hoverThemes[idx % hoverThemes.length];
+
                       return (
                         <div
                           key={card.title}
-                          className={`group relative overflow-hidden cursor-default p-6 sm:p-7 transition-all duration-300 ease-out hover:z-20 hover:scale-[1.022] hover:rounded-2xl hover:border-transparent hover:bg-gradient-to-br hover:from-[#eef7ff] hover:via-[#f6faff] hover:to-[#e0f1fe] hover:ring-1 hover:ring-[#0072bc]/35 hover:shadow-[0_24px_48px_-16px_rgba(0,114,188,0.24)] ${cornerClass} ${borderClasses}`}
+                          className={`group relative overflow-hidden cursor-default p-6 sm:p-7 transition-all duration-300 ease-out hover:z-20 hover:scale-[1.022] hover:rounded-2xl hover:border-transparent hover:bg-gradient-to-br hover:ring-1 ${theme.card} ${cornerClass} ${borderClasses}`}
                         >
                           <div
                             aria-hidden="true"
                             className="pointer-events-none absolute inset-0 opacity-0 transition-opacity duration-300 group-hover:opacity-[0.38]"
                             style={{
-                              backgroundImage:
-                                "radial-gradient(#0072bc 0.9px, transparent 0.9px)",
+                              backgroundImage: `radial-gradient(${theme.dot} 0.9px, transparent 0.9px)`,
                               backgroundSize: "20px 20px",
                             }}
                           />
 
                           <div className="relative z-10">
                             <div className="flex items-center justify-between gap-3">
-                              <span className="inline-flex size-10 items-center justify-center rounded-xl bg-[#eef6fd] text-[#0072bc] transition-all duration-300 group-hover:scale-105 group-hover:bg-[#0072bc] group-hover:text-white group-hover:shadow-[0_8px_18px_-6px_rgba(0,114,188,0.5)]">
+                              <span className={`inline-flex size-10 items-center justify-center rounded-xl transition-all duration-300 group-hover:scale-105 group-hover:text-white ${theme.icon}`}>
                                 <CardIcon size={18} />
                               </span>
-                              <span className="text-xs font-extrabold text-[#0072bc] tabular-nums transition-colors duration-300 group-hover:text-[#035b96]">
+                              <span className={`text-xs font-extrabold tabular-nums transition-colors duration-300 ${theme.tag}`}>
                                 {card.statusTag}
                               </span>
                             </div>
 
-                            <h3 className="!mt-4 !mb-0 text-lg font-extrabold tracking-tight text-[#061c32] transition-colors duration-300 group-hover:text-[#004f85]">
+                            <h3 className={`!mt-4 !mb-0 text-lg font-extrabold tracking-tight text-[#061c32] transition-colors duration-300 ${theme.title}`}>
                               {card.title}
                             </h3>
 
@@ -1000,10 +1051,39 @@ export default function ProductDetailEditorialV2({
 
           {/* Open Horizontal Connected Milestone Track (Zero nested boxes, zero numbers) */}
           {profile.steps && profile.steps.length > 0 && (
-            <div className="relative mt-10 overflow-hidden rounded-[28px] border border-[#0f3358] bg-gradient-to-br from-[#061c32] via-[#092746] to-[#061c32] p-7 sm:p-10 text-white shadow-[0_24px_56px_-22px_rgba(6,28,50,0.48)]">
+            <div className="relative mt-7 overflow-hidden rounded-[28px] border border-[#0f3358] bg-gradient-to-br from-[#041527] via-[#072442] to-[#0a325c] p-6 sm:p-8 text-white shadow-[0_24px_56px_-22px_rgba(6,28,50,0.48)]">
+              {/* Subtle Architectural Blueprint Grid + Glowing Wave Pattern */}
               <div
                 aria-hidden="true"
-                className="pointer-events-none absolute -right-24 -top-24 size-[320px] rounded-full bg-[#0072bc]/25 blur-3xl"
+                className="pointer-events-none absolute inset-0 opacity-[0.14]"
+                style={{
+                  backgroundImage:
+                    "linear-gradient(to right, rgba(125,211,252,0.45) 1px, transparent 1px), linear-gradient(to bottom, rgba(125,211,252,0.45) 1px, transparent 1px)",
+                  backgroundSize: "36px 36px",
+                }}
+              />
+              <svg
+                aria-hidden="true"
+                viewBox="0 0 1200 400"
+                preserveAspectRatio="none"
+                className="pointer-events-none absolute inset-0 h-full w-full opacity-60"
+              >
+                <path
+                  d="M0 320 C320 220, 620 380, 1200 180 L1200 400 L0 400 Z"
+                  fill="rgba(56,189,248,0.08)"
+                />
+                <path
+                  d="M0 360 C380 280, 740 410, 1200 240 L1200 400 L0 400 Z"
+                  fill="rgba(0,114,188,0.14)"
+                />
+              </svg>
+              <div
+                aria-hidden="true"
+                className="pointer-events-none absolute -right-24 -top-24 size-[340px] rounded-full bg-[#38bdf8]/20 blur-3xl"
+              />
+              <div
+                aria-hidden="true"
+                className="pointer-events-none absolute -bottom-28 -left-20 size-[300px] rounded-full bg-[#0072bc]/25 blur-3xl"
               />
 
               <div className="relative flex flex-col gap-3 border-b border-white/15 pb-6 sm:flex-row sm:items-end sm:justify-between">
@@ -1012,7 +1092,7 @@ export default function ProductDetailEditorialV2({
                     Structured Production Rollout for {product.name}
                   </h3>
                   <p className="!mt-1.5 !mb-0 text-xs sm:text-sm text-[#bae6fd]">
-                    Clean master-data migration, parallel UAT verification, and Dhaka post-go-live hypercare.
+                    Clean master-data migration, parallel UAT verification, and dedicated post-go-live hypercare.
                   </p>
                 </div>
                 <a
@@ -1060,7 +1140,7 @@ export default function ProductDetailEditorialV2({
           (ZERO IMAGES · NO PILLS · NO NUMBERING · Executive Unified Ledger + Governance SLA)
           ───────────────────────────────────────────────────────────────────── */}
       {questions.length > 0 && (
-        <section className="relative overflow-hidden border-b border-[#e3edf7] bg-gradient-to-b from-white via-[#f7fbff] to-[#eff6fe] py-16 sm:py-20">
+        <section className="relative overflow-x-clip border-b border-[#e3edf7] bg-gradient-to-b from-white via-[#f7fbff] to-[#eff6fe] py-8 sm:py-10">
           <div
             aria-hidden="true"
             className="pointer-events-none absolute inset-0 opacity-[0.42]"
@@ -1071,7 +1151,7 @@ export default function ProductDetailEditorialV2({
           />
 
           <div className="relative z-10 mx-auto max-w-[1280px] px-4 sm:px-6 lg:px-8">
-            <div className="grid grid-cols-1 items-start  lg:grid-cols-12 lg:gap-12">
+            <div className="grid grid-cols-1 items-start gap-8 lg:grid-cols-12 lg:gap-12">
               {/* Left Sticky Executive Assurance & Architecture Panel */}
               <div className="lg:col-span-4 lg:sticky lg:top-24">
                 <div className="text-center">
@@ -1156,6 +1236,7 @@ export default function ProductDetailEditorialV2({
                         <button
                           type="button"
                           aria-expanded={isOpen}
+                          onMouseEnter={() => setOpenFaqIdx(idx)}
                           onClick={() => setOpenFaqIdx(isOpen ? -1 : idx)}
                           className="group flex w-full items-center justify-between gap-5 px-5 py-5 sm:px-7 sm:py-5.5 text-left cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-[#0072bc]"
                         >
@@ -1192,7 +1273,8 @@ export default function ProductDetailEditorialV2({
                               initial={{ height: 0, opacity: 0 }}
                               animate={{ height: "auto", opacity: 1 }}
                               exit={{ height: 0, opacity: 0 }}
-                              transition={{ duration: 0.24, ease: [0.16, 1, 0.3, 1] }}
+                              transition={{ duration: 0.35, ease: [0.22, 1, 0.36, 1] }}
+                              className="overflow-hidden"
                             >
                               <div className="px-5 pb-6 sm:px-7">
                                 <div className="ml-5 border-l-2 border-[#0072bc]/35 pl-4 text-xs sm:text-sm leading-[1.82] text-[#334155]">
@@ -1218,7 +1300,7 @@ export default function ProductDetailEditorialV2({
           ───────────────────────────────────────────────────────────────────── */}
       <section
         id="consultation-v2"
-        className="scroll-mt-16 bg-gradient-to-b from-[#eef6fe] via-[#f7fbff] to-white py-14 sm:py-16"
+        className="scroll-mt-16 bg-gradient-to-b from-[#eef6fe] via-[#f7fbff] to-white py-8 sm:py-10"
       >
         <div className="mx-auto max-w-[1280px] px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-12 lg:gap-12">
@@ -1258,9 +1340,6 @@ export default function ProductDetailEditorialV2({
                   />
                   <div className="absolute bottom-3 left-3.5 right-3.5 flex flex-wrap items-center justify-between gap-2 text-xs font-semibold text-white">
                     <span>50+ Enterprise Deployments · Zero Downtime Cutover</span>
-                    <span className="text-[11px] font-bold text-[#a7f3d0]">
-                      24/7 Dhaka SLA
-                    </span>
                   </div>
                 </div>
               </div>

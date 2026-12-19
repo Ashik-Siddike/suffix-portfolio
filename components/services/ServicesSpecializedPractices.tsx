@@ -283,7 +283,7 @@ export default function ServicesSpecializedPractices() {
                 >
                   <span>{tab.label}</span>
                   <span
-                    className={`font-mono text-[10.5px] px-1.5 py-0.2 rounded-full ${isActive ? "bg-white/20 text-white" : "bg-slate-200/80 text-slate-600"
+                    className={`font-mono text-[10.5px] px-1.5 py-0.5 rounded-full ${isActive ? "bg-white/20 text-white" : "bg-slate-200/80 text-slate-600"
                       }`}
                   >
                     {tab.count}

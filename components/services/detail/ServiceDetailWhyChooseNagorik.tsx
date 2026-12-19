@@ -168,9 +168,11 @@ function WhyFlipCard({
 export default function ServiceDetailWhyChooseNagorik({
   service,
   whyChoose,
+  capabilityImages,
 }: {
   service: Service;
   whyChoose?: ProductWhyCardConfig[];
+  capabilityImages?: string[];
 }) {
   const defaultCards: FlipCardProps[] = [
     {
@@ -182,7 +184,7 @@ export default function ServiceDetailWhyChooseNagorik({
       desc: "Optimized server-side rendering, instant edge caching, and zero layout shift ensure customers never abandon slow loading product grids.",
       tag: "95+ Core Web Vitals",
       tagColor: "border-sky-200 text-[#0072bc]",
-      backImage: "/assets/services/why-core-web-vitals.jpg",
+      backImage: "/assets/services/v2/why-suffix-01-architects.jpg",
       backTag: "Next.js SSR & Edge CDN",
       backTitle: "Sub-Second Response Guarantee",
       backSub: "Edge nodes across Cloudflare, compressed Brotli pipelines, and zero Cumulative Layout Shift (CLS).",
@@ -197,7 +199,7 @@ export default function ServiceDetailWhyChooseNagorik({
       desc: "Seamlessly route transactions across bKash, Nagad, Visa, Mastercard, and international gateways with automatic payment failover.",
       tag: "Zero Lost Checkouts",
       tagColor: "border-purple-200 text-purple-700",
-      backImage: "/assets/services/why-payment-gateways.jpg",
+      backImage: "/assets/services/v2/why-suffix-02-teams.jpg",
       backTag: "Smart Payment Routing",
       backTitle: "Automated Gateway Cascades",
       backSub: "Tokenized checkouts with automatic fallback. If a provider times out, failover routes seamlessly in <800ms.",
@@ -212,7 +214,7 @@ export default function ServiceDetailWhyChooseNagorik({
       desc: "Architected to absorb tens of thousands of simultaneous shoppers during seasonal campaigns and discount drops without latency spikes.",
       tag: "50,000+ Concurrent Carts",
       tagColor: "border-amber-200 text-amber-800",
-      backImage: "/assets/services/why-flash-sale-scaling.jpg",
+      backImage: "/assets/services/v2/why-suffix-03-sla-ops.jpg",
       backTag: "Elastic Pod Clusters",
       backTitle: "Zero-Crash Flash Campaigns",
       backSub: "Distributed Redis queues and auto-scaling Kubernetes worker pods absorb massive midnight spikes.",
@@ -227,7 +229,7 @@ export default function ServiceDetailWhyChooseNagorik({
       desc: "Single-source-of-truth stock synchronization connecting brick-and-mortar store registers, central hubs, and online carts.",
       tag: "Real-Time Stock Decrement",
       tagColor: "border-emerald-200 text-emerald-800",
-      backImage: "/assets/services/why-pos-erp-sync.jpg",
+      backImage: "/assets/services/v2/why-suffix-04-migration.jpg",
       backTag: "Rupantar ERP & POS Link",
       backTitle: "Omnichannel Inventory Lock",
       backSub: "Event-driven webhook bridges synchronize store register scans with online inventory within 200 milliseconds.",
@@ -242,7 +244,7 @@ export default function ServiceDetailWhyChooseNagorik({
       desc: "Frictionless 1-click checkout funnels, dynamic micro-animations, and sticky mobile purchase journeys engineered to maximize conversion rates.",
       tag: "+42% Mobile Conversion Lift",
       tagColor: "border-rose-200 text-rose-800",
-      backImage: "/assets/services/why-conversion-ux.jpg",
+      backImage: "/assets/services/v2/why-suffix-05-governance.jpg",
       backTag: "Award-Winning UX Systems",
       backTitle: "Frictionless Checkout Funnels",
       backSub: "Sticky mobile CTA bars, thumb-friendly product carousels, and 1-tap checkout to eliminate basket abandonment.",
@@ -257,7 +259,7 @@ export default function ServiceDetailWhyChooseNagorik({
       desc: "End-to-end tokenization, encrypted customer transactions, automated fraud alerts, and continuous vulnerability patch cycles.",
       tag: "PCI-DSS & SOC-2 Ready",
       tagColor: "border-indigo-200 text-indigo-800",
-      backImage: "/assets/services/why-pci-dss-security.jpg",
+      backImage: "/assets/services/v2/why-suffix-06-partnership.jpg",
       backTag: "Bank-Grade Vaults",
       backTitle: "Zero-Trust Encryption",
       backSub: "End-to-end cryptographic hashing, TLS 1.3 tokenized payment flows, automated intrusion prevention, and regular audits.",

@@ -190,7 +190,7 @@ export default function ProductHeroV2({
   );
 
   return (
-    <section className="sec-trans-section relative isolate overflow-hidden border-b border-[#d5e5f5] bg-gradient-to-b from-[#edf6ff] via-[#f7fbff] to-white !pt-6 !pb-10 sm:!pt-8 sm:!pb-12">
+    <section className="sec-trans-section relative isolate overflow-hidden border-b border-[#d5e5f5] bg-gradient-to-b from-[#edf6ff] via-[#f4f9fe] to-[#eef5fc] !pt-5 !pb-6 sm:!pt-6 sm:!pb-8">
       {/* Architectural Dot Grid & Ambient Daylight */}
       <div
         aria-hidden="true"
@@ -222,15 +222,16 @@ export default function ProductHeroV2({
           /* 3D Realistic Executive Laptop Lid-Opening Showcase (Side-by-Side) */
           <LaptopLidShowcase titleComponent={heroTitleBlock}>
             {/* IMAGE #1 OF 5: Clean, 100% Unobstructed Display Inside 3D Laptop */}
-            <div className="relative size-full">
+            <div className="relative w-full">
               <Image
                 src={heroVisual}
                 alt={`${product.name} enterprise operations workspace`}
-                fill
+                width={1536}
+                height={1024}
                 priority
                 draggable={false}
                 sizes="(max-width: 1024px) 100vw, 960px"
-                className="object-contain object-center"
+                className="block w-full h-auto"
               />
             </div>
           </LaptopLidShowcase>
