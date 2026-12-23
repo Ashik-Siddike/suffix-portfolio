@@ -227,9 +227,9 @@ export default function AboutRecognition() {
                             </div>
                           </div>
                         </div>
-                        <h3>{item.name}</h3>
-                        <p className={stampStyles.description}>{item.description}</p>
-                        {item.detail && <p className={stampStyles.detail}>{item.detail}</p>}
+                        <h3 className="!text-center">{item.name}</h3>
+                        <p className={`${stampStyles.description} !text-center mx-auto`}>{item.description}</p>
+                        {item.detail && <p className={`${stampStyles.detail} !text-center mx-auto`}>{item.detail}</p>}
                       </article>
                     );
                   })}

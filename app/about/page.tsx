@@ -225,7 +225,7 @@ export default function AboutPage() {
                 className="grid grid-cols-1 md:grid-cols-[1fr_235px] xl:grid-cols-[1fr_265px] overflow-hidden rounded-[28px] md:rounded-[34px] border border-[#0072bc]/15 shadow-[0_32px_80px_-28px_rgba(6,28,50,0.3)]"
                 data-about-stage
               >
-                <div className={styles.heroImageWrap}>
+                <div className={`${styles.heroImageWrap} group/hero-stage`}>
                   <Image
                     src={about.images.hero}
                     alt="People collaborating in a creative workspace at Suffix IT"
@@ -234,22 +234,30 @@ export default function AboutPage() {
                     sizes="(max-width: 1024px) 100vw, 80vw"
                     data-about-hero-image
                   />
+                  <div
+                    className="pointer-events-none absolute inset-x-0 bottom-0 h-48 z-[1] opacity-0 transition-opacity duration-500 ease-out group-hover/hero-stage:opacity-100"
+                    style={{
+                      background:
+                        "linear-gradient(to top, rgba(4, 20, 38, 0.9) 0%, rgba(4, 20, 38, 0.52) 55%, transparent 100%)",
+                    }}
+                    aria-hidden="true"
+                  />
                   <span
-                    data-about-hero-caption
-                    className="absolute left-5 top-5 md:left-8 md:top-7 inline-flex items-center gap-2 rounded-full border border-white/30 bg-[#041426]/40 px-3.5 py-1 text-[11px] font-semibold text-white backdrop-blur-md"
+                    className="absolute left-5 top-5 md:left-8 md:top-7 z-10 inline-flex items-center gap-2 rounded-full border border-white/30 bg-[#041426]/65 px-3.5 py-1 text-[11px] font-semibold text-white backdrop-blur-md opacity-0 -translate-y-2 transition-all duration-400 ease-out group-hover/hero-stage:opacity-100 group-hover/hero-stage:translate-y-0"
                   >
                     <span className="size-1.5 rounded-full bg-sky-300" />
                     People make it possible.
                   </span>
-                  <div className={styles.heroImageTitle} data-about-hero-caption>
+                  <div
+                    className={`${styles.heroImageTitle} !z-10 [text-shadow:0_2px_10px_rgba(0,0,0,0.85)] opacity-0 translate-y-6 transition-all duration-500 ease-out group-hover/hero-stage:opacity-100 group-hover/hero-stage:translate-y-0`}
+                  >
                     People who understand.
                     <br />
                     <em>Technology that works.</em>
                   </div>
                   <a
                     href="#culture"
-                    data-about-hero-caption
-                    className="absolute bottom-5 left-5 md:bottom-9 md:left-auto md:right-8 inline-flex min-h-11 items-center gap-2.5 rounded-full border border-white/40 bg-white/15 px-4 py-2.5 text-xs font-bold text-white backdrop-blur-md transition-all duration-300 hover:bg-white hover:text-[#061c32]"
+                    className="absolute bottom-5 left-5 md:bottom-9 md:left-auto md:right-8 z-10 inline-flex min-h-11 items-center gap-2.5 rounded-full border border-white/40 bg-[#041426]/65 px-4 py-2.5 text-xs font-bold text-white backdrop-blur-md opacity-0 translate-y-5 transition-all duration-500 delay-75 ease-out group-hover/hero-stage:opacity-100 group-hover/hero-stage:translate-y-0 hover:bg-white hover:text-[#061c32]"
                   >
                     <span>Life at Suffix IT</span>
                     <ArrowUpRight size={16} />
@@ -336,7 +344,10 @@ export default function AboutPage() {
                       </div>
 
                       {/* Bottom Glass Caption Bar */}
-                      <figcaption className="absolute inset-x-4 bottom-4 flex items-center justify-between gap-3 rounded-2xl border border-white/20 bg-[#041426]/82 px-4 py-3 text-white backdrop-blur-md shadow-lg">
+                      <figcaption
+                        style={{ backgroundColor: "rgba(4, 20, 38, 0.88)" }}
+                        className="absolute inset-x-4 bottom-4 flex items-center justify-between gap-3 rounded-2xl border border-white/20 px-4 py-3 text-white backdrop-blur-md shadow-lg"
+                      >
                         <div>
                           <span className="block text-xs sm:text-[13px] font-extrabold tracking-tight text-white">
                             Practical Engineering, Real Impact

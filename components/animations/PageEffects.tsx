@@ -74,7 +74,7 @@ export default function PageEffects() {
     let io: IntersectionObserver | null = null;
     const initTimer = window.setTimeout(() => {
     const allSections = document.querySelectorAll<HTMLElement>(
-      "section, #hero, .st, main > div, footer, [id='why'], [id='contact']"
+      "section, #hero, .st, [id='why'], [id='contact']"
     );
 
     const revealVisibleInViewport = () => {

@@ -41,6 +41,7 @@ import ProductHeroV2 from "./ProductHeroV2";
 import EyebrowTitle from "@/components/ui/EyebrowTitle";
 import RupantarErpModulesExplorer from "./RupantarErpModulesExplorer";
 import IotSculptedHero, { IOT_HERO_PRESETS } from "@/components/iot/IotSculptedHero";
+import RecaptchaBox from "@/components/forms/RecaptchaBox";
 
 export interface ProductDetailEditorialV2Props {
   product: Product;
@@ -136,8 +137,15 @@ export default function ProductDetailEditorialV2({
       ? mediaConfig.deploymentSpecs.cloud
       : mediaConfig.deploymentSpecs.onPremise;
 
+  const [recaptchaToken, setRecaptchaToken] = useState("");
+  const [recaptchaReset, setRecaptchaReset] = useState(0);
+
   const handleLeadSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
+    if (process.env.NEXT_PUBLIC_RECAPTCHA_SITE_KEY && !recaptchaToken) {
+      setSubmitError("Please verify that you are not a robot.");
+      return;
+    }
     setSubmitting(true);
     setSubmitError(null);
     try {
@@ -148,6 +156,7 @@ export default function ProductDetailEditorialV2({
           source: "product-detail-v2-form",
           solution: product.name,
           ...formData,
+          recaptchaToken,
         }),
       });
       const data = (await res.json()) as { error?: string };
@@ -156,6 +165,7 @@ export default function ProductDetailEditorialV2({
           data.error ||
           "Could not submit your walkthrough request. Please verify your details and retry."
         );
+        setRecaptchaReset((n) => n + 1);
         return;
       }
       setSubmitted(true);
@@ -1524,6 +1534,14 @@ export default function ProductDetailEditorialV2({
                         className="w-full rounded-xl border border-[#cbd5e1] bg-[#f8fbff] p-3.5 text-sm text-[#090d16] placeholder:text-[#64748b] caret-[#0072bc] transition-colors focus:border-[#0072bc] focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#0072bc]/20"
                       />
                     </label>
+
+                    <RecaptchaBox
+                      onTokenChange={(token) => {
+                        setRecaptchaToken(token);
+                        if (token) setSubmitError(null);
+                      }}
+                      resetSignal={recaptchaReset}
+                    />
 
                     {submitError && (
                       <div

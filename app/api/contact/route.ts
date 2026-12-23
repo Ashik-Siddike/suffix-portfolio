@@ -1,4 +1,5 @@
 import { NextResponse } from "next/server";
+import nodemailer from "nodemailer";
 import { site } from "@/lib/site";
 
 interface ContactPayload {
@@ -106,109 +107,58 @@ export async function POST(req: Request) {
   }
 
   const inquiryId = `inq_${Date.now().toString(36)}`;
-  const recipient = process.env.CONTACT_TO_EMAIL || site.inquiryEmail;
-  const record = {
-    id: inquiryId,
-    source,
-    name,
-    email,
-    phone,
-    company,
-    solution,
-    details,
-    receivedAt: new Date().toISOString(),
-  };
+  const receiverEmail = process.env.CONTACT_TO_EMAIL || site.email;
 
-  // 1. Primary: Forward to Suffix IT's own Laravel / Spring Boot Backend API when configured
-  if (process.env.BACKEND_CONTACT_API_URL) {
-    try {
-      const backendRes = await fetch(process.env.BACKEND_CONTACT_API_URL, {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          ...record,
-          recaptchaToken: body.recaptchaToken ?? "",
-        }),
-      });
-      if (!backendRes.ok) {
-        const errText = await backendRes.text();
-        console.error("[contact-api] Backend API error:", backendRes.status, errText);
-        return NextResponse.json(
-          { error: "Unable to submit inquiry right now. Please try again or email info@suffixit.com." },
-          { status: 502 },
-        );
-      }
-      const backendData = (await backendRes.json().catch(() => ({}))) as { id?: string };
-      return NextResponse.json({ ok: true, id: backendData.id || inquiryId });
-    } catch (err) {
-      console.error("[contact-api] Backend API request failed:", err);
-      return NextResponse.json(
-        { error: "Unable to reach backend server right now. Please try again." },
-        { status: 502 },
-      );
-    }
-  }
+  const emailBody = [
+    `Name: ${name}`,
+    company ? `Organization: ${company}` : null,
+    phone ? `Phone: ${phone}` : null,
+    `Email: ${email}`,
+    solution ? `Solution: ${solution}` : null,
+    details ? `\nDetails:\n${details}` : null,
+    `\n---`,
+    `Inquiry ID: ${inquiryId}`,
+    `Source: ${source}`,
+  ]
+    .filter(Boolean)
+    .join("\n");
 
-  // 2. Fallback (Current Testing Setup): Resend API -> Gmail
-  if (process.env.RESEND_API_KEY) {
+  const smtpHost = process.env.SMTP_HOST;
+  const smtpPort = Number(process.env.SMTP_PORT || 465);
+  const smtpUser = process.env.SMTP_USER;
+  const smtpPass = process.env.SMTP_PASS;
+
+  if (smtpHost && smtpUser && smtpPass) {
     try {
-      const res = await fetch("https://api.resend.com/emails", {
-        method: "POST",
-        headers: {
-          Authorization: `Bearer ${process.env.RESEND_API_KEY}`,
-          "Content-Type": "application/json",
+      const transporter = nodemailer.createTransport({
+        host: smtpHost,
+        port: smtpPort,
+        secure: smtpPort === 465, // true for 465 (SSL), false for 587 (STARTTLS)
+        auth: {
+          user: smtpUser,
+          pass: smtpPass,
         },
-        body: JSON.stringify({
-          from: process.env.RESEND_FROM_EMAIL || `Suffix IT Website <noreply@suffixit.com>`,
-          to: [recipient],
-          reply_to: email,
-          subject: `[Suffix IT] New Inquiry${solution ? ` — ${solution}` : ""} (${name})`,
-          text: [
-            `Name: ${name}`,
-            company ? `Organization: ${company}` : null,
-            phone ? `Phone: ${phone}` : null,
-            `Email: ${email}`,
-            solution ? `Solution: ${solution}` : null,
-            details ? `\nDetails:\n${details}` : null,
-            `\n---`,
-            `Inquiry ID: ${inquiryId}`,
-            `Source: ${source}`,
-          ]
-            .filter(Boolean)
-            .join("\n"),
-        }),
       });
 
-      if (!res.ok) {
-        const errText = await res.text();
-        console.error("[contact-api] Resend error:", res.status, errText);
-        return NextResponse.json(
-          { error: "Unable to dispatch email right now. Please try again or email info@suffixit.com." },
-          { status: 502 },
-        );
-      }
+      await transporter.sendMail({
+        from: `"Suffix IT Website" <${smtpUser}>`,
+        to: receiverEmail,
+        replyTo: email,
+        subject: `[Suffix IT] New Inquiry${solution ? ` — ${solution}` : ""} (${name})`,
+        text: emailBody,
+      });
     } catch (err) {
-      console.error("[contact-api] Resend request failed:", err);
+      console.error("[contact-api] Direct SMTP send failed:", err);
       return NextResponse.json(
-        { error: "Unable to dispatch email right now. Please try again." },
+        { error: "Unable to dispatch email right now. Please check SMTP settings or email info@suffixit.com." },
         { status: 502 },
       );
-    }
-  } else if (process.env.CONTACT_WEBHOOK_URL) {
-    try {
-      const res = await fetch(process.env.CONTACT_WEBHOOK_URL, {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(record),
-      });
-      if (!res.ok) {
-        console.error("[contact-api] Webhook error:", res.status);
-      }
-    } catch (err) {
-      console.error("[contact-api] Webhook request failed:", err);
     }
   } else {
-    console.info("[contact-api] Inquiry received (set RESEND_API_KEY or CONTACT_WEBHOOK_URL for email delivery):", record);
+    console.info(
+      "[contact-api] Inquiry received (set SMTP_HOST, SMTP_USER, SMTP_PASS, CONTACT_TO_EMAIL in .env for direct SMTP delivery):",
+      { id: inquiryId, name, company, phone, email, solution, details, source },
+    );
   }
 
   return NextResponse.json({ ok: true, id: inquiryId });

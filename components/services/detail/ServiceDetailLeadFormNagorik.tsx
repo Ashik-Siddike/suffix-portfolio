@@ -2,6 +2,7 @@
 
 import React, { useState, useRef } from "react";
 import { motion, useScroll, useTransform } from "motion/react";
+import RecaptchaBox from "@/components/forms/RecaptchaBox";
 import {
   CheckCircle2,
   Send,
@@ -31,6 +32,8 @@ export default function ServiceDetailLeadFormNagorik({
     phone: "",
     details: "",
   });
+  const [recaptchaToken, setRecaptchaToken] = useState("");
+  const [recaptchaReset, setRecaptchaReset] = useState(0);
 
   const sectionRef = useRef<HTMLElement>(null);
   const { scrollYProgress } = useScroll({
@@ -43,6 +46,10 @@ export default function ServiceDetailLeadFormNagorik({
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
+    if (process.env.NEXT_PUBLIC_RECAPTCHA_SITE_KEY && !recaptchaToken) {
+      setError("Please verify that you are not a robot.");
+      return;
+    }
     setSubmitting(true);
     setError(null);
     try {
@@ -53,11 +60,13 @@ export default function ServiceDetailLeadFormNagorik({
           source: "service-detail-form",
           solution: serviceName,
           ...formData,
+          recaptchaToken,
         }),
       });
       const data = (await res.json()) as { error?: string };
       if (!res.ok) {
         setError(data.error || "Failed to send request. Please try again.");
+        setRecaptchaReset((n) => n + 1);
         return;
       }
       setSubmitted(true);
@@ -301,6 +310,14 @@ export default function ServiceDetailLeadFormNagorik({
                       className="w-full rounded-xl border border-slate-200/90 bg-[#f8fbff] px-4 py-2.5 text-xs text-slate-900 placeholder:text-slate-400 focus:bg-white focus:border-[#0072bc] focus:ring-4 focus:ring-sky-100 focus:outline-none transition-all resize-none"
                     />
                   </div>
+
+                  <RecaptchaBox
+                    onTokenChange={(token) => {
+                      setRecaptchaToken(token);
+                      if (token) setError(null);
+                    }}
+                    resetSignal={recaptchaReset}
+                  />
 
                   {error ? (
                     <p role="alert" className="text-xs font-semibold text-rose-600">

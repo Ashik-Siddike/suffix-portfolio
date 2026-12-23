@@ -1149,7 +1149,10 @@ export function AboutLifeSection() {
               </div>
 
               {/* Bottom Editorial Caption */}
-              <figcaption className="absolute inset-x-5 bottom-5 flex flex-col sm:flex-row sm:items-end sm:justify-between gap-3 rounded-2xl border border-white/15 bg-[#041426]/80 p-4 sm:p-5 text-white backdrop-blur-md shadow-lg">
+              <figcaption
+                style={{ backgroundColor: "rgba(4, 20, 38, 0.86)" }}
+                className="absolute inset-x-5 bottom-5 flex flex-col sm:flex-row sm:items-end sm:justify-between gap-3 rounded-2xl border border-white/15 p-4 sm:p-5 text-white backdrop-blur-md shadow-lg"
+              >
                 <div>
                   <span className="block text-sm sm:text-base font-extrabold tracking-tight text-white">
                     One Team. Shared Ambition.
@@ -1250,7 +1253,7 @@ export function AboutLifeSection() {
               sizes="(max-width: 1024px) 100vw, 50vw"
               className="object-cover transition-transform duration-700 ease-out group-hover:scale-105"
             />
-            <div className="absolute inset-0 bg-gradient-to-t from-[#041426]/80 via-[#041426]/28 via-32% to-transparent" />
+            <div className="pointer-events-none absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-[#041426]/85 via-[#041426]/45 to-transparent" />
             <figcaption className="absolute inset-x-5 bottom-4 flex items-center justify-between text-white [text-shadow:0_2px_8px_rgba(0,0,0,0.85)]">
               <div>
                 <span className="block text-sm font-bold">Cross-Functional Squads</span>
@@ -1282,7 +1285,7 @@ export function AboutLifeSection() {
               sizes="(max-width: 1024px) 100vw, 50vw"
               className="object-cover transition-transform duration-700 ease-out group-hover:scale-105"
             />
-            <div className="absolute inset-0 bg-gradient-to-t from-[#041426]/80 via-[#041426]/28 via-32% to-transparent" />
+            <div className="pointer-events-none absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-[#041426]/85 via-[#041426]/45 to-transparent" />
             <figcaption className="absolute inset-x-5 bottom-4 flex items-center justify-between text-white [text-shadow:0_2px_8px_rgba(0,0,0,0.85)]">
               <div>
                 <span className="block text-sm font-bold">Hardware &amp; IoT R&amp;D Lab</span>
@@ -1331,7 +1334,7 @@ export function AboutLifeSection() {
                   sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
                   className="object-cover object-center transition-transform duration-700 ease-out group-hover:scale-105"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-[#041426]/80 via-[#041426]/28 via-32% to-transparent" />
+                <div className="pointer-events-none absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-[#041426]/85 via-[#041426]/45 to-transparent" />
                 <figcaption className="absolute inset-x-4 bottom-3.5 text-white [text-shadow:0_2px_8px_rgba(0,0,0,0.85)]">
                   <span className="inline-block rounded-full border border-white/25 bg-white/15 px-2 py-0.5 text-[9.5px] font-bold uppercase tracking-wider backdrop-blur-sm mb-1">
                     {photo.tag}

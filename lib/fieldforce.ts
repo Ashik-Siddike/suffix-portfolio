@@ -86,28 +86,28 @@ const callCenterPhoneScreens: string[] = [
 ];
 
 const telcoDashboardViews: string[] = [
-  callCenterImg("/assets/core product/icx-01-mediation.jpg", "Interconnect Billing (ICX) CDR Mediation & Switch Ingestion"),
+  callCenterImg("/assets/core product/icx-01-modern-cdr.png", "Interconnect Billing (ICX) CDR Mediation & Switch Ingestion"),
   callCenterImg("/assets/core product/icx-02-rating.jpg", "Interconnect Billing (ICX) Real-Time Voice Rating & Billing"),
   callCenterImg("/assets/core product/icx-03-disputes.jpg", "Interconnect Billing (ICX) Bilateral Netting & Dispute Management"),
   callCenterImg("/assets/core product/icx-04-reports.jpg", "Interconnect Billing (ICX) Trunk QoS & Carrier Analytics"),
 ];
 
 const telcoPhoneScreens: string[] = [
-  callCenterPhoneImg("/assets/core product/icx-mobile-01.jpg", "ICX CDR Mediation Mobile Summary"),
+  callCenterPhoneImg("/assets/core product/icx-mobile-01-cdr.png", "ICX CDR Mediation Mobile Summary"),
   callCenterPhoneImg("/assets/core product/icx-mobile-02.jpg", "ICX Rating & Billing Mobile View"),
   callCenterPhoneImg("/assets/core product/icx-mobile-01.jpg", "ICX Settlement & Dispute Mobile View"),
   callCenterPhoneImg("/assets/core product/icx-mobile-02.jpg", "ICX Live Carrier Alerts Mobile View"),
 ];
 
 const erpDashboardViews: string[] = [
-  callCenterImg("/assets/core product/erp-01-finance.jpg", "Rupantor ERP General Ledger & Financial Management Dashboard"),
+  callCenterImg("/assets/core product/erp-01-employee-dashboard.png", "Rupantor ERP General Ledger & Financial Management Dashboard"),
   callCenterImg("/assets/core product/erp-02-inventory.jpg", "Rupantor ERP Procurement, Inventory & Multi-Warehouse Control"),
   callCenterImg("/assets/core product/erp-03-operations.jpg", "Rupantor ERP Sales Orders, Production Planning & Asset Management"),
   callCenterImg("/assets/core product/erp-04-reports.jpg", "Rupantor ERP Multi-Company Executive Reporting & Analytics"),
 ];
 
 const erpPhoneScreens: string[] = [
-  callCenterPhoneImg("/assets/core product/erp-mobile-01.jpg", "Rupantor ERP Mobile Financial Summary"),
+  callCenterPhoneImg("/assets/core product/erp-mobile-01-employee.png", "Rupantor ERP Mobile Financial Summary"),
   callCenterPhoneImg("/assets/core product/erp-mobile-02.jpg", "Rupantor ERP Mobile Procurement Approvals"),
   callCenterPhoneImg("/assets/core product/erp-mobile-01.jpg", "Rupantor ERP Mobile Inventory & Sales"),
   callCenterPhoneImg("/assets/core product/erp-mobile-02.jpg", "Rupantor ERP Mobile Executive KPIs"),

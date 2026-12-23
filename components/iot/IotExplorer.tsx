@@ -164,8 +164,7 @@ export default function IotExplorer() {
               <div className="relative overflow-hidden rounded-[28px] border border-[#0072bc]/18 bg-white p-3 shadow-[0_24px_60px_-18px_rgba(0,114,188,0.22)]">
                 <div className="relative aspect-[4/3] overflow-hidden rounded-[20px] bg-slate-900">
                   <Image
-                    src="/assets/services/Industrial_equipment_and_cargo_t…_fb97b27f.jpg
-"
+                    src="/assets/services/Industrial_equipment_and_cargo_t…_fb97b27f.jpg"
                     alt="Suffix IT Industrial IoT & Plant Telemetry Dashboard"
                     fill
                     priority

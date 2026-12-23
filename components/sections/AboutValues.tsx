@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useState, useRef, useEffect } from "react";
 import Image from "next/image";
 import * as Accordion from "@radix-ui/react-accordion";
 import { ArrowUpRight, Plus } from "lucide-react";
@@ -16,11 +16,43 @@ const scenes = [
 
 export default function AboutValues() {
   const [active, setActive] = useState("value-0");
+  const hoverTimerRef = useRef<number | null>(null);
+
+  useEffect(() => {
+    return () => {
+      if (hoverTimerRef.current !== null) {
+        window.clearTimeout(hoverTimerRef.current);
+      }
+    };
+  }, []);
+
+  const scheduleHover = (itemVal: string) => {
+    if (hoverTimerRef.current !== null) {
+      window.clearTimeout(hoverTimerRef.current);
+    }
+    hoverTimerRef.current = window.setTimeout(() => {
+      setActive(itemVal);
+    }, 110);
+  };
+
+  const cancelHover = () => {
+    if (hoverTimerRef.current !== null) {
+      window.clearTimeout(hoverTimerRef.current);
+      hoverTimerRef.current = null;
+    }
+  };
   return <div className={styles.valuesExperience}>
     <div className={styles.valueScenes} data-about-reveal="image" data-about-fx="shutter-zoom">
       {scenes.map((scene, index) => <div key={scene.image + index} className={styles.valueScene} data-active={active === `value-${index}`} aria-hidden={active !== `value-${index}`}>
-        <Image src={scene.image} alt={`${scene.line} — Suffix IT office`} fill sizes="(max-width: 760px) 100vw, 50vw" />
-        <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#041426]/82 via-[#041426]/32 via-36% to-transparent" aria-hidden="true" />
+        <Image src={scene.image} alt={`${scene.line} — Suffix IT office`} fill priority sizes="(max-width: 760px) 100vw, 50vw" />
+        <div
+          className="pointer-events-none absolute inset-x-0 bottom-0 h-44 z-[1]"
+          style={{
+            background:
+              "linear-gradient(to top, rgba(4, 20, 38, 0.88) 0%, rgba(4, 20, 38, 0.55) 55%, transparent 100%)",
+          }}
+          aria-hidden="true"
+        />
         <div className={`${styles.sceneCaption} z-10 [text-shadow:0_2px_10px_rgba(0,0,0,0.85)]`}><span>{values[index].tag}</span><h3>{scene.line}</h3></div>
       </div>)}
       <span className={styles.sceneMark} aria-hidden="true"><ArrowUpRight /></span>
@@ -43,7 +75,8 @@ export default function AboutValues() {
             key={value.title}
             value={itemVal}
             className={styles.valueItem}
-            onMouseEnter={() => setActive(itemVal)}
+            onMouseEnter={() => scheduleHover(itemVal)}
+            onMouseLeave={cancelHover}
           >
             <Accordion.Header>
               <Accordion.Trigger
