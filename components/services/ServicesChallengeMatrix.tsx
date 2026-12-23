@@ -88,7 +88,7 @@ const challengeMatrix: ChallengeItem[] = [
       "Auto-scaling cluster nodes, automated multi-region failover, 24/7 hardware monitoring, and AES-256 snapshot recovery.",
     outcomeMetric: "99.98%",
     outcomeLabel: "Verified SLA uptime guarantee",
-    techTags: ["Kubernetes v1.30", "Multi-AZ Failover", "Tier-III SSD", "DDoS Mitigation"],
+    techTags: ["Kubernetes", "Multi-AZ Failover", "Tier-III SSD", "DDoS Mitigation"],
     targetServiceHref: "/services/cloud-hosting",
   },
   {

@@ -16,90 +16,106 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
-    slug: "automating-statutory-compliance-and-erp-accounting-in-bangladesh",
-    title: "Automating statutory compliance & Multi-Branch ERP Accounting for Growing Enterprises",
-    category: "Enterprise ERP",
-    date: "November 2026",
-    readTime: "5 min read",
-    author: "Engr. Tanvir Morshed",
-    authorRole: "Principal Systems Architect",
-    excerpt:
-      "How unified general ledger automation eliminates month-end spreadsheet reconciliation and keeps multi-warehouse operations compliant.",
-    image: "/assets/products/rupantar-erp/desktop-monitor-displaying-dashb-209cc0d4.jpg",
-    sections: [
-      {
-        heading: "Why Manual Reconciliation Breaks at Scale",
-        body: "When an enterprise grows beyond two warehouses or multiple retail branches, disconnected spreadsheets create silent inventory drift and delayed financial closing. Real-time ledger posting ensures every purchase order, stock transfer, and sales invoice updates the general ledger immediately.",
-      },
-      {
-        heading: "Built-In Statutory Compliance",
-        body: "With automated Compliance statutory audit generation, configurable tax slabs, and role-based approval chains, finance teams spend less time auditing manual entries and more time analyzing margin performance across branches.",
-      },
-    ],
-  },
-  {
-    slug: "offline-first-field-force-gps-telemetry-architecture",
-    title: "Designing Offline-First Field Force Apps for Low-Connectivity Regions",
-    category: "Field Operations",
-    date: "November 2026",
-    readTime: "4 min read",
-    author: "Nusrat Jahan",
-    authorRole: "Mobile Engineering Lead",
-    excerpt:
-      "Inside our SQLite local-queue sync engine that keeps sales orders, outlet check-ins, and GPS routes reliable even without mobile data.",
-    image: "/assets/products/flagship-field-force.jpg",
-    sections: [
-      {
-        heading: "Zero Lost Orders in Rural & Indoor Zones",
-        body: "Field sales representatives frequently visit markets with unstable 3G/4G coverage. Our mobile architecture persists every order, visit photo, and geofenced check-in locally first, then synchronizes idempotently as soon as connectivity returns.",
-      },
-      {
-        heading: "Battery-Friendly Telemetry",
-        body: "By batching location pings and adapting polling intervals based on movement state, field teams get full-shift battery life while operations managers retain accurate route visibility.",
-      },
-    ],
-  },
-  {
-    slug: "real-time-industrial-iot-transformer-and-energy-monitoring",
-    title: "Preventing Factory Downtime with Real-Time Transformer & Energy Telemetry",
+    slug: "industrial-energy-and-multi-utility-monitoring-with-ecometrix",
+    title: "Real-Time Industrial Energy & Multi-Utility Monitoring: Unifying Electricity, Water, Boilers & Climate",
     category: "Industrial IoT",
-    date: "October 2026",
-    readTime: "6 min read",
-    author: "Suffix IoT Lab",
-    authorRole: "Industrial Telemetry Team",
+    date: "",
+    readTime: "",
+    author: "Suffix IT IoT & Automation Lab",
+    authorRole: "Industrial Telemetry Engineering",
     excerpt:
-      "How continuous Modbus/MQTT monitoring catches thermal drift, phase imbalance, and power factor penalties before equipment fails.",
-    image: "/assets/products/card-transformer-monitoring.jpg",
+      "How manufacturing plants and economic zones use EcoMetrix IoT Gateways to monitor MDB power, water flow, air compressors, boilers, and room climate with remote On/Off control and instant alerts.",
+    image: "/assets/services/industrial-energy-monitoring/ecometrix-mdb-panel-gateway.jpg",
     sections: [
       {
-        heading: "From Reactive Repairs to Predictive Alerts",
-        body: "Waiting for a breaker trip or transformer fault costs factories hours of lost production. Continuous polling of voltage, harmonic distortion, and oil temperature detects abnormal drift hours or days in advance.",
+        heading: "Why Factories Lose Visibility Across Utilities",
+        body: "Most industrial facilities track electricity, water flow, diesel generators, boilers, and air compressors through manual logbooks checked once per shift. By the time an abnormal power factor drop, compressed air leak, or boiler steam loss is noticed on a monthly utility bill, significant energy and production budget has already been wasted.",
       },
       {
-        heading: "ISO 50001 Ready Audit Trails",
-        body: "Automated shift-wise energy reports and instant SMS/dashboard alerts empower plant engineers to balance feeder loads and cut peak demand charges.",
+        heading: "RS-485 Modbus Telemetry & Remote On/Off Control",
+        body: "By mounting industrial ecoMetrix IoT Gateway Devices inside Main Distribution Boards (MDBs) and utility rooms, plant engineers collect live telemetry every second over RS-485 Modbus and 4–20 mA sensor loops. Operators gain real-time dashboards for grid, solar, and generator load alongside remote On/Off switching and instant threshold alarms.",
+      },
+      {
+        heading: "Automated Carbon Footprint & Utility Billing",
+        body: "Beyond live monitoring, unified interval logs automatically calculate daily plant carbon footprint (t-CO2eq) and generate meter-accurate utility bills—helping economic zones and multi-unit factories cut peak demand penalties and stay audit-ready.",
       },
     ],
   },
   {
-    slug: "omnichannel-call-center-and-direct-smpp-messaging",
-    title: "Scaling Omnichannel Support: WebRTC Voice Queues & Direct SMPP OTPs",
-    category: "Telecom & Cloud",
-    date: "October 2026",
-    readTime: "4 min read",
-    author: "Suffix Cloud Engineering",
-    authorRole: "Telecom Infrastructure Team",
+    slug: "automating-gate-security-with-ai-anpr-vehicle-management",
+    title: "Automating Industrial & Commercial Gate Security with AI-Powered ANPR Vehicle Management",
+    category: "Smart Security & AI",
+    date: "",
+    readTime: "",
+    author: "Suffix IT AI & Vision Team",
+    authorRole: "Computer Vision & Gate Systems",
     excerpt:
-      "Combining SIP/WebRTC call routing, CRM screen-pops, and high-throughput transactional SMS for sub-second customer responsiveness.",
-    image: "/assets/products/hero-sms-meeting-portrait.jpg",
+      "Replacing slow manual vehicle registers with high-accuracy AI license plate recognition, automated boom barriers, digital gate passes, and real-time unauthorized vehicle alerts.",
+    image: "/assets/products/vehicle-management/anpr-gate-barrier-integration.jpg",
     sections: [
       {
-        heading: "Unified Context for Every Agent",
-        body: "When a customer calls, instant CRM screen-pops surface past tickets, order history, and SLA tier before the agent says hello—cutting average handle time and boosting first-call resolution.",
+        heading: "Eliminating Gate Bottlenecks & Manual Registers",
+        body: "High-traffic industrial zones, export processing zones, and commercial campuses handle thousands of daily vehicle movements. Manual paper registers slow down entry lanes, introduce human transcription errors, and leave security teams without searchable photographic proof.",
       },
       {
-        heading: "Sub-Second OTP Delivery",
-        body: "Direct operator SMPP binds paired with automatic fallback routing ensure critical authentication OTPs and banking alerts arrive reliably under peak load.",
+        heading: "High-Accuracy OCR in Challenging Conditions",
+        body: "Suffix IT's Automatic Number Plate Recognition (ANPR) & Vehicle Management System uses AI-powered OCR engineered to capture license plates accurately even in low light, glare, motion blur, or heavy rain—automatically matching plates against authorized and stickered vehicle lists.",
+      },
+      {
+        heading: "Real-Time Alerts, Digital Gate Passes & Multi-Zone Control",
+        body: "Every entry and exit is logged with timestamped vehicle photos and cropped plate images. Unauthorized or blacklisted vehicles trigger instant control-room notifications, while management can export XLS/PDF movement and gate pass reports across multiple zones from one portal.",
+      },
+    ],
+  },
+  {
+    slug: "high-throughput-interconnect-billing-icx-cdr-mediation",
+    title: "High-Throughput Interconnect Billing (ICX): Automating CDR Mediation, Rating & Settlements",
+    category: "Telecom Engineering",
+    date: "",
+    readTime: "",
+    author: "Suffix IT Telecom Engineering",
+    authorRole: "Carrier Billing & Mediation Team",
+    excerpt:
+      "How ICX, IGW, IOF, and ANS operators process millions of switch CDRs accurately with automated rate decks, bilateral netting, dispute reconciliation, and regulatory reporting.",
+    image: "/assets/core product/icx-01-mediation.jpg",
+    sections: [
+      {
+        heading: "The Challenge of High-Volume Switch Mediation",
+        body: "Telecom interconnect operators ingest millions of Call Detail Records (CDRs) daily across heterogeneous switches. Any delay or parsing error in CDR mediation directly translates into revenue leakage, delayed partner invoices, and billing disputes.",
+      },
+      {
+        heading: "Automated Rating, Bilateral Netting & Dispute Resolution",
+        body: "Suffix IT's Interconnect Billing platform automates switch CDR collection, normalization, multi-currency carrier rate decks, and bilateral settlement netting. Built-in reconciliation tools compare partner CDRs side by side to isolate rate variances before invoices are finalized.",
+      },
+      {
+        heading: "Continuous Database Alerts & Regulatory Compliance",
+        body: "With automated daily and monthly regulatory reports, real-time trunk QoS (ASR/ACD) monitoring, and proactive database health alerts, carrier finance and NOC teams maintain uninterrupted billing accuracy.",
+      },
+    ],
+  },
+  {
+    slug: "multi-branch-erp-general-ledger-and-inventory-sync",
+    title: "Eliminating Month-End Bottlenecks with Multi-Branch ERP General Ledger & Inventory Sync",
+    category: "Enterprise ERP",
+    date: "",
+    readTime: "",
+    author: "Suffix IT Enterprise Architecture",
+    authorRole: "ERP & Core Systems Team",
+    excerpt:
+      "How unified General Ledger accounting, multi-warehouse inventory control, and integrated HR & payroll eliminate spreadsheet reconciliation across growing organizations.",
+    image: "/assets/core product/erp-01-finance.jpg",
+    sections: [
+      {
+        heading: "Why Disconnected Spreadsheets Break at Scale",
+        body: "When an organization expands across multiple branches, factories, or warehouses, disconnected accounting and stock spreadsheets create silent inventory drift and weeks-long month-end closing delays.",
+      },
+      {
+        heading: "Real-Time General Ledger & Multi-Company Control",
+        body: "Rupantor ERP connects procurement, sales orders, inventory valuation, asset management, and HR & payroll directly to a multi-company, multi-currency General Ledger—so every approved transaction updates financial statements in real time.",
+      },
+      {
+        heading: "Audit-Ready Executive Reporting",
+        body: "Finance leaders can drill down into division-level P&L, cash flow, and stock aging instantly or export structured Excel and PDF reports without manual data stitching.",
       },
     ],
   },

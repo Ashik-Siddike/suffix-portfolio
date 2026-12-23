@@ -43,9 +43,9 @@ export const stats = [
     label: "Years of Experience",
   },
   {
-    value: 50,
+    value: 60,
     suffix: "+",
-    label: "Dedicated Software Engineers",
+    label: "Dedicated Engineers",
   },
   {
     value: 5000,
@@ -63,7 +63,7 @@ export const stats = [
     label: "Completed Projects",
   },
   {
-    value: 100,
+    value: 50,
     suffix: "+",
     label: "Satisfied Clients",
   },

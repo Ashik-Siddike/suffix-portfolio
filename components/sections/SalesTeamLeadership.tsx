@@ -2,7 +2,7 @@
 
 import React, { useState, useEffect, useRef } from "react";
 import Image from "next/image";
-import { Phone, Mail, Copy, UserCheck, Languages } from "lucide-react";
+import { Phone, Mail, MessageCircle, Copy, UserCheck, Languages } from "lucide-react";
 import { site } from "@/lib/site";
 import ContactQRCode from "@/components/ui/ContactQRCode";
 import gsap from "gsap";
@@ -18,6 +18,8 @@ export interface ExecutiveContact {
   role: string;
   phone: string;
   phoneHref: string;
+  whatsapp?: string;
+  whatsappHref?: string;
   email: string;
   image: string;
   availability: string;
@@ -26,23 +28,25 @@ export interface ExecutiveContact {
 const executives: ExecutiveContact[] = [
   {
     id: "exec-1",
-    name: "Engr. Tanvir Morshed",
-    role: "Head of Business Development",
-    phone: site.phone,
-    phoneHref: site.phoneHref,
-    email: "sales@suffixit.com",
-    image: "/assets/about/executive-consultant.jpg",
+    name: "Md. Tarifuzzaman",
+    role: "Director - Technical",
+    phone: "+88 01914 600003",
+    phoneHref: "tel:+8801914600003",
+    email: "tarif@suffixit.com",
+    image: "/assets/images/Tarifuzzaman.png",
     availability: "Available for Scoping Calls",
   },
   {
     id: "exec-2",
-    name: "Kazi Rafsanul Haque",
-    role: "Lead Solution Architect",
-    phone: site.phone,
-    phoneHref: site.phoneHref,
-    email: "info@suffixit.com",
-    image: "/assets/images/executive-rafsanul.jpg",
-    availability: "Architecture & Tech Consult",
+    name: "Khan Saifullah-Al-Faysal",
+    role: "Head of Business Development",
+    phone: "+88 01958 424023",
+    phoneHref: "tel:+8801958424023",
+    whatsapp: "+88 01580 320612",
+    whatsappHref: "https://wa.me/8801580320612",
+    email: "khansaifullah@suffixit.com",
+    image: "/assets/images/Khan Saifullah-Al-Faysal.jpeg",
+    availability: "Technical Scoping & Demos",
   },
 ];
 
@@ -180,7 +184,7 @@ export default function SalesTeamLeadership({ stacked = false, showHeading = tru
       <div className={stacked ? "grid grid-cols-1 gap-4" : "grid grid-cols-1 lg:grid-cols-2 gap-5 sm:gap-6 max-w-5xl"}>
         {executives.map((exec, idx) => {
           const isLeft = idx === 0;
-          const contactEmail = stacked ? site.email : exec.email;
+          const contactEmail = exec.email;
           return (
             <div
               key={exec.id}
@@ -191,14 +195,14 @@ export default function SalesTeamLeadership({ stacked = false, showHeading = tru
               <div className="absolute top-0 inset-x-8 h-[2px] bg-gradient-to-r from-transparent via-[#0068B5] to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 rounded-full" />
 
               {/* Portrait thumbnail */}
-              <div className={`exec-portrait-container relative ${stacked ? "w-24 h-28 sm:w-24 sm:h-auto sm:min-h-[130px]" : "w-32 h-36 sm:w-36 sm:h-auto min-h-[148px]"} rounded-2xl overflow-hidden bg-slate-100 shrink-0 border border-slate-200/90 shadow-xs ring-1 ring-slate-900/5 group-hover:ring-2 group-hover:ring-[#0068B5]/30 transition-all`}>
+              <div className={`exec-portrait-container relative ${stacked ? "w-32 h-36 sm:w-36 sm:h-auto sm:min-h-[150px]" : "w-32 h-36 sm:w-40 sm:h-auto min-h-[156px]"} rounded-2xl overflow-hidden bg-slate-100 shrink-0 border border-slate-200/90 shadow-xs ring-1 ring-slate-900/5 group-hover:ring-2 group-hover:ring-[#0068B5]/30 transition-all`}>
                 <Image
                   src={exec.image}
                   alt={exec.name}
                   fill
                   unoptimized
-                  sizes={stacked ? "96px" : "(max-width: 640px) 128px, 144px"}
-                  className="exec-portrait-img object-cover transition-transform duration-500 group-hover:scale-106"
+                  sizes={stacked ? "144px" : "(max-width: 640px) 128px, 160px"}
+                  className="exec-portrait-img object-cover object-top transition-transform duration-500 group-hover:scale-106"
                 />
                 <div className="exec-shimmer-sweep pointer-events-none absolute inset-0 bg-gradient-to-r from-transparent via-white/50 to-transparent skew-x-12" />
               </div>
@@ -226,7 +230,7 @@ export default function SalesTeamLeadership({ stacked = false, showHeading = tru
                     role={exec.role}
                     phone={exec.phone}
                     email={contactEmail}
-                    size={stacked ? 50 : 56}
+                    size={stacked ? 68 : 76}
                   />
                 </div>
 
@@ -256,6 +260,35 @@ export default function SalesTeamLeadership({ stacked = false, showHeading = tru
                       )}
                     </button>
                   </div>
+
+                  {/* WhatsApp */}
+                  {exec.whatsapp && (
+                    <div className="flex items-center justify-between gap-2 p-2 rounded-xl bg-slate-50/90 border border-slate-200/70 transition-all hover:bg-white hover:border-emerald-300 hover:shadow-2xs">
+                      <a
+                        href={exec.whatsappHref}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="flex items-center gap-2.5 text-xs font-bold text-slate-800 hover:text-emerald-700 truncate flex-1"
+                      >
+                        <div className="size-6 rounded-lg bg-emerald-100 text-emerald-700 flex items-center justify-center shrink-0">
+                          <MessageCircle className="size-3.5 text-emerald-600" />
+                        </div>
+                        <span className="truncate">{exec.whatsapp}</span>
+                      </a>
+                      <button
+                        type="button"
+                        onClick={() => handleCopy(exec.whatsapp!.replace(/\s+/g, ""), `${exec.id}-whatsapp`)}
+                        className="inline-flex items-center justify-center h-7 px-2 rounded-lg bg-white border border-slate-200 text-slate-500 hover:text-emerald-700 hover:border-emerald-500 shrink-0 transition-all shadow-2xs cursor-pointer active:scale-95"
+                        title="Copy WhatsApp Number"
+                      >
+                        {copiedId === `${exec.id}-whatsapp` ? (
+                          <span className="text-[10px] font-bold text-emerald-600">Copied!</span>
+                        ) : (
+                          <Copy className="size-3" />
+                        )}
+                      </button>
+                    </div>
+                  )}
 
                   {/* Email */}
                   <div className="flex items-center justify-between gap-2 p-2 rounded-xl bg-slate-50/90 border border-slate-200/70 transition-all hover:bg-white hover:border-sky-300 hover:shadow-2xs">

@@ -11,7 +11,7 @@ export const site = {
   description:
     "Suffix IT Limited is a global enterprise software, AI, and ICT solutions company: ERP, HCM, Field Force, e-commerce, mobile apps, industrial IoT, and custom software.",
   email: "info@suffixit.com",
-  inquiryEmail: "enquiry@suffixit.com",
+  inquiryEmail: "info@suffixit.com",
   phone: "+88 01958 424000",
   phoneHref: "tel:+8801958424000",
   address: "Cha-70, 70/A, Rupayan Millennium Square (9A), Progoti Sharoni, North Badda, Gulshan, Dhaka-1212, Bangladesh",

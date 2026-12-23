@@ -277,7 +277,7 @@ export default function SwarmRebuildHero() {
               >
                 <div className="flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/95 border border-sky-200/90 shadow-md text-[11px] font-black uppercase tracking-wider text-[#0072bc] backdrop-blur-md">
                   <span className="size-2 rounded-full bg-emerald-500 animate-ping" />
-                  <span>SUFFIX IT • SUITE 6.0</span>
+                  <span>SUFFIX IT • ENTERPRISE</span>
                 </div>
                 <span className="text-[11px] font-semibold text-slate-500 tracking-tight">
                   Architecting Enterprise Reality
@@ -349,9 +349,9 @@ export default function SwarmRebuildHero() {
 
             {/* Authoritative Subtitle */}
             <p className="mt-3.5 mb-5 text-sm sm:text-base leading-relaxed text-[#334155] max-w-[540px] font-normal">
-              Suffix IT is a premier enterprise software and ICT solutions company. We architect, develop, and support
-              high-concurrency ERP, automated HR &amp; payroll, fintech payment integrations, mobile applications, and
-              cloud microservices for leading corporations worldwide.
+              Empowering organizations with ready-made enterprise software, custom web &amp; mobile applications,
+              AI-driven intelligence, and industrial IoT automation—engineered for reliability, security, and
+              measurable business growth.
             </p>
 
             {/* Dual Action Buttons (Zero Yellow - High Conversion) */}

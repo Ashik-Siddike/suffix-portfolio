@@ -40,6 +40,7 @@ import type { ProductMediaConfig } from "@/components/products/productDataMap";
 import ProductHeroV2 from "./ProductHeroV2";
 import EyebrowTitle from "@/components/ui/EyebrowTitle";
 import RupantarErpModulesExplorer from "./RupantarErpModulesExplorer";
+import IotSculptedHero, { IOT_HERO_PRESETS } from "@/components/iot/IotSculptedHero";
 
 export interface ProductDetailEditorialV2Props {
   product: Product;
@@ -170,15 +171,21 @@ export default function ProductDetailEditorialV2({
   return (
     <div className="bg-white text-[#090d16] selection:bg-[#0072bc]/15 selection:text-[#061c32]">
       {/* ─────────────────────────────────────────────────────────────────────
-          SECTION 1: FLAGSHIP ABOVE-THE-FOLD HERO + COMMAND BENTO
-          (Image #1 of 5 · Preserves 100% of Hero Taglines, Features, Audience & Telemetry)
+          SECTION 1: FLAGSHIP ABOVE-THE-FOLD HERO (Sculpted IoT Hero for IoT products)
           ───────────────────────────────────────────────────────────────────── */}
-      <ProductHeroV2
-        product={product}
-        lead={lead}
-        moduleCount={safeModules.length}
-        mediaConfig={mediaConfig}
-      />
+      {IOT_HERO_PRESETS[product.slug] ? (
+        <IotSculptedHero
+          slug={product.slug}
+          onSelectModule={(idx) => setActiveModuleIdx(idx)}
+        />
+      ) : (
+        <ProductHeroV2
+          product={product}
+          lead={lead}
+          moduleCount={safeModules.length}
+          mediaConfig={mediaConfig}
+        />
+      )}
 
       {/* ─────────────────────────────────────────────────────────────────────
           SECTION 2: EXECUTIVE OVERVIEW, DEPLOYMENT TOPOLOGY & 3 CORE PILLARS
@@ -194,8 +201,8 @@ export default function ProductDetailEditorialV2({
             {/* Left: Answer-First GEO Definition + Executive Preview Callout */}
             <div className="lg:col-span-7 flex flex-col justify-between">
               <div>
-                <div className="text-left">
-                  <h2 className="!m-0 text-[clamp(1.75rem,3vw,2.45rem)] font-extrabold leading-[1.12] tracking-[-0.025em] text-[#061c32]">
+                <div className="text-center lg:text-left">
+                  <h2 className="!m-0 text-[clamp(1.65rem,3vw,2.45rem)] font-extrabold leading-[1.12] tracking-[-0.025em] text-[#061c32]">
                     About {product.name}
                     <span
                       style={serifStyle}
@@ -206,7 +213,7 @@ export default function ProductDetailEditorialV2({
                   </h2>
                 </div>
 
-                <p lang="en" className="!mt-5 !mb-0 text-[15px] sm:text-base leading-[1.8] text-[#334155] text-justify hyphens-auto">
+                <p lang="en" className="!mt-4 sm:!mt-5 !mb-0 text-[14.5px] sm:text-base leading-[1.8] text-[#334155] text-left sm:text-justify sm:hyphens-auto">
                   {profile.aboutText ?? product.summary}
                 </p>
 
@@ -218,7 +225,7 @@ export default function ProductDetailEditorialV2({
                         size={17}
                         className="mt-0.5 shrink-0 text-[#0072bc]"
                       />
-                      <p lang="en" className="!m-0 text-xs sm:text-sm font-medium leading-[1.7] text-[#0f2942] text-justify hyphens-auto">
+                      <p lang="en" className="!m-0 text-xs sm:text-sm font-medium leading-[1.7] text-[#0f2942] text-left sm:text-justify sm:hyphens-auto">
                         {profile.previewSummary ?? product.summary}
                       </p>
                     </div>
@@ -564,7 +571,7 @@ export default function ProductDetailEditorialV2({
                             alt={modOverride?.card1Caption ?? mod.title}
                             fill
                             sizes="(max-width: 1024px) 100vw, 55vw"
-                            className="object-cover"
+                            className="object-contain"
                           />
                         </div>
                       );
@@ -583,7 +590,7 @@ export default function ProductDetailEditorialV2({
                         {currentModule.title}
                       </h3>
 
-                      <p lang="en" className="!mt-2.5 !mb-0 text-sm sm:text-[15px] leading-[1.78] text-[#334155] text-justify hyphens-auto">
+                      <p lang="en" className="!mt-2.5 !mb-0 text-sm sm:text-[15px] leading-[1.78] text-[#334155] text-left sm:text-justify sm:hyphens-auto">
                         {currentModule.text}
                       </p>
                     </div>
@@ -632,7 +639,11 @@ export default function ProductDetailEditorialV2({
                       alt={`${product.name} production dashboard and architecture`}
                       fill
                       sizes="(max-width: 1024px) 100vw, 50vw"
-                      className="object-cover"
+                      className={
+                        (mediaConfig.architectureImage || mediaConfig.heroImage).includes("/real-")
+                          ? "object-contain bg-[#061c32]"
+                          : "object-cover"
+                      }
                     />
                     <div
                       aria-hidden="true"
@@ -642,9 +653,6 @@ export default function ProductDetailEditorialV2({
                       <span className="inline-flex items-center gap-2">
                         <span className="size-2 rounded-full bg-[#10b981]" />
                         <span>Smarter Decisions · Automated Operations</span>
-                      </span>
-                      <span className="text-[11px] text-[#bae6fd]">
-                        {mediaConfig.version}
                       </span>
                     </div>
                   </div>
@@ -781,7 +789,11 @@ export default function ProductDetailEditorialV2({
                       alt={`${product.name} ${ecosystem.eyebrow}`}
                       fill
                       sizes="(max-width: 1024px) 100vw, 42vw"
-                      className="object-cover"
+                      className={
+                        (mediaConfig.heroImage || "").includes("/real-")
+                          ? "object-contain bg-[#061c32]"
+                          : "object-cover"
+                      }
                     />
                     <div
                       aria-hidden="true"
@@ -857,11 +869,11 @@ export default function ProductDetailEditorialV2({
           SECTION 5: ASYMMETRIC BENTO ADVANTAGE MATRIX + INTERACTIVE ROLLOUT TRACK
           (Zero pills, zero nested inner cards, zero numbers · 100% copy preserved)
           ───────────────────────────────────────────────────────────────────── */}
-      <section className="border-b border-[#d8e6f4] bg-[#f5f9fe] py-8 sm:py-10">
+      <section className="border-b border-[#d8e6f4] bg-[#f5f9fe] py-6 sm:py-8">
         <div className="mx-auto max-w-[1280px] px-4 sm:px-6 lg:px-8">
           <div className="mx-auto max-w-2xl text-center">
-            <div className="mb-3 flex justify-center">
-              <EyebrowTitle text="CAPABILITIES" />
+            <div className="mb-2.5 flex justify-center">
+              <EyebrowTitle text="WHY CHOOSE US" />
             </div>
             <h2 className="!m-0 text-[clamp(1.75rem,3vw,2.5rem)] font-extrabold leading-[1.14] tracking-[-0.025em] text-[#061c32]">
               Why Enterprises Choose{" "}
@@ -1332,7 +1344,11 @@ export default function ProductDetailEditorialV2({
                     alt={`${product.name} live walkthrough environment`}
                     fill
                     sizes="(max-width: 1024px) 100vw, 48vw"
-                    className="object-cover"
+                    className={
+                      (mediaConfig.heroImage || "").includes("/real-")
+                        ? "object-contain bg-[#061c32]"
+                        : "object-cover"
+                    }
                   />
                   <div
                     aria-hidden="true"
@@ -1398,7 +1414,7 @@ export default function ProductDetailEditorialV2({
                         Schedule a Live {product.name} Demo
                       </h3>
                       <p className="!mt-1 !mb-0 text-xs text-[#475569]">
-                        Direct consultation with our Dhaka product engineering team—no generic sales pitch.
+                        Direct consultation with our dedicated product team—no generic sales pitch.
                       </p>
                     </div>
 

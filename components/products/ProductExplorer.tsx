@@ -69,7 +69,7 @@ const productCategories: ExplorerCategory[] = [
           tone: "sky",
           image: "/assets/product-service/video-conferencing.jpeg",
           badge: "WebRTC · HD Rooms",
-          version: "v2.4 Cloud",
+          version: "Cloud",
           highlightMetric: { label: "Meetings", value: "Encrypted" },
           summary:
             "Connect teams and customers through online video meetings, room scheduling, and browser-based collaboration.",

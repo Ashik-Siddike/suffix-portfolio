@@ -7,6 +7,9 @@ import { getServiceMedia } from "@/components/services/serviceDataMap";
 
 // Nagorik-style Service Detail Components matching reference layout
 import ServiceDetailHeroNagorik from "@/components/services/detail/ServiceDetailHeroNagorik";
+import EnergyMonitoringHero from "@/components/services/detail/EnergyMonitoringHero";
+import IotSculptedHero from "@/components/iot/IotSculptedHero";
+import IotShowcaseSection from "@/components/iot/IotShowcaseSection";
 import ServiceDetailAboutNagorik from "@/components/services/detail/ServiceDetailAboutNagorik";
 import ServiceCapabilitiesWorkbench from "@/components/services/detail/ServiceCapabilitiesWorkbench";
 // import ServiceDetailTalentMatrixNagorik from "@/components/services/detail/ServiceDetailTalentMatrixNagorik";
@@ -157,8 +160,14 @@ export default async function ServiceDetailPage({
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
 
-      {/* 1. HERO SECTION: Category tag, clear service title, dual buttons, signature notched card */}
-      <ServiceDetailHeroNagorik service={service} mediaConfig={mediaConfig} />
+      {/* 1. HERO SECTION: Bespoke sculpted hero for IoT pages; standard hero for other services */}
+      {service.slug === "industrial-energy-monitoring" ? (
+        <EnergyMonitoringHero service={service} />
+      ) : service.slug === "iot-solutions" ? (
+        <IotSculptedHero slug={service.slug} />
+      ) : (
+        <ServiceDetailHeroNagorik service={service} mediaConfig={mediaConfig} />
+      )}
 
       {/* 2. ABOUT SECTION: Watermark icon + photo + soft yellow accent value card */}
       <ServiceDetailAboutNagorik
@@ -169,6 +178,9 @@ export default async function ServiceDetailPage({
 
       {/* 2B. CAPABILITIES & DELIVERABLES WORKBENCH (Sticky Preview + Hover Expand) */}
       <ServiceCapabilitiesWorkbench service={service} mediaConfig={mediaConfig} />
+
+      {/* 2C. IOT VIDEOS, FOCUS AREAS & PRODUCTS (Brochure + Official Demos) */}
+      {service.slug === "iot-solutions" && <IotShowcaseSection />}
 
       {/* 3. TALENT & CAPABILITY MATRIX: Commented out as requested */}
       {/* <ServiceDetailTalentMatrixNagorik
@@ -190,6 +202,7 @@ export default async function ServiceDetailPage({
       <ServiceDetailTestimonialsNagorik
         service={service}
         testimonial={profile.testimonial}
+        metrics={mediaConfig.metrics}
       />
 
       {/* 7. FREQUENTLY ASKED QUESTIONS */}

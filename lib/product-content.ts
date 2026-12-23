@@ -119,7 +119,7 @@ const content: Record<string, ProductContent> = {
   },
   "hotel-booking": {
     lead: "Unify commission-free direct bookings, front-desk room operations, guest profiles, bKash/card payments, and automated night audits in one hospitality PMS.",
-    audience: ["Boutique hotels & city business hotels", "Eco-resorts & beach resorts (Cox's Bazar, Sylhet, Gazipur)", "Multi-property hotel chains & serviced apartments"],
+    audience: ["Boutique hotels & city business hotels", "Eco-resorts & beach resorts", "Multi-property hotel chains & serviced apartments"],
     source: "https://www.suffixit.com/products/hotel-booking",
     modules: [
       { title: "0% Commission Direct Website Booking Engine", text: "Accept instant single or multi-room reservations on your own website with live room availability and instant voucher confirmation." },

@@ -186,7 +186,7 @@ export function IotHeroVisual({ slug, name, heroVisual }: IotHeroVisualProps) {
             <span className="size-2 rounded-full bg-emerald-500 animate-pulse" />
           </div>
           <p className="mt-1.5 text-xs font-semibold text-[#061c32] leading-snug">
-            Fleet #14 exited Dhaka–Chattogram corridor · Idle time reduced by 22%
+            Fleet #14 exited main highway corridor · Idle time reduced by 22%
           </p>
         </div>
       </div>
@@ -229,7 +229,7 @@ export function IotHeroVisual({ slug, name, heroVisual }: IotHeroVisualProps) {
     },
   ];
 
-  const currentSpot = hotspots.find((h) => h.id === activeHotspot) ?? hotspots[0];
+  const currentSpot = hotspots.find((h) => h.id === activeHotspot)?? hotspots[0];
 
   return (
     <div className="relative mx-auto w-full max-w-[600px] overflow-hidden rounded-[26px] border border-[#cfe0f2] bg-white p-2.5 shadow-[0_24px_56px_-22px_rgba(6,28,50,0.32)]">

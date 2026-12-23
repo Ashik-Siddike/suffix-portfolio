@@ -59,7 +59,7 @@ const engagementModels: EngagementModel[] = [
     num: "04",
     name: "Hosting & Support",
     subtitle: "24/7 Cloud Operations & SLA",
-    description: "Enterprise AWS cloud hosting, automated disaster recovery backups, security hardening, and proactive round-the-clock maintenance handled for you.",
+    description: "Enterprise cloud hosting, automated disaster recovery backups, security hardening, and proactive round-the-clock maintenance handled for you.",
     tags: ["Cloud Infra", "Automated Backups", "24/7 SLA"],
     clipId: "clip-quad",
     image: "/assets/models/hosting.jpg",
@@ -123,9 +123,6 @@ export default function Models() {
   };
 
   useEffect(() => {
-    let observer: IntersectionObserver | null = null;
-    let hasRevealed = false;
-
     const ctx = gsap.context(() => {
       createLoop(1);
 
@@ -140,34 +137,24 @@ export default function Models() {
         return;
       }
 
-      gsap.set(portal, { clipPath: "circle(10% at 50% 50%)" });
-
-      const revealPortal = () => {
-        if (hasRevealed) return;
-        hasRevealed = true;
-        gsap.to(portal, {
+      gsap.fromTo(
+        portal,
+        { clipPath: "circle(8% at 50% 50%)" },
+        {
           clipPath: "circle(150% at 50% 50%)",
-          duration: 0.95,
-          ease: "power3.out",
-          overwrite: "auto",
-        });
-      };
-
-      observer = new IntersectionObserver(
-        (entries) => {
-          if (entries.some((entry) => entry.isIntersecting)) {
-            revealPortal();
-            observer?.disconnect();
-          }
-        },
-        { threshold: 0.16 }
+          ease: "none",
+          scrollTrigger: {
+            trigger: track,
+            start: "top 88%",
+            end: "top 18%",
+            scrub: 0.65,
+            invalidateOnRefresh: true,
+          },
+        }
       );
-
-      observer.observe(track);
     }, trackRef);
 
     return () => {
-      observer?.disconnect();
       if (masterTl.current) masterTl.current.kill();
       ctx.revert();
     };

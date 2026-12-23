@@ -54,12 +54,6 @@ export default async function BlogDetailPage({
               <span className="rounded-full bg-sky-50 border border-sky-200/80 px-3 py-1 text-[11px] font-bold text-[#0072bc]">
                 {post.category}
               </span>
-              <span className="inline-flex items-center gap-1">
-                <Calendar size={13} /> {post.date}
-              </span>
-              <span className="inline-flex items-center gap-1">
-                <Clock size={13} /> {post.readTime}
-              </span>
             </div>
 
             <h1 className="text-2xl sm:text-4xl lg:text-[42px] font-black tracking-tight text-slate-900 leading-[1.15]">

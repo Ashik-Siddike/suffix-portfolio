@@ -43,12 +43,20 @@ const REAL_SERVICE_REVIEWS = [
   },
 ];
 
+export interface ServiceStatMetric {
+  value: string;
+  label: string;
+  sublabel: string;
+}
+
 export default function ServiceDetailTestimonialsNagorik({
   service,
   testimonial,
+  metrics,
 }: {
   service?: Service;
   testimonial?: ServiceTestimonialProfile;
+  metrics?: ServiceStatMetric[];
 }) {
   const headline =
     testimonial?.headline ??
@@ -59,6 +67,17 @@ export default function ServiceDetailTestimonialsNagorik({
   const seed = (service?.slug ?? "").split("").reduce((acc, ch) => acc + ch.charCodeAt(0), 0);
   const leftReview = REAL_SERVICE_REVIEWS[seed % REAL_SERVICE_REVIEWS.length];
   const rightReview = REAL_SERVICE_REVIEWS[(seed + 1) % REAL_SERVICE_REVIEWS.length];
+
+  const primaryStat: ServiceStatMetric = metrics?.[0] ?? {
+    value: "99.98%",
+    label: "Enterprise SLA Uptime",
+    sublabel: `ISO 20000-1 governed reliability across mission-critical ${service?.name ?? "enterprise"} deployments.`,
+  };
+  const secondaryStat: ServiceStatMetric = metrics?.[1] ?? {
+    value: "100%",
+    label: "IP & Governance Ownership",
+    sublabel: "ISO 9001 & ISO 27001 certified delivery with full source-code ownership and dedicated SLA support.",
+  };
   return (
     <section className="sec-trans-section relative !py-8 sm:!py-10 md:!py-12 bg-white border-b border-slate-100 overflow-hidden">
       <div className="mx-auto max-w-[1240px] px-4 sm:px-6 lg:px-8">
@@ -68,13 +87,13 @@ export default function ServiceDetailTestimonialsNagorik({
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.3 }}
           transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
-          className="trans-test-header mb-14 max-w-2xl"
+          className="trans-test-header mb-8 sm:mb-12 max-w-2xl mx-auto lg:mx-0 text-center lg:text-left"
         >
 
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black text-[#0f172a] tracking-tight">
+          <h2 className="text-2xl sm:text-4xl lg:text-5xl font-black text-[#0f172a] tracking-tight">
             {headline}
           </h2>
-          <p className="mt-3 text-sm sm:text-base text-[#475569]">
+          <p className="mt-3 text-sm sm:text-base text-[#475569] mx-auto lg:mx-0 max-w-xl">
             {subheadline}
           </p>
         </motion.div>
@@ -132,14 +151,14 @@ export default function ServiceDetailTestimonialsNagorik({
             <div className="rounded-[28px] border border-[#ddd6fe] bg-[#ede9fe] p-8 sm:p-9 shadow-sm flex flex-col justify-between h-full">
               <div>
                 <div className="text-xs font-bold text-purple-800 uppercase tracking-wider mb-2">
-                  High-Concurrency Uptime
+                  {primaryStat.label}
                 </div>
                 <div className="text-4xl sm:text-5xl font-black text-purple-950 tracking-tight">
-                  99.98%
+                  {primaryStat.value}
                 </div>
               </div>
               <p className="mt-4 text-xs sm:text-sm text-purple-900 leading-relaxed">
-                Zero dropped orders or payment gateway timeouts during million-visitor national sales events.
+                {primaryStat.sublabel}
               </p>
             </div>
 
@@ -147,14 +166,14 @@ export default function ServiceDetailTestimonialsNagorik({
             <div className="rounded-[28px] border border-[#fef08a] bg-[#fef9c3] p-8 sm:p-9 shadow-sm flex flex-col justify-between h-full">
               <div>
                 <div className="text-xs font-bold text-amber-900 uppercase tracking-wider mb-2">
-                  Processed Volume
+                  {secondaryStat.label}
                 </div>
                 <div className="text-4xl sm:text-5xl font-black text-amber-950 tracking-tight">
-                  ৳500M+
+                  {secondaryStat.value}
                 </div>
               </div>
               <p className="mt-4 text-xs sm:text-sm text-amber-900 leading-relaxed">
-                Annual digital merchandise volume securely routed, reconciled, and deposited through our payment architectures.
+                {secondaryStat.sublabel}
               </p>
             </div>
           </motion.div>

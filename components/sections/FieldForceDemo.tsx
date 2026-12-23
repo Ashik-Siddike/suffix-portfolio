@@ -3,13 +3,15 @@
 import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { motion } from "motion/react";
-import { MapPin, Activity, Headphones } from "lucide-react";
+import { MapPin, Activity, Headphones, RadioTower, Layers } from "lucide-react";
 import { coreProducts } from "@/lib/fieldforce";
 
 const productIcons: Record<string, React.ReactNode> = {
   ffms: <MapPin className="h-3.5 w-3.5 shrink-0" />,
   "industry-monitoring": <Activity className="h-3.5 w-3.5 shrink-0" />,
   "call-center": <Headphones className="h-3.5 w-3.5 shrink-0" />,
+  "telco-billing": <RadioTower className="h-3.5 w-3.5 shrink-0" />,
+  "rupantar-erp": <Layers className="h-3.5 w-3.5 shrink-0" />,
 };
 
 /**

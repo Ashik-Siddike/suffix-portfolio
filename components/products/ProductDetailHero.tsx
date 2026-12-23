@@ -55,16 +55,8 @@ export default function ProductDetailHero({
         <div className="grid items-center gap-12 lg:grid-cols-[1.05fr_1.15fr] lg:gap-14">
           {/* Left Column: SaaS Value Proposition */}
           <div data-service-stagger>
-            {/* Version & Release Tag */}
+            {/* Release Tag */}
             <div className="mb-5 flex flex-wrap items-center gap-2.5">
-              <span className="inline-flex items-center gap-1.5 rounded-full bg-emerald-50 border border-emerald-200/80 px-3 py-1 text-[11px] font-bold text-emerald-700 shadow-2xs">
-                <span className="relative flex size-2">
-                  <span className="absolute inline-flex size-full animate-ping rounded-full bg-emerald-500 opacity-75" />
-                  <span className="relative inline-flex size-2 rounded-full bg-emerald-600" />
-                </span>
-                <span>{mediaConfig.version}</span>
-              </span>
-
               <span className="inline-flex items-center gap-1.5 rounded-full bg-sky-50 border border-sky-200/80 px-3 py-1 text-[11px] font-bold text-[#0072bc] shadow-2xs">
                 <Sparkles size={11} className="text-[#0072bc]" />
                 <span>{mediaConfig.releaseBadge}</span>

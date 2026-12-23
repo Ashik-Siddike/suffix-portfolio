@@ -3,17 +3,7 @@ import { notFound } from "next/navigation";
 import ServiceShell from "@/components/services/ServiceShell";
 import { getIotSolution, iotSolutionsCatalog } from "@/lib/content/ai-iot-catalog";
 
-import ProductDetailHeroNagorik from "@/components/products/detail/ProductDetailHeroNagorik";
-import ProductDetailAboutNagorik from "@/components/products/detail/ProductDetailAboutNagorik";
-import ProductDetailPillarsNagorik from "@/components/products/detail/ProductDetailPillarsNagorik";
-import ProductDetailEcosystemNagorik from "@/components/products/detail/ProductDetailEcosystemNagorik";
-import ProductDetailWhyChooseNagorik from "@/components/products/detail/ProductDetailWhyChooseNagorik";
-import ProductDetailModulesNagorik from "@/components/products/detail/ProductDetailModulesNagorik";
-import ProductDetailStepsNagorik from "@/components/products/detail/ProductDetailStepsNagorik";
-import ProductDetailLeadFormNagorik from "@/components/products/detail/ProductDetailLeadFormNagorik";
-import ProductDetailTeamNagorik from "@/components/products/detail/ProductDetailTeamNagorik";
-import ProductDetailFAQNagorik from "@/components/products/detail/ProductDetailFAQNagorik";
-import ProductDetailFinalCTANagorik from "@/components/products/detail/ProductDetailFinalCTANagorik";
+import ProductDetailEditorialV2 from "@/components/products/detail-v2/ProductDetailEditorialV2";
 
 export const dynamicParams = false;
 
@@ -117,31 +107,15 @@ export default async function IotSolutionDetailPage({
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
-      <ProductDetailHeroNagorik product={product} mediaConfig={mediaConfig} />
-      <ProductDetailAboutNagorik
+      <ProductDetailEditorialV2
         product={product}
-        aboutText={profile.aboutText}
-        previewSummary={profile.previewSummary}
-        stageImage={mediaConfig.heroImage}
-      />
-      <ProductDetailPillarsNagorik
-        product={product}
-        mediaConfig={mediaConfig}
-        customPillars={profile.pillars}
-        pillarsSubtitle={profile.pillarsSubtitle}
-      />
-      <ProductDetailEcosystemNagorik product={product} ecosystem={profile.ecosystem} />
-      <ProductDetailWhyChooseNagorik product={product} whyChoose={profile.whyChoose} />
-      <ProductDetailModulesNagorik
-        product={product}
+        lead={profile.aboutText ?? product.summary}
+        audience={["Industrial Zones & EPZs", "Security & Gate Operations", "Commercial & Smart Cities"]}
         modules={modules}
-        visualOverrides={profile.moduleVisualOverrides}
+        profile={profile}
+        mediaConfig={mediaConfig}
+        questions={profile.faqs}
       />
-      <ProductDetailStepsNagorik product={product} customSteps={profile.steps} />
-      <ProductDetailLeadFormNagorik productName={product.name} />
-      <ProductDetailTeamNagorik productName={product.name} techTags={profile.teamTags} />
-      <ProductDetailFAQNagorik product={product} questions={profile.faqs} />
-      <ProductDetailFinalCTANagorik product={product} />
     </ServiceShell>
   );
 }

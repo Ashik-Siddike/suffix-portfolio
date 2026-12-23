@@ -145,16 +145,16 @@ const portfolioProducts: ProductItem[] = [
     "category": "iot",
     "title": "Industrial Energy Monitoring",
     "icon": "cpu",
-    "description": "Bring real-time power quality, 3-phase load telemetry, power factor alerts, and automated energy billing insights into one connected monitoring view.",
+    "description": "Monitor Electricity, Water, Air Compressors, Boilers, and Temp/Humidity live—with remote On/Off controlling, real-time alerts, and automated utility billing.",
     "checklist": [
-      "Energy & load data collection",
-      "Power quality monitoring",
-      "Usage reports & billing insights"
+      "Energy, Water, Compressor, Boiler & BMS",
+      "Remote On/Off control & real-time alerts",
+      "Carbon footprint & automated billing"
     ],
     "techTags": [
-      "Energy",
-      "Load Telemetry",
-      "Monitoring"
+      "Multi-Utility",
+      "EcoMetrix IEMS",
+      "Carbon & Billing"
     ],
     "actionLabel": "Explore Solution",
     "actionHref": "/services/industrial-energy-monitoring"

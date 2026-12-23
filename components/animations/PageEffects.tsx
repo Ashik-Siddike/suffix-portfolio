@@ -71,6 +71,8 @@ export default function PageEffects() {
       );
     };
 
+    let io: IntersectionObserver | null = null;
+    const initTimer = window.setTimeout(() => {
     const allSections = document.querySelectorAll<HTMLElement>(
       "section, #hero, .st, main > div, footer, [id='why'], [id='contact']"
     );
@@ -95,13 +97,13 @@ export default function PageEffects() {
       });
     };
 
-    const io = new IntersectionObserver(
+    io = new IntersectionObserver(
       (entries) => {
         entries.forEach((entry) => {
           if (!entry.isIntersecting) return;
           const container = entry.target as HTMLElement;
           triggerSection(container);
-          io.unobserve(container);
+          io?.unobserve(container);
         });
       },
       {
@@ -115,7 +117,7 @@ export default function PageEffects() {
       if (rect.top <= window.innerHeight * 0.9) {
         triggerSection(sec);
       } else {
-        io.observe(sec);
+        io?.observe(sec);
       }
     });
 
@@ -128,7 +130,7 @@ export default function PageEffects() {
         if (rect.top <= window.innerHeight * 0.9) {
           el.classList.add("in");
         } else {
-          io.observe(el);
+          io?.observe(el);
         }
       }
     });
@@ -150,7 +152,9 @@ export default function PageEffects() {
     }, 1400);
     cleanups.push(() => window.clearTimeout(safetyTimer));
 
-    cleanups.push(() => io.disconnect());
+    cleanups.push(() => io?.disconnect());
+    }, 120);
+    cleanups.push(() => window.clearTimeout(initTimer));
 
     return () => {
       cleanups.forEach((fn) => fn());

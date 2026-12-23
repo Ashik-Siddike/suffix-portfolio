@@ -212,7 +212,7 @@ export default function SpatialRebuildHero() {
             />
 
             {/* Monolithic Kinetic Headline with Two-Line Reserved Runway Typewriter */}
-            <h1 className="order-1 lg:order-none relative z-30 text-left !m-0 text-[26px] sm:text-[clamp(28px,3.3vw,48px)] font-black leading-[1.14] tracking-[-0.03em] md:tracking-[-0.04em] text-[#061c32]">
+            <h1 className="order-1 lg:order-none relative z-30 text-center lg:text-left !m-0 text-[26px] sm:text-[clamp(28px,3.3vw,48px)] font-black leading-[1.14] tracking-[-0.03em] md:tracking-[-0.04em] text-[#061c32]">
               We build software solutions that{" "}
               <span className="block mt-1 min-h-[2.35em] overflow-visible leading-[1.14]">
                 <HeroTypewriter
@@ -231,8 +231,8 @@ export default function SpatialRebuildHero() {
             </h1>
 
             {/* Authoritative Subtitle */}
-            <p className="order-3 lg:order-none relative z-30 mt-2 mb-4 sm:mt-3 sm:mb-5 text-[12.5px] sm:text-[15.5px] leading-[1.7] text-[#1e293b] max-w-[500px] font-medium text-center lg:text-left">
-              Suffix IT builds enterprise AI assistants, business intelligence, ERP, automated HR &amp; payroll, fintech integrations, and mobile platforms for forward-thinking organizations worldwide.
+            <p className="order-3 lg:order-none relative z-30 mx-auto lg:mx-0 mt-2 mb-4 sm:mt-3 sm:mb-5 text-[13px] sm:text-[15.5px] leading-[1.7] text-[#1e293b] max-w-[500px] font-medium text-center lg:text-left">
+              From mission-critical ERP, Telecom Billing, and Field Force platforms to AI-powered intelligence and industrial IoT automation—Suffix IT delivers secure, scalable software engineered for lasting business impact.
             </p>
 
             {/* Dual Action Buttons */}

@@ -73,17 +73,8 @@ export function ProductNotchedCard({
           {/* Subtle image overlay for depth */}
           <div
             aria-hidden="true"
-            className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/45 via-transparent to-black/15"
+            className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/20 via-transparent to-transparent"
           />
-
-          {/* Top Pill Badge */}
-          {product.badge && (
-            <div className="pointer-events-none absolute inset-x-0 top-2.5 flex justify-center px-2">
-              <span className="rounded-full border border-white/40 bg-black/50 px-2.5 py-0.5 text-[10px] font-semibold tracking-wide text-white shadow-xs backdrop-blur-md">
-                {product.badge}
-              </span>
-            </div>
-          )}
         </div>
 
         {/* The Notch: painted in surface color (#ffffff) to carve the bottom-right corner */}
@@ -159,25 +150,8 @@ export function ProductNotchedCard({
       ) : (
         <div className="mt-3.5 flex flex-1 flex-col justify-between">
           <div>
-            {/* Category & Version Row */}
-            <div className="flex items-center justify-between gap-1.5">
-              <span
-                className={cn(
-                  "rounded-full border px-2 py-0.5 text-[9px] font-bold uppercase tracking-wider",
-                  toneBadge
-                )}
-              >
-                {product.category}
-              </span>
-              {product.version && (
-                <span className="text-[10px] font-medium text-[#17162a]/55">
-                  {product.version}
-                </span>
-              )}
-            </div>
-
             {/* Product Title */}
-            <h3 className="mt-1.5 text-base sm:text-lg font-bold tracking-tight text-[#17162a] transition-colors duration-200 group-hover:text-[#0072bc]">
+            <h3 className="m-0 text-base sm:text-lg font-bold tracking-tight text-[#17162a] transition-colors duration-200 group-hover:text-[#0072bc]">
               {product.name}
             </h3>
 

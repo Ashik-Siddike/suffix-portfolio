@@ -509,7 +509,7 @@ export const navbarServicesList: ServiceItem[] = [
     categoryLabel: "Enterprise & Industry",
     badge: "Dedicated Teams",
     summary:
-      "Dedicated software engineers, QA specialists, and managed BPO operations teams embedded directly into your workflows.",
+      "Dedicated engineers, QA specialists, and managed BPO operations teams embedded directly into your workflows.",
     image: "/assets/product-service/bpo-staffing.jpeg",
     icon: Building2,
     capabilities: ["Dedicated Engineers", "Managed BPO", "QA & DevOps Pods", "Flexible Scaling"],

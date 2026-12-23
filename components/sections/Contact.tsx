@@ -24,7 +24,7 @@ export default function Contact() {
   const [copiedEmail, setCopiedEmail] = useState(false);
   const [dhakaTime, setDhakaTime] = useState<string>("");
 
-  // Live Dhaka Clock (Asia/Dhaka GMT+6)
+  // Live Clock (Asia/GMT+6)
   useEffect(() => {
     const updateTime = () => {
       try {
@@ -103,7 +103,7 @@ export default function Contact() {
               <div
                 className="pointer-events-none absolute -inset-[1.5px] rounded-[inherit] transition-opacity duration-300"
                 style={{
-                  opacity: isHovered ? 1 : 0,
+                  opacity: isHovered? 1: 0,
                   background: `radial-gradient(280px circle at ${mousePos.x}px ${mousePos.y}px, #3cb4f0 0%, #0068B5 45%, transparent 75%)`,
                   mask: "linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0)",
                   WebkitMask: "linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0)",
@@ -118,7 +118,7 @@ export default function Contact() {
               <div
                 className="pointer-events-none absolute -inset-[2px] rounded-[inherit] blur-[3px] transition-opacity duration-300"
                 style={{
-                  opacity: isHovered ? 0.85 : 0,
+                  opacity: isHovered? 0.85: 0,
                   background: `radial-gradient(240px circle at ${mousePos.x}px ${mousePos.y}px, #3cb4f0 0%, #0072bc 40%, transparent 70%)`,
                   mask: "linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0)",
                   WebkitMask: "linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0)",
@@ -133,7 +133,7 @@ export default function Contact() {
               <div
                 className="pointer-events-none absolute inset-0 rounded-[inherit] transition-opacity duration-300"
                 style={{
-                  opacity: isHovered ? 1 : 0,
+                  opacity: isHovered? 1: 0,
                   background: `radial-gradient(340px circle at ${mousePos.x}px ${mousePos.y}px, rgba(60, 180, 240, 0.08) 0%, rgba(0, 104, 181, 0.03) 50%, transparent 80%)`,
                   zIndex: 1,
                 }}
@@ -321,7 +321,7 @@ export default function Contact() {
                     "0 20px 48px -12px rgba(15, 23, 42, 0.08), 0 2px 10px rgba(0, 0, 0, 0.02), inset 0 1px 0 rgba(255, 255, 255, 1)",
                 }}
               >
-                {/* Header: Suffix IT Limited & Live Dhaka Clock + HQ Open Badge */}
+                {/* Header: Suffix IT Limited & Live Clock + HQ Open Badge */}
                 <div className="flex flex-wrap items-center justify-between gap-3 border-b border-slate-100 pb-5">
                   <div>
                     <span className="text-[11px] font-extrabold uppercase tracking-widest text-[#0068B5]">
@@ -333,10 +333,10 @@ export default function Contact() {
                   </div>
 
                   <div className="flex items-center gap-2">
-                    {/* Live Dhaka Clock (GMT+6) */}
+                    {/* Live Clock (GMT+6) */}
                     <div
                       className="inline-flex items-center gap-1.5 rounded-full border border-sky-100 bg-sky-50/70 px-2.5 py-1 text-xs font-medium text-slate-700 shadow-xs"
-                      title="Current Local Time in Dhaka, Bangladesh (GMT+6)"
+                      title="Current Local HQ Time (GMT+6)"
                     >
                       <Clock className="h-3 w-3 text-[#0068B5]" />
                       <span className="font-mono text-[11px] font-semibold tracking-tight text-slate-800">
@@ -360,7 +360,7 @@ export default function Contact() {
 
                 {/* Info Items */}
                 <div className="mt-5 space-y-3.5">
-                  {/* Address Item: Live Dhaka Campus Card with Stylized Mini-Map Background */}
+                  {/* Address Item: Live Campus Card with Stylized Mini-Map Background */}
                   <div className="group/map relative overflow-hidden rounded-2xl border border-slate-200/80 bg-white/80 p-4 sm:p-5 transition-all duration-300 hover:border-[#0068B5]/60 hover:shadow-md hover:bg-white">
                     {/* Stylized Mini-Map Background Vector */}
                     <div className="pointer-events-none absolute inset-0 overflow-hidden opacity-40 transition-opacity duration-300 group-hover/map:opacity-60 select-none">
@@ -433,7 +433,7 @@ export default function Contact() {
                             Headquarters
                           </span>
                           <a
-                            href="https://maps.google.com/?q=Rupayan+Millennium+Square,+North+Badda,+Dhaka"
+                            href="https://maps.google.com/?q=Suffix+IT+Limited,+North+Badda,+Dhaka"
                             target="_blank"
                             rel="noopener noreferrer"
                             className="inline-flex items-center gap-1 text-xs font-semibold text-[#0068B5] hover:underline"
@@ -481,9 +481,9 @@ export default function Contact() {
                         title="Copy Phone Number"
                         className="inline-flex h-8 w-8 items-center justify-center rounded-lg border border-slate-200 bg-white text-slate-600 shadow-xs transition-all group-hover:border-[#0068B5] group-hover:text-[#0068B5]"
                       >
-                        {copiedPhone ? (
+                        {copiedPhone? (
                           <Check className="h-4 w-4 text-emerald-600" />
-                        ) : (
+                        ): (
                           <Copy className="h-3.5 w-3.5" />
                         )}
                       </button>
@@ -521,9 +521,9 @@ export default function Contact() {
                         title="Copy Email Address"
                         className="inline-flex h-8 w-8 items-center justify-center rounded-lg border border-slate-200 bg-white text-slate-600 shadow-xs transition-all group-hover:border-[#0068B5] group-hover:text-[#0068B5]"
                       >
-                        {copiedEmail ? (
+                        {copiedEmail? (
                           <Check className="h-4 w-4 text-emerald-600" />
-                        ) : (
+                        ): (
                           <Copy className="h-3.5 w-3.5" />
                         )}
                       </button>

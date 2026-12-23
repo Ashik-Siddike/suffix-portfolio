@@ -3,17 +3,17 @@ import ServiceShell, { ServiceCTA } from "@/components/services/ServiceShell";
 import AiExplorer from "@/components/ai/AiExplorer";
 
 export const metadata: Metadata = {
-  title: "Enterprise AI Solutions in Bangladesh | Bangla RAG Chatbot, AI BI, Voice AI & Agents | Suffix IT",
+  title: "Enterprise AI Solutions | Bangla RAG Chatbot, AI BI, Voice AI & Agents | Suffix IT",
   description:
-    "Explore Suffix IT's Enterprise AI Suite in Bangladesh: Bangla/English RAG AI Chatbot, AI-Powered Business Intelligence, AI Call Center Software (100% QA), Autonomous Workflow Agents, and AI & IoT Consultancy.",
+    "Explore Suffix IT's Enterprise AI Suite for enterprises: Bangla/English RAG AI Chatbot, AI-Powered Business Intelligence, AI Call Center Software (100% QA), Autonomous Workflow Agents, and AI & IoT Consultancy.",
   keywords: [
-    "enterprise AI solutions Bangladesh",
-    "AI software development company Dhaka",
+    "enterprise AI solutions",
+    "AI software development company",
     "Bangla AI chatbot and voice bot",
-    "AI business intelligence software Bangladesh",
+    "AI business intelligence software",
     "AI call center 100% QA software",
-    "AI agents and workflow automation Dhaka",
-    "AI and IoT consultancy Bangladesh",
+    "AI agents and workflow automation",
+    "AI and IoT consultancy",
   ],
   alternates: { canonical: "/ai" },
   openGraph: {

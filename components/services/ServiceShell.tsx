@@ -32,10 +32,10 @@ export function ServiceCTA({ title = "Let's build your next chapter.", text = "T
                   <ArrowUpRight size={16} />
                 </span>
               </Link>
-              <div className="flex items-center gap-4 text-xs font-medium text-white/80">
-                <span>Direct Hotline: <b className="text-white">{site.phone}</b></span>
-                <span>•</span>
-                <span>Global Delivery</span>
+              <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs font-medium text-white/80">
+                <span className="whitespace-nowrap">Direct Hotline: <a href={site.phoneHref} className="font-bold text-white whitespace-nowrap hover:underline">{site.phone}</a></span>
+                <span aria-hidden="true">•</span>
+                <span className="whitespace-nowrap">Global Delivery</span>
               </div>
             </div>
           </div>

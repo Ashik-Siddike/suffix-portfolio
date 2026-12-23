@@ -3,7 +3,7 @@
 import React, { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
-import { Plus, Minus, ArrowUpRight, HelpCircle, PhoneCall, ShieldCheck, Clock, CheckCircle2, BadgeCheck } from "lucide-react";
+import { Plus, Minus, ArrowUpRight, HelpCircle, PhoneCall, MessageCircle, Mail, ShieldCheck, Clock, CheckCircle2, BadgeCheck } from "lucide-react";
 import { motion } from "motion/react";
 import type { Service } from "@/lib/services";
 
@@ -47,13 +47,13 @@ export default function ServiceDetailFAQNagorik({
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.2 }}
           transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1] }}
-          className="trans-faq-header mb-14"
+          className="trans-faq-header mb-8 sm:mb-12 text-center lg:text-left"
         >
 
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black text-[#0f172a] tracking-tight">
+          <h2 className="text-2xl sm:text-4xl lg:text-5xl font-black text-[#0f172a] tracking-tight">
             Frequently Asked Questions
           </h2>
-          <p className="mt-3 text-base text-[#475569] max-w-xl">
+          <p className="mt-3 text-sm sm:text-base text-[#475569] max-w-xl mx-auto lg:mx-0">
             {faqSubtitle ||
               `Everything you need to know about ${service.name} scope, timelines, integrations, security, and enterprise SLAs.`}
           </p>
@@ -67,87 +67,64 @@ export default function ServiceDetailFAQNagorik({
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true, amount: 0.15 }}
             transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
-            className="trans-faq-left relative lg:sticky lg:top-28 rounded-3xl border border-sky-100 bg-white p-6 sm:p-7 shadow-[0_20px_50px_-12px_rgba(0,114,188,0.08)] overflow-hidden"
+            className="trans-faq-left relative lg:sticky lg:top-28 rounded-3xl border border-[#123354] bg-[#061c32] p-6 sm:p-7 text-white shadow-[0_24px_50px_-14px_rgba(6,28,50,0.4)] overflow-hidden"
           >
-            {/* Top accent line */}
-            <div className="absolute top-0 inset-x-0 h-1.5 bg-gradient-to-r from-[#0072bc] via-[#0ea5e9] to-[#38bdf8]" />
-
-            {/* Executive Profile Header */}
-            <div className="flex items-center gap-4">
-              <div className="relative size-16 sm:size-18 rounded-2xl overflow-hidden ring-4 ring-sky-50 shadow-md shadow-sky-900/10 shrink-0 bg-slate-100">
-                <Image
-                  src="/assets/about/executive-architect.jpg"
-                  alt="Engr. Kazi Rafsanul Haque - Lead Solutions Architect"
-                  fill
-                  className="object-cover object-center"
-                />
-                {/* Live Online Badge */}
-                <span className="absolute -bottom-0.5 -right-0.5 flex size-4 items-center justify-center rounded-full bg-white shadow-xs">
-                  <span className="size-2.5 rounded-full bg-emerald-500 ring-2 ring-emerald-200 animate-pulse" />
-                </span>
+            {/* Header Badge */}
+            <div className="flex items-center gap-3.5">
+              <div className="flex size-11 shrink-0 items-center justify-center rounded-2xl border border-sky-400/20 bg-white/10 text-sky-300">
+                <ShieldCheck size={20} />
               </div>
-
               <div>
-                <div className="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full bg-emerald-50 border border-emerald-200/60 text-[10.5px] font-bold text-emerald-700 mb-1">
-                  <span className="size-1.5 rounded-full bg-emerald-500 animate-pulse" />
-                  <span>Available for Call</span>
-                </div>
-                <h4 className="text-base font-bold text-[#0f172a] leading-snug flex items-center gap-1.5">
-                  <span>Kazi Rafsanul Haque</span>
-                  <BadgeCheck size={15} className="text-[#0072bc] shrink-0" />
+                <h4 className="text-base font-extrabold text-white leading-snug">
+                  10+ Years Engineering Excellence
                 </h4>
-                <p className="text-xs font-semibold text-[#0072bc]">
-                  Lead Solutions Architect
-                </p>
-                <p className="text-[11px] text-slate-400 font-medium">
-                  12+ Yrs Enterprise Architecture
+                <p className="text-xs font-medium text-sky-200/80 mt-0.5">
+                  50+ Dedicated Enterprise Engineers
                 </p>
               </div>
             </div>
 
-            {/* Value Proposition */}
-            <div className="mt-5 pt-4 border-t border-slate-100">
-              <h3 className="text-lg font-black text-[#0f172a] tracking-tight leading-snug">
-                Have a custom architecture question?
-              </h3>
-              <p className="mt-2 text-xs sm:text-sm text-[#475569] leading-relaxed">
-                Speak directly with our principal solutions architect to evaluate technical feasibility, database sizing, and migration schedules.
-              </p>
+            {/* SLA & Consultation Box */}
+            <div className="mt-5 grid grid-cols-2 gap-3 rounded-2xl border border-white/10 bg-white/[0.06] p-4">
+              <div>
+                <div className="text-[11px] font-semibold text-sky-300">
+                  Response SLA
+                </div>
+                <div className="mt-1 text-sm sm:text-[15px] font-extrabold text-white">
+                  &lt; 1 Business Day
+                </div>
+              </div>
+              <div>
+                <div className="text-[11px] font-semibold text-sky-300">
+                  Consultation
+                </div>
+                <div className="mt-1 text-sm sm:text-[15px] font-extrabold text-white">
+                  Strict NDA Scope
+                </div>
+              </div>
             </div>
 
-            {/* Trust Highlights */}
-            <div className="mt-4 rounded-2xl bg-[#f8fbff] border border-sky-100/70 p-3.5 space-y-2">
-              <div className="flex items-center gap-2.5 text-xs font-semibold text-slate-700">
-                <CheckCircle2 size={15} className="text-[#0072bc] shrink-0" />
-                <span>Direct engineer talk · Zero sales pressure</span>
+            {/* Compliance Checkmarks */}
+            <div className="mt-5 space-y-2.5">
+              <div className="flex items-center gap-2.5 text-xs sm:text-[13px] font-semibold text-white/95">
+                <CheckCircle2 size={15} className="text-sky-400 shrink-0" />
+                <span>ISO 9001:2015 · ISO 27001:2022 · ISO 20000-1:2018</span>
               </div>
-              <div className="flex items-center gap-2.5 text-xs font-semibold text-slate-700">
-                <ShieldCheck size={15} className="text-[#0072bc] shrink-0" />
-                <span>Strict NDA &amp; IP confidentiality guaranteed</span>
-              </div>
-              <div className="flex items-center gap-2.5 text-xs font-semibold text-slate-700">
-                <Clock size={15} className="text-[#0072bc] shrink-0" />
-                <span>15-min discovery call · Same-day slots</span>
+              <div className="flex items-center gap-2.5 text-xs sm:text-[13px] font-semibold text-white/95">
+                <CheckCircle2 size={15} className="text-sky-400 shrink-0" />
+                <span>Enterprise-Grade Architecture &amp; 24/7 SLA</span>
               </div>
             </div>
 
             {/* Action CTA */}
-            <div className="mt-6 pt-2">
+            <div className="mt-6">
               <Link
-                href="/contact"
-                className="inline-flex w-full items-center justify-between gap-3 rounded-xl bg-gradient-to-r from-[#0072bc] to-[#005a96] hover:from-[#005a96] hover:to-[#004877] px-5 py-3.5 text-sm font-bold text-white shadow-lg shadow-[#0072bc]/25 transition-all duration-300 hover:shadow-xl hover:shadow-[#0072bc]/35 hover:-translate-y-0.5 group"
+                href="/contact-sales"
+                className="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-[#0072bc] hover:bg-[#005e9c] px-5 py-3.5 text-sm font-bold text-white shadow-lg shadow-[#0072bc]/30 transition-all duration-300 hover:-translate-y-0.5"
               >
-                <div className="flex items-center gap-2.5">
-                  <PhoneCall size={16} className="text-white/90 group-hover:scale-110 transition-transform" />
-                  <span>Schedule Strategy Call</span>
-                </div>
-                <div className="flex size-7 items-center justify-center rounded-lg bg-white/15 text-white group-hover:bg-white group-hover:text-[#0072bc] transition-all">
-                  <ArrowUpRight size={15} />
-                </div>
+                <span>Speak With a Solutions Architect</span>
+                <ArrowUpRight size={15} />
               </Link>
-              <p className="text-center mt-2.5 text-[11px] text-slate-400 font-medium">
-                Direct calendar booking • No credit card needed
-              </p>
             </div>
           </motion.div>
 

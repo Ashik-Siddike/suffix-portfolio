@@ -66,12 +66,6 @@ export default function BlogPage() {
                     <span className="rounded-full bg-sky-50 border border-sky-200/80 px-3 py-1 text-[11px] font-bold text-[#0072bc]">
                       {featured.category}
                     </span>
-                    <span className="inline-flex items-center gap-1">
-                      <Calendar size={13} /> {featured.date}
-                    </span>
-                    <span className="inline-flex items-center gap-1">
-                      <Clock size={13} /> {featured.readTime}
-                    </span>
                   </div>
                   <h2 className="text-xl sm:text-2xl lg:text-3xl font-black text-slate-900 tracking-tight group-hover:text-[#0072bc] transition-colors">
                     {featured.title}
@@ -117,7 +111,6 @@ export default function BlogPage() {
                       <span className="rounded-full bg-sky-50 border border-sky-200/80 px-2.5 py-0.5 font-bold text-[#0072bc]">
                         {post.category}
                       </span>
-                      <span>{post.readTime}</span>
                     </div>
                     <h3 className="text-lg font-bold text-slate-900 leading-snug group-hover:text-[#0072bc] transition-colors">
                       {post.title}

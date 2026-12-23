@@ -1,17 +1,12 @@
 "use client";
 
-import React, { useRef, useState, useCallback, useEffect } from "react";
+import React, { useState, useCallback } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { motion } from "motion/react";
-import {
-  ArrowUpRight,
-  Sparkles,
-} from "lucide-react";
+import { ArrowUpRight, Sparkles, CheckCircle2 } from "lucide-react";
 import type { Service } from "@/lib/services";
 import type { ServiceMediaConfig } from "../serviceDataMap";
-
-const DISC = 44;
 
 const serviceTitles: Record<string, string> = {
   "web-ecommerce": "Web & E-Commerce Engineering",
@@ -40,102 +35,85 @@ export default function ServiceDetailHeroNagorik({
   mediaConfig: ServiceMediaConfig;
 }) {
   const displayTitle = serviceTitles[service.slug] || `${service.name} Services`;
-  const containerRef = useRef<HTMLDivElement>(null);
-  const glareRef = useRef<HTMLDivElement>(null);
-  const [tilt, setTilt] = useState({ x: 0, y: 0 });
-  const [isHovering, setIsHovering] = useState(false);
-  const [isMobile, setIsMobile] = useState(false);
+  const [mousePos, setMousePos] = useState({ x: 0, y: 0, active: false });
 
-  useEffect(() => {
-    const mq = window.matchMedia("(max-width: 767px)");
-    const update = () => setIsMobile(mq.matches);
-    update();
-    mq.addEventListener("change", update);
-    return () => mq.removeEventListener("change", update);
+  const handleMouseMove = useCallback((e: React.MouseEvent<HTMLDivElement>) => {
+    const rect = e.currentTarget.getBoundingClientRect();
+    setMousePos({
+      x: e.clientX - rect.left,
+      y: e.clientY - rect.top,
+      active: true,
+    });
   }, []);
 
-  // 3D Perspective Tilt on Mouse Move
-  const handlePointerMove = useCallback((e: React.PointerEvent<HTMLDivElement>) => {
-    if (!containerRef.current) return;
-    const rect = containerRef.current.getBoundingClientRect();
-    const x = (e.clientX - rect.left) / rect.width - 0.5;
-    const y = (e.clientY - rect.top) / rect.height - 0.5;
-    setTilt({ x: -y * 6, y: x * 8 });
-
-    if (glareRef.current) {
-      glareRef.current.style.background = `radial-gradient(45% 55% at ${(x + 0.5) * 100}% ${(y + 0.5) * 100}%, rgba(255,255,255,0.3) 0%, rgba(255,255,255,0) 70%)`;
-    }
+  const handleMouseLeave = useCallback(() => {
+    setMousePos((prev) => ({ ...prev, active: false }));
   }, []);
 
-  const handlePointerLeave = useCallback(() => {
-    setIsHovering(false);
-    setTilt({ x: 0, y: 0 });
-    if (glareRef.current) {
-      glareRef.current.style.background = "transparent";
-    }
-  }, []);
+  const topMetrics = (mediaConfig.metrics ?? []).slice(0, 3);
 
   return (
-    <section className="sec-trans-section relative overflow-hidden !pt-6 !pb-8 sm:!pt-8 sm:!pb-10 md:!pt-10 md:!pb-12 bg-gradient-to-b from-[#edf6ff] via-[#f7fbff] to-[#f4f9fe] border-b border-sky-100/80">
-      {/* ─────────────────────────────────────────────────────────────
-          1. AMBIENT BACKGROUND GLOWS & GRID
-          ───────────────────────────────────────────────────────────── */}
-      <div
-        className="pointer-events-none absolute inset-0 opacity-[0.35] -z-10"
-        style={{
-          backgroundImage:
-            "radial-gradient(rgba(0, 114, 188, 0.14) 1px, transparent 1px)",
-          backgroundSize: "28px 28px",
-        }}
-        aria-hidden="true"
-      />
-
-      <div
-        className="pointer-events-none absolute -top-40 right-10 size-[550px] rounded-full bg-gradient-to-br from-sky-300/30 via-blue-100/30 to-transparent blur-3xl -z-10"
-        aria-hidden="true"
-      />
-      <div
-        className="pointer-events-none absolute -bottom-32 -left-20 size-[500px] rounded-full bg-gradient-to-tr from-[#0072bc]/10 via-sky-100/20 to-transparent blur-3xl -z-10"
-        aria-hidden="true"
-      />
-
+    <section className="relative overflow-hidden bg-gradient-to-b from-[#edf6ff] via-[#f8fbff] to-white pt-5 pb-8 sm:pt-7 sm:pb-10 lg:pt-8 lg:pb-12 border-b border-sky-100/80">
       <div className="mx-auto max-w-[1280px] px-4 sm:px-6 lg:px-8">
-        {/* ─────────────────────────────────────────────────────────────
-            2. TWO-COLUMN HERO GRID (Typography Left, Living Glass Bento Right)
-            ───────────────────────────────────────────────────────────── */}
-        <div className="grid items-center gap-5 sm:gap-8 lg:grid-cols-[1.02fr_1.18fr] lg:gap-10">
-          {/* Left Column on Desktop; display:contents on mobile so Title -> Bento Visual -> Subtitle/Tags/CTAs */}
-          <motion.div
-            initial={isMobile ? { opacity: 0, y: 20 } : { opacity: 0, x: -60 }}
-            animate={{ opacity: 1, x: 0, y: 0 }}
-            transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
-            className="contents lg:block"
-          >
-            {/* Service Category Eyebrow */}
-            <div className="order-1 lg:order-none mb-3 inline-flex items-center gap-2 rounded-full border border-[#0072bc]/20 bg-white/90 px-3.5 py-1 text-[11px] font-bold uppercase tracking-[0.12em] text-[#0072bc] shadow-2xs backdrop-blur-sm">
-              <span className="size-1.5 rounded-full bg-[#0072bc]" />
-              <span>{mediaConfig.categoryTag || "Enterprise Engineering"}</span>
-            </div>
+        {/* Sculpted Interactive Hero Card */}
+        <div
+          onMouseMove={handleMouseMove}
+          onMouseLeave={handleMouseLeave}
+          className="relative overflow-hidden rounded-[28px] sm:rounded-[34px] border border-[#c8dff5] bg-gradient-to-br from-[#f3f9ff] via-white to-[#eaf4ff] shadow-[0_24px_64px_-24px_rgba(6,28,50,0.18)]"
+        >
+          {/* Subtle Architectural Dot Grid */}
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute inset-0 opacity-40"
+            style={{
+              backgroundImage:
+                "radial-gradient(rgba(0, 114, 188, 0.16) 1px, transparent 1px)",
+              backgroundSize: "24px 24px",
+            }}
+          />
 
-            {/* Monolithic Title clearly stating Service + Purpose */}
-            <h1 className="order-1 lg:order-none !m-0 text-[26px] sm:text-[clamp(28px,3.2vw,44px)] font-black leading-[1.1] tracking-[-0.03em] text-[#0f172a]">
-              {displayTitle}
-              <span className="block mt-1.5 bg-gradient-to-r from-[#0072bc] via-[#0284c7] to-[#38bdf8] bg-clip-text text-transparent">
-                {service.headline[0]} {service.headline[1]}
-              </span>
-            </h1>
+          {/* Cursor-Following Border Glow */}
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute inset-0 rounded-[28px] sm:rounded-[34px] transition-opacity duration-300"
+            style={{
+              opacity: mousePos.active ? 1 : 0,
+              background: `radial-gradient(420px circle at ${mousePos.x}px ${mousePos.y}px, rgba(0, 114, 188, 0.12), transparent 65%)`,
+            }}
+          />
 
-            <div className="order-3 lg:order-none">
-              {/* Authoritative Subtitle */}
-              <p className="mt-3 sm:mt-4 mb-6 max-w-[520px] text-sm sm:text-[15px] leading-[1.75] text-[#334155] font-normal text-justify">
-                {service.summary} Engineered by senior specialists with guaranteed enterprise SLAs and 100% intellectual property ownership.
+          <div className="relative z-10 grid grid-cols-1 lg:grid-cols-[1.08fr_1fr] items-center gap-7 lg:gap-10 p-6 sm:p-8 lg:p-11">
+            {/* LEFT COLUMN: Typography, Summary & CTAs */}
+            <motion.div
+              initial={{ opacity: 0, y: 18 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.55, ease: [0.16, 1, 0.3, 1] }}
+              className="text-center lg:text-left"
+            >
+              {/* Eyebrow Pill */}
+              <div className="mb-4 inline-flex items-center gap-2 rounded-full border border-[#0072bc]/20 bg-white/95 px-3.5 py-1 text-[11px] font-extrabold uppercase tracking-[0.12em] text-[#0072bc] shadow-xs">
+                <span className="size-1.5 rounded-full bg-[#0072bc]" />
+                <span>{mediaConfig.categoryTag || "Enterprise Service"}</span>
+              </div>
+
+              {/* Headline */}
+              <h1 className="!m-0 text-[26px] sm:text-[34px] lg:text-[42px] font-black leading-[1.12] tracking-[-0.03em] text-[#061c32]">
+                {displayTitle}
+                <span className="mt-1.5 block text-[#0072bc]">
+                  {service.headline[0]} {service.headline[1]}
+                </span>
+              </h1>
+
+              {/* Summary */}
+              <p className="mx-auto lg:mx-0 mt-4 mb-6 max-w-[530px] text-sm sm:text-[15.5px] leading-[1.72] text-[#334155]">
+                {service.summary}
               </p>
 
-              {/* Dual Action Buttons (Zero Yellow - 100% Royal Blue Luxury) */}
-              <div className="flex flex-wrap items-center gap-3">
+              {/* Action Buttons */}
+              <div className="flex flex-wrap items-center justify-center lg:justify-start gap-3">
                 <Link
-                  href="/contact"
-                  className="group inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-[#0072bc] to-[#0284c7] hover:from-[#005a96] hover:to-[#0072bc] text-white px-6 py-3 text-xs sm:text-sm font-bold shadow-md shadow-[#0072bc]/25 hover:shadow-lg hover:shadow-[#0072bc]/35 hover:-translate-y-0.5 transition-all duration-300 cursor-pointer"
+                  href={`/contact-sales?solution=${service.slug}`}
+                  className="group inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-[#0072bc] to-[#0284c7] hover:from-[#005a96] hover:to-[#0072bc] px-6 py-3 text-xs sm:text-sm font-bold text-white shadow-lg shadow-[#0072bc]/25 hover:shadow-xl hover:-translate-y-0.5 transition-all duration-300"
                 >
                   <span>Request Project Proposal</span>
                   <ArrowUpRight
@@ -145,109 +123,73 @@ export default function ServiceDetailHeroNagorik({
                 </Link>
 
                 <a
-                  href="#tech"
-                  className="group inline-flex items-center gap-2 rounded-full bg-white/95 hover:bg-white text-slate-800 hover:text-[#0072bc] border border-slate-200/90 hover:border-[#0072bc]/30 px-6 py-3 text-xs sm:text-sm font-bold shadow-2xs hover:shadow-sm hover:-translate-y-0.5 backdrop-blur-md transition-all duration-300 cursor-pointer"
+                  href="#service-capabilities"
+                  className="group inline-flex items-center gap-2 rounded-full border border-[#0072bc]/20 bg-white px-5 py-3 text-xs sm:text-sm font-bold text-[#061c32] hover:border-[#0072bc]/45 hover:text-[#0072bc] shadow-xs hover:-translate-y-0.5 transition-all duration-300"
                 >
-                  <Sparkles
-                    size={14}
-                    className="text-[#0072bc] transition-transform duration-300 group-hover:rotate-12"
-                  />
-                  <span>Explore Architecture</span>
+                  <Sparkles size={14} className="text-[#0072bc]" />
+                  <span>Explore Capabilities</span>
                 </a>
               </div>
 
-              {/* Compact Enterprise Trust Bar */}
-              <div className="mt-6 flex flex-wrap items-center gap-x-5 gap-y-2 border-t border-sky-200/60 pt-4 text-[11.5px] font-semibold text-slate-600">
+              {/* Clean Trust Indicators */}
+              <div className="mt-6 flex flex-wrap items-center justify-center lg:justify-start gap-x-5 gap-y-2 border-t border-sky-200/70 pt-4 text-[12px] font-semibold text-slate-600">
                 <span className="inline-flex items-center gap-1.5">
-                  <span className="size-1.5 rounded-full bg-emerald-500" />
-                  ISO 9001 · 27001 · 20000-1
+                  <CheckCircle2 size={14} className="text-[#0072bc]" />
+                  ISO 9001 &amp; 27001 Certified
                 </span>
                 <span className="inline-flex items-center gap-1.5">
-                  <span className="size-1.5 rounded-full bg-[#0072bc]" />
+                  <CheckCircle2 size={14} className="text-[#0072bc]" />
                   100% IP Ownership
                 </span>
                 <span className="inline-flex items-center gap-1.5">
-                  <span className="size-1.5 rounded-full bg-[#0284c7]" />
-                  Guaranteed Enterprise SLA
+                  <CheckCircle2 size={14} className="text-[#0072bc]" />
+                  24/7 Enterprise SLA
                 </span>
               </div>
-            </div>
-          </motion.div>
+            </motion.div>
 
-          {/* ─────────────────────────────────────────────────────────────
-              Right Column on Desktop; 2nd on Mobile: THE LIVING GLASS BENTO CONTROL GRID
-              ───────────────────────────────────────────────────────────── */}
-          <motion.div
-            initial={isMobile ? { opacity: 0, y: 20, scale: 0.98 } : { opacity: 0, x: 60, scale: 0.95 }}
-            animate={{ opacity: 1, x: 0, y: 0, scale: 1 }}
-            transition={{ duration: 0.85, ease: [0.16, 1, 0.3, 1], delay: 0.1 }}
-            className="order-2 lg:order-none relative"
-          >
-            {/* Subtle Architectural Ambient Glow */}
-            <div
-              className="pointer-events-none absolute -inset-4 rounded-[32px] bg-gradient-to-tr from-[#0072bc]/15 via-sky-300/15 to-transparent blur-2xl z-0"
-              aria-hidden="true"
-            />
-
-            {/* 3D Perspective Tilt Bento Container */}
-            <div
-              ref={containerRef}
-              onPointerEnter={() => setIsHovering(true)}
-              onPointerMove={handlePointerMove}
-              onPointerLeave={handlePointerLeave}
-              className="relative z-10 w-full transition-transform duration-500 ease-out"
-              style={{
-                perspective: "1200px",
-                transform: `rotateX(${tilt.x}deg) rotateY(${tilt.y}deg)`,
-                transformStyle: "preserve-3d",
-              }}
+            {/* RIGHT COLUMN: Sleek Landscape Display Frame */}
+            <motion.div
+              initial={{ opacity: 0, scale: 0.97 }}
+              animate={{ opacity: 1, scale: 1 }}
+              transition={{ duration: 0.6, delay: 0.08, ease: [0.16, 1, 0.3, 1] }}
+              className="flex flex-col"
             >
-              {/* Dynamic Glare Overlay */}
-              <div
-                ref={glareRef}
-                aria-hidden="true"
-                className="pointer-events-none absolute inset-0 z-30 rounded-[24px]"
-                style={{
-                  transition: isHovering ? "none" : "background 420ms ease-out",
-                }}
-              />
-
-              {/* 4-Card Interconnected Bento Control Grid */}
-              <div className="grid grid-cols-1 sm:grid-cols-3 gap-2.5 relative">
-                {/* ─── BENTO CARD 1: CORE ARCHITECTURE VISUAL (Full-Width Top) ─── */}
-                <div className="sm:col-span-3 relative overflow-hidden rounded-[20px] p-2 sm:p-2.5 bg-white/75 backdrop-blur-xl border border-white/90 shadow-[inset_2px_1px_6px_rgba(255,255,255,0.7),0_18px_45px_-10px_rgba(0,114,188,0.16)] group">
-                  {/* Sweeping Diagonal Shine Reflection */}
-                  <div
-                    className="pointer-events-none absolute w-[170%] h-7 -rotate-45 blur-[16px] bg-white/80 z-20"
-                    style={{ animation: "shine 9s ease-in-out infinite" }}
-                    aria-hidden="true"
-                  />
-
-                  {/* Architecture Image Stage */}
-                  <div className="relative aspect-[16/8.8] w-full overflow-hidden rounded-[16px] bg-slate-900 border border-slate-200/80 shadow-inner">
+              <div className="relative rounded-[24px] sm:rounded-[28px] bg-gradient-to-b from-[#cbd5e1] via-[#94a3b8] to-[#64748b] p-[2px] shadow-[0_24px_56px_-18px_rgba(6,28,50,0.38)]">
+                <div className="relative overflow-hidden rounded-[22px] sm:rounded-[26px] bg-[#09111d] p-2.5 sm:p-3">
+                  <div className="relative aspect-[16/10] w-full overflow-hidden rounded-[14px] bg-[#0f172a] ring-1 ring-white/10">
                     <Image
                       src={mediaConfig.heroImage}
-                      alt={`${service.name} architecture and engineering`}
+                      alt={displayTitle}
                       fill
                       priority
                       sizes="(max-width: 1024px) 100vw, 560px"
-                      className="object-cover transition-transform duration-700 ease-out group-hover:scale-[1.03]"
+                      className="object-cover"
                     />
-
-                    {/* Nested Action Disc */}
-                    <Link
-                      href="/contact"
-                      aria-label={`Request proposal for ${service.name}`}
-                      className="group/disc absolute bottom-2.5 right-2.5 z-10 flex items-center justify-center rounded-full bg-[#0072bc] text-white shadow-[0_8px_25px_rgba(0,114,188,0.4)] transition-all duration-300 hover:scale-110 hover:bg-[#005a96] cursor-pointer"
-                      style={{ width: DISC, height: DISC }}
-                    >
-                      <ArrowUpRight className="size-4 text-white transition-transform duration-300 group-hover/disc:-translate-y-0.5 group-hover/disc:translate-x-0.5" />
-                    </Link>
                   </div>
                 </div>
               </div>
-            </div>
-          </motion.div>
+
+              {/* Compact 3-Metric Strip Beneath Visual */}
+              {topMetrics.length > 0 && (
+                <div className="mt-4 grid grid-cols-3 gap-2.5">
+                  {topMetrics.map((m) => (
+                    <div
+                      key={m.label}
+                      className="rounded-2xl border border-[#cde0f3]/90 bg-white/90 px-3 py-2.5 text-center shadow-2xs backdrop-blur-sm"
+                    >
+                      <div className="text-sm sm:text-base font-black text-[#0072bc] leading-tight">
+                        {m.value}
+                      </div>
+                      <div className="mt-0.5 text-[10.5px] sm:text-[11px] font-bold text-[#334155] truncate">
+                        {m.label}
+                      </div>
+                    </div>
+                  ))}
+                </div>
+              )}
+            </motion.div>
+          </div>
         </div>
       </div>
     </section>

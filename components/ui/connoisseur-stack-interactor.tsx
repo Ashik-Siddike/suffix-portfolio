@@ -54,7 +54,7 @@ const defaultItems: MenuItem[] = [
     num: "04",
     name: "Hosting & Support",
     subtitle: "24/7 Cloud Operations & SLA",
-    description: "Enterprise AWS cloud hosting, automated disaster recovery backups, security hardening, and proactive round-the-clock maintenance handled for you.",
+    description: "Enterprise cloud hosting, automated disaster recovery backups, security hardening, and proactive round-the-clock maintenance handled for you.",
     tags: ["Cloud Infra", "Automated Backups", "24/7 SLA"],
     clipId: "clip-quad", // Cloud Server Quadrants
     image: "/assets/models/hosting.jpg",

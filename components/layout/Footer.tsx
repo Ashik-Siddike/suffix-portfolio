@@ -137,7 +137,7 @@ export default function Footer() {
             <h4 className="ft-title">AI PRODUCTS</h4>
             <ul className="ft-quick-links">
               <li><Link href="/contact-sales?solution=ai-chatbot">AI Chatbot &amp; Virtual Assistant</Link></li>
-              <li><Link href="/contact-sales?solution=ai-bi">AI Business Intelligence (AI BI)</Link></li>
+              <li><Link href="/contact-sales?solution=ai-bi">AI Business Intelligence</Link></li>
               <li className="pt-0.5">
                 <Link href="/#ai-solutions" className="!text-sky-300 hover:!text-white !font-semibold inline-flex items-center gap-1 whitespace-nowrap">
                   View more AI products <span aria-hidden="true">&rarr;</span>

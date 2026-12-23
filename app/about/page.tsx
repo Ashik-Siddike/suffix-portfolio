@@ -61,13 +61,14 @@ function Photo({
     <figure className={`${styles.photo} ${className}`}>
       <Image
         src={src}
-        alt={`${label} — Suffix IT Limited office in Dhaka`}
+        alt={`${label} — Suffix IT Limited headquarters`}
         fill
         priority={priority}
         sizes="(max-width: 760px) 100vw, (max-width: 1100px) 80vw, 1100px"
         data-about-parallax
       />
-      <figcaption>{label}</figcaption>
+      <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#041426]/80 via-[#041426]/28 via-32% to-transparent" aria-hidden="true" />
+      <figcaption className="relative z-10 [text-shadow:0_2px_8px_rgba(0,0,0,0.85)]">{label}</figcaption>
     </figure>
   );
 }
@@ -84,7 +85,7 @@ export default function AboutPage() {
         <main id="main" data-about-page className={styles.page}>
           {/* 1. MONUMENTAL EDITORIAL HERO — ABOUT SUFFIX IT */}
           <section
-            className="relative isolate overflow-hidden bg-gradient-to-b from-[#e8f3fc] via-[#f2f8ff] to-white !pt-6 !pb-10 md:!pt-9 md:!pb-14 border-b border-[#dce9f6]"
+            className="relative isolate overflow-hidden bg-gradient-to-b from-[#e8f3fc] via-[#f2f8ff] to-white!pt-6!pb-10 md:!pt-9 md:!pb-14 border-b border-[#dce9f6]"
             aria-label="About Suffix IT"
           >
             {/* Subtle Architectural Blueprint Grid */}
@@ -291,7 +292,7 @@ export default function AboutPage() {
           {/* 2. OUR STORY & VISION — Kinetic Word-Scrub Statement + Journey + Contrasting Vision/Mission */}
           <section
             id="our-story"
-            className="bg-white !py-14 sm:!py-16 md:!py-20"
+            className="bg-white!py-14 sm:!py-16 md:!py-20"
             aria-labelledby="story-title"
           >
             <div className={styles.container}>
@@ -315,31 +316,27 @@ export default function AboutPage() {
                 ))}
               </h2>
 
-              <div className="mt-9 md:mt-12 grid grid-cols-1 lg:grid-cols-12 items-center gap-8 lg:gap-12 border-t border-[#e5eef8] pt-9 md:pt-11">
+              <div className="mt-5 md:mt-6 grid grid-cols-1 lg:grid-cols-12 items-center gap-8 lg:gap-10 border-t border-[#e5eef8] pt-5 md:pt-6">
                 {/* Left: Editorial Engineering Studio Photography — Vertical Curtain Unmask */}
                 <div className="lg:col-span-6" data-about-reveal="image" data-about-fx="curtain-up">
                   <figure className="group relative m-0 overflow-hidden rounded-[28px] border border-[#0072bc]/15 bg-[#eaf4ff] shadow-[0_26px_64px_-22px_rgba(6,28,50,0.22)]">
                     <div className="relative aspect-[16/11] w-full overflow-hidden">
                       <Image
-                        src="/assets/about/suffix-office-engineering-floor.jpg"
-                        alt="Suffix IT engineering floor and collaborative workspace in Dhaka"
+                        src="/assets/about/IMG_1908.JPG"
+                        alt="Suffix IT engineering floor and collaborative engineering workspace"
                         fill
                         sizes="(max-width: 1024px) 100vw, 50vw"
                         className="object-cover object-center transition-transform duration-700 ease-out group-hover:scale-[1.04]"
-                      />
-                      <div
-                        aria-hidden="true"
-                        className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#041426]/80 via-[#041426]/15 to-transparent"
                       />
 
                       {/* Top-Right Studio Tag */}
                       <div className="absolute right-4 top-4 inline-flex items-center gap-2 rounded-full border border-white/25 bg-[#041426]/55 px-3.5 py-1.5 text-[11px] font-bold text-white backdrop-blur-md">
                         <span className="size-1.5 rounded-full bg-sky-300" />
-                        <span>Dhaka Studio · Est. 2017</span>
+                        <span>Engineering Studio · Est. 2017</span>
                       </div>
 
                       {/* Bottom Glass Caption Bar */}
-                      <figcaption className="absolute inset-x-4 bottom-4 flex items-center justify-between gap-3 rounded-2xl border border-white/20 bg-white/[0.12] px-4 py-3 text-white backdrop-blur-md">
+                      <figcaption className="absolute inset-x-4 bottom-4 flex items-center justify-between gap-3 rounded-2xl border border-white/20 bg-[#041426]/82 px-4 py-3 text-white backdrop-blur-md shadow-lg">
                         <div>
                           <span className="block text-xs sm:text-[13px] font-extrabold tracking-tight text-white">
                             Practical Engineering, Real Impact
@@ -370,7 +367,7 @@ export default function AboutPage() {
                         2017
                       </span>
                       <span className="mt-0.5 block text-[11px] sm:text-xs font-semibold text-[#5b7489]">
-                        Founded in Dhaka
+                        Founded in 2017
                       </span>
                     </div>
                     <div className="border-l border-[#e5eef8] pl-3 sm:pl-4">

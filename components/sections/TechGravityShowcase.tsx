@@ -41,12 +41,12 @@ const techGroups: TechGroup[] = [
         name: "Laravel",
         tag: "ERP · Portals",
         icon: (
-          // eslint-disable-next-line @next/next/no-img-element
-          <img
-            src="/assets/Tech-we-use/Laravel-Logo.wine.png"
-            alt="Laravel"
-            className="w-4.5 h-4.5 object-contain"
-          />
+          <svg viewBox="0 0 24 24" className="w-4 h-4 fill-none stroke-[#FF2D20]" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
+            <path d="M3 7.5L7.5 5l4.5 2.5v5L7.5 15 3 12.5v-5z" />
+            <path d="M3 7.5L7.5 10l4.5-2.5M7.5 10v5" />
+            <path d="M12 12.5l4.5-2.5 4.5 2.5v5L16.5 20 12 17.5v-5z" />
+            <path d="M12 12.5l4.5 2.5 4.5-2.5M16.5 15v5" />
+          </svg>
         ),
       },
       {

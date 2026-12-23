@@ -33,7 +33,7 @@ const iotProducts: IotEntry[] = [
       tone: "sky",
       image: "/assets/product-service/transformer-monitoring-system.jpeg",
       badge: "Industrial IoT",
-      version: "v2.2 Edge",
+      version: "Edge",
       highlightMetric: { label: "Thermal Alarms", value: "24/7 Live" },
       summary:
         "Industrial telemetry collecting oil temperature, load distribution, and power quality with automated threshold alerts.",
@@ -48,13 +48,13 @@ const iotProducts: IotEntry[] = [
       category: "Industrial IoT",
       kind: "iot",
       tone: "mint",
-      image: "/assets/product-service/industrial-energy-monitoring.jpeg",
-      badge: "Power & Load",
-      version: "v3.0 Telemetry",
-      highlightMetric: { label: "Metering", value: "Sub-Second" },
+      image: "/assets/services/industrial-energy-monitoring/real-hero-ecometrix-dashboard.png",
+      badge: "EcoMetrix IEMS",
+      version: "Telemetry",
+      highlightMetric: { label: "Utilities", value: "Multi-Utility" },
       summary:
-        "Monitor factory power quality, phase load telemetry, and utility billing across plants and substations in one view.",
-      features: ["Power quality & load analytics", "Automated energy billing"],
+        "Monitor Electricity, Water, Air Compressors, Boilers, and Temp/Humidity live—with remote On/Off control and real-time alerts.",
+      features: ["Energy, Water, Compressor, Boiler & BMS", "Remote On/Off control & real-time alerts"],
     },
   },
   {
@@ -84,7 +84,7 @@ const iotProducts: IotEntry[] = [
       tone: "lavender",
       image: "/assets/colapsing-card/Smartphone_with_GPS_radar_map_20261027094412.jpg",
       badge: "GPS · Fuel · Fleet",
-      version: "v2.8 Fleet",
+      version: "Fleet",
       highlightMetric: { label: "Fuel & Idle Cost", value: "-20% Saved" },
       summary:
         "Manage vehicle registers, pool & cargo trip assignments, live GPS telematics, fuel consumption, driver records, and BRTA/preventive maintenance in one centralized platform.",

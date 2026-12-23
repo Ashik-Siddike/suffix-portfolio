@@ -29,7 +29,7 @@ export interface ProductMediaConfig {
 export const defaultProductMedia: ProductMediaConfig = {
   heroImage: "/assets/products/rupantar-erp/rupantar-erp-dashboard-3x2.jpg",
   architectureImage: "/assets/products/rupantar-erp/erp-devices-on-conference-table-33c31e0f.jpg",
-  version: "v3.4 Enterprise Cloud",
+  version: "Enterprise Cloud",
   releaseBadge: "Production-Tested Architecture",
   tagline: "High-Performance Enterprise Software Built for Scalable Operations",
   telemetry: [
@@ -91,7 +91,7 @@ export const productMediaRegistry: Record<string, ProductMediaConfig> = {
   "payroll-system": {
     heroImage: "/assets/products/payroll-system/payroll-dashboard-3x2.jpg",
     architectureImage: "/assets/products/payroll-system/architecture.jpg",
-    version: "v3.4 Statutory Cloud",
+    version: "Statutory Cloud",
     releaseBadge: "Statutory Tax 2024-25 Slabs Compliant",
     tagline: "Automated Salary Engine, Biometric Synchronization & BEFTN Bank Disbursement",
     telemetry: [
@@ -166,7 +166,7 @@ export const productMediaRegistry: Record<string, ProductMediaConfig> = {
   "rupantar-hcm": {
     heroImage: "/assets/products/rupantar-hcm/hcm-payroll-dashboard-hero.jpg",
     architectureImage: "/assets/products/rupantar-hcm/architecture.jpg",
-    version: "v4.1 Enterprise HCM",
+    version: "Enterprise HCM",
     releaseBadge: "Full-Cycle HR & Talent Suite",
     tagline: "End-to-End Human Capital Management: Recruitment to Retirement",
     telemetry: [
@@ -226,7 +226,7 @@ export const productMediaRegistry: Record<string, ProductMediaConfig> = {
   "rupantar-erp": {
     heroImage: "/assets/products/rupantar-erp/rupantar-erp-dashboard-3x2.jpg",
     architectureImage: "/assets/products/rupantar-erp/architecture.jpg",
-    version: "v5.2 Unified Core",
+    version: "Unified Core",
     releaseBadge: "Statutory-Compliant Compliance & Supply Chain",
     tagline: "Unified Multi-Warehouse Inventory, Double-Entry General Ledger & statutory compliance",
     telemetry: [
@@ -276,7 +276,7 @@ export const productMediaRegistry: Record<string, ProductMediaConfig> = {
   "provident-fund": {
     heroImage: "/assets/products/provident-fund/provident-fund-dashboard-3x2.jpg",
     architectureImage: "/assets/products/provident-fund/architecture.jpg",
-    version: "v2.8 Trust Ledger",
+    version: "Trust Ledger",
     releaseBadge: "Auditable Trust Accounting",
     tagline: "Automated Employee Contributions, PF Loans & Pro-Rata Profit Distribution",
     telemetry: [
@@ -295,7 +295,7 @@ export const productMediaRegistry: Record<string, ProductMediaConfig> = {
   "rupantor-inventory": {
     heroImage: "/assets/products/rupantor-inventory/inventory-dashboard-3x2.jpg",
     architectureImage: "/assets/products/rupantor-inventory/architecture.jpg",
-    version: "v3.0 Realtime",
+    version: "Realtime",
     releaseBadge: "Batch, Serial & Multi-Warehouse",
     tagline: "Live Stock Control, Digital Requisitions & Barcode-Verified Warehouse Transfers",
     telemetry: [
@@ -312,9 +312,9 @@ export const productMediaRegistry: Record<string, ProductMediaConfig> = {
     hardwareIntegrations: ["Handheld Barcode Scanners", "Zebra Label Printers", "Rupantar ERP Core"],
   },
   "field-force": {
-    heroImage: "/assets/products/field-force/field-force-dashboard-3x2.jpg",
+    heroImage: "/assets/products/field-force/real-dashboard.png",
     architectureImage: "/assets/products/field-force/architecture.jpg",
-    version: "v2.8 Enterprise",
+    version: "Enterprise",
     releaseBadge: "Offline-First GPS & Beat Automation",
     tagline: "Live GPS Route Telemetry, Geo-Fenced Check-Ins & Offline Order Booking",
     telemetry: [
@@ -333,7 +333,7 @@ export const productMediaRegistry: Record<string, ProductMediaConfig> = {
   "smart-pos": {
     heroImage: "/assets/products/smart-pos/smart-pos-dashboard-3x2.jpg",
     architectureImage: "/assets/products/smart-pos/architecture.jpg",
-    version: "v3.5 Retail",
+    version: "Retail",
     releaseBadge: "Sub-Second Counter Billing",
     tagline: "Fast Barcode Checkout, Offline Resilience & Real-Time Multi-Outlet Stock Sync",
     telemetry: [
@@ -352,7 +352,7 @@ export const productMediaRegistry: Record<string, ProductMediaConfig> = {
   "odms": {
     heroImage: "/assets/products/odms/odms-dashboard-3x2.jpg",
     architectureImage: "/assets/products/odms/architecture.jpg",
-    version: "v2.9 Distribution",
+    version: "Distribution",
     releaseBadge: "Primary & Secondary Channel Sync",
     tagline: "Distributor Self-Service Ordering, Credit Guardrails & Live Depot Dispatch",
     telemetry: [
@@ -371,7 +371,7 @@ export const productMediaRegistry: Record<string, ProductMediaConfig> = {
   "consumer-survey": {
     heroImage: "/assets/products/consumer-survey/consumer-survey-dashboard-3x2.jpg",
     architectureImage: "/assets/products/consumer-survey/architecture.jpg",
-    version: "v2.1 Insights",
+    version: "Insights",
     releaseBadge: "Omnichannel Field Research",
     tagline: "Offline Mobile Surveys, SMS/Voice Outreach & Real-Time NPS/CSAT Dashboards",
     telemetry: [
@@ -390,7 +390,7 @@ export const productMediaRegistry: Record<string, ProductMediaConfig> = {
   "ecommerce": {
     heroImage: "/assets/products/ecommerce/ecommerce-dashboard-3x2.jpg",
     architectureImage: "/assets/products/ecommerce/storefront-warehouse-sync-equipment-c6c8e541.jpg",
-    version: "v3.8 Headless",
+    version: "Headless",
     releaseBadge: "Next.js Storefront & Omnichannel",
     tagline: "Sub-Second Storefronts, 1-Page Checkout & Real-Time Warehouse Inventory Lock",
     telemetry: [
@@ -409,7 +409,7 @@ export const productMediaRegistry: Record<string, ProductMediaConfig> = {
   "hotel-booking": {
     heroImage: "/assets/products/hotel-booking/hotel-booking-dashboard-3x2.jpg",
     architectureImage: "/assets/products/hotel-booking/sleek-monitor-displaying-hotel-c-c2559001.jpg",
-    version: "v2.7 Hospitality",
+    version: "Hospitality",
     releaseBadge: "Direct Booking & Cloud PMS",
     tagline: "Commission-Free Room Reservations, Front-Desk Folios & Automated Night Audit",
     telemetry: [
@@ -428,7 +428,7 @@ export const productMediaRegistry: Record<string, ProductMediaConfig> = {
   "interconnect-billing": {
     heroImage: "/assets/products/interconnect-billing/monitors-displaying-network-traf-f6ac788e.jpg",
     architectureImage: "/assets/products/interconnect-billing/workstation-displaying-carrier-s-10650dbd.jpg",
-    version: "v4.0 Carrier",
+    version: "Carrier",
     releaseBadge: "High-Throughput CDR Mediation",
     tagline: "50M+ Daily CDR Mediation, Dynamic Prefix Rating & Automated Carrier Settlement",
     telemetry: [
@@ -447,7 +447,7 @@ export const productMediaRegistry: Record<string, ProductMediaConfig> = {
   "bulk-sms-meeting": {
     heroImage: "/assets/products/bulk-sms-meeting/bulk-sms-dashboard-3x2.jpg",
     architectureImage: "/assets/products/bulk-sms-meeting/hardware-software-composition-on-f8fcef18.jpg",
-    version: "v2.4 Comms",
+    version: "Comms",
     releaseBadge: "SMPP OTP Gateway & WebRTC",
     tagline: "500k/min Transactional SMS Delivery Paired With Encrypted Browser Video Rooms",
     telemetry: [
@@ -466,7 +466,7 @@ export const productMediaRegistry: Record<string, ProductMediaConfig> = {
   "call-center-software": {
     heroImage: "/assets/products/call-center-software/monitor-displaying-agent-workspace-16f81463.jpg",
     architectureImage: "/assets/products/call-center-software/modern-contact-center-floor-inte-60db9082.jpg",
-    version: "v3.2 EzyComm",
+    version: "EzyComm",
     releaseBadge: "Omnichannel ACD, IVR & Voice Blast",
     tagline: "Smart Call Routing, WebRTC Browser Softphone & Automated Outbound Campaigns",
     telemetry: [
@@ -485,7 +485,7 @@ export const productMediaRegistry: Record<string, ProductMediaConfig> = {
   "transformer-monitoring": {
     heroImage: "/assets/products/transformer-monitoring/workstation-monitor-displays-sca-a836f2f5.jpg",
     architectureImage: "/assets/products/transformer-monitoring/architecture.jpg",
-    version: "v2.2 Edge IoT",
+    version: "Edge IoT",
     releaseBadge: "24/7 Substation & Thermal Telemetry",
     tagline: "Real-Time Oil Temperature, Load Balancing & Instant Fault Alerts Across Substations",
     telemetry: [

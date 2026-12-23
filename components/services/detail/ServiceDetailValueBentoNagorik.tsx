@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useState, useRef, useEffect } from "react";
 import Image from "next/image";
 import { Sparkles, ShieldCheck, Code2, Users, Clock, RotateCw, ArrowUpRight } from "lucide-react";
 import { motion } from "motion/react";
@@ -34,13 +34,57 @@ function FlipBentoCard({
   backSub,
 }: FlipBentoCardProps) {
   const [isFlipped, setIsFlipped] = useState(false);
+  const cardRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    const el = cardRef.current;
+    if (!el || typeof window === "undefined") return;
+
+    const mq = window.matchMedia("(max-width: 1023px), (hover: none)");
+    let observer: IntersectionObserver | null = null;
+
+    const setup = () => {
+      observer?.disconnect();
+      observer = null;
+      if (!mq.matches) {
+        setIsFlipped(false);
+        return;
+      }
+
+      observer = new IntersectionObserver(
+        (entries) => {
+          const entry = entries[0];
+          if (!entry) return;
+          setIsFlipped(entry.isIntersecting);
+        },
+        {
+          root: null,
+          rootMargin: "-30% 0px -30% 0px",
+          threshold: 0.25,
+        }
+      );
+      observer.observe(el);
+    };
+
+    setup();
+    mq.addEventListener("change", setup);
+    return () => {
+      observer?.disconnect();
+      mq.removeEventListener("change", setup);
+    };
+  }, []);
 
   return (
     <div
+      ref={cardRef}
       className="group relative min-h-[320px] sm:min-h-[340px] [perspective:1000px] cursor-pointer select-none"
       onClick={() => setIsFlipped((prev) => !prev)}
-      onMouseEnter={() => setIsFlipped(true)}
-      onMouseLeave={() => setIsFlipped(false)}
+      onPointerEnter={(e) => {
+        if (e.pointerType === "mouse") setIsFlipped(true);
+      }}
+      onPointerLeave={(e) => {
+        if (e.pointerType === "mouse") setIsFlipped(false);
+      }}
     >
       <div
         className={cn(
@@ -60,10 +104,6 @@ function FlipBentoCard({
             <div className={cn("size-11 rounded-2xl flex items-center justify-center font-bold shadow-xs", iconBg)}>
               {icon}
             </div>
-            <span className="inline-flex items-center gap-1 rounded-full bg-white/70 px-2.5 py-1 text-[10px] font-semibold text-slate-500 shadow-2xs backdrop-blur-xs border border-white/50">
-              <RotateCw size={10} className="text-slate-600" />
-              Hover to Flip
-            </span>
           </div>
 
           <div>

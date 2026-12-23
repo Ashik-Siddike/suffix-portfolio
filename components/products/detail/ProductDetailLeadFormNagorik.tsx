@@ -171,10 +171,7 @@ export default function ProductDetailLeadFormNagorik({
                   <span className="text-sm font-extrabold text-[#0f172a]">
                     Suffix IT Solutions Desk
                   </span>
-                  <span className="inline-flex items-center gap-1 rounded-full bg-emerald-50 px-2 py-0.5 text-[10px] font-bold text-emerald-700 border border-emerald-200/60">
-                    <span className="size-1.5 rounded-full bg-emerald-500 animate-pulse" />
-                    Senior Led
-                  </span>
+
                 </div>
                 <div className="mt-0.5 text-xs text-[#0072bc] font-semibold">
                   info@suffixit.com • Global HQ
@@ -241,7 +238,7 @@ export default function ProductDetailLeadFormNagorik({
                       required
                       value={formData.name}
                       onChange={(e) => setFormData({ ...formData, name: e.target.value })}
-                      placeholder="e.g. Alex Morgan"
+                      placeholder="Your Full Name"
                       className="w-full rounded-xl border border-slate-200/90 bg-[#f8fbff] px-4 py-2.5 text-xs text-slate-900 placeholder:text-slate-400 focus:bg-white focus:border-[#0072bc] focus:ring-4 focus:ring-sky-100 focus:outline-none transition-all"
                     />
                   </div>
@@ -288,7 +285,7 @@ export default function ProductDetailLeadFormNagorik({
                         required
                         value={formData.phone}
                         onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
-                        placeholder="+1 (555) 234-5678"
+                        placeholder="+880 1XXX-XXXXXX"
                         className="w-full rounded-xl border border-slate-200/90 bg-[#f8fbff] px-4 py-2.5 text-xs text-slate-900 placeholder:text-slate-400 focus:bg-white focus:border-[#0072bc] focus:ring-4 focus:ring-sky-100 focus:outline-none transition-all"
                       />
                     </div>

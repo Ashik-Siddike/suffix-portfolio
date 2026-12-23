@@ -21,13 +21,13 @@ export default function ServiceDetailRelatedNagorik({
           whileInView={{ opacity: 1, x: 0 }}
           viewport={{ once: true, amount: 0.15 }}
           transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
-          className="trans-related-header mb-14 flex flex-wrap items-end justify-between gap-6"
+          className="trans-related-header mb-8 sm:mb-12 flex flex-col lg:flex-row items-center lg:items-end justify-between gap-5 text-center lg:text-left"
         >
           <div>
-            <h2 className="text-3xl sm:text-4xl font-black text-[#0f172a] tracking-tight">
+            <h2 className="text-2xl sm:text-4xl font-black text-[#0f172a] tracking-tight">
               Expertise That Connects
             </h2>
-            <p className="mt-2 text-sm sm:text-base text-[#475569] max-w-xl">
+            <p className="mt-2 text-sm sm:text-base text-[#475569] max-w-xl mx-auto lg:mx-0">
               Cross-disciplinary software, mobile, and cloud practices that integrate with your digital ecosystem.
             </p>
           </div>

@@ -78,22 +78,22 @@ export interface ProductProfile {
 
 const erpProfile: ProductProfile = {
   seo: {
-    title: "Rupantar ERP Software in Bangladesh | statutory compliance, Accounting & Multi-Warehouse ERP — Suffix IT",
+    title: "Rupantar ERP Software | statutory compliance, Accounting & Multi-Warehouse ERP — Suffix IT",
     description:
-      "Rupantar ERP by Suffix IT Limited is an ISO-certified cloud and on-premise ERP software built for Bangladesh and global enterprises—unifying double-entry accounting, statutory compliance, procurement, manufacturing BOM, and multi-warehouse inventory.",
+      "Rupantar ERP by Suffix IT Limited is an ISO-certified cloud and on-premise ERP software built for global enterprises—unifying double-entry accounting, statutory compliance, procurement, manufacturing BOM, and multi-warehouse inventory.",
     keywords: [
-      "ERP software in Bangladesh",
-      "best ERP software company in Bangladesh",
-      "cloud ERP software Bangladesh",
+      "ERP software for enterprises",
+      "best ERP software company for enterprises",
+      "cloud ERP software",
       "Rupantar ERP",
       "Suffix IT ERP",
       "statutory compliant ERP software",
-      "statutory audit ERP software Bangladesh",
-      "manufacturing ERP software Dhaka",
-      "RMG garments ERP Bangladesh",
+      "statutory audit ERP software",
+      "manufacturing ERP software",
+      "RMG garments ERP",
       "accounting and inventory ERP software",
-      "multi-warehouse ERP Bangladesh",
-      "enterprise resource planning Dhaka",
+      "multi-warehouse ERP",
+      "enterprise resource planning",
     ],
     applicationCategory: "BusinessApplication",
     operatingSystem: "Web, Cloud SaaS, On-Premise Linux/Windows Server",
@@ -233,56 +233,56 @@ const erpProfile: ProductProfile = {
   },
   whyChoose: [
     { title: "Real-Time Double-Entry GL", desc: "Every stock receipt, dispatch, invoice, and bank payment posts balanced double-entry journals immediately—cutting month-end closing from weeks to hours.", tag: "Zero Reconciliation Lag", backTag: "Core Accounting", backTitle: "Automated Ledger Posting", backSub: "Eliminates manual spreadsheet consolidation across branches, factories, and sister concerns.", statusTag: "" },
-    { title: "Built for Statutory Compliance & Local Realities", desc: "Engineered in Dhaka with native statutory tax workflows, TDS/VDS rules, and commercial LC landed costing out of the box.", tag: "Statutory Compliant", backTag: "Bangladesh & Global Tax", backTitle: "Statutory Compliance Built-In", backSub: "Configurable tax and compliance rules adapt cleanly to Bangladesh statutory updates and international GST.", statusTag: "" },
+    { title: "Built for Statutory Compliance & Local Realities", desc: "engineered with native statutory tax workflows, TDS/VDS rules, and commercial LC landed costing out of the box.", tag: "Statutory Compliant", backTag: "Enterprise & Global Tax", backTitle: "Statutory Compliance Built-In", backSub: "Configurable tax and compliance rules adapt cleanly to regional statutory updates and international GST.", statusTag: "" },
     { title: "Leakage-Free 3-Way PO Matching", desc: "System-enforced matching between Purchase Order, Goods Receipt Note (GRN), and Vendor Invoice blocks over-billing and unauthorized spend.", tag: "3-Way PO Matching", backTag: "Spend Control", backTitle: "Zero Duplicate Vendor Bills", backSub: "Multi-tier requisition approvals and budget caps stop procurement leakage before payment.", statusTag: "" },
     { title: "Multi-Company & Multi-Branch Scale", desc: "Run unlimited legal entities, manufacturing plants, depots, and retail outlets from one centralized ERP with role-based data isolation.", tag: "Consolidated Group View", backTag: "Enterprise Architecture", backTitle: "Cross-Entity Governance", backSub: "Automated inter-company transactions and instant group-level financial statements.", statusTag: "" },
     { title: "Native Rupantar Suite & REST APIs", desc: "Connect seamlessly with Rupantar HCM & Payroll, Field Force (FFMS), Smart POS, ODMS, e-commerce storefronts, and commercial banking portals.", tag: "Open REST APIs", backTag: "Connected Stack", backTitle: "Zero Data Silos", backSub: "Real-time API and webhook pipelines keep sales, HR, warehouse, and finance aligned.", statusTag: "" },
-    { title: "Cloud SaaS or Private On-Premise", desc: "Host on Suffix IT's ISO 27001-certified cloud or deploy inside your own corporate data center with full database ownership and AES-256 encryption.", tag: "ISO 27001 Certified", backTag: "Deployment Sovereignty", backTitle: "Cloud or On-Premise Server", backSub: "Automated encrypted backups, granular RBAC, and on-site Dhaka/Chattogram engineering support.", statusTag: "" },
+    { title: "Cloud SaaS or Private On-Premise", desc: "Host on Suffix IT's ISO 27001-certified cloud or deploy inside your own corporate data center with full database ownership and AES-256 encryption.", tag: "ISO 27001 Certified", backTag: "Deployment Sovereignty", backTitle: "Cloud or On-Premise Server", backSub: "Automated encrypted backups, granular RBAC, and on-site /Chattogram engineering support.", statusTag: "" },
   ],
   steps: [
-    { step: "01", title: "Discovery, Chart of Accounts & Process Blueprint", desc: "Our Dhaka-based ERP consultants map your group structure, Chart of Accounts, Compliance rules, warehouse workflows, and approval matrix in Week 1–2." },
+    { step: "01", title: "Discovery, Chart of Accounts & Process Blueprint", desc: "Our dedicated ERP consultants map your group structure, Chart of Accounts, Compliance rules, warehouse workflows, and approval matrix in Week 1–2." },
     { step: "02", title: "Clean Master Data & Opening Balance Migration", desc: "We validate and import your opening trial balances, customer/vendor ledgers, multi-warehouse SKU catalog, and active BOMs from Excel or legacy systems." },
     { step: "03", title: "Parallel UAT & Role-Based Department Training", desc: "Finance, procurement, store, and commercial operators verify live workflows in a parallel run with hands-on training and Bangla/English SOP guides." },
     { step: "04", title: "Zero-Downtime Go-Live & 24/7 Local SLA Support", desc: "Cutover smoothly with on-ground implementation engineers and ISO 20000-1 backed ongoing support, tax-rule updates, and feature scaling." },
   ],
   faqs: [
-    { q: "What is Rupantar ERP and which industries in Bangladesh use it?", a: "Rupantar ERP is an enterprise resource planning platform built by Suffix IT Limited for manufacturing plants, RMG and textile groups, FMCG distributors, trading conglomerates, and multi-branch service enterprises. It unifies double-entry finance, statutory compliance, procurement, inventory, sales, and production costing in one system." },
-    { q: "Does Rupantar ERP support Bangladesh statutory compliance and TDS/VDS compliance?", a: "Yes. Rupantar ERP includes built-in statutory compliance automation supporting compliant tax invoices, purchase/sales registers, statutory return summaries, and configurable TDS/VDS withholding ledgers—keeping your accounts continuously audit-ready." },
+    { q: "What is Rupantar ERP and which industries for enterprises use it?", a: "Rupantar ERP is an enterprise resource planning platform built by Suffix IT Limited for manufacturing plants, RMG and textile groups, FMCG distributors, trading conglomerates, and multi-branch service enterprises. It unifies double-entry finance, statutory compliance, procurement, inventory, sales, and production costing in one system." },
+    { q: "Does Rupantar ERP support statutory compliance and TDS/VDS compliance?", a: "Yes. Rupantar ERP includes built-in statutory compliance automation supporting compliant tax invoices, purchase/sales registers, statutory return summaries, and configurable TDS/VDS withholding ledgers—keeping your accounts continuously audit-ready." },
     { q: "Can we migrate our opening balances, customer ledgers, and stock from Tally, Excel, or legacy ERP?", a: "Yes. Our implementation team cleans, maps, and imports your Chart of Accounts, opening trial balances, vendor and customer sub-ledgers, SKU lists, and warehouse stock quantities from Tally, Excel, or legacy databases with full reconciliation sign-off." },
     { q: "How long does Rupantar ERP implementation typically take?", a: "Core finance, procurement, sales, and multi-warehouse inventory modules typically go live within 4 to 8 weeks depending on branch count and data readiness. Multi-factory groups with custom BOM, LC, and HCM/FFMS integrations generally roll out in structured 8 to 14 week phases." },
     { q: "Is Rupantar ERP available on both Cloud and On-Premise servers?", a: "Yes. You can deploy Rupantar ERP as a managed Cloud SaaS subscription with zero server overhead, or as an On-Premise enterprise installation inside your own corporate data center with full data sovereignty and AES-256 encryption." },
     { q: "Does Rupantar ERP integrate with HR & Payroll, Field Force (FFMS), and Smart POS?", a: "Yes. Rupantar ERP natively connects with Rupantar HCM & Payroll for automated salary journal posting, Field Force Management (FFMS) and ODMS for secondary/distributor orders, and Smart POS for live retail counter stock and revenue sync—plus open REST APIs for third-party systems." },
-    { q: "How is Rupantar ERP priced and supported after go-live?", a: "Pricing is tailored transparently based on your selected modules, number of legal entities/branches, and cloud vs. on-premise licensing—with zero hidden per-transaction fees. Every rollout is backed by Suffix IT's ISO 9001, ISO 27001, and ISO 20000-1 certified Dhaka support and engineering team." },
+    { q: "How is Rupantar ERP priced and supported after go-live?", a: "Pricing is tailored transparently based on your selected modules, number of legal entities/branches, and cloud vs. on-premise licensing—with zero hidden per-transaction fees. Every rollout is backed by Suffix IT's ISO 9001, ISO 27001, and ISO 20000-1 certified support and engineering team." },
   ],
-  teamTags: ["ISO 9001 & 27001", "Dhaka On-Site + Global SLA"],
+  teamTags: ["ISO 9001 & 27001", "On-Site + Global SLA"],
   showVideoTeaser: false,
   showPortfolio: true,
 };
 
 const hcmProfile: ProductProfile = {
   seo: {
-    title: "Rupantar HCM & Payroll Software in Bangladesh | Biometric, Statutory Tax & HR — Suffix IT",
+    title: "Rupantar HCM & Payroll Software | Biometric, Statutory Tax & HR — Suffix IT",
     description:
       "Rupantar HCM & Payroll by Suffix IT Limited automates employee records, biometric attendance, leave & shift rosters, statutory tax, Provident Fund, and 1-click bank/MFS salary disbursement for corporate and RMG teams.",
     keywords: [
-      "HR and payroll software in Bangladesh",
-      "best HR software in Bangladesh",
-      "HCM software Bangladesh",
+      "HR and payroll software for enterprises",
+      "best HR software for enterprises",
+      "HCM software",
       "Rupantar HCM",
-      "payroll management system Dhaka",
+      "payroll management system",
       "biometric attendance software",
-      "RMG compliance payroll software Bangladesh",
+      "RMG compliance payroll software",
       "statutory payroll tax payroll software BD",
       "bank advice salary disbursement software",
       "provident fund and payroll software",
-      "cloud and on-premise HR software Bangladesh",
-      "Employee Self-Service ESS app Bangladesh",
+      "cloud and on-premise HR software",
+      "Employee Self-Service ESS app",
     ],
     applicationCategory: "BusinessApplication",
     operatingSystem: "Web, iOS, Android, Cloud SaaS & On-Premise Server",
   },
   aboutText:
-    "Rupantar HCM & Payroll is an integrated Human Capital Management and payroll platform engineered by Suffix IT Limited. Designed for corporate offices, multi-branch enterprises, and RMG/manufacturing factories, it centralizes employee profiles, biometric attendance, leave and holiday calendars, Bangladesh Labour Law overtime, statutory payroll tax, Provident Fund, and 1-click commercial bank or MFS disbursement.",
+    "Rupantar HCM & Payroll is an integrated Human Capital Management and payroll platform engineered by Suffix IT Limited. Designed for corporate offices, multi-branch enterprises, and RMG/manufacturing factories, it centralizes employee profiles, biometric attendance, leave and holiday calendars, statutory labour law overtime, statutory payroll tax, Provident Fund, and 1-click commercial bank or MFS disbursement.",
   previewSummary:
     "See how Rupantar HCM syncs live biometric punches, processes rotating shift rosters and statutory tax slabs, and generates commercial bank advice and digital payslips in seconds.",
   pillarsSubtitle:
@@ -295,7 +295,7 @@ const hcmProfile: ProductProfile = {
     },
     {
       title: "Zero-Error Payroll, statutory tax & Statutory Compliance",
-      desc: "Compute salaries for 10,000+ employees in seconds with configurable grade structures, Bangladesh Labour Law overtime, dynamic Statutory fiscal tax slabs, Section 108 annual statements, and integrated Provident Fund & Gratuity.",
+      desc: "Compute salaries for 10,000+ employees in seconds with configurable grade structures, statutory labour law overtime, dynamic Statutory fiscal tax slabs, Section 108 annual statements, and integrated Provident Fund & Gratuity.",
       highlight: "Statutory & BLL Audit Ready",
     },
     {
@@ -385,7 +385,7 @@ const hcmProfile: ProductProfile = {
     tab1Label: "HR, Attendance & People Ops",
     tab1Items: [
       { title: "Real-Time Biometric Attendance Sync", desc: "Real-time TCP/IP attendance ingestion across head offices, branches, and factory gates alongside GPS mobile check-ins for field staff." },
-      { title: "Rotating Shift Rosters & Overtime Rules", desc: "Configure multi-shift schedules, night-shift allowances, weekend swaps, and Bangladesh Labour Law compliant overtime multipliers." },
+      { title: "Rotating Shift Rosters & Overtime Rules", desc: "Configure multi-shift schedules, night-shift allowances, weekend swaps, and statutory labour law compliant overtime multipliers." },
       { title: "Leave, Holidays & Approval Routing", desc: "Automate earned/casual/sick/maternity leave accruals, branch holiday calendars, and multi-tier manager approval chains." },
       { title: "Employee Self-Service (ESS) Web & Mobile", desc: "Let employees view daily punches, apply for leave or short-leave, check PF balances, and download encrypted digital payslips." },
       { title: "Complete Employee Lifecycle & Service Books", desc: "Maintain audit-ready records of onboarding, confirmation, increments, promotions, transfers, disciplinary logs, and final settlements." },
@@ -404,22 +404,22 @@ const hcmProfile: ProductProfile = {
     { title: "Corporate UX + Factory Compliance", desc: "Combines modern, easy-to-use Employee Self-Service portals for corporate teams with rigorous shift, overtime, and BLL compliance for RMG factories.", tag: "Corporate & RMG Ready", backTag: "Dual-Strength HCM", backTitle: "One Platform, Every Workforce", backSub: "Handles white-collar offices, field teams, and 5,000+ shift workers on one instance.", statusTag: "BLL Audit Ready" },
     { title: "Direct Biometric & Hardware Ingestion", desc: "Real-time TCP/IP sync eliminates delayed USB pulls and broken Excel uploads across head office and remote factory gates.", tag: "Live Timeclock Sync", backTag: "Hardware Hub", backTitle: "Zero-Proxy Attendance", backSub: "Native support for standard TCP/IP biometric, RFID, Face ID, and GPS check-ins.", statusTag: "< 50ms Sync" },
     { title: "Zero-Error Batch Payroll Engine", desc: "Computes gross-to-net salaries, pro-rata joinings, overtime, loans, and attendance deductions for 10,000+ staff in seconds.", tag: "Zero Formula Errors", backTag: "Payroll Engine", backTitle: "Sub-Second Computation", backSub: "Supports dry-run previews, variance checks, pay-run locking, and one-click recalculations.", statusTag: "99.99% Accuracy" },
-    { title: "Dynamic Statutory Tax & PF Integration", desc: "Stay aligned with annual Bangladesh Statutory tax slabs, investment rebates, Section 108 statements, Provident Fund, and gratuity rules.", tag: "Statutory TDS Automated", backTag: "Statutory Engine", backTitle: "Audit-Proof Tax & PF", backSub: "Generates individual employee tax certificates and statutory audit registers automatically.", statusTag: "100% Compliant" },
+    { title: "Dynamic Statutory Tax & PF Integration", desc: "Stay aligned with annual local statutory tax slabs, investment rebates, Section 108 statements, Provident Fund, and gratuity rules.", tag: "Statutory TDS Automated", backTag: "Statutory Engine", backTitle: "Audit-Proof Tax & PF", backSub: "Generates individual employee tax certificates and statutory audit registers automatically.", statusTag: "100% Compliant" },
     { title: "1-Click Bank & MFS Disbursement", desc: "Export pre-validated electronic advice letters for major commercial banks alongside bKash, Nagad, and Rocket bulk disbursement files.", tag: "Bank & MFS Ready", backTag: "Treasury Export", backTitle: "80% Faster Disbursement", backSub: "Cuts manual banking spreadsheet preparation from days down to a single verified export.", statusTag: "1-Click Export" },
     { title: "ISO 27001 Security & ERP Native Sync", desc: "Salary structures, NIDs, and bank accounts stay protected by AES-256 encryption, granular RBAC, and native Rupantar ERP GL posting.", tag: "ISO 27001 Certified", backTag: "Data Governance", backTitle: "Cloud or On-Premise Control", backSub: "Deploy on managed cloud or private corporate servers with immutable payroll audit trails.", statusTag: "AES-256 Encrypted" },
   ],
   steps: [
-    { step: "01", title: "HR Policy, Grade & Compliance Blueprint", desc: "Our Dhaka HR tech consultants configure your pay grades, shift schedules, leave/holiday rules, Statutory tax slabs, and approval hierarchy." },
+    { step: "01", title: "HR Policy, Grade & Compliance Blueprint", desc: "Our HR tech consultants configure your pay grades, shift schedules, leave/holiday rules, Statutory tax slabs, and approval hierarchy." },
     { step: "02", title: "Employee Migration & Biometric Sync", desc: "Clean import of employee profiles, opening leave & PF balances from Excel, and live TCP/IP linking of biometric attendance devices." },
     { step: "03", title: "Parallel Payroll Reconciliation", desc: "Run a shadow pay cycle alongside your current payroll sheet to verify 100% taka-for-taka mathematical parity across every employee." },
-    { step: "04", title: "Go-Live, ESS Launch & 24/7 Local SLA", desc: "Roll out Employee Self-Service web/mobile access, 1-click bank advice exports, and ongoing ISO 20000-1 certified Dhaka support." },
+    { step: "04", title: "Go-Live, ESS Launch & 24/7 Local SLA", desc: "Roll out Employee Self-Service web/mobile access, 1-click bank advice exports, and ongoing ISO 20000-1 certified support." },
   ],
   faqs: [
     { q: "What makes Rupantar HCM & Payroll different from other HR software?", a: "Unlike tools built only for small offices or rigid legacy factory tools, Rupantar HCM & Payroll by Suffix IT combines an intuitive Employee Self-Service (ESS) experience with enterprise RMG/manufacturing shift compliance, native biometric attendance sync, statutory tax automation, integrated Provident Fund, and direct double-entry Rupantar ERP General Ledger posting." },
     { q: "Does Rupantar HCM work with our existing biometric attendance machines?", a: "Yes. Rupantar HCM connects directly via TCP/IP push/API with standard enterprise biometric, RFID, and face-recognition terminals across multiple branches and factory gates—plus offers GPS geo-fenced mobile attendance for field staff." },
-    { q: "Does it support Bangladesh Labour Law (BLL) overtime, rotating shifts, and RMG buyer audits?", a: "Yes. You can configure unlimited rotating shifts, grace periods, night allowances, maternity leave tracking, service books, and BLL-compliant overtime formulas with immutable, audit-ready attendance and wage registers for social and buyer compliance audits." },
-    { q: "How does Rupantar HCM handle Bangladesh Statutory income tax (TDS) and Provident Fund?", a: "The tax engine updates cleanly with each fiscal year's Statutory slabs, minimum tax thresholds, and investment rebates to auto-deduct monthly TDS and generate annual Section 108 return statements and tax certificates. Provident Fund matching, PF loans, and gratuity schedules run natively in the same database." },
-    { q: "Can we export salary bank advice for Bangladeshi banks and MFS like bKash or Nagad?", a: "Yes. With one click, Finance can generate standardized electronic bank advice files for major commercial banks (EBL, BRAC Bank, Prime Bank, City Bank, Dutch-Bangla Bank, and more) as well as bulk disbursement sheets for bKash, Nagad, and Rocket." },
+    { q: "Does it support statutory labour law (BLL) overtime, rotating shifts, and RMG buyer audits?", a: "Yes. You can configure unlimited rotating shifts, grace periods, night allowances, maternity leave tracking, service books, and BLL-compliant overtime formulas with immutable, audit-ready attendance and wage registers for social and buyer compliance audits." },
+    { q: "How does Rupantar HCM handle regional statutory income tax (TDS) and Provident Fund?", a: "The tax engine updates cleanly with each fiscal year's Statutory slabs, minimum tax thresholds, and investment rebates to auto-deduct monthly TDS and generate annual Section 108 return statements and tax certificates. Provident Fund matching, PF loans, and gratuity schedules run natively in the same database." },
+    { q: "Can we export salary bank advice for regional banks and MFS like bKash or Nagad?", a: "Yes. With one click, Finance can generate standardized electronic bank advice files for major commercial banks (EBL, BRAC Bank, Prime Bank, City Bank, Dutch-Bangla Bank, and more) as well as bulk disbursement sheets for bKash, Nagad, and Rocket." },
     { q: "How long does implementation take and can we migrate our Excel employee data?", a: "Most organizations go live within 2 to 4 weeks. Our onboarding engineers clean and import your existing Excel employee master lists, salary structures, opening leave balances, and PF ledgers, then verify a parallel payroll run before final cutover." },
     { q: "Is Rupantar HCM available as both Cloud SaaS and On-Premise deployment?", a: "Yes. Choose managed ISO 27001-certified Cloud SaaS for zero server maintenance, or deploy On-Premise inside your corporate data center for complete data sovereignty and local network biometric connectivity." },
   ],
@@ -430,20 +430,20 @@ const hcmProfile: ProductProfile = {
 
 const fieldForceProfile: ProductProfile = {
   seo: {
-    title: "Field Force Management Software (FFMS) in Bangladesh | GPS Tracking & Offline SFA — Suffix IT",
+    title: "Field Force Management Software (FFMS) | GPS Tracking & Offline SFA — Suffix IT",
     description:
-      "Suffix IT Field Force Management (FFMS) & SFA app helps FMCG, pharma, and enterprise teams in Bangladesh track field employees with anti-spoofing GPS, geofenced attendance, offline order booking, beat planning, and live ERP sync.",
+      "Suffix IT Field Force Management (FFMS) & SFA app helps FMCG, pharma, and enterprise teams for enterprises track field employees with anti-spoofing GPS, geofenced attendance, offline order booking, beat planning, and live ERP sync.",
     keywords: [
-      "field force management software Bangladesh",
-      "FFMS software Dhaka",
-      "sales force automation SFA software Bangladesh",
-      "SR GPS tracking app Bangladesh",
+      "field force management software",
+      "FFMS software",
+      "sales force automation SFA software",
+      "SR GPS tracking app",
       "FMCG secondary sales order app BD",
-      "pharma MPO field force DCR software Bangladesh",
-      "offline mobile order booking app Bangladesh",
+      "pharma MPO field force DCR software",
+      "offline mobile order booking app",
       "geofenced field employee attendance app",
       "Suffix IT FFMS",
-      "distribution sales tracking software Dhaka",
+      "distribution sales tracking software",
     ],
     applicationCategory: "BusinessApplication",
     operatingSystem: "Android, iOS, Web Dashboard (Cloud SaaS & On-Premise)",
@@ -453,7 +453,7 @@ const fieldForceProfile: ProductProfile = {
   previewSummary:
     "See how Suffix IT FFMS verifies geo-fenced outlet check-ins, books secondary sales orders completely offline in low-signal areas, and streams live territory KPIs straight to sales directors.",
   pillarsSubtitle:
-    "Eliminate fake check-ins, WhatsApp order delays, and blind field territories with an offline-first FFMS and Sales Force Automation app engineered for Bangladesh's real network conditions.",
+    "Eliminate fake check-ins, WhatsApp order delays, and blind field territories with an offline-first FFMS and Sales Force Automation app engineered for enterprise's real network conditions.",
   pillars: [
     {
       title: "Anti-Spoofing Geo-Fenced Attendance & Live GPS Routes",
@@ -579,10 +579,10 @@ const fieldForceProfile: ProductProfile = {
     { step: "01", title: "Territory, Beat & Outlet Geo-Mapping", desc: "Import your distributors, retail outlets or doctor lists, territory hierarchy, and weekly beat plans with GPS coordinates." },
     { step: "02", title: "Catalog, Trade Schemes & ERP Bridge", desc: "Configure SKU pricing, slab promotions, dealer credit limits, TA/DA rules, and native Rupantar ERP / ODMS or third-party API sync." },
     { step: "03", title: "Field Team Mobile Onboarding", desc: "Roll out the lightweight Android/iOS app to SRs, MPOs, or field technicians with quick Bangla/English training guides." },
-    { step: "04", title: "Go-Live, Live Map & 24/7 Dhaka SLA", desc: "Monitor real-time field attendance, offline-synced orders, collections, and KPI leaderboards backed by ISO 20000-1 support." },
+    { step: "04", title: "Go-Live, Live Map & 24/7 SLA", desc: "Monitor real-time field attendance, offline-synced orders, collections, and KPI leaderboards backed by ISO 20000-1 support." },
   ],
   faqs: [
-    { q: "What is Suffix IT Field Force Management (FFMS) and who uses it in Bangladesh?", a: "Suffix IT Field Force Management (FFMS) is a centralized mobile and web SFA platform used by FMCG brands, pharmaceutical companies, telecom distributors, building-material manufacturers, and field service teams across Bangladesh to track GPS attendance, beat visits, offline sales orders, collections, and staff productivity." },
+    { q: "What is Suffix IT Field Force Management (FFMS) and who uses it?", a: "Suffix IT Field Force Management (FFMS) is a centralized mobile and web SFA platform used by FMCG brands, pharmaceutical companies, telecom distributors, building-material manufacturers, and field service teams across enterprise operations to track GPS attendance, beat visits, offline sales orders, collections, and staff productivity." },
     { q: "Does the FFMS mobile app work offline in rural upazilas or low-network markets?", a: "Yes. Our offline-first SQLite architecture lets field reps capture secondary orders, outlet check-ins, survey forms, and merchandising photos with zero internet signal. Everything queues safely on the phone and syncs automatically without duplicates once connectivity returns." },
     { q: "How does Suffix IT FFMS prevent fake GPS or remote check-ins?", a: "The mobile app detects and blocks mock-location/fake-GPS apps, enforces a configurable 20 to 50 meter geo-fence radius around each outlet, and requires live in-app camera capture (disabling gallery uploads) for visit verification." },
     { q: "Can it handle both FMCG secondary sales (SRs) and Pharmaceutical field reporting (MPOs)?", a: "Yes. For FMCG teams it supports beat plans, SKU-wise secondary orders, trade schemes, dealer credit caps, and loadsheet sync; for Pharma teams it supports Doctor/Chemist Call Reporting (DCR), sample & gift tracking, and tour-plan deviation alerts." },
@@ -597,18 +597,18 @@ const fieldForceProfile: ProductProfile = {
 
 const ecommerceProfile: ProductProfile = {
   seo: {
-    title: "Enterprise E-Commerce Platform in Bangladesh | Next.js, bKash, Courier & ERP Sync — Suffix IT",
+    title: "Enterprise E-Commerce Platform | Next.js, bKash, Courier & ERP Sync — Suffix IT",
     description:
-      "Suffix E-Commerce Suite by Suffix IT Limited is an omnichannel online store platform in Bangladesh and globally—featuring a sub-0.8s Next.js storefront, SSLCommerz/bKash/Nagad/Stripe payments, COD fraud screening, Pathao/Steadfast/RedX delivery automation, and live POS & ERP inventory sync.",
+      "Suffix E-Commerce Suite by Suffix IT Limited is an omnichannel online store platform worldwide—featuring a sub-0.8s Next.js storefront, SSLCommerz/bKash/Nagad/Stripe payments, COD fraud screening, Pathao/Steadfast/RedX delivery automation, and live POS & ERP inventory sync.",
     keywords: [
-      "enterprise ecommerce platform Bangladesh",
-      "best ecommerce software in Bangladesh",
-      "custom ecommerce website development Dhaka",
+      "enterprise ecommerce platform",
+      "best ecommerce software for enterprises",
+      "custom ecommerce website development",
       "omnichannel ecommerce POS ERP integration BD",
       "SSLCommerz bKash Nagad ecommerce website",
       "Pathao Steadfast RedX courier integrated ecommerce",
-      "COD fraud check ecommerce software Bangladesh",
-      "Next.js headless ecommerce solution Bangladesh",
+      "COD fraud check ecommerce software",
+      "Next.js headless ecommerce solution",
       "multi-vendor and B2B ecommerce platform BD",
       "Suffix E-Commerce Suffix IT",
     ],
@@ -616,7 +616,7 @@ const ecommerceProfile: ProductProfile = {
     operatingSystem: "Web, Mobile PWA (iOS & Android), Cloud SaaS & On-Premise",
   },
   aboutText:
-    "Suffix E-Commerce Suite by Suffix IT Limited is an enterprise online shopping and omnichannel commerce platform engineered in Dhaka, Bangladesh for D2C brands, multi-branch retail chains, B2B wholesalers, and digital marketplaces. Built on a sub-second Next.js architecture, it unifies mobile-first product browsing, SSLCommerz/bKash/Nagad/Stripe digital payments, COD fake-order screening, 1-click Pathao/Steadfast/RedX courier dispatch, and real-time inventory synchronization with Smart POS and Rupantar ERP.",
+    "Suffix E-Commerce Suite by Suffix IT Limited is an enterprise online shopping and omnichannel commerce platform engineered for D2C brands, multi-branch retail chains, B2B wholesalers, and digital marketplaces. Built on a sub-second Next.js architecture, it unifies mobile-first product browsing, SSLCommerz/bKash/Nagad/Stripe digital payments, COD fake-order screening, 1-click Pathao/Steadfast/RedX courier dispatch, and real-time inventory synchronization with Smart POS and Rupantar ERP.",
   previewSummary:
     "See how Suffix E-Commerce loads mobile catalogs in under 0.8s, screens COD fraud risk, accepts bKash/SSLCommerz/card payments, books couriers in one click, and syncs live stock with Smart POS and Rupantar ERP.",
   pillarsSubtitle:
@@ -729,21 +729,21 @@ const ecommerceProfile: ProductProfile = {
   },
   whyChoose: [
     { title: "Sub-0.8s Next.js Speed & SEO", desc: "Outpaces sluggish WooCommerce plugin builds with instant mobile browsing, 95+ Core Web Vitals, and built-in Google Product Schema.", tag: "95+ Core Web Vitals", backTag: "Storefront Speed", backTitle: "Built to Convert Ads", backSub: "Server-side rendering and edge caching keep ad-click bounce rates low even on 4G mobile networks.", statusTag: "< 0.8s Load Time" },
-    { title: "Built-In COD Fraud & Return Control", desc: "Protect shipping margins in Bangladesh's COD-heavy market with phone OTP confirmation and courier delivery-history risk scoring.", tag: "COD Fraud Guard", backTag: "Margin Protection", backTitle: "Stop Fake Orders", backSub: "Flags high-return phone numbers before your warehouse prints a label or pays return courier charges.", statusTag: "-45% Fake Returns" },
+    { title: "Built-In COD Fraud & Return Control", desc: "Protect shipping margins for enterprises's COD-heavy market with phone OTP confirmation and courier delivery-history risk scoring.", tag: "COD Fraud Guard", backTag: "Margin Protection", backTitle: "Stop Fake Orders", backSub: "Flags high-return phone numbers before your warehouse prints a label or pays return courier charges.", statusTag: "-45% Fake Returns" },
     { title: "Zero Overselling Across Store & Web", desc: "Native millisecond stock sync with Smart POS and Rupantor Inventory keeps physical showrooms and online catalogs 100% aligned.", tag: "Omnichannel Sync", backTag: "Unified Stock", backTitle: "Store + Web + ERP", backSub: "Eliminates cancelled orders caused by selling the last item simultaneously online and in-store.", statusTag: "Real-Time Stock" },
     { title: "Native BD Payments & Courier APIs", desc: "Ready out of the box for SSLCommerz, bKash, Nagad, Rocket, Stripe, Pathao, Steadfast, RedX, and Paperfly—without USD plugin penalties.", tag: "Local + Global Rails", backTag: "Zero Middleware", backTitle: "1-Click Dispatch", backSub: "Automates airway bills, live tracking webhooks, and courier COD cash settlement reports.", statusTag: "All BD Couriers" },
     { title: "Eid & Flash-Sale Elastic Scaling", desc: "Auto-scaling cloud architecture and queue-buffered checkout handle thousands of concurrent buyers during peak campaigns without crashing.", tag: "Flash-Sale Ready", backTag: "High Availability", backTitle: "Zero Campaign Crashes", backSub: "Maintains sub-second response times during live TV, influencer, or seasonal discount surges.", statusTag: "99.99% Uptime" },
-    { title: "100% Ownership & Zero Revenue Tax", desc: "Own your custom brand experience, database, and customer list outright—with full support for B2C, B2B wholesale, and multi-vendor models.", tag: "Full Ownership", backTag: "Enterprise Scale", backTitle: "No Per-Sale Fees", backSub: "Backed by ISO 27001 security, TLS 1.3 encryption, PCI-DSS gateway tokenization, and Dhaka SLA support.", statusTag: "ISO 27001 Secured" },
+    { title: "100% Ownership & Zero Revenue Tax", desc: "Own your custom brand experience, database, and customer list outright—with full support for B2C, B2B wholesale, and multi-vendor models.", tag: "Full Ownership", backTag: "Enterprise Scale", backTitle: "No Per-Sale Fees", backSub: "Backed by ISO 27001 security, TLS 1.3 encryption, PCI-DSS gateway tokenization, and local SLA support.", statusTag: "ISO 27001 Secured" },
   ],
   steps: [
     { step: "01", title: "Brand UX, Catalog & SEO Migration", desc: "Design your conversion-focused Next.js storefront, import SKU variants from Excel/WooCommerce/Shopify, and map 301 SEO redirects." },
     { step: "02", title: "Payments, Couriers & POS/ERP Bridge", desc: "Configure SSLCommerz, bKash, Nagad, Stripe, Pathao/Steadfast/RedX APIs, COD fraud rules, and live Rupantar ERP / Smart POS stock sync." },
     { step: "03", title: "Checkout, Load & Tracking QA", desc: "Verify mobile 1-page checkout, thermal courier labels, SMS/WhatsApp order alerts, Meta CAPI/GA4 events, and peak-traffic stress loads." },
-    { step: "04", title: "Go-Live & Omnichannel Growth SLA", desc: "Launch your store with live sales, courier COD reconciliation, and margin dashboards backed by Suffix IT's Dhaka engineering team." },
+    { step: "04", title: "Go-Live & Omnichannel Growth SLA", desc: "Launch your store with live sales, courier COD reconciliation, and margin dashboards backed by Suffix IT's engineering team." },
   ],
   faqs: [
-    { q: "What makes Suffix E-Commerce better than Shopify or WooCommerce for businesses in Bangladesh?", a: "Unlike Shopify (which charges USD fees plus third-party gateway penalties and lacks native local couriers) or plugin-heavy WooCommerce builds (which slow down and break during traffic spikes), Suffix E-Commerce runs on a sub-0.8s Next.js engine with native SSLCommerz, bKash, Nagad, Pathao/Steadfast/RedX APIs, COD fraud screening, and real-time Smart POS & Rupantar ERP inventory sync—with 100% ownership and zero per-order commission." },
-    { q: "Which local and international payment gateways are supported?", a: "Suffix E-Commerce natively integrates SSLCommerz, direct bKash and Nagad merchant APIs, Rocket, Visa/Mastercard/Amex, and Cash on Delivery (COD) for Bangladesh—plus Stripe and PayPal for international multi-currency buyers." },
+    { q: "What makes Suffix E-Commerce better than Shopify or WooCommerce for businesses?", a: "Unlike Shopify (which charges USD fees plus third-party gateway penalties and lacks native local couriers) or plugin-heavy WooCommerce builds (which slow down and break during traffic spikes), Suffix E-Commerce runs on a sub-0.8s Next.js engine with native SSLCommerz, bKash, Nagad, Pathao/Steadfast/RedX APIs, COD fraud screening, and real-time Smart POS & Rupantar ERP inventory sync—with 100% ownership and zero per-order commission." },
+    { q: "Which local and international payment gateways are supported?", a: "Suffix E-Commerce natively integrates SSLCommerz, direct bKash and Nagad merchant APIs, Rocket, Visa/Mastercard/Amex, and Cash on Delivery (COD) for enterprise—plus Stripe and PayPal for international multi-currency buyers." },
     { q: "Does it integrate directly with Pathao, Steadfast, RedX, and other couriers?", a: "Yes. Your fulfillment team can push single or bulk orders to Pathao, Steadfast, RedX, Paperfly, or custom fleet riders in one click, print barcode airway bills, receive automatic delivery-status webhooks, and reconcile courier COD payouts." },
     { q: "How does Suffix E-Commerce reduce fake Cash on Delivery (COD) orders and return losses?", a: "The platform checks incoming phone numbers against historical courier delivery-success ratios, flags repeat cancellers automatically, supports SMS OTP checkout confirmation, and lets you require partial advance delivery fees on high-risk orders." },
     { q: "Can online inventory sync in real time with our physical showrooms, warehouses, and ERP?", a: "Yes. Every online order reserves stock immediately across your Smart POS retail counters, Rupantor Inventory multi-warehouses, and Rupantar ERP General Ledger—or via REST APIs with existing ERPs—eliminating online-vs-offline overselling." },
@@ -757,26 +757,26 @@ const ecommerceProfile: ProductProfile = {
 
 const callCenterProfile: ProductProfile = {
   seo: {
-    title: "Call Center Software in Bangladesh (EzyComm) | Cloud & On-Premise IVR, ACD & Dialer — Suffix IT",
+    title: "Call Center Software for enterprises (EzyComm) | Cloud & On-Premise IVR, ACD & Dialer — Suffix IT",
     description:
-      "EzyComm Call Center & Voice by Suffix IT Limited is an enterprise contact center platform in Bangladesh and globally—supporting 096 IPTSP SIP trunks, Bangla/English IVR, smart ACD, predictive dialers, voice blast, WebRTC browser softphones, CRM screen-pop, and 100% call recording.",
+      "EzyComm Call Center & Voice by Suffix IT Limited is an enterprise contact center platform worldwide—supporting 096 IPTSP SIP trunks, Bangla/English IVR, smart ACD, predictive dialers, voice blast, WebRTC browser softphones, CRM screen-pop, and 100% call recording.",
     keywords: [
-      "call center software in Bangladesh",
-      "cloud contact center solution Dhaka",
+      "call center software for enterprises",
+      "cloud contact center solution",
       "EzyComm call center Suffix IT",
       "096 IPTSP SIP trunk call center software BD",
-      "Bangla IVR and ACD routing software Bangladesh",
+      "Bangla IVR and ACD routing software",
       "outbound predictive dialer and voice blast software BD",
       "WebRTC browser softphone call center",
-      "BPO contact center software Bangladesh BACCO",
+      "BPO contact center software BACCO",
       "CRM screen pop and call recording software",
-      "on-premise Asterisk FreeSWITCH alternative Bangladesh",
+      "on-premise Asterisk FreeSWITCH alternative",
     ],
     applicationCategory: "CommunicationApplication",
     operatingSystem: "Web Browser (WebRTC), Cloud SaaS & On-Premise Linux Server",
   },
   aboutText:
-    "EzyComm Call Center & Voice Solutions by Suffix IT Limited is an enterprise inbound and outbound contact center platform engineered in Dhaka, Bangladesh for banks, e-commerce brands, hospitals, telecom desks, and BPO floors. Built for BTRC-licensed 096XX IPTSP and global SIP trunks, EzyComm unifies Bangla/English multi-level IVR, skills-based ACD routing, predictive outbound dialers, high-volume voice blasts, zero-install WebRTC browser softphones, instant CRM/ERP screen-pops, live supervisor wallboards, and 100% AES-256 call recording.",
+    "EzyComm Call Center & Voice Solutions by Suffix IT Limited is an enterprise inbound and outbound contact center platform engineered for banks, e-commerce brands, hospitals, telecom desks, and BPO floors. Built for BTRC-licensed 096XX IPTSP and global SIP trunks, EzyComm unifies Bangla/English multi-level IVR, skills-based ACD routing, predictive outbound dialers, high-volume voice blasts, zero-install WebRTC browser softphones, instant CRM/ERP screen-pops, live supervisor wallboards, and 100% AES-256 call recording.",
   previewSummary:
     "See how EzyComm routes inbound callers via Bangla/English IVR and ACD, pops live customer orders in the agent's browser softphone, runs outbound dialers and voice blasts, and tracks real-time floor SLAs.",
   pillarsSubtitle:
@@ -889,7 +889,7 @@ const callCenterProfile: ProductProfile = {
   },
   whyChoose: [
     { title: "Native 096XX IPTSP & SIP Ready", desc: "Connects cleanly to BTRC-licensed local IPTSP SIP trunks (Amber IT, BTCL, Summit, Brilliant) and international carriers with low BDIX latency.", tag: "096 SIP Ready", backTag: "Local Telephony", backTitle: "Crystal-Clear HD Voice", backSub: "Hosted on local BDIX cloud or your own on-premise server to eliminate voice jitter and drops.", statusTag: "BDIX Optimized" },
-    { title: "Modern UI vs. Legacy VICIdial", desc: "Combines carrier-grade call concurrency with a clean, modern browser interface so new BPO and support agents train in hours, not weeks.", tag: "Fast Onboarding", backTag: "Agent UX", backTitle: "Zero Asterisk Headaches", backSub: "Fully managed telephony engineering backed by Suffix IT's Dhaka voice specialists.", statusTag: "Browser WebRTC" },
+    { title: "Modern UI vs. Legacy VICIdial", desc: "Combines carrier-grade call concurrency with a clean, modern browser interface so new BPO and support agents train in hours, not weeks.", tag: "Fast Onboarding", backTag: "Agent UX", backTitle: "Zero Asterisk Headaches", backSub: "Fully managed telephony engineering backed by Suffix IT's voice specialists.", statusTag: "Browser WebRTC" },
     { title: "Inbound ACD + Outbound Voice Blast", desc: "Run 24/7 inbound customer care, predictive telesales dialers, COD confirmation calls, and 10k/hr voice blasts on one unified platform.", tag: "All-in-One Voice", backTag: "Dual Engine", backTitle: "Inbound + Outbound", backSub: "Dynamic agent blending shifts staff automatically between inbound queues and outbound lists.", statusTag: "10k+ Calls/Hr" },
     { title: "Instant CRM, ERP & Ticketing Sync", desc: "200ms REST webhooks sync EzyComm natively with Rupantar ERP, Suffix E-Commerce, Zoho, Salesforce, and custom core banking CRMs.", tag: "Open Webhooks", backTag: "Screen-Pop", backTitle: "Lower Handle Time", backSub: "Pushes call logs, dispositions, and recording playback links back into your CRM automatically.", statusTag: "-35% AHT" },
     { title: "Live Wallboards & Whisper Coaching", desc: "Catch SLA dips before callers abandon with real-time floor dashboards, Listen/Whisper/Barge-in controls, and automated break tracking.", tag: "Live SLA Control", backTag: "Floor Supervision", backTitle: "Real-Time QA", backSub: "Export hourly agent productivity, wrap-up time, and first-call resolution reports in one click.", statusTag: "Live Wallboard" },
@@ -899,11 +899,11 @@ const callCenterProfile: ProductProfile = {
     { step: "01", title: "096XX SIP Trunk & Bilingual IVR Design", desc: "Connect your IPTSP/SIP trunks, record crisp Bangla & English IVR prompts, and map department/VIP ACD routing trees." },
     { step: "02", title: "Agent Queues, Scripts & CRM Webhooks", desc: "Configure skill groups, call scripts, disposition codes, and 200ms screen-pop integration with your ERP, CRM, or e-commerce store." },
     { step: "03", title: "Dialer, Voice Blast & QA Calibration", desc: "Stress-test HD audio quality, predictive dialer pacing, AES-256 recording archives, and supervisor Listen/Whisper/Barge permissions." },
-    { step: "04", title: "Floor Go-Live & 24/7 Telephony SLA", desc: "Launch live TV wallboards, onboard agents in hours, and scale seats effortlessly with Dhaka telephony support." },
+    { step: "04", title: "Floor Go-Live & 24/7 Telephony SLA", desc: "Launch live TV wallboards, onboard agents in hours, and scale seats effortlessly with telephony support." },
   ],
   faqs: [
-    { q: "What is EzyComm Call Center & Voice by Suffix IT and who uses it?", a: "EzyComm is a complete inbound and outbound contact center software developed by Suffix IT Limited in Dhaka, Bangladesh. It is used by banks, FinTechs, e-commerce COD verification desks, hospitals, telecom support centers, and BACCO-member BPOs to manage customer voice interactions, IVR/ACD queues, outbound dialing, and QA." },
-    { q: "Does EzyComm work with Bangladesh 096XX IPTSP SIP trunks and international carriers?", a: "Yes. EzyComm integrates natively with BTRC-licensed 096XX IPTSP SIP trunks (such as Amber IT, BTCL, Summit, NovoCom, and Brilliant) as well as international VoIP SIP providers over low-latency BDIX or private WAN links." },
+    { q: "What is EzyComm Call Center & Voice by Suffix IT and who uses it?", a: "EzyComm is a complete inbound and outbound contact center software developed by Suffix IT Limited for enterprise teams. It is used by banks, FinTechs, e-commerce COD verification desks, hospitals, telecom support centers, and BACCO-member BPOs to manage customer voice interactions, IVR/ACD queues, outbound dialing, and QA." },
+    { q: "Does EzyComm work with 096XX IPTSP SIP trunks and international carriers?", a: "Yes. EzyComm integrates natively with BTRC-licensed 096XX IPTSP SIP trunks (such as Amber IT, BTCL, Summit, NovoCom, and Brilliant) as well as international VoIP SIP providers over low-latency BDIX or private WAN links." },
     { q: "Can EzyComm run on-premise inside our data center as well as on the cloud?", a: "Yes. You can deploy EzyComm on our BDIX-connected managed cloud for rapid launch or host it 100% on-premise inside your bank or enterprise data center with full control over AES-256 encrypted call recordings." },
     { q: "Does it support both inbound Bangla/English IVR care and outbound dialers / voice blast?", a: "Yes. EzyComm combines multi-level Bangla/English IVR and skills-based ACD inbound queues with preview, progressive, and predictive outbound dialers plus automated 10k+/hr voice blast campaigns." },
     { q: "Do agents need expensive physical IP phones, or can they work from a browser?", a: "Both work seamlessly. Agents can handle HD calls right inside their browser using EzyComm's built-in WebRTC softphone and a standard headset (ideal for office or remote teams), or connect hardware SIP/IP desk phones." },
@@ -917,18 +917,18 @@ const callCenterProfile: ProductProfile = {
 
 const iotProfile: ProductProfile = {
   seo: {
-    title: "Transformer Monitoring System (IoT DTMS) in Bangladesh | Modbus, SCADA & Thermal Alerts — Suffix IT",
+    title: "Transformer Monitoring System (IoT DTMS) | Modbus, SCADA & Thermal Alerts — Suffix IT",
     description:
-      "Transformer Monitoring (DTMS) by Suffix IT Limited is an industrial IoT telemetry platform in Bangladesh and globally—monitoring oil & winding temperature (OTI/WTI), oil level, 3-phase load imbalance, power factor, last-gasp outage alerts, and Modbus/MQTT/SCADA integration.",
+      "Transformer Monitoring (DTMS) by Suffix IT Limited is an industrial IoT telemetry platform worldwide—monitoring oil & winding temperature (OTI/WTI), oil level, 3-phase load imbalance, power factor, last-gasp outage alerts, and Modbus/MQTT/SCADA integration.",
     keywords: [
-      "transformer monitoring system Bangladesh",
+      "transformer monitoring system",
       "IoT distribution transformer monitoring DTMS",
       "transformer oil and winding temperature monitoring IoT",
-      "substation Modbus RTU SCADA IoT gateway Bangladesh",
+      "substation Modbus RTU SCADA IoT gateway",
       "industrial transformer load and power factor monitoring",
-      "33/11kV and 11/0.4kV substation telemetry Bangladesh",
+      "33/11kV and 11/0.4kV substation telemetry",
       "transformer oil level leak and theft alert IoT",
-      "preventive transformer maintenance software Dhaka",
+      "preventive transformer maintenance software",
       "factory substation power quality monitoring BD",
       "Suffix IT Transformer Monitoring",
     ],
@@ -936,7 +936,7 @@ const iotProfile: ProductProfile = {
     operatingSystem: "Industrial Edge Gateway (Modbus/MQTT/4G), Web & Mobile App",
   },
   aboutText:
-    "Transformer Monitoring by Suffix IT Limited is an industrial IoT Distribution Transformer Monitoring System (DTMS) engineered in Dhaka, Bangladesh for power utilities, captive-power plants, and manufacturing substations (textiles, steel, cement, pharmaceuticals, commercial towers). It streams 24/7 telemetry of oil temperature (OTI), winding temperature (WTI), oil level, 3-phase voltage/current, phase imbalance, and power factor over Modbus RTU/TCP, MQTT, and 4G/LoRaWAN—delivering debounced thermal and outage SMS alerts and SCADA/mobile visibility.",
+    "Transformer Monitoring by Suffix IT Limited is an industrial IoT Distribution Transformer Monitoring System (DTMS) engineered for power utilities, captive-power plants, and manufacturing substations (textiles, steel, cement, pharmaceuticals, commercial towers). It streams 24/7 telemetry of oil temperature (OTI), winding temperature (WTI), oil level, 3-phase voltage/current, phase imbalance, and power factor over Modbus RTU/TCP, MQTT, and 4G/LoRaWAN—delivering debounced thermal and outage SMS alerts and SCADA/mobile visibility.",
   previewSummary:
     "See how Suffix IT Transformer Monitoring tracks oil/winding temperatures, oil levels, 3-phase imbalance, and power factor across distributed substations with instant SMS fault alarms and Modbus/SCADA sync.",
   pillarsSubtitle:
@@ -1032,7 +1032,7 @@ const iotProfile: ProductProfile = {
     ],
     tab2Label: "Operations, Utilities & Facility Directors",
     tab2Items: [
-      { title: "Multi-Site GIS Map & Fleet Health Overview", desc: "Monitor dozens or hundreds of factory substations and rural feeders on one color-coded live health map from Dhaka or anywhere." },
+      { title: "Multi-Site GIS Map & Fleet Health Overview", desc: "Monitor dozens or hundreds of factory substations and rural feeders on one color-coded live health map with dedicated engineering teams or anywhere." },
       { title: "Condition-Based Preventive Maintenance", desc: "Shift from reactive blackout repairs to thermal-aging schedules that extend transformer insulation lifespan by years." },
       { title: "Energy Efficiency & Technical Loss Analytics", desc: "Spot overloaded transformers, chronic phase imbalances, and reactive-power capacitor-bank needs across plants." },
       { title: "Role-Based Escalation & Audit-Ready History", desc: "Escalate unacknowledged critical alarms automatically to chief engineers and export clean CSV/PDF fault logs for safety audits." },
@@ -1043,16 +1043,16 @@ const iotProfile: ProductProfile = {
   whyChoose: [
     { title: "Stop Catastrophic Burnouts Early", desc: "Continuous OTI/WTI thermal and oil-level monitoring detects cooling failures, tank leaks, or oil theft hours before rupture.", tag: "Thermal & Oil Guard", backTag: "Asset Protection", backTitle: "Extend Asset Life", backSub: "Protects high-value industrial and utility transformers from unplanned replacement costs.", statusTag: "24/7 Live Sync" },
     { title: "Debounced Alerts—Zero Fatigue", desc: "Smart duration-based alarm filtering ignores transient starting spikes while guaranteeing instant SMS escalation for real faults.", tag: "Zero False Alarms", backTag: "Smart Alerting", backTitle: "Last-Gasp Outage Alert", backSub: "Internal backup battery notifies crews the exact second feeder power drops.", statusTag: "< 1s Escalation" },
-    { title: "Built for Bangladesh Monsoons & Grid", desc: "Weather-sealed IP65 industrial enclosures, galvanic RS-485 isolation, and 4G/LoRaWAN resilience endure extreme heat and storms.", tag: "IP65 Rugged Edge", backTag: "Field Durability", backTitle: "Zero Weather Churn", backSub: "Store-and-forward edge memory backfills every reading after cellular dead zones.", statusTag: "100% Data Integrity" },
+    { title: "Built for enterprise Monsoons & Grid", desc: "Weather-sealed IP65 industrial enclosures, galvanic RS-485 isolation, and 4G/LoRaWAN resilience endure extreme heat and storms.", tag: "IP65 Rugged Edge", backTag: "Field Durability", backTitle: "Zero Weather Churn", backSub: "Store-and-forward edge memory backfills every reading after cellular dead zones.", statusTag: "100% Data Integrity" },
     { title: "Universal Modbus & SCADA Fit", desc: "Works non-intrusively with existing Multi-Function Meters, PLCs, Modbus RTU/TCP, MQTT, DNP3, and OPC-UA SCADA control rooms.", tag: "SCADA & Modbus", backTag: "Open Protocols", backTitle: "No Meter Replacement", backSub: "Overlays smart IoT analytics cleanly onto legacy substations without halting production.", statusTag: "Protocol Ready" },
     { title: "Cut Power Factor & Imbalance Losses", desc: "Real-time 3-phase current asymmetry and PF dashboards let factory engineers rebalance LT panels and eliminate utility surcharges.", tag: "Power Quality", backTag: "Energy Savings", backTitle: "Balanced Phase Loads", backSub: "Historical peak-demand curves support accurate substation capacity planning.", statusTag: "Lower Losses" },
-    { title: "Mobile, Desktop & ISO 27001 Security", desc: "Inspect live substation gauges on mobile or control-room TVs over TLS 1.3 encrypted tunnels backed by Dhaka IoT engineers.", tag: "TLS 1.3 OT Security", backTag: "Anywhere Access", backTitle: "Unified Telemetry UI", backSub: "Available on private cloud or on-premise plant servers with full data ownership.", statusTag: "ISO 27001 Secured" },
+    { title: "Mobile, Desktop & ISO 27001 Security", desc: "Inspect live substation gauges on mobile or control-room TVs over TLS 1.3 encrypted tunnels backed by IoT engineers.", tag: "TLS 1.3 OT Security", backTag: "Anywhere Access", backTitle: "Unified Telemetry UI", backSub: "Available on private cloud or on-premise plant servers with full data ownership.", statusTag: "ISO 27001 Secured" },
   ],
   steps: [
     { step: "01", title: "Substation, CT/PT & Sensor Site Audit", desc: "Inspect transformer kVA ratings, existing Multi-Function Meters (Modbus), OTI/WTI/oil-level ports, and 4G/LAN coverage." },
     { step: "02", title: "IP65 Edge Gateway & Non-Intrusive Mounting", desc: "Install ruggedized telemetry gateways with galvanically isolated RS-485/sensor links and backup outage batteries." },
     { step: "03", title: "Threshold, Debounce & SCADA Calibration", desc: "Configure warning/critical temperature, oil-level, imbalance, and PF thresholds alongside SMS/app escalation trees and SCADA feeds." },
-    { step: "04", title: "Control Room Go-Live & 24/7 Local SLA", desc: "Monitor multi-site transformer health dashboards, fault histories, and preventive maintenance alerts backed by Dhaka IoT support." },
+    { step: "04", title: "Control Room Go-Live & 24/7 Local SLA", desc: "Monitor multi-site transformer health dashboards, fault histories, and preventive maintenance alerts backed by IoT support." },
   ],
   faqs: [
     { q: "What electrical and thermal parameters does Suffix IT Transformer Monitoring track?", a: "It monitors Top-Oil Temperature (OTI), Winding Temperature (WTI via PT100 RTD), oil level, ambient temperature/humidity, 3-phase voltages and currents (R/Y/B + neutral), phase imbalance, active/apparent/reactive power (kW, kVA, kVAR), Power Factor (PF), THD, and breaker/outage status in real time." },
@@ -1060,7 +1060,7 @@ const iotProfile: ProductProfile = {
     { q: "How does it avoid false alarms from brief motor-starting spikes while catching real faults?", a: "Our multi-stage alerting engine uses configurable debounce hold timers to filter harmless transient spikes while immediately dispatching SMS, email, and push escalations for sustained thermal overloads, oil leaks, phase imbalance, or critical voltage dips." },
     { q: "What happens if transformer power trips or cellular 4G signal drops at a remote site?", a: "An internal backup battery/supercapacitor powers a 'last-gasp' outage SMS alert the instant grid power fails, while local store-and-forward edge memory buffers telemetry during cellular outages and automatically backfills the database once reconnected." },
     { q: "Can it detect sudden transformer oil leaks or oil theft in unattended locations?", a: "Yes. Magnetic or float-type oil-level sensors continuously track dielectric fluid levels and trigger immediate critical alarms whenever oil drops abnormally fast—protecting against tank leaks, bushing failures, or rural oil theft." },
-    { q: "Is this suitable for both industrial factory substations (RMG, steel, cement) and utility grids?", a: "Yes. It scales seamlessly from a single 500kVA–5MVA factory substation in Gazipur, Savar, or Chattogram up to hundreds of distributed 33/11kV and 11/0.4kV utility transformers grouped on one GIS health map." },
+    { q: "Is this suitable for both industrial factory substations (RMG, steel, cement) and utility grids?", a: "Yes. It scales seamlessly from a single 500kVA–5MVA industrial factory substation up to hundreds of distributed 33/11kV and 11/0.4kV utility transformers grouped on one GIS health map." },
     { q: "Can we host the telemetry dashboard on-premise inside our factory or utility data center?", a: "Yes. Choose managed ISO 27001 Cloud SaaS or 100% private On-Premise deployment over TLS 1.3 encrypted OT/IT tunnels. Typical pilot substation deployments go live within 1 to 2 weeks." },
   ],
   teamTags: ["Modbus / SCADA + IoT", "ISO 9001 & 27001"],
@@ -1070,17 +1070,17 @@ const iotProfile: ProductProfile = {
 
 const smartPosProfile: ProductProfile = {
   seo: {
-    title: "Smart POS & Retail Billing Software in Bangladesh | Offline, statutory compliance & Barcode — Suffix IT",
+    title: "Smart POS & Retail Billing Software | Offline, statutory compliance & Barcode — Suffix IT",
     description:
-      "Smart POS & Retail Billing by Suffix IT Limited powers supershops, fashion boutiques, pharmacies, and multi-branch stores in Bangladesh with sub-50ms offline barcode checkout, statutory compliance receipts, bKash/Nagad/card split payments, and ERP sync.",
+      "Smart POS & Retail Billing by Suffix IT Limited powers supershops, fashion boutiques, pharmacies, and multi-branch stores for enterprises with sub-50ms offline barcode checkout, statutory compliance receipts, bKash/Nagad/card split payments, and ERP sync.",
     keywords: [
-      "POS software in Bangladesh",
-      "best retail billing software Dhaka",
-      "supershop POS software Bangladesh",
+      "POS software for enterprises",
+      "best retail billing software",
+      "supershop POS software",
       "fashion boutique POS software BD",
-      "pharmacy POS software Bangladesh expiry",
-      "statutory compliant POS software Bangladesh",
-      "offline POS software Bangladesh",
+      "pharmacy POS software expiry",
+      "statutory compliant POS software",
+      "offline POS software",
       "multi-branch retail POS system",
       "bKash Nagad card split payment POS",
       "Smart POS Suffix IT",
@@ -1089,7 +1089,7 @@ const smartPosProfile: ProductProfile = {
     operatingSystem: "Windows, Linux, Web & Tablet POS Terminals",
   },
   aboutText:
-    "Smart POS & Retail Billing by Suffix IT Limited is a high-speed Point of Sale and store management platform engineered in Dhaka, Bangladesh for supershops, fashion boutiques, pharmacy chains, electronics showrooms, and multi-branch retailers. It delivers sub-50ms offline-capable barcode checkout, audit-compliant thermal invoicing, Cash/Card/bKash/Nagad split-tender reconciliation, blind shift closing, and real-time multi-outlet inventory sync with Rupantar ERP and Suffix E-Commerce.",
+    "Smart POS & Retail Billing by Suffix IT Limited is a high-speed Point of Sale and store management platform engineered for supershops, fashion boutiques, pharmacy chains, electronics showrooms, and multi-branch retailers. It delivers sub-50ms offline-capable barcode checkout, audit-compliant thermal invoicing, Cash/Card/bKash/Nagad split-tender reconciliation, blind shift closing, and real-time multi-outlet inventory sync with Rupantar ERP and Suffix E-Commerce.",
   previewSummary:
     "See how Suffix IT Smart POS scans items in under 50ms—even offline—splits Cash, Card, and bKash/Nagad tenders, prints statutory compliance thermal receipts, and updates central warehouse stock instantly.",
   pillarsSubtitle:
@@ -1212,10 +1212,10 @@ const smartPosProfile: ProductProfile = {
     { step: "01", title: "Catalog, Variants, Barcodes & Compliance Setup", desc: "Import your SKU list, fashion size/color variants or pharmacy batches, barcode labels, and statutory compliance rates cleanly from Excel." },
     { step: "02", title: "POS Hardware Pairing & Store Config", desc: "Plug-and-play pairing of barcode scanners, ESC/POS thermal printers, cash drawers, and digital weight scales across outlets." },
     { step: "03", title: "Rapid 1-Hour Cashier & Manager Training", desc: "Hands-on counter practice for fast scanning, split MFS/card billing, returns/exchanges, and blind shift closing." },
-    { step: "04", title: "Multi-Branch Go-Live & 24/7 Local SLA", desc: "Monitor live outlet sales, stock alerts, and automated ERP ledger postings backed by our Dhaka support engineers." },
+    { step: "04", title: "Multi-Branch Go-Live & 24/7 Local SLA", desc: "Monitor live outlet sales, stock alerts, and automated ERP ledger postings backed by our support engineers." },
   ],
   faqs: [
-    { q: "What types of retail businesses in Bangladesh use Suffix IT Smart POS?", a: "Smart POS & Retail Billing by Suffix IT Limited is built for supershops and departmental stores, fashion and footwear boutiques, multi-branch pharmacies, electronics showrooms, and specialty retail chains across Bangladesh and globally." },
+    { q: "What types of retail businesses for enterprises use Suffix IT Smart POS?", a: "Smart POS & Retail Billing by Suffix IT Limited is built for supershops and departmental stores, fashion and footwear boutiques, multi-branch pharmacies, electronics showrooms, and specialty retail chains across regional and global operations." },
     { q: "Can Smart POS keep billing if our store Wi-Fi or internet goes down?", a: "Yes. Each counter terminal caches your product catalog, prices, and tax rules locally so cashiers keep scanning barcodes and printing receipts 100% offline. All invoices and stock deductions sync automatically once connectivity returns." },
     { q: "Does Smart POS generate audit-compliant invoices and handle bKash/Nagad split payments?", a: "Yes. It prints audit-compliant thermal or A4 receipts, produces audit-ready daily compliance summaries, and supports split-tender checkout across Cash, Debit/Credit Cards, bKash, Nagad, and Rocket with itemized Z-report shift reconciliation." },
     { q: "Does it support fashion size/color variants, pharmacy expiry dates, and supershop weighing scales?", a: "Yes. Fashion stores get Size/Color/Style matrix SKUs, pharmacies get batch/expiry FEFO warnings and generic medicine lookup, and supershops get digital weighing-scale barcode parsing out of the box." },
@@ -1230,12 +1230,12 @@ const smartPosProfile: ProductProfile = {
 
 const telecomIcxProfile: ProductProfile = {
   seo: {
-    title: "Interconnection Billing (ICX) Software in Bangladesh | CDR Mediation & BTRC Settlement — Suffix IT",
+    title: "Interconnection Billing (ICX) Software | CDR Mediation & BTRC Settlement — Suffix IT",
     description:
       "Interconnection Billing (ICX) software by Suffix IT Limited automates voice traffic rating, Huawei/ZTE CDR mediation (50M+/day), incoming/outgoing payable & receivable settlements, partner CDR reconciliation, and BTRC revenue-sharing compliance for ICX, IGW, ANS, and wholesale telecom carriers.",
     keywords: [
-      "interconnection billing software Bangladesh",
-      "ICX billing software BTRC Bangladesh",
+      "interconnection billing software",
+      "ICX billing software BTRC",
       "telecom interconnect billing and CDR mediation",
       "IGW ICX ANS revenue sharing billing system",
       "CDR reconciliation and telecom dispute management",
@@ -1249,7 +1249,7 @@ const telecomIcxProfile: ProductProfile = {
     operatingSystem: "On-Premise Linux Cluster, Private Cloud & Web",
   },
   aboutText:
-    "Interconnection Billing (ICX) by Suffix IT Limited is a carrier-grade telecommunications billing and settlement platform engineered in Dhaka, Bangladesh for ICX, IGW, ANS/MNO, PSTN, IPTSP, and international wholesale voice operators. It mediates 50M+ daily Call Data Records (CDRs) from Huawei, ZTE, and SIP softswitches, calculates incoming and outgoing voice charges accurately across prefix and pulse tariffs, reconciles partner CDR discrepancies, automates BTRC multi-party revenue sharing, and streamlines inter-operator payable and receivable settlements.",
+    "Interconnection Billing (ICX) by Suffix IT Limited is a carrier-grade telecommunications billing and settlement platform engineered for ICX, IGW, ANS/MNO, PSTN, IPTSP, and international wholesale voice operators. It mediates 50M+ daily Call Data Records (CDRs) from Huawei, ZTE, and SIP softswitches, calculates incoming and outgoing voice charges accurately across prefix and pulse tariffs, reconciles partner CDR discrepancies, automates BTRC multi-party revenue sharing, and streamlines inter-operator payable and receivable settlements.",
   previewSummary:
     "See how Suffix IT's ICX Interconnection Billing mediates millions of switch CDRs, calculates incoming/outgoing operator charges, flags partner invoice variances, and exports BTRC-ready revenue splits.",
   pillarsSubtitle:
@@ -1364,7 +1364,7 @@ const telecomIcxProfile: ProductProfile = {
     { title: "50M+ Daily CDR Throughput", desc: "Distributed parallel mediation pipelines rate massive carrier traffic without month-end backlogs or server freezes.", tag: "Carrier Scale", backTag: "High Throughput", backTitle: "Zero Mediation Lag", backSub: "Ingests, deduplicates, and rates millions of switch CDRs per hour on-premise or private cloud.", statusTag: "50M+ CDRs/Day" },
     { title: "Single-Call Audit Precision", desc: "Prefix-tree rating eliminates revenue leaks from outdated rate sheets, pulse rounding errors, or duplicate switch files.", tag: "99.999% Precision", backTag: "Rating Engine", backTitle: "Full CDR Traceability", backSub: "Trace every billed amount back to the exact raw switch record and applied tariff slab.", statusTag: "Zero Rating Leaks" },
     { title: "Minutes-Fast CDR Reconciliation", desc: "Automated side-by-side comparison isolates partner billing discrepancies by prefix, trunk, and duration in minutes.", tag: "Dispute Control", backTag: "Revenue Assurance", backTitle: "End Black-Box Variances", backSub: "Generates itemized counter-dispute packs that protect wholesale carrier margins every cycle.", statusTag: "Zero Revenue Loss" },
-    { title: "BTRC ICX / IGW / ANS Ready", desc: "Purpose-built for Bangladesh's multi-tier interconnection framework alongside global wholesale bilateral agreements.", tag: "BTRC Compliant", backTag: "Regulatory Splits", backTitle: "Multi-Party Revenue Share", backSub: "Automates complex operator-to-operator and regulator share calculations without Excel macros.", statusTag: "100% Audit Ready" },
+    { title: "BTRC ICX / IGW / ANS Ready", desc: "Purpose-built for enterprise's multi-tier interconnection framework alongside global wholesale bilateral agreements.", tag: "BTRC Compliant", backTag: "Regulatory Splits", backTitle: "Multi-Party Revenue Share", backSub: "Automates complex operator-to-operator and regulator share calculations without Excel macros.", statusTag: "100% Audit Ready" },
     { title: "Multi-Switch Agnostic Parsers", desc: "Connects seamlessly to Huawei, ZTE, Dialogic, Ribbon/Sonus, and Asterisk/FreeSWITCH softswitches via SFTP or streaming APIs.", tag: "Huawei & ZTE Ready", backTag: "Universal Mediation", backTitle: "No Vendor Lock-In", backSub: "Add new switches or trunk groups cleanly without rebuilding your core billing stack.", statusTag: "Plug & Mediate" },
     { title: "High-Availability & Carrier SLA", desc: "Active-passive failover, ISO 27001 security controls, and immutable raw CDR archiving guarantee zero dropped call records.", tag: "99.99% Uptime", backTag: "Infrastructure", backTitle: "Replayable Raw Archive", backSub: "Re-rate historical traffic safely whenever retroactive tariff revisions or dispute adjustments occur.", statusTag: "Zero Dropped CDRs" },
   ],
@@ -1372,14 +1372,14 @@ const telecomIcxProfile: ProductProfile = {
     { step: "01", title: "Softswitch, Trunk & Partner Mapping", desc: "Configure Huawei/ZTE/SIP SFTP collectors, raw CDR parsers, incoming/outgoing trunk groups, and interconnected operator profiles." },
     { step: "02", title: "Tariff Decks, Pulse & Revenue-Share Setup", desc: "Import domestic/international prefix rate sheets, pulse rounding rules, BTRC revenue-sharing formulas, and FX tables." },
     { step: "03", title: "Parallel Live CDR Shadow Verification", desc: "Run parallel rating against live switch traffic to verify 100% agreement on minutes, rated totals, and partner reconciliations." },
-    { step: "04", title: "Production Cutover & 24/7 Telecom SLA", desc: "Go live with automated daily mediation, live ASR/ACD trunk alerts, monthly carrier invoicing, and Dhaka engineering support." },
+    { step: "04", title: "Production Cutover & 24/7 Telecom SLA", desc: "Go live with automated daily mediation, live ASR/ACD trunk alerts, monthly carrier invoicing, and in-house engineering support." },
   ],
   faqs: [
     { q: "What is Suffix IT Interconnection Billing (ICX) and which telecom operators use it?", a: "Interconnection Billing (ICX) by Suffix IT Limited is a carrier-grade billing and settlement system built for ICX, IGW, ANS/MNO, PSTN, IPTSP, and international wholesale voice operators. It calculates incoming and outgoing voice traffic charges, reconciles partner CDRs, executes multi-party revenue sharing, and automates inter-operator payable and receivable settlements." },
     { q: "What daily Call Data Record (CDR) volume can the mediation engine process?", a: "Our distributed parallel mediation and rating engine is architected to ingest, deduplicate, rate, and archive 50M+ CDRs per day with zero month-end bottlenecks—and scales horizontally on private cloud or on-premise Linux clusters." },
     { q: "Which telecom softswitches and raw CDR formats are supported?", a: "We natively support Huawei, ZTE, Dialogic, Ribbon/Sonus, Metaswitch, and Asterisk/FreeSWITCH switches across binary, ASN.1, and CSV feeds delivered via SFTP/FTP collectors or real-time streaming interfaces." },
     { q: "How does automated partner CDR reconciliation and dispute management work?", a: "Finance teams upload partner operator invoice summaries or CDR files, and the engine automatically compares them against internal rated switch records—pinpointing exact discrepancies by destination prefix, call count, duration pulse, or tariff rate to resolve disputes fast." },
-    { q: "Does it automate BTRC multi-party revenue sharing and regulatory reporting in Bangladesh?", a: "Yes. It supports configurable multi-party revenue-sharing rules across ICX, IGW, ANS, and BTRC slabs, producing immutable, audit-ready traffic and financial summaries required for regulatory compliance." },
+    { q: "Does it automate BTRC multi-party revenue sharing and regulatory reporting?", a: "Yes. It supports configurable multi-party revenue-sharing rules across ICX, IGW, ANS, and BTRC slabs, producing immutable, audit-ready traffic and financial summaries required for regulatory compliance." },
     { q: "Can it manage bidirectional payable/receivable netting and sync with our accounting ERP?", a: "Yes. It tracks both incoming receivables and outgoing payables per interconnected operator, generates bilateral netting statements and debit/credit notes in BDT or USD, and posts audited financial ledgers natively into Rupantar ERP or external accounting systems." },
     { q: "Does the platform monitor real-time trunk quality like ASR and ACD?", a: "Yes. Built-in NOC analytics track live Answer-Seizure Ratio (ASR), Average Call Duration (ACD), Minutes of Use (MoU), and missing CDR file feeds—sending immediate threshold alerts when trunk performance drops." },
   ],
@@ -1390,18 +1390,18 @@ const telecomIcxProfile: ProductProfile = {
 
 const hotelBookingProfile: ProductProfile = {
   seo: {
-    title: "Hotel & Resort Booking Software (PMS) in Bangladesh | Direct Engine, OTA & Compliance — Suffix IT",
+    title: "Hotel & Resort Booking Software (PMS) | Direct Engine, OTA & Compliance — Suffix IT",
     description:
-      "Hotel & Resort Booking System by Suffix IT Limited is a centralized hospitality PMS and 0% commission direct booking engine for Dhaka hotels, Cox's Bazar and Sylhet resorts, and global properties—with OTA sync, bKash/SSLCommerz payments, restaurant folios, housekeeping, and statutory compliance night audit.",
+      "Hotel & Resort Booking System by Suffix IT Limited is a centralized hospitality PMS and 0% commission direct booking engine for hotels, Cox's Bazar and Sylhet resorts, and global properties—with OTA sync, bKash/SSLCommerz payments, restaurant folios, housekeeping, and statutory compliance night audit.",
     keywords: [
-      "hotel management software in Bangladesh",
+      "hotel management software for enterprises",
       "resort booking software Cox's Bazar Sylhet",
-      "hotel PMS software Dhaka",
+      "hotel PMS software",
       "direct hotel booking engine bKash SSLCommerz",
       "hotel reservation and front desk software BD",
-      "OTA channel manager Booking.com Agoda Bangladesh",
+      "OTA channel manager Booking.com Agoda",
       "restaurant folio and night audit hotel software",
-      "cloud and on-premise hotel ERP Bangladesh",
+      "cloud and on-premise hotel ERP",
       "statutory compliance service charge hotel billing software",
       "Suffix IT hotel booking system",
     ],
@@ -1409,7 +1409,7 @@ const hotelBookingProfile: ProductProfile = {
     operatingSystem: "Web, Mobile Staff App, Cloud SaaS & On-Premise",
   },
   aboutText:
-    "Hotel & Resort Booking System by Suffix IT Limited is a centralized hospitality Property Management System (PMS) and direct reservation engine built in Dhaka, Bangladesh for city hotels, beach and eco-resorts (Cox's Bazar, Sylhet, Sreemangal, Gazipur), serviced apartments, and multi-property groups. It unifies 0% commission website bookings, two-way OTA availability sync, front-desk check-in/out, guest profiles, bKash/Nagad/SSLCommerz/card payments, restaurant/spa folio posting, live housekeeping, and automated statutory compliance night audits.",
+    "Hotel & Resort Booking System by Suffix IT Limited is a centralized hospitality Property Management System (PMS) and direct reservation engine built for city hotels, beach and eco-resorts, serviced apartments, and multi-property groups. It unifies 0% commission website bookings, two-way OTA availability sync, front-desk check-in/out, guest profiles, bKash/Nagad/SSLCommerz/card payments, restaurant/spa folio posting, live housekeeping, and automated statutory compliance night audits.",
   previewSummary:
     "See how Suffix IT's Hotel & Resort PMS accepts direct bKash/card bookings, prevents peak-season OTA double-bookings, posts restaurant bills to room folios, and completes night audits in minutes.",
   pillarsSubtitle:
@@ -1427,7 +1427,7 @@ const hotelBookingProfile: ProductProfile = {
     },
     {
       title: "Statutory Tax & Service Charge Billing + 1-Click Night Audit",
-      desc: "Split Compliance and Service Charges cleanly for corporate and foreign guests, track daily Occupancy, ADR, and RevPAR from Dhaka or anywhere, and post daily revenue directly to Rupantar ERP.",
+      desc: "Split Compliance and Service Charges cleanly for corporate and foreign guests, track daily Occupancy, ADR, and RevPAR with dedicated engineering teams or anywhere, and post daily revenue directly to Rupantar ERP.",
       highlight: "Minutes-Fast Audit",
     },
   ],
@@ -1516,7 +1516,7 @@ const hotelBookingProfile: ProductProfile = {
       { title: "Dynamic Seasonal, Weekend & Holiday Rate Plans", desc: "Automate winter peak tariffs, Eid/weekend surcharges, early-bird promo codes, and B2B travel-agency net rate contracts." },
       { title: "bKash, Nagad, SSLCommerz & International Gateways", desc: "Collect verified advance booking deposits in BDT or USD with automatic payment reconciliation against each reservation." },
       { title: "Automated Night Audit, statutory compliance & Service Charge", desc: "Close daily room revenue, 15% Compliance, 10% Service Charge, and cashier shifts in minutes instead of hours of spreadsheet reconciliation." },
-      { title: "Multi-Property Occupancy, ADR, RevPAR & ERP Sync", desc: "Monitor resorts in Cox's Bazar, Sylhet, or Dhaka remotely from one cloud dashboard with native Rupantar ERP General Ledger posting." },
+      { title: "Multi-Property Occupancy, ADR, RevPAR & ERP Sync", desc: "Monitor resorts in Cox's Bazar, Sylhet, or remotely from one cloud dashboard with native Rupantar ERP General Ledger posting." },
     ],
     image: "/assets/products/hotel-booking/executive-lounge-displaying-hote-b618c5e0.jpg",
   },
@@ -1526,21 +1526,21 @@ const hotelBookingProfile: ProductProfile = {
     { title: "Zero Restaurant & Minibar Leakage", desc: "Connects dining POS, room-service KOTs, banquet halls, and spa services straight into the guest's master checkout folio.", tag: "Unified Guest Folio", backTag: "F&B Integration", backTitle: "No Missed Charges", backSub: "Eliminates disputed checkouts and paper-slip errors between café and reception.", statusTag: "1-Click Folio" },
     { title: "Minutes-Fast Night Audit & Statutory Billing", desc: "Generates legally accepted itemized tax and Service Charge invoices for corporate and foreign guests with automated daily closing.", tag: "Statutory Billing Ready", backTag: "Hospitality Finance", backTitle: "Clean Daily Books", backSub: "Posts room, dining, tax, and agency receivables directly into Rupantar ERP.", statusTag: "Audit Compliant" },
     { title: "Live Housekeeping & Faster Check-In", desc: "Real-time mobile room-status alerts cut lobby wait times and keep maintenance issues visible before guests arrive.", tag: "Live Room Status", backTag: "Guest Experience", backTitle: "Rapid Room Turnaround", backSub: "Reception sees verified clean rooms the second housekeeping approves them.", statusTag: "Real-Time Sync" },
-    { title: "Cloud Remote Access or Hybrid Local", desc: "Owners monitor live occupancy and cash collections from Dhaka while remote hill/beach resorts stay resilient with hybrid options.", tag: "Cloud & Hybrid", backTag: "Multi-Property", backTitle: "Anywhere Control", backSub: "Supports multi-hotel chains, resort cottages, and corporate guest houses under ISO 27001 security.", statusTag: "99.9% Uptime" },
+    { title: "Cloud Remote Access or Hybrid Local", desc: "Owners monitor live occupancy and cash collections with dedicated engineering teams while remote hill/beach resorts stay resilient with hybrid options.", tag: "Cloud & Hybrid", backTag: "Multi-Property", backTitle: "Anywhere Control", backSub: "Supports multi-hotel chains, resort cottages, and corporate guest houses under ISO 27001 security.", statusTag: "99.9% Uptime" },
   ],
   steps: [
-    { step: "01", title: "Room Categories, Cottages & Tariff Setup", desc: "Configure room types, bed capacities, seasonal/weekend rate plans, meal packages, and Bangladesh Compliance + Service Charge rules." },
+    { step: "01", title: "Room Categories, Cottages & Tariff Setup", desc: "Configure room types, bed capacities, seasonal/weekend rate plans, meal packages, and Compliance + Service Charge rules." },
     { step: "02", title: "Direct Website Engine, Payments & OTA Sync", desc: "Embed the live booking widget on your site, activate bKash/Nagad/SSLCommerz/Stripe deposits, and map OTA room calendars." },
     { step: "03", title: "Front Desk, Housekeeping & F&B Onboarding", desc: "Train reception, housekeeping, restaurant cashiers, and accounts teams on check-ins, room-folio posting, and 1-click night audit." },
-    { step: "04", title: "Go-Live & Peak-Season Local Support", desc: "Start capturing commission-free direct reservations with live ADR/RevPAR dashboards backed by our Dhaka engineering SLA." },
+    { step: "04", title: "Go-Live & Peak-Season Local Support", desc: "Start capturing commission-free direct reservations with live ADR/RevPAR dashboards backed by our in-house engineering SLA." },
   ],
   faqs: [
-    { q: "What types of hospitality properties use Suffix IT's Hotel & Resort Booking System?", a: "It is built for city business hotels, luxury and boutique beach/eco-resorts (such as Cox's Bazar, Sylhet, Sreemangal, Gazipur, and Sajek), serviced apartments, corporate guest houses, and multi-property hotel groups across Bangladesh and internationally." },
+    { q: "What types of hospitality properties use Suffix IT's Hotel & Resort Booking System?", a: "It is built for city business hotels, luxury and boutique beach/eco-resorts, serviced apartments, corporate guest houses, and multi-property hotel groups regionally and internationally." },
     { q: "Can guests book multiple rooms online and pay advance deposits with bKash, Nagad, or cards?", a: "Yes. Our 0% commission direct booking engine lets guests select multiple rooms, guest counts, and add-on packages in one checkout and pay instant deposits via bKash, Nagad, SSLCommerz, Visa/Mastercard, or Stripe with automatic room locking." },
     { q: "How does it prevent double-bookings across Booking.com, Agoda, GoZayaan, ShareTrip, and walk-ins?", a: "Every direct website reservation, walk-in, phone booking, or synced OTA booking updates the central visual room availability calendar in real time, preventing accidental room over-allocations during peak winter and holiday rushes." },
     { q: "Can restaurant, room-service, spa, and banquet bills be posted directly to a guest's room folio?", a: "Yes. F&B POS orders, Kitchen Order Tickets (KOTs), minibar items, laundry, airport transfers, and conference charges post straight onto the guest's master room folio—with support for split corporate/personal invoices at checkout." },
-    { q: "Does the system automate Bangladesh Compliance, Service Charge, and daily Night Audit reports?", a: "Yes. You can configure exact Compliance and Service Charge percentages per revenue center (Rooms, F&B, Banquet), print compliant itemized guest bills, run a 1-click daily Night Audit, and sync accounting entries natively with Rupantar ERP." },
-    { q: "Can owners in Dhaka monitor resorts located in Cox's Bazar or Sylhet remotely?", a: "Yes. Our secure Cloud PMS lets owners and general managers inspect real-time occupancy, ADR, RevPAR, cash/MFS collections, and housekeeping status across one or multiple properties from any laptop or smartphone—with hybrid/on-premise options also available." },
+    { q: "Does the system automate Compliance, Service Charge, and daily Night Audit reports?", a: "Yes. You can configure exact Compliance and Service Charge percentages per revenue center (Rooms, F&B, Banquet), print compliant itemized guest bills, run a 1-click daily Night Audit, and sync accounting entries natively with Rupantar ERP." },
+    { q: "Can owners for enterprise teams monitor resorts located in Cox's Bazar or Sylhet remotely?", a: "Yes. Our secure Cloud PMS lets owners and general managers inspect real-time occupancy, ADR, RevPAR, cash/MFS collections, and housekeeping status across one or multiple properties from any laptop or smartphone—with hybrid/on-premise options also available." },
     { q: "How long does it take to launch our hotel or resort on the platform?", a: "Most boutique hotels and resorts configure room inventories, connect payment gateways, train front-desk staff, and go live within 1 to 3 weeks." },
   ],
   teamTags: ["0% Fee Direct + PMS", "ISO 9001 & 27001"],
@@ -1550,26 +1550,26 @@ const hotelBookingProfile: ProductProfile = {
 
 const bulkSmsProfile: ProductProfile = {
   seo: {
-    title: "Bulk SMS API Gateway & WebRTC Video Meeting Software in Bangladesh | Masking, OTP & Private Cloud — Suffix IT",
+    title: "Bulk SMS API Gateway & WebRTC Video Meeting Software | Masking, OTP & Private Cloud — Suffix IT",
     description:
-      "Bulk SMS & WebRTC Meeting by Suffix IT Limited combines a BTRC-compliant Masking, Non-Masking, Bangla Unicode, and sub-second OTP SMS API (REST & SMPP) with self-hosted, encrypted browser-based WebRTC HD video conferencing for Bangladesh and global enterprises.",
+      "Bulk SMS & WebRTC Meeting by Suffix IT Limited combines a BTRC-compliant Masking, Non-Masking, Bangla Unicode, and sub-second OTP SMS API (REST & SMPP) with self-hosted, encrypted browser-based WebRTC HD video conferencing for global enterprises.",
     keywords: [
-      "bulk SMS API gateway Bangladesh",
-      "BTRC compliant masking SMS provider Dhaka",
-      "OTP SMS API REST SMPP Bangladesh",
+      "bulk SMS API gateway",
+      "BTRC compliant masking SMS provider",
+      "OTP SMS API REST SMPP",
       "Bangla Unicode bulk SMS software BD",
-      "WebRTC video conferencing software Bangladesh",
+      "WebRTC video conferencing software",
       "self-hosted Zoom alternative private cloud BD",
       "browser-based encrypted online meeting platform",
       "enterprise SMS and video meeting integration",
-      "telehealth and corporate WebRTC SDK Bangladesh",
+      "telehealth and corporate WebRTC SDK",
       "Suffix IT Bulk SMS WebRTC Meeting",
     ],
     applicationCategory: "CommunicationApplication",
     operatingSystem: "Web Browser (WebRTC), REST/SMPP API, Private Cloud & On-Premise",
   },
   aboutText:
-    "Bulk SMS & WebRTC Meeting by Suffix IT Limited is a unified enterprise communication platform engineered in Dhaka, Bangladesh that combines a BTRC-compliant A2P Bulk SMS & OTP gateway with self-hosted, encrypted WebRTC browser video conferencing. It enables banks, e-commerce platforms, hospitals, universities, and corporations to dispatch sub-second Masking/Non-Masking and Bangla Unicode SMS via REST/SMPP APIs while hosting zero-download 1080p HD virtual meetings with full data sovereignty.",
+    "Bulk SMS & WebRTC Meeting by Suffix IT Limited is a unified enterprise communication platform engineered for enterprise teams that combines a BTRC-compliant A2P Bulk SMS & OTP gateway with self-hosted, encrypted WebRTC browser video conferencing. It enables banks, e-commerce platforms, hospitals, universities, and corporations to dispatch sub-second Masking/Non-Masking and Bangla Unicode SMS via REST/SMPP APIs while hosting zero-download 1080p HD virtual meetings with full data sovereignty.",
   previewSummary:
     "See how Suffix IT delivers sub-second transactional OTPs and Bangla Masking SMS campaigns alongside branded, zero-download WebRTC HD video rooms hosted securely on private cloud.",
   pillarsSubtitle:
@@ -1679,7 +1679,7 @@ const bulkSmsProfile: ProductProfile = {
     { title: "Zero-Download Browser WebRTC", desc: "Clients, doctors, students, and executives join 1080p HD meetings via one link on Chrome, Safari, Edge, or mobile—zero app friction.", tag: "Zero Downloads", backTag: "WebRTC SFU", backTitle: "Instant 1080p HD", backSub: "Adaptive bitrate and SFU routing deliver smooth audio/video even on 4G mobile networks.", statusTag: "1080p HD Video" },
     { title: "Private-Cloud Data Sovereignty", desc: "Replace recurring USD Zoom/Teams licenses with a self-hosted meeting platform where recordings and calls never leave your perimeter.", tag: "Private Cloud", backTag: "Sovereign Comms", backTitle: "Zero Data Harvesting", backSub: "Local BDIX/coturn STUN/TURN setup eliminates cross-border latency and corporate firewall drops.", statusTag: "E2E Encrypted" },
     { title: "10-Minute REST & SMPP Setup", desc: "Clean JSON endpoints, sandbox credentials, and ERP/e-commerce connectors let developers launch SMS and video rooms fast.", tag: "Developer First", backTag: "Open APIs", backTitle: "Plug & Communicate", backSub: "Native hooks for Rupantar ERP, Suffix E-Commerce, EzyComm Call Center, and custom apps.", statusTag: "REST & SMPP" },
-    { title: "Transparent DLR & Spend Governance", desc: "Real-time delivery logs, per-department credit limits, and exportable audit statements eliminate hidden SMS billing leakage.", tag: "Live Analytics", backTag: "Governance", backTitle: "Full Audit Visibility", backSub: "Backed by ISO 9001, ISO 27001, and ISO 20000-1 Dhaka engineering support.", statusTag: "Live DLR Logs" },
+    { title: "Transparent DLR & Spend Governance", desc: "Real-time delivery logs, per-department credit limits, and exportable audit statements eliminate hidden SMS billing leakage.", tag: "Live Analytics", backTag: "Governance", backTitle: "Full Audit Visibility", backSub: "Backed by ISO 9001, ISO 27001, and ISO 20000-1 in-house engineering support.", statusTag: "Live DLR Logs" },
   ],
   steps: [
     { step: "01", title: "Masking Sender ID & Meeting Domain Setup", desc: "Submit BTRC Masking Sender ID documents (or activate Non-Masking instantly) and brand your custom WebRTC subdomain." },
@@ -1688,11 +1688,11 @@ const bulkSmsProfile: ProductProfile = {
     { step: "04", title: "Go-Live & 24/7 Local Engineering SLA", desc: "Scale transactional alerts, bulk campaigns, and unlimited encrypted online meetings with transparent live usage analytics." },
   ],
   faqs: [
-    { q: "What is Suffix IT Bulk SMS & WebRTC Meeting and who uses it?", a: "It is a unified enterprise communication platform built by Suffix IT Limited in Dhaka that combines a BTRC-compliant Bulk SMS & OTP gateway with encrypted, browser-based WebRTC video conferencing—used by banks, FinTechs, e-commerce brands, hospitals, universities, and corporate enterprises." },
+    { q: "What is Suffix IT Bulk SMS & WebRTC Meeting and who uses it?", a: "It is a unified enterprise communication platform built by Suffix IT Limited for enterprise teams that combines a BTRC-compliant Bulk SMS & OTP gateway with encrypted, browser-based WebRTC video conferencing—used by banks, FinTechs, e-commerce brands, hospitals, universities, and corporate enterprises." },
     { q: "How fast are transactional OTPs delivered, and do you support both REST API and SMPP?", a: "Our isolated priority transactional queue dispatches OTPs in under 1 second with typical handset delivery in 2 to 5 seconds. Both developer-friendly JSON REST APIs and high-volume carrier SMPP v3.4 binds are supported with real-time DLR webhooks." },
     { q: "Does the SMS gateway support BTRC-compliant Masking Sender IDs and Bangla Unicode?", a: "Yes. We assist with BTRC-compliant branded Masking registration across GP, Robi, Banglalink, and Teletalk, offer instant Non-Masking routes, and fully support multi-part Bangla Unicode messaging." },
     { q: "Do participants need to install an app or plugin to join WebRTC video meetings?", a: "No. Meetings run 100% inside modern desktop and mobile browsers (Chrome, Safari, Edge, Firefox) via a single branded link—with 1080p HD audio/video, screen sharing, chat, and lobby controls." },
-    { q: "Can we self-host the WebRTC video conferencing on our own private cloud or Bangladesh data center?", a: "Yes. Unlike public third-party meeting apps, our SFU WebRTC server and local TURN/STUN relays can be deployed on your private cloud, on-premise infrastructure, or BDIX data center so confidential board calls and recordings stay inside your perimeter." },
+    { q: "Can we self-host the WebRTC video conferencing on our own private cloud or data center?", a: "Yes. Unlike public third-party meeting apps, our SFU WebRTC server and local TURN/STUN relays can be deployed on your private cloud, on-premise infrastructure, or BDIX data center so confidential board calls and recordings stay inside your perimeter." },
     { q: "Can Bulk SMS and WebRTC rooms integrate with Rupantar ERP, e-commerce, or telehealth apps?", a: "Yes. You can trigger order/OTP alerts automatically from Rupantar ERP or Suffix E-Commerce, and embed WebRTC video consultations with automated SMS join links directly into your hospital, LMS, or CRM portal." },
     { q: "How quickly can our organization activate SMS APIs and launch branded WebRTC meetings?", a: "Non-Masking SMS APIs and cloud WebRTC rooms can go live within 24–48 hours; BTRC Masking approval follows operator timelines, and full private-cloud WebRTC deployments typically complete in 1 to 2 weeks." },
   ],
@@ -1703,26 +1703,26 @@ const bulkSmsProfile: ProductProfile = {
 
 const providentFundProfile: ProductProfile = {
   seo: {
-    title: "Provident Fund Management Software in Bangladesh (SuffixPF) | Statutory Trust & Profit — Suffix IT",
+    title: "Provident Fund Management Software for enterprises (SuffixPF) | Statutory Trust & Profit — Suffix IT",
     description:
       "Provident Fund Management software by Suffix IT Limited automates employee & employer PF contributions, Audit-Recognized Trust accounting, FDR profit distribution, PF loans, vesting rules, and member exit settlements.",
     keywords: [
-      "provident fund management software Bangladesh",
-      "PF management software Dhaka",
+      "provident fund management software",
+      "PF management software",
       "Audit-Recognized provident fund trust accounting software",
       "SuffixPF Suffix IT",
       "PF profit distribution and interest calculation software",
-      "provident fund loan management software Bangladesh",
+      "provident fund loan management software",
       "employee provident fund settlement and forfeiture software",
       "PF and gratuity management software BD",
-      "standalone provident fund software Bangladesh",
+      "standalone provident fund software",
       "cloud and on-premise PF trust software",
     ],
     applicationCategory: "FinanceApplication",
     operatingSystem: "Web, Cloud SaaS & On-Premise Server",
   },
   aboutText:
-    "Provident Fund Management (SuffixPF) by Suffix IT Limited is a centralized trust accounting and employee savings platform built in Dhaka, Bangladesh for corporate HR teams, accounts departments, and PF Trustee Boards. It automates monthly employee and employer contributions, audit-recognized double-entry trust ledgers, FDR and bond investment tracking, weighted-average annual profit distribution, PF loans, tenure-based vesting, and transparent member exit settlements.",
+    "Provident Fund Management (SuffixPF) by Suffix IT Limited is a centralized trust accounting and employee savings platform built for corporate HR teams, accounts departments, and PF Trustee Boards. It automates monthly employee and employer contributions, audit-recognized double-entry trust ledgers, FDR and bond investment tracking, weighted-average annual profit distribution, PF loans, tenure-based vesting, and transparent member exit settlements.",
   previewSummary:
     "See how Suffix IT's Provident Fund System posts monthly payroll contributions, tracks FDR and bond yields, allocates annual profit proportionally, and generates member PF certificates in seconds.",
   pillarsSubtitle:
@@ -1827,7 +1827,7 @@ const providentFundProfile: ProductProfile = {
     image: "/assets/products/provident-fund/ecosystem.jpg",
   },
   whyChoose: [
-    { title: "Audit-Recognized Trust Accounting", desc: "Purpose-built double-entry trust ledger delivers clean Trial Balances, Income & Expenditure statements, and Balance Sheets for annual CA audits.", tag: "Trust Ledger", backTag: "Statutory Governance", backTitle: "Audit-Ready Trust Books", backSub: "Ring-fenced from company operating accounts to meet Bangladesh Statutory RPF compliance.", statusTag: "100% Auditable" },
+    { title: "Audit-Recognized Trust Accounting", desc: "Purpose-built double-entry trust ledger delivers clean Trial Balances, Income & Expenditure statements, and Balance Sheets for annual CA audits.", tag: "Trust Ledger", backTag: "Statutory Governance", backTitle: "Audit-Ready Trust Books", backSub: "Ring-fenced from company operating accounts to meet regional statutory RPF compliance.", statusTag: "100% Auditable" },
     { title: "Works Standalone or With Payroll", desc: "Syncs natively with Rupantar HCM & Payroll and also ingests monthly contribution sheets via Excel/CSV or REST API from any third-party payroll.", tag: "Flexible Integration", backTag: "Automation", backTitle: "Zero Manual Posting", backSub: "Eliminates hours of error-prone spreadsheet copy-pasting across hundreds of member ledgers.", statusTag: "Instant Sync" },
     { title: "Fair Weighted Profit Distribution", desc: "Tracks FDRs, Treasury Bonds, and savings instruments to compute exact pro-rata annual profit per member in one verified run.", tag: "Pro-Rata Yield Math", backTag: "Investments", backTitle: "Accurate Profit Allocation", backSub: "Handles mid-year joiners, withdrawals, and varying monthly contribution balances cleanly.", statusTag: "Zero Errors" },
     { title: "Configurable Vesting & Forfeiture", desc: "Define your trust deed's exact service-year slabs (e.g., 1–3, 3–5, 5+ years) so exit settlements and forfeiture accounts calculate automatically.", tag: "Trust Deed Rules", backTag: "Settlements", backTitle: "Dispute-Free Final Payouts", backSub: "Automatically nets out outstanding PF loan principal and accrued interest on separation.", statusTag: "Policy Compliant" },
@@ -1838,11 +1838,11 @@ const providentFundProfile: ProductProfile = {
     { step: "01", title: "Trust Deed Rules & Chart of Accounts Setup", desc: "We configure your audit-recognized PF trust deed rules, contribution percentages, loan limits, vesting slabs, and trust Chart of Accounts." },
     { step: "02", title: "Historical Balance & Investment Migration", desc: "Clean import and reconciliation of member opening balances (own, employer, profit), active PF loans, and existing FDR/bond portfolios." },
     { step: "03", title: "Payroll Link & Parallel Audit Check", desc: "Connect monthly Rupantar HCM or Excel payroll feeds and verify sample profit distribution and settlement statements with your accounts team." },
-    { step: "04", title: "Go-Live, Member Portal & Ongoing Support", desc: "Launch automated monthly postings, 24/7 employee PF statement access, and ISO 20000-1 backed Dhaka engineering support." },
+    { step: "04", title: "Go-Live, Member Portal & Ongoing Support", desc: "Launch automated monthly postings, 24/7 employee PF statement access, and ISO 20000-1 backed in-house engineering support." },
   ],
   faqs: [
     { q: "What is Suffix IT's Provident Fund Management System (SuffixPF) built for?", a: "Provident Fund Management (SuffixPF) by Suffix IT Limited is a dedicated platform for HR teams, accounts departments, and PF Trustee Boards to automate employee and employer PF contributions, Audit-Recognized Trust accounting, investment profit distribution, PF loans, and employee exit settlements." },
-    { q: "Does it support Bangladesh Audit-Recognized Provident Fund (RPF) trust accounting and CA audits?", a: "Yes. It maintains a separate double-entry accounting ledger exclusively for the Provident Fund Trust, generating Trial Balances, Income & Expenditure accounts, Balance Sheets, forfeiture ledgers, and immutable audit trails required by external Chartered Accountants and Statutory regulations." },
+    { q: "Does it support Audit-Recognized Provident Fund (RPF) trust accounting and CA audits?", a: "Yes. It maintains a separate double-entry accounting ledger exclusively for the Provident Fund Trust, generating Trial Balances, Income & Expenditure accounts, Balance Sheets, forfeiture ledgers, and immutable audit trails required by external Chartered Accountants and Statutory regulations." },
     { q: "Can the Provident Fund software run standalone or integrate with our existing payroll?", a: "Both. It connects natively with Rupantar HCM & Payroll and Rupantar ERP, and can also run completely standalone by importing monthly contribution and loan-recovery sheets via Excel/CSV or REST API from any third-party HR/payroll system." },
     { q: "How does annual investment profit or interest distribution work?", a: "You record your trust's FDRs, Treasury Bonds, and other investments along with earned returns. At fiscal year-end (or any chosen period), the system calculates each member's weighted monthly balance and distributes net profit proportionally across all member accounts in one click." },
     { q: "How are tenure-based employer vesting, forfeiture, and final exit settlements handled?", a: "You configure your organization's exact trust-deed refund policies by service years or months (for example, partial vesting after 3 years and full vesting after 5 years). When an employee resigns or retires, the system automatically computes own share, vested employer share, accrued profit, forfeiture amount, and any pending PF loan adjustment." },
@@ -1856,26 +1856,26 @@ const providentFundProfile: ProductProfile = {
 
 const inventoryProfile: ProductProfile = {
   seo: {
-    title: "Inventory & Requisition Management Software in Bangladesh | Multi-Warehouse & Barcode — Suffix IT",
+    title: "Inventory & Requisition Management Software | Multi-Warehouse & Barcode — Suffix IT",
     description:
       "Rupantor Inventory & Requisition Management by Suffix IT Limited streamlines multi-warehouse stock monitoring, digital store requisitions, approval workflows, barcode GRN, FIFO valuation, and branch stock transfers.",
     keywords: [
-      "inventory management software in Bangladesh",
+      "inventory management software for enterprises",
       "inventory and requisition management software",
-      "multi-warehouse inventory software Dhaka",
-      "store requisition and approval software Bangladesh",
+      "multi-warehouse inventory software",
+      "store requisition and approval software",
       "barcode inventory tracking software BD",
-      "FIFO stock valuation software Bangladesh",
+      "FIFO stock valuation software",
       "factory store and GRN software",
       "inter-warehouse stock transfer software",
       "Rupantor Inventory Suffix IT",
-      "cloud and on-premise warehouse software Bangladesh",
+      "cloud and on-premise warehouse software",
     ],
     applicationCategory: "BusinessApplication",
     operatingSystem: "Web, Mobile, Cloud SaaS & On-Premise Server",
   },
   aboutText:
-    "Inventory & Requisition Management (Rupantor Inventory) by Suffix IT Limited is a centralized warehouse and material-control system built in Dhaka, Bangladesh for factories, distributors, retail chains, and corporate offices. It streamlines real-time multi-warehouse stock monitoring, paperless department requisitions, multi-tier approval workflows, barcode GRN receiving, FIFO/FEFO batch tracking, inter-branch transfers, and automated financial valuation.",
+    "Inventory & Requisition Management (Rupantor Inventory) by Suffix IT Limited is a centralized warehouse and material-control system built for factories, distributors, retail chains, and corporate offices. It streamlines real-time multi-warehouse stock monitoring, paperless department requisitions, multi-tier approval workflows, barcode GRN receiving, FIFO/FEFO batch tracking, inter-branch transfers, and automated financial valuation.",
   previewSummary:
     "See how Rupantor Inventory turns paper store indents into approved digital requisitions, verifies barcode GRNs across warehouses, and updates FIFO stock valuation in real time.",
   pillarsSubtitle:
@@ -1998,12 +1998,12 @@ const inventoryProfile: ProductProfile = {
     { step: "01", title: "Warehouse, Bin & Requisition Mapping", desc: "We configure your warehouses, godowns, racks/bins, item categories, multi-UOM rules, and department approval matrices." },
     { step: "02", title: "Opening Stock & Barcode Setup", desc: "Clean import of SKU masters, opening stock quantities, batch/expiry dates, and thermal barcode label mapping." },
     { step: "03", title: "Store & Procurement Team Training", desc: "Hands-on training for storekeepers, department requesters, and approvers using live GRN, issue, and transfer workflows." },
-    { step: "04", title: "Go-Live, Cycle Counts & Local SLA", desc: "Launch real-time multi-warehouse tracking with physical audit templates and 24/7 Dhaka engineering support." },
+    { step: "04", title: "Go-Live, Cycle Counts & Local SLA", desc: "Launch real-time multi-warehouse tracking with physical audit templates and 24/7 in-house engineering support." },
   ],
   faqs: [
     { q: "What is Rupantor Inventory & Requisition Management designed for?", a: "Rupantor Inventory & Requisition Management by Suffix IT Limited is a centralized stock and material-control system built for manufacturing plants, distributors, retail chains, and corporate offices to manage multi-warehouse inventory, internal store requisitions, approval workflows, barcode GRNs, and stock distribution." },
     { q: "How does the internal store requisition and approval workflow operate?", a: "Department staff submit item requisitions online specifying cost center and purpose. Department heads or procurement managers approve within configured budget limits, and storekeepers issue stock against the approved digital indent with an automated gate pass and audit trail." },
-    { q: "Does it support multi-warehouse stock transfers and in-transit tracking?", a: "Yes. You can manage unlimited central hubs, factory godowns, and regional branches (e.g., Dhaka, Gazipur, Chattogram, Sylhet) with numbered transfer challans, in-transit visibility, receiver verification, and shortage/variance logging." },
+    { q: "Does it support multi-warehouse stock transfers and in-transit tracking?", a: "Yes. You can manage unlimited central hubs, factory godowns, and regional branches with numbered transfer challans, in-transit visibility, receiver verification, and shortage/variance logging." },
     { q: "Are USB/Bluetooth barcode scanners, thermal label printers, and mobile counting supported?", a: "Yes. Standard 1D/2D USB and Bluetooth barcode scanners, thermal sticker printers, and mobile browsers work out of the box for supplier GRN receiving, warehouse picking, branch transfers, and physical stock-taking." },
     { q: "Does the software support FIFO, FEFO, batch expiry, and multi-UOM conversions?", a: "Yes. It supports both FIFO and Weighted Average stock valuation, FEFO expiry-first picking alerts, serial/warranty tracking, and automatic unit-of-measure conversions such as purchasing in cartons or tons and issuing in pieces or kilograms." },
     { q: "Can Inventory & Requisition Management run standalone or connect with Rupantar ERP and Smart POS?", a: "Both. You can deploy it standalone for store and requisition control, or connect it natively with Rupantar ERP General Ledger, Smart POS retail counters, and ODMS distributor orders for end-to-end financial and supply-chain sync." },
@@ -2016,14 +2016,14 @@ const inventoryProfile: ProductProfile = {
 
 const odmsProfile: ProductProfile = {
   seo: {
-    title: "Order & Distributor Management Software (ODMS / DMS) in Bangladesh | Primary, Secondary & Credit — Suffix IT",
+    title: "Order & Distributor Management Software (ODMS / DMS) | Primary, Secondary & Credit — Suffix IT",
     description:
-      "Order & Distributor Management (ODMS / DMS) software by Suffix IT Limited streamlines FMCG, agro, pharma, and manufacturing distribution in Bangladesh—featuring a 24/7 dealer order portal, automated credit-limit holds, trade schemes & claim settlements, statutory delivery challans, and live FFMS & ERP sync.",
+      "Order & Distributor Management (ODMS / DMS) software by Suffix IT Limited streamlines FMCG, agro, pharma, and manufacturing distribution —featuring a 24/7 dealer order portal, automated credit-limit holds, trade schemes & claim settlements, statutory delivery challans, and live FFMS & ERP sync.",
     keywords: [
-      "distributor management software Bangladesh",
-      "DMS software FMCG Bangladesh",
+      "distributor management software",
+      "DMS software FMCG",
       "order and distributor management system ODMS",
-      "dealer portal software Dhaka Bangladesh",
+      "dealer portal software",
       "primary and secondary sales tracking software BD",
       "distributor credit limit and aging software",
       "trade scheme bonus and claim settlement DMS",
@@ -2035,7 +2035,7 @@ const odmsProfile: ProductProfile = {
     operatingSystem: "Web, Mobile Dealer Portal (Android/iOS), Cloud SaaS & On-Premise",
   },
   aboutText:
-    "Order & Distributor Management (ODMS) by Suffix IT Limited is a centralized Distributor Management System (DMS) engineered in Dhaka, Bangladesh for FMCG manufacturers, agro and building-material brands, pharmaceutical companies, and regional distribution networks. It streamlines distributor profiling, 24/7 self-service primary order processing, automated credit-limit and overdue-aging blocks, trade scheme and free-goods calculations, digital claim settlements, statutory delivery challans, and real-time secondary stock sync with Field Force (FFMS) and Rupantar ERP.",
+    "Order & Distributor Management (ODMS) by Suffix IT Limited is a centralized Distributor Management System (DMS) engineered for FMCG manufacturers, agro and building-material brands, pharmaceutical companies, and regional distribution networks. It streamlines distributor profiling, 24/7 self-service primary order processing, automated credit-limit and overdue-aging blocks, trade scheme and free-goods calculations, digital claim settlements, statutory delivery challans, and real-time secondary stock sync with Field Force (FFMS) and Rupantar ERP.",
   previewSummary:
     "See how Suffix IT ODMS lets dealers place primary orders online, enforces credit limits automatically, calculates trade schemes and claims, prints statutory delivery challans, and syncs live distributor stock with FFMS and Rupantar ERP.",
   pillarsSubtitle:
@@ -2152,7 +2152,7 @@ const odmsProfile: ProductProfile = {
     { title: "Zero-Dispute Schemes & Claims", desc: "Handles complex FMCG trade slabs, free goods, and automated scheme/expiry claim settlements without tying up dealer cash flow.", tag: "Automated Claims", backTag: "Trade Promos", backTitle: "100% Scheme Precision", backSub: "Links distributor claims directly to verified secondary sales so pilferage drops to zero.", statusTag: "Fast Settlement" },
     { title: "Statutory Delivery Challans & Depot Logistics", desc: "Generates legally compliant delivery challans, picking load sheets, and verified ePOD logs across unlimited regional depots.", tag: "Statutory Ready", backTag: "Dispatch Control", backTitle: "Live Transit Proof", backSub: "Resolves short-delivery and transit-damage disputes with timestamped digital POD.", statusTag: "Audit Compliant" },
     { title: "Unified Primary + Secondary Stack", desc: "Connects natively with Suffix IT Field Force (FFMS) and Rupantor Inventory for unbroken factory-to-distributor-to-retailer visibility.", tag: "FFMS Connected", backTag: "360° Channel", backTitle: "End Blind Spots", backSub: "See real retail sell-through and distributor godown expiry dates in one dashboard.", statusTag: "Primary + Secondary" },
-    { title: "Resilient ERP & Accounting Sync", desc: "Integrates natively with Rupantar ERP or via fault-tolerant REST APIs with SAP, Oracle, Odoo, and Tally—preventing sync drops.", tag: "Bi-Directional ERP", backTag: "Enterprise Scale", backTitle: "Live Price & GL Sync", backSub: "Backed by ISO 9001, ISO 27001, and ISO 20000-1 Dhaka engineering support.", statusTag: "99.9% Uptime" },
+    { title: "Resilient ERP & Accounting Sync", desc: "Integrates natively with Rupantar ERP or via fault-tolerant REST APIs with SAP, Oracle, Odoo, and Tally—preventing sync drops.", tag: "Bi-Directional ERP", backTag: "Enterprise Scale", backTitle: "Live Price & GL Sync", backSub: "Backed by ISO 9001, ISO 27001, and ISO 20000-1 in-house engineering support.", statusTag: "99.9% Uptime" },
   ],
   steps: [
     { step: "01", title: "Distributor Master, Territories & Credit Setup", desc: "Import dealer profiles, 64-district territory hierarchies, credit ceilings, overdue aging rules, and opening ledger balances." },
@@ -2161,7 +2161,7 @@ const odmsProfile: ProductProfile = {
     { step: "04", title: "Dealer Onboarding & National Go-Live", desc: "Roll out web/mobile dealer portals with Bangla/English quick guides and live 64-district dispatch scorecards." },
   ],
   faqs: [
-    { q: "What is Suffix IT Order & Distributor Management (ODMS) and who uses it in Bangladesh?", a: "Suffix IT ODMS is a centralized Distributor Management System (DMS) built in Dhaka for FMCG, food & beverage, agro, building-material, consumer electronics, and pharmaceutical brands to manage dealer profiles, primary orders, credit limits, trade schemes, depot dispatch, and secondary stock visibility." },
+    { q: "What is Suffix IT Order & Distributor Management (ODMS) and who uses it?", a: "Suffix IT ODMS is a centralized Distributor Management System (DMS) purpose-built for FMCG, food & beverage, agro, building-material, consumer electronics, and pharmaceutical brands to manage dealer profiles, primary orders, credit limits, trade schemes, depot dispatch, and secondary stock visibility." },
     { q: "Can distributors place orders and check their credit balance themselves 24/7?", a: "Yes. Every authorized distributor gets a secure web and mobile self-service portal to submit primary orders, view active trade schemes, download invoices/challans, check live credit balances, and track truck dispatch status without calling head office." },
     { q: "How does ODMS prevent dispatching stock to overdue or high-risk distributors?", a: "At order submission and invoicing, ODMS checks each dealer's configured credit cap, 30/60/90-day overdue invoice aging, and pending bounced cheques—automatically placing risky orders on credit hold until finance or authorized management approves." },
     { q: "How are complex FMCG trade schemes, free goods, and distributor claim settlements handled?", a: "The trade scheme engine automatically computes quantity slabs, percentage discounts, combo offers, and free bonus items on invoices. Distributor claims for trade promos, transit damage, or expired batches are verified digitally against actual sales and settled cleanly via credit notes." },
@@ -2176,17 +2176,17 @@ const odmsProfile: ProductProfile = {
 
 const consumerSurveyProfile: ProductProfile = {
   seo: {
-    title: "Consumer Contact & Survey Software in Bangladesh | Offline CAPI, SMS/IVR & NPS — Suffix IT",
+    title: "Consumer Contact & Survey Software | Offline CAPI, SMS/IVR & NPS — Suffix IT",
     description:
       "Consumer Contact & Survey Management software by Suffix IT Limited unifies consumer contact CRM, offline mobile CAPI field surveys with anti-fraud GPS audits, Bangla SMS & IVR voice polls, and real-time NPS/CSAT analytics for FMCG brands, market research agencies, enterprises, and NGOs.",
     keywords: [
-      "consumer survey software Bangladesh",
+      "consumer survey software",
       "mobile CAPI field data collection software BD",
-      "customer feedback NPS CSAT software Bangladesh",
+      "customer feedback NPS CSAT software",
       "consumer contact management and survey CRM",
-      "offline mobile survey app Bangladesh KoboToolbox alternative",
+      "offline mobile survey app KoboToolbox alternative",
       "Bangla SMS and IVR voice survey platform",
-      "FMCG retail audit and market research software Dhaka",
+      "FMCG retail audit and market research software",
       "NGO M&E field survey data collection software BD",
       "anti-fraud GPS verified survey software",
       "Suffix IT Consumer Contact and Survey",
@@ -2195,7 +2195,7 @@ const consumerSurveyProfile: ProductProfile = {
     operatingSystem: "Android, iOS, Web, Cloud SaaS & Private On-Premise",
   },
   aboutText:
-    "Consumer Contact & Survey Management by Suffix IT Limited is a centralized consumer engagement, contact database, and omnichannel survey platform engineered in Dhaka, Bangladesh for FMCG brands, market research agencies, banks, telecoms, and NGOs. It unifies deduplicated consumer contact records with offline-first mobile CAPI field data collection, anti-curbstoning GPS and speed-check audits, automated Bangla SMS and IVR voice polls, real-time 64-district NPS/CSAT dashboards, and instant detractor follow-up alerts.",
+    "Consumer Contact & Survey Management by Suffix IT Limited is a centralized consumer engagement, contact database, and omnichannel survey platform engineered for FMCG brands, market research agencies, banks, telecoms, and NGOs. It unifies deduplicated consumer contact records with offline-first mobile CAPI field data collection, anti-curbstoning GPS and speed-check audits, automated Bangla SMS and IVR voice polls, real-time 64-district NPS/CSAT dashboards, and instant detractor follow-up alerts.",
   previewSummary:
     "See how Suffix IT manages unified consumer contact records, captures offline GPS-verified CAPI surveys and Bangla SMS/IVR polls, flags rushed/fake entries, and streams live NPS and CSAT dashboards.",
   pillarsSubtitle:
@@ -2305,7 +2305,7 @@ const consumerSurveyProfile: ProductProfile = {
     { title: "100% Offline on Budget Android", desc: "Lightweight SQLite mobile engine handles weak rural 4G, remote chars, and compressed photo sync without crashing budget tablets.", tag: "Offline CAPI", backTag: "Field Resilience", backTitle: "Zero Lost Responses", backSub: "Resumes interrupted media uploads cleanly so zero interviews are dropped.", statusTag: "100% Offline Ready" },
     { title: "Field + Bangla SMS + IVR Voice", desc: "Reaches smartphone users via SMS/web AND rural feature-phone consumers via automated Bangla keypad IVR voice polls.", tag: "Omnichannel Reach", backTag: "Higher Response", backTitle: "Every Consumer Reached", backSub: "Natively connects to Suffix Bulk SMS and EzyComm Call Center with zero glue code.", statusTag: "Field + SMS + IVR" },
     { title: "No-Code Builder & Live Dashboards", desc: "Launch bilingual surveys in minutes without brittle XLSForm coding, and monitor live 64-district NPS/CSAT charts instantly.", tag: "Real-Time BI", backTag: "Fast Turnaround", backTitle: "Skip Weeks of Cleanup", backSub: "Instant cross-tabs, demographic quotas, and automated detractor recovery alerts.", statusTag: "Live NPS / CSAT" },
-    { title: "Unlimited Scale & Data Sovereignty", desc: "No shared-server submission caps or USD per-response surcharges—host on ISO 27001 private cloud or your own on-premise server.", tag: "Private Hosting", backTag: "Enterprise Control", backTitle: "100% Data Ownership", backSub: "Backed by Suffix IT's ISO 9001, 27001 & 20000-1 Dhaka engineering support.", statusTag: "No Response Caps" },
+    { title: "Unlimited Scale & Data Sovereignty", desc: "No shared-server submission caps or USD per-response surcharges—host on ISO 27001 private cloud or your own on-premise server.", tag: "Private Hosting", backTag: "Enterprise Control", backTitle: "100% Data Ownership", backSub: "Backed by Suffix IT's ISO 9001, 27001 & 20000-1 in-house engineering support.", statusTag: "No Response Caps" },
   ],
   steps: [
     { step: "01", title: "Consumer Contact Import & Questionnaire Design", desc: "Import existing contact directories cleanly and build Bangla/English skip-logic forms, validation rules, and regional quotas." },
@@ -2314,8 +2314,8 @@ const consumerSurveyProfile: ProductProfile = {
     { step: "04", title: "Live Collection, Monitoring & BI Export", desc: "Track real-time 64-district quotas, audit field quality daily, and export clean executive NPS/CSAT reports in one click." },
   ],
   faqs: [
-    { q: "What is Suffix IT Consumer Contact & Survey Management designed for?", a: "It is a centralized platform built by Suffix IT Limited in Dhaka to manage consumer contact records, run offline mobile CAPI field interviews, launch Bangla SMS and IVR voice polls, monitor field data quality, and analyze real-time NPS, CSAT, and market research insights." },
-    { q: "How does it compare to KoboToolbox, ODK, or SurveyCTO for Bangladesh organizations?", a: "Unlike shared free servers with submission caps or XLSForm-only tools that require coding, Suffix IT combines an easy no-code Bangla/English builder, enterprise anti-fraud checks (GPS, speed checks, live camera proof), unified consumer contact CRM, native Bangla SMS/IVR outreach, and local private-cloud hosting with Dhaka engineering support." },
+    { q: "What is Suffix IT Consumer Contact & Survey Management designed for?", a: "It is a centralized platform built by Suffix IT Limited for enterprise teams to manage consumer contact records, run offline mobile CAPI field interviews, launch Bangla SMS and IVR voice polls, monitor field data quality, and analyze real-time NPS, CSAT, and market research insights." },
+    { q: "How does it compare to KoboToolbox, ODK, or SurveyCTO for enterprise organizations?", a: "Unlike shared free servers with submission caps or XLSForm-only tools that require coding, Suffix IT combines an easy no-code Bangla/English builder, enterprise anti-fraud checks (GPS, speed checks, live camera proof), unified consumer contact CRM, native Bangla SMS/IVR outreach, and local private-cloud hosting with in-house engineering support." },
     { q: "Can field surveyors collect interviews and photos completely offline in rural upazilas?", a: "Yes. Our lightweight SQLite mobile app runs smoothly even on budget Android phones with zero internet signal—queueing responses, GPS coordinates, and compressed photos locally and syncing automatically without data loss once back online." },
     { q: "How does the platform prevent fake field interviews ('curbstoning')?", a: "Every field submission logs hidden GPS coordinates, exact start/end interview timestamps (flagging abnormally fast entries), live camera-only photo proof (blocking gallery uploads), and supervisor review queues so anomalies are caught the same day." },
     { q: "Can we reach consumers via automated Bangla SMS links and IVR voice surveys too?", a: "Yes. Beyond mobile field CAPI, you can automatically trigger branded Bangla SMS survey links or keypad IVR voice polls (great for feature-phone users and post-call CSAT) natively via Suffix Bulk SMS and EzyComm." },
@@ -2329,34 +2329,34 @@ const consumerSurveyProfile: ProductProfile = {
 
 const payrollProfile: ProductProfile = {
   seo: {
-    title: "Payroll Software in Bangladesh | Statutory Income Tax Act 2023 TDS, BEFTN & ERP GL — Suffix IT",
+    title: "Payroll Software | Statutory Income Tax Act 2023 TDS, BEFTN & ERP GL — Suffix IT",
     description:
-      "Suffix Payroll System by Suffix IT Limited is a standalone enterprise payroll processing software in Bangladesh—automating salary formulas, Income Tax Act 2023 monthly TDS, retroactive arrear recalculations, festival bonuses, BEFTN/bank/MFS advice, split cost-center allocation, and ERP GL sync.",
+      "Suffix Payroll System by Suffix IT Limited is a standalone enterprise payroll processing software —automating salary formulas, Income Tax Act 2023 monthly TDS, retroactive arrear recalculations, festival bonuses, BEFTN/bank/MFS advice, split cost-center allocation, and ERP GL sync.",
     keywords: [
-      "payroll software in Bangladesh",
-      "best salary calculation software Dhaka",
+      "payroll software for enterprises",
+      "best salary calculation software",
       "Statutory Income Tax Act 2023 TDS payroll software",
-      "BEFTN bank advice payroll software Bangladesh",
+      "BEFTN bank advice payroll software",
       "arrear salary recalculation and festival bonus software",
       "multi-branch cost center payroll GL integration BD",
       "standalone enterprise payroll management system",
       "bKash Nagad MFS salary disbursement software",
-      "digital payslip and tax certificate software Bangladesh",
+      "digital payslip and tax certificate software",
       "Suffix IT Payroll System",
     ],
     applicationCategory: "FinanceApplication",
     operatingSystem: "Web, Cloud SaaS & On-Premise Server",
   },
   aboutText:
-    "Suffix Payroll System by Suffix IT Limited is a dedicated, finance-grade payroll processing platform built in Dhaka, Bangladesh for CFOs, accounts controllers, and payroll teams managing corporate offices, sister concerns, and multi-shift factories. It automates configurable gross-to-net salary formulas, Bangladesh Income Tax Act 2023 monthly TDS projections, retroactive arrear recalculations, prorated festival bonuses, maker-checker pay-run locking, validated BEFTN/commercial bank/MFS disbursement files, split cost-center General Ledger posting, and immutable audit trails.",
+    "Suffix Payroll System by Suffix IT Limited is a dedicated, finance-grade payroll processing platform built for CFOs, accounts controllers, and payroll teams managing corporate offices, sister concerns, and multi-shift factories. It automates configurable gross-to-net salary formulas, Income Tax Act 2023 monthly TDS projections, retroactive arrear recalculations, prorated festival bonuses, maker-checker pay-run locking, validated BEFTN/commercial bank/MFS disbursement files, split cost-center General Ledger posting, and immutable audit trails.",
   previewSummary:
     "See how Suffix Payroll calculates gross-to-net salaries and Income Tax Act 2023 TDS, processes backdated arrears and festival bonuses, splits cost centers, and exports validated BEFTN bank advice in one click.",
   pillarsSubtitle:
-    "Replace brittle Excel payroll sheets, manual arrear math, and rejected bank upload files with an audit-ready payroll engine built strictly for Bangladesh tax and financial controls.",
+    "Replace brittle Excel payroll sheets, manual arrear math, and rejected bank upload files with an audit-ready payroll engine built strictly for Corporate Tax and financial controls.",
   pillars: [
     {
       title: "Income Tax Act 2023 TDS & Dynamic Fiscal Projection",
-      desc: "Automates monthly TDS withholdings across Bangladesh's July–June fiscal year—accounting for statutory exemptions, gender/age slabs, investment rebates, and one-click annual Statutory tax certificates.",
+      desc: "Automates monthly TDS withholdings across enterprise operations's July–June fiscal year—accounting for statutory exemptions, gender/age slabs, investment rebates, and one-click annual Statutory tax certificates.",
       highlight: "100% Statutory Compliant",
     },
     {
@@ -2453,7 +2453,7 @@ const payrollProfile: ProductProfile = {
     image: "/assets/products/payroll-system/ecosystem.jpg",
   },
   whyChoose: [
-    { title: "Income Tax Act 2023 Native Engine", desc: "Handles Bangladesh's current statutory tax slabs, exemptions, and mid-year fiscal revisions without brittle manual Excel formulas.", tag: "Statutory Tax Ready", backTag: "Statutory Compliance", backTitle: "Zero Tax Mismatches", backSub: "Auto-generates monthly TDS challan summaries, Section 108 filings, and employee tax cards.", statusTag: "100% Compliant" },
+    { title: "Income Tax Act 2023 Native Engine", desc: "Handles current statutory tax slabs, exemptions, and mid-year fiscal revisions without brittle manual Excel formulas.", tag: "Statutory Tax Ready", backTag: "Statutory Compliance", backTitle: "Zero Tax Mismatches", backSub: "Auto-generates monthly TDS challan summaries, Section 108 filings, and employee tax cards.", statusTag: "100% Compliant" },
     { title: "True Retroactive Arrear Calculation", desc: "Recalculates backdated promotions and increments cleanly across past pay periods—updating PF, overtime, and TDS projections accurately.", tag: "Auto Arrears", backTag: "Complex Payroll", backTitle: "No Excel Side-Sheets", backSub: "Produces itemized arrear breakdown sheets ready for employee payslips and audits.", statusTag: "Zero Manual Math" },
     { title: "Zero-Rejection BEFTN & Bank Files", desc: "Validates bank account lengths and branch routing numbers before exporting EBL, BRAC, City, DBBL, Prime, BEFTN, or bKash/Nagad files.", tag: "1-Click Bank Advice", backTag: "Disbursement", backTitle: "Faster Payday Close", backSub: "Supports split cash/bank/MFS disbursements and multi-bank sister-concern payroll.", statusTag: "BEFTN & MFS Ready" },
     { title: "Split Cost-Center & Automated GL", desc: "Eliminates manual journal voucher entry by mapping cost-center salary splits straight into Rupantar ERP, Tally, SAP, or Odoo.", tag: "ERP GL Sync", backTag: "Financial Control", backTitle: "Clean Books on Payday", backSub: "Separates Gross Salary, Employer PF, Bonus, Gratuity, and TDS liabilities cleanly.", statusTag: "Auto Journal Sync" },
@@ -2464,14 +2464,14 @@ const payrollProfile: ProductProfile = {
     { step: "01", title: "Salary Structure, Tax Slabs & Bank Mapping", desc: "Configure pay grades, earnings/deductions, Income Tax Act 2023 rules, festival bonus templates, and corporate bank/BEFTN formats." },
     { step: "02", title: "Attendance Feed, PF & GL Account Linking", desc: "Connect Excel/CSV or biometric attendance imports, Provident Fund deductions, split cost centers, and ERP General Ledger codes." },
     { step: "03", title: "Parallel Shadow Payroll Verification", desc: "Run a side-by-side shadow pay cycle (including arrears and TDS checks) against your prior payroll to verify 100% penny accuracy." },
-    { step: "04", title: "Payday Go-Live & Fiscal-Year Local SLA", desc: "Launch 1-click bank disbursement, encrypted PDF payslips, and annual Statutory tax updates backed by our Dhaka support engineers." },
+    { step: "04", title: "Payday Go-Live & Fiscal-Year Local SLA", desc: "Launch 1-click bank disbursement, encrypted PDF payslips, and annual Statutory tax updates backed by our support engineers." },
   ],
   faqs: [
     { q: "How is Suffix Payroll System different from Rupantar HCM & Payroll?", a: "Suffix Payroll System is a dedicated, finance-focused payroll engine built for organizations that want fast, audit-ready salary calculation, Statutory Income Tax Act 2023 TDS, arrears, festival bonuses, BEFTN bank advice, and ERP GL posting—working standalone via Excel/biometric attendance import without forcing a full HR suite rollout (while staying 100% upgradable to Rupantar HCM anytime)." },
-    { q: "Does it automatically calculate monthly TDS under the Bangladesh Income Tax Act 2023?", a: "Yes. It projects each employee's annual taxable income across the July–June fiscal year, applies statutory exemptions and investment rebates, spreads tax evenly across remaining months, and generates annual Statutory tax certificates and Section 108 summaries." },
+    { q: "Does it automatically calculate monthly TDS under the Income Tax Act 2023?", a: "Yes. It projects each employee's annual taxable income across the July–June fiscal year, applies statutory exemptions and investment rebates, spreads tax evenly across remaining months, and generates annual Statutory tax certificates and Section 108 summaries." },
     { q: "How does the software handle retroactive arrear salary recalculations for backdated increments?", a: "Simply enter the new salary structure and effective backdate. The engine automatically recalculates past months, computes Basic, Provident Fund, and overtime deltas, adjusts monthly TDS proportionally, and attaches a clear arrear breakdown to the payslip." },
     { q: "Can it process prorated Eid and festival bonuses separately or with monthly salary?", a: "Yes. Configurable festival bonus templates (Eid-ul-Fitr, Eid-ul-Adha, Durga Puja, performance bonus) apply your company's joining-date and confirmation eligibility rules automatically—either inside the monthly run or as an isolated off-cycle payout." },
-    { q: "Which Bangladeshi commercial banks, BEFTN formats, and MFS channels are supported?", a: "It generates pre-validated bulk salary advice files for major commercial banks (EBL, BRAC, City, DBBL, Prime, Standard Chartered, Islami Bank), Bangladesh Bank BEFTN batch sheets, and bKash/Nagad MFS disbursement lists." },
+    { q: "Which regional commercial banks, BEFTN formats, and MFS channels are supported?", a: "It generates pre-validated bulk salary advice files for major commercial banks (EBL, BRAC, City, DBBL, Prime, Standard Chartered, Islami Bank), central banking BEFTN batch sheets, and bKash/Nagad MFS disbursement lists." },
     { q: "Can we split an employee's salary across multiple cost centers and sync with our accounting ERP?", a: "Yes. You can allocate an employee's salary percentage across branches, factories, or project cost centers and automatically generate balanced General Ledger journal vouchers for Rupantar ERP, Tally, SAP, Oracle, or Odoo." },
     { q: "Can we recalculate a draft pay run before finalizing, and are overrides audited?", a: "Yes. Payroll officers can review month-over-month variance alerts and cancel/recalculate draft pay runs as needed before maker-checker lock. Once locked, every historical change and approval is preserved in an immutable audit log for DIFE and financial auditors." },
   ],
@@ -2499,5 +2499,5 @@ const productProfiles: Record<string, ProductProfile> = {
 };
 
 export function getProductProfile(product: Product): ProductProfile {
-  return productProfiles[product.slug] ?? erpProfile;
+  return productProfiles[product.slug]?? erpProfile;
 }

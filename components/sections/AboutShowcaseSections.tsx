@@ -295,7 +295,7 @@ export function AboutVisionMissionSection() {
           >
             {/* Subtle atmospheric architectural visual layer */}
             <Image
-              src={about.images.detail}
+              src="/assets/about/suffix-office-team-mentorship.jpg"
               alt=""
               aria-hidden="true"
               fill
@@ -405,7 +405,7 @@ export function AboutTrustedSection() {
     <section
       id="trusted-all-over"
       data-about-self-animated
-      className="relative overflow-hidden border-y border-[#d4e6f9] bg-gradient-to-b from-[#edf5fd] via-[#f6faff] to-[#ebf4fc] !py-12 sm:!py-14 md:!py-16 scroll-mt-20"
+      className="relative overflow-hidden border-y border-[#d4e6f9] bg-gradient-to-b from-[#edf5fd] via-[#f6faff] to-[#ebf4fc] !py-9 sm:!py-10 md:!py-12 scroll-mt-20"
       aria-labelledby="trusted-title"
     >
       {/* Top luminous hairline sweep */}
@@ -642,7 +642,7 @@ export function AboutFullSpectrumSection() {
     <section
       id="what-we-build"
       data-about-self-animated
-      className="relative overflow-hidden border-y border-slate-200/80 bg-[#F8FAFC] !py-14 sm:!py-16 md:!py-20 text-[#061c32] scroll-mt-20"
+      className="relative overflow-hidden border-y border-slate-200/80 bg-[#F8FAFC] !py-9 sm:!py-10 md:!py-12 text-[#061c32] scroll-mt-20"
       aria-labelledby="spectrum-title"
     >
       {/* Book A Demo Ambient Geometric Shapes & Lighting System */}
@@ -867,7 +867,7 @@ export function AboutCeoMessageSection() {
     <section
       id="ceo-message"
       data-about-self-animated
-      className="relative overflow-hidden bg-white !py-14 sm:!py-16 md:!py-20 border-b border-[#e5eef8] scroll-mt-20"
+      className="relative overflow-hidden bg-white !py-9 sm:!py-10 md:!py-12 border-b border-[#e5eef8] scroll-mt-20"
       aria-labelledby="ceo-title"
     >
       {/* Quiet architectural light wash */}
@@ -1077,7 +1077,7 @@ export function AboutLifeSection() {
     <section
       id="culture"
       data-about-self-animated
-      className="relative overflow-hidden bg-gradient-to-b from-[#f3f8ff] via-[#eef6fe] to-[#f7fbff] border-b border-[#dce9f6] !py-14 sm:!py-16 md:!py-20 scroll-mt-20"
+      className="relative overflow-hidden bg-gradient-to-b from-[#f3f8ff] via-[#eef6fe] to-[#f7fbff] border-b border-[#dce9f6] !py-9 sm:!py-10 md:!py-12 scroll-mt-20"
       aria-labelledby="culture-title"
     >
       <div className="relative z-10 mx-auto w-[calc(100%-32px)] max-w-[1240px] md:w-[calc(100%-64px)]">
@@ -1135,28 +1135,27 @@ export function AboutLifeSection() {
           >
             <div className="relative aspect-[16/10] sm:aspect-[16/9] lg:h-full lg:min-h-[450px] w-full overflow-hidden">
               <Image
-                src={about.images.team}
-                alt="Suffix IT team together at Corporate Day, Sarah Resort, Gazipur, on 15 October 2022"
+                src="/assets/about/suffix-it-team-culture.jpg"
+                alt="Suffix IT team together — One Team, Shared Ambition"
                 fill
                 sizes="(max-width: 1024px) 100vw, 68vw"
-                className="object-cover object-bottom transition-transform duration-700 ease-out group-hover:scale-[1.035]"
+                className="object-cover object-center transition-transform duration-700 ease-out group-hover:scale-[1.035]"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-[#041426]/90 via-[#041426]/20 to-transparent" />
 
               {/* Top-Left Real Moment Badge */}
               <div className="absolute left-5 top-5 inline-flex items-center gap-2 rounded-full border border-white/25 bg-[#041426]/45 px-3.5 py-1.5 text-[11px] font-bold text-white backdrop-blur-md">
                 <span className="size-2 rounded-full bg-emerald-400" />
-                <span>Suffix IT Corporate Day · Gazipur</span>
+                <span>Life at Suffix IT</span>
               </div>
 
               {/* Bottom Editorial Caption */}
-              <figcaption className="absolute inset-x-5 bottom-5 flex flex-col sm:flex-row sm:items-end sm:justify-between gap-3 rounded-2xl border border-white/15 bg-white/10 p-4 sm:p-5 text-white backdrop-blur-md">
+              <figcaption className="absolute inset-x-5 bottom-5 flex flex-col sm:flex-row sm:items-end sm:justify-between gap-3 rounded-2xl border border-white/15 bg-[#041426]/80 p-4 sm:p-5 text-white backdrop-blur-md shadow-lg">
                 <div>
                   <span className="block text-sm sm:text-base font-extrabold tracking-tight text-white">
                     One Team. Shared Ambition.
                   </span>
                   <span className="mt-0.5 block text-xs text-sky-100/80">
-                    15 October 2022 · Sarah Resort, Gazipur
+                    Suffix IT Limited · Engineering &amp; Delivery Team
                   </span>
                 </div>
                 <span className="font-serif italic text-xl sm:text-2xl text-sky-200 leading-tight">
@@ -1251,8 +1250,8 @@ export function AboutLifeSection() {
               sizes="(max-width: 1024px) 100vw, 50vw"
               className="object-cover transition-transform duration-700 ease-out group-hover:scale-105"
             />
-            <div className="absolute inset-0 bg-gradient-to-t from-[#041426]/85 via-[#041426]/15 to-transparent" />
-            <figcaption className="absolute inset-x-5 bottom-4 flex items-center justify-between text-white">
+            <div className="absolute inset-0 bg-gradient-to-t from-[#041426]/80 via-[#041426]/28 via-32% to-transparent" />
+            <figcaption className="absolute inset-x-5 bottom-4 flex items-center justify-between text-white [text-shadow:0_2px_8px_rgba(0,0,0,0.85)]">
               <div>
                 <span className="block text-sm font-bold">Cross-Functional Squads</span>
                 <span className="text-[11px] text-sky-100/80">
@@ -1283,19 +1282,67 @@ export function AboutLifeSection() {
               sizes="(max-width: 1024px) 100vw, 50vw"
               className="object-cover transition-transform duration-700 ease-out group-hover:scale-105"
             />
-            <div className="absolute inset-0 bg-gradient-to-t from-[#041426]/85 via-[#041426]/15 to-transparent" />
-            <figcaption className="absolute inset-x-5 bottom-4 flex items-center justify-between text-white">
+            <div className="absolute inset-0 bg-gradient-to-t from-[#041426]/80 via-[#041426]/28 via-32% to-transparent" />
+            <figcaption className="absolute inset-x-5 bottom-4 flex items-center justify-between text-white [text-shadow:0_2px_8px_rgba(0,0,0,0.85)]">
               <div>
-                <span className="block text-sm font-bold">Craft in Every Detail</span>
+                <span className="block text-sm font-bold">Hardware &amp; IoT R&amp;D Lab</span>
                 <span className="text-[11px] text-sky-100/80">
-                  Thoughtful UX, resilient architecture &amp; rigorous QA
+                  Embedded sensors, edge gateways &amp; rigorous QA
                 </span>
               </div>
               <span className="rounded-full border border-white/25 bg-white/10 px-2.5 py-1 text-[10px] font-bold uppercase tracking-wider backdrop-blur-sm">
-                Engineering
+                IoT &amp; Engineering
               </span>
             </figcaption>
           </motion.figure>
+
+          {/* Third Row: 4-Photo Real Office Culture Strip */}
+          <div className="lg:col-span-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+            {[
+              {
+                src: "/assets/about/IMG_1854.JPG",
+                title: "Building Brands That Matter",
+                tag: "Product Craft",
+              },
+              {
+                src: "/assets/about/IMG_1912.JPG",
+                title: "Mentorship & Code Reviews",
+                tag: "Leadership",
+              },
+              {
+                src: "/assets/about/IMG_1921.JPG",
+                title: "Think Outside The Box",
+                tag: "Culture",
+              },
+              {
+                src: "/assets/about/suffix-office-build-whats-next.jpg",
+                title: "Together We Build What's Next",
+                tag: "Teamwork",
+              },
+            ].map((photo) => (
+              <figure
+                key={photo.src}
+                className="group relative m-0 h-[210px] overflow-hidden rounded-[22px] border border-[#0072bc]/15 bg-[#dce8f5] shadow-[0_14px_34px_-16px_rgba(6,28,50,0.18)]"
+              >
+                <Image
+                  src={photo.src}
+                  alt={photo.title}
+                  fill
+                  sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
+                  className="object-cover object-center transition-transform duration-700 ease-out group-hover:scale-105"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-[#041426]/80 via-[#041426]/28 via-32% to-transparent" />
+                <figcaption className="absolute inset-x-4 bottom-3.5 text-white [text-shadow:0_2px_8px_rgba(0,0,0,0.85)]">
+                  <span className="inline-block rounded-full border border-white/25 bg-white/15 px-2 py-0.5 text-[9.5px] font-bold uppercase tracking-wider backdrop-blur-sm mb-1">
+                    {photo.tag}
+                  </span>
+                  <span className="block text-xs sm:text-[13px] font-bold leading-snug">
+                    {photo.title}
+                  </span>
+                </figcaption>
+              </figure>
+            ))}
+          </div>
         </div>
       </div>
     </section>

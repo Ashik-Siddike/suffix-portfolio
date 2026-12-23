@@ -349,13 +349,10 @@ export default function ContactPage() {
 
               <div>
                 <span className="text-xs font-bold uppercase tracking-wider text-slate-400">
-                  Official &amp; Inquiry Email
+                  Official Email
                 </span>
-                <p className="mt-1.5 text-sm font-bold text-slate-900 space-y-0.5">
-                  <a href={`mailto:${site.inquiryEmail}`} className="block hover:text-[#0068B5] transition-colors">
-                    {site.inquiryEmail}
-                  </a>
-                  <a href={`mailto:${site.email}`} className="block text-xs font-semibold text-slate-600 hover:text-[#0068B5] transition-colors">
+                <p className="mt-1.5 text-sm font-bold text-slate-900">
+                  <a href={`mailto:${site.email}`} className="block hover:text-[#0068B5] transition-colors">
                     {site.email}
                   </a>
                 </p>
@@ -369,7 +366,7 @@ export default function ContactPage() {
             <div className="relative w-full h-[360px] sm:h-[420px] bg-slate-100">
               <iframe
                 title="Suffix IT Limited Headquarters"
-                src="https://maps.google.com/maps?q=Rupayan+Millennium+Square,+North+Badda,+Dhaka&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                src="https://maps.google.com/maps?q=Suffix+IT+Limited,+North+Badda,+Dhaka&t=&z=16&ie=UTF8&iwloc=B&output=embed"
                 width="100%"
                 height="100%"
                 style={{ border: 0 }}

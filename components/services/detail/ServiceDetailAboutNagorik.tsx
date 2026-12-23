@@ -75,29 +75,29 @@ export default function ServiceDetailAboutNagorik({
         : [
             "ISO 9001, ISO 27001 & ISO 20000-1 aligned engineering governance",
             "Clean REST/GraphQL integrations with existing ERP, CRM & cloud systems",
-            "100% source-code ownership backed by responsive Dhaka SLA support",
+            "100% source-code ownership backed by responsive SLA support",
           ];
   const ServiceIcon = SERVICE_ICON_MAP[service.slug] || Layers;
   return (
     <section className="sec-trans-section relative !py-8 sm:!py-10 md:!py-12 bg-white border-b border-slate-100 overflow-x-clip">
       <div className="mx-auto max-w-[1240px] px-4 sm:px-6 lg:px-8">
         {/* Top Header */}
-        <div className="trans-about-header relative mb-10 flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between border-b border-slate-100 pb-8">
+        <div className="trans-about-header relative mb-8 lg:mb-10 flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between border-b border-slate-100 pb-6 lg:pb-8">
           <motion.div
             initial={{ opacity: 0, y: 24 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.3 }}
             transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
-            className="max-w-3xl"
+            className="max-w-3xl mx-auto lg:mx-0 text-center lg:text-left"
           >
             <div className="mb-3 inline-flex items-center gap-2 rounded-full border border-[#0072bc]/20 bg-[#f0f7fe] px-3 py-1 text-[11px] font-bold uppercase tracking-[0.12em] text-[#0072bc]">
               <ServiceIcon size={13} className="shrink-0" />
               <span>{mediaConfig.categoryTag || "Service Overview"}</span>
             </div>
-            <h2 className="text-3xl sm:text-4xl font-extrabold text-[#0f172a] tracking-tight">
+            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-[#0f172a] tracking-tight">
               What is {service.name}?
             </h2>
-            <p className="mt-3 text-base text-[#475569] leading-relaxed text-justify">
+            <p className="mt-3 text-sm sm:text-base text-[#475569] leading-relaxed text-left sm:text-justify">
               {service.introduction || service.summary}
             </p>
           </motion.div>
@@ -122,13 +122,17 @@ export default function ServiceDetailAboutNagorik({
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true, amount: 0.2 }}
               transition={{ duration: 0.75, ease: [0.16, 1, 0.3, 1] }}
-              className="trans-about-left relative aspect-[16/11] w-full overflow-hidden rounded-[26px] border border-slate-200/90 bg-sky-50 shadow-xl"
+              className={`trans-about-left relative w-full overflow-hidden rounded-[26px] border border-slate-200/90 shadow-xl ${
+                mediaConfig.spotlightImage?.includes("/real-")
+                  ? "aspect-[16/8.6] bg-[#18202c]"
+                  : "aspect-[16/11] bg-sky-50"
+              }`}
             >
               <Image
                 src={mediaConfig.spotlightImage || "/assets/services/service-ecommerce-conversion-architecture.jpg"}
                 alt={`${service.name} engineering stage`}
                 fill
-                className="object-cover"
+                className={mediaConfig.spotlightImage?.includes("/real-") ? "object-contain bg-[#18202c]" : "object-cover"}
                 sizes="(max-width: 1024px) 100vw, 600px"
               />
               {/* Bottom-left pill badge */}

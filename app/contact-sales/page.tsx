@@ -11,6 +11,7 @@ import ContactQRCode from "@/components/ui/ContactQRCode";
 import {
   Phone,
   Mail,
+  MessageCircle,
   Check,
   Copy,
   Building2,
@@ -24,31 +25,32 @@ const salesTeam = [
     role: "Corporate Inquiry & Support",
     phone: site.phone,
     phoneHref: site.phoneHref,
-    email: site.inquiryEmail,
+    email: site.email,
     image: "/assets/about/suffix-it-corporate-day.webp",
     imagePosition: "object-center",
     status: "Available for Sales Calls",
   },
   {
     id: "sales-1",
-    name: "Engr. Tanvir Morshed",
-    role: "Head of Business Development",
-    phone: site.phone,
-    phoneHref: site.phoneHref,
-    email: "sales@suffixit.com",
-    image: "/assets/about/executive-consultant.jpg",
+    name: "Md. Tarifuzzaman",
+    role: "Director - Technical",
+    phone: "+88 01914 600003",
+    phoneHref: "tel:+8801914600003",
+    email: "tarif@suffixit.com",
+    image: "/assets/images/Tarifuzzaman.png",
     imagePosition: "object-top",
     status: "Available for Sales Calls",
   },
   {
     id: "sales-2",
-    name: "Kazi Rafsanul Haque",
-    role: "Lead Solution Architect",
-
-    phone: site.phone,
-    phoneHref: site.phoneHref,
-    email: site.email,
-    image: "/assets/images/executive-rafsanul.jpg",
+    name: "Khan Saifullah-Al-Faysal",
+    role: "Head of Business Development",
+    phone: "+88 01958 424023",
+    phoneHref: "tel:+8801958424023",
+    whatsapp: "+88 01580 320612",
+    whatsappHref: "https://wa.me/8801580320612",
+    email: "khansaifullah@suffixit.com",
+    image: "/assets/images/Khan Saifullah-Al-Faysal.jpeg",
     imagePosition: "object-top",
     status: "Technical Scoping & Demos",
   },
@@ -144,7 +146,7 @@ function ContactSalesContent() {
                           role={person.role}
                           phone={person.phone}
                           email={person.email}
-                          size={54}
+                          size={76}
                         />
                       </div>
 
@@ -170,6 +172,32 @@ function ContactSalesContent() {
                             )}
                           </button>
                         </div>
+
+                        {"whatsapp" in person && person.whatsapp && (
+                          <div className="flex items-center justify-between gap-2 rounded-xl bg-white/90 border border-slate-200/80 px-3 py-1.5 text-xs">
+                            <a
+                              href={person.whatsappHref}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              className="inline-flex items-center gap-1.5 font-semibold text-slate-800 hover:text-emerald-600 truncate"
+                            >
+                              <MessageCircle className="size-3.5 text-emerald-600 shrink-0" />
+                              <span>{person.whatsapp}</span>
+                            </a>
+                            <button
+                              type="button"
+                              onClick={() => handleCopy(person.whatsapp!, `${person.id}-whatsapp`)}
+                              className="text-slate-400 hover:text-emerald-600 cursor-pointer"
+                              aria-label="Copy WhatsApp number"
+                            >
+                              {copiedKey === `${person.id}-whatsapp` ? (
+                                <Check className="size-3.5 text-emerald-600" />
+                              ) : (
+                                <Copy className="size-3.5" />
+                              )}
+                            </button>
+                          </div>
+                        )}
 
                         <div className="flex items-center justify-between gap-2 rounded-xl bg-white/90 border border-slate-200/80 px-3 py-1.5 text-xs">
                           <a
@@ -249,13 +277,10 @@ function ContactSalesContent() {
               </div>
               <div>
                 <span className="text-xs font-bold uppercase tracking-wider text-slate-400">
-                  Official &amp; Inquiry Email
+                  Official Email
                 </span>
-                <p className="mt-1.5 text-sm font-bold text-slate-900 space-y-0.5">
-                  <a href={`mailto:${site.inquiryEmail}`} className="block hover:text-[#0072bc] transition-colors">
-                    {site.inquiryEmail}
-                  </a>
-                  <a href={`mailto:${site.email}`} className="block text-xs font-semibold text-slate-600 hover:text-[#0072bc] transition-colors">
+                <p className="mt-1.5 text-sm font-bold text-slate-900">
+                  <a href={`mailto:${site.email}`} className="block hover:text-[#0072bc] transition-colors">
                     {site.email}
                   </a>
                 </p>

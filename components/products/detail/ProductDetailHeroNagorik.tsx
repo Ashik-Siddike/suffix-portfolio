@@ -208,7 +208,7 @@ export const getHeadlineTagline = (slug: string) => {
   if (slug.includes("erp")) {
     return {
       accent: "Unified Multi-Company Enterprise ERP.",
-      sub: "Built for Bangladesh & global enterprises — real-time double-entry GL, statutory compliance, multi-warehouse inventory, and procurement control.",
+      sub: "Built for global enterprises — real-time double-entry GL, statutory compliance, multi-warehouse inventory, and procurement control.",
       statNumber: "99.98%",
       statLabel: "Ledger Accuracy",
       statSub: "statutory compliance, Multi-GL & Audit Ready",

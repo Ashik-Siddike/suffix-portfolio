@@ -33,7 +33,7 @@ const aiProducts: AiEntry[] = [
       tone: "blue",
       image: "/assets/products/ai-chatbot-real.jpg",
       badge: "Bangla & English NLP",
-      version: "v2.4 Enterprise",
+      version: "Enterprise",
       highlightMetric: { label: "Availability", value: "24/7 Live" },
       summary:
         "24/7 Bangla and English conversational support connected directly to your ERP, orders, invoices, and HR support desk.",
@@ -50,7 +50,7 @@ const aiProducts: AiEntry[] = [
       tone: "lavender",
       image: "/assets/products/ai-bi-real.jpg",
       badge: "Predictive Analytics",
-      version: "v3.0 Insights",
+      version: "Insights",
       highlightMetric: { label: "Query Mode", value: "Natural Lang" },
       summary:
         "Turn multi-branch sales, inventory, and financial ledgers into plain-language forecasts and automated executive digests.",
@@ -67,7 +67,7 @@ const aiProducts: AiEntry[] = [
       tone: "sky",
       image: "/assets/products/ai-call-center-real.jpg",
       badge: "Voice AI · Sentiment",
-      version: "v3.2 Voice",
+      version: "Voice",
       highlightMetric: { label: "QA Coverage", value: "100% Calls" },
       summary:
         "Intelligent call routing, live agent assist, real-time transcription, and automated quality scoring for customer operations.",
@@ -84,7 +84,7 @@ const aiProducts: AiEntry[] = [
       tone: "mint",
       image: "/assets/products/ai-agents-real.jpg",
       badge: "Autonomous Agents",
-      version: "v2.1 Orchestrator",
+      version: "Orchestrator",
       highlightMetric: { label: "Execution", value: "ERP & CRM" },
       summary:
         "Autonomous agents that read documents, validate approvals, match POs, and execute multi-step workflows with audit trails.",

@@ -3,16 +3,16 @@ import ServiceShell, { ServiceCTA } from "@/components/services/ServiceShell";
 import IotExplorer from "@/components/iot/IotExplorer";
 
 export const metadata: Metadata = {
-  title: "Industrial IoT, Smart Energy & Fleet Telematics Solutions in Bangladesh | Suffix IT Limited",
+  title: "Industrial IoT, Smart Energy & Fleet Telematics Solutions | Suffix IT Limited",
   description:
-    "Explore Suffix IT's Industrial IoT & Connected Hardware Suite in Bangladesh: Transformer Monitoring, Industrial Energy Monitoring (EMS), Automation & IoT (PLC/SCADA), and Vehicle Management System.",
+    "Explore Suffix IT's Industrial IoT & Connected Hardware Suite for enterprises: Transformer Monitoring, Industrial Energy Monitoring (EMS), Automation & IoT (PLC/SCADA), and Vehicle Management System.",
   keywords: [
-    "Industrial IoT solutions Bangladesh",
-    "transformer monitoring Bangladesh",
-    "industrial energy monitoring system Dhaka",
-    "vehicle management system Bangladesh",
+    "Industrial IoT solutions",
+    "transformer monitoring",
+    "industrial energy monitoring system",
+    "vehicle management system",
     "fleet telematics and fuel monitoring software",
-    "Modbus MQTT SCADA IoT company Dhaka",
+    "Modbus MQTT SCADA IoT company",
     "Suffix IT IoT suite",
   ],
   alternates: { canonical: "/iot" },

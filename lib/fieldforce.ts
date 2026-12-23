@@ -4,31 +4,31 @@
  * rendered HTML (good for SEO) and the client component only toggles which one is visible.
  * Sample data (names, amounts, times) is placeholder content, as noted in the original README.
  */
-const A: string[] =['Rafi Ahmed','Sumi Akter','Karim Uddin','Nadia Islam','Tanvir Hasan'],col: string[] = ['#0072bc','#1fb88a','#8b6cf0','#f5a623','#e5484d'],ini=A.map(n=>n.split(' ').map(x=>x[0]).join(''));
-const av=(i: number) =>`<i class="avt" style="background:${col[i]}">${ini[i]}</i>`;
-const RT='M30 76 L130 76 L130 166 L270 166 L270 76 L370 76';
-const map=(pins: [number, number, number][], big?: boolean) =>`<svg class="mp" viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice"><rect width="400" height="300" fill="#eaf1f8"/><path d="M-10 238C70 205 140 268 240 214S360 170 410 190V310H-10Z" fill="#cfe4f7"/><rect x="292" y="14" width="84" height="46" rx="10" fill="#d6efdf"/><g fill="#dde7f1"><rect x="18" y="14" width="92" height="44" rx="8"/><rect x="150" y="14" width="100" height="44" rx="8"/><rect x="18" y="96" width="92" height="52" rx="8"/><rect x="150" y="96" width="100" height="52" rx="8"/><rect x="292" y="96" width="84" height="52" rx="8"/></g><g stroke="#fff" stroke-width="11" fill="none"><path d="M0 76H400M0 166H400M130 0V300M270 0V300"/></g><path d="M0 121H400" stroke="#ffe29a" stroke-width="5"/><path d="${RT}" stroke="#0072bc" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".22"/><path d="${RT}" stroke="#0072bc" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 8"><animate attributeName="stroke-dashoffset" to="-20" dur="1s" repeatCount="indefinite"/></path>${pins.map(([x,y,i])=>`<g transform="translate(${x} ${y})"><circle r="${big?12:14}" fill="${col[i]}" stroke="#fff" stroke-width="3"/><text fill="#fff" font-size="9" font-weight="800" text-anchor="middle" dy="3">${ini[i]}</text></g>`).join('')}<circle r="8" fill="#fff" stroke="#0072bc" stroke-width="4"><animateMotion dur="10s" repeatCount="indefinite" path="${RT}"/></circle></svg>`;
-const sr='<svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>';
-const milkSvg='<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0072bc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2h8v4H8z"/><path d="M6 6h12v14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2Z"/><path d="M6 10h12"/></svg>';
-const juiceSvg='<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#b97708" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 2h10l-1 18a2 2 0 0 1-2 2H10a2 2 0 0 1-2-2L7 2Z"/><path d="M6 6h12"/></svg>';
-const snackSvg='<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#12875f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="3"/><path d="m8 8 8 8"/></svg>';
-const cookieSvg='<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#e5484d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="9" cy="9" r="1" fill="#e5484d"/><circle cx="15" cy="10" r="1" fill="#e5484d"/><circle cx="11" cy="15" r="1" fill="#e5484d"/></svg>';
+const A: string[] = ['Rafi Ahmed', 'Sumi Akter', 'Karim Uddin', 'Nadia Islam', 'Tanvir Hasan'], col: string[] = ['#0072bc', '#1fb88a', '#8b6cf0', '#f5a623', '#e5484d'], ini = A.map(n => n.split(' ').map(x => x[0]).join(''));
+const av = (i: number) => `<i class="avt" style="background:${col[i]}">${ini[i]}</i>`;
+const RT = 'M30 76 L130 76 L130 166 L270 166 L270 76 L370 76';
+const map = (pins: [number, number, number][], big?: boolean) => `<svg class="mp" viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice"><rect width="400" height="300" fill="#eaf1f8"/><path d="M-10 238C70 205 140 268 240 214S360 170 410 190V310H-10Z" fill="#cfe4f7"/><rect x="292" y="14" width="84" height="46" rx="10" fill="#d6efdf"/><g fill="#dde7f1"><rect x="18" y="14" width="92" height="44" rx="8"/><rect x="150" y="14" width="100" height="44" rx="8"/><rect x="18" y="96" width="92" height="52" rx="8"/><rect x="150" y="96" width="100" height="52" rx="8"/><rect x="292" y="96" width="84" height="52" rx="8"/></g><g stroke="#fff" stroke-width="11" fill="none"><path d="M0 76H400M0 166H400M130 0V300M270 0V300"/></g><path d="M0 121H400" stroke="#ffe29a" stroke-width="5"/><path d="${RT}" stroke="#0072bc" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".22"/><path d="${RT}" stroke="#0072bc" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 8"><animate attributeName="stroke-dashoffset" to="-20" dur="1s" repeatCount="indefinite"/></path>${pins.map(([x, y, i]) => `<g transform="translate(${x} ${y})"><circle r="${big ? 12 : 14}" fill="${col[i]}" stroke="#fff" stroke-width="3"/><text fill="#fff" font-size="9" font-weight="800" text-anchor="middle" dy="3">${ini[i]}</text></g>`).join('')}<circle r="8" fill="#fff" stroke="#0072bc" stroke-width="4"><animateMotion dur="10s" repeatCount="indefinite" path="${RT}"/></circle></svg>`;
+const sr = '<svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>';
+const milkSvg = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0072bc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2h8v4H8z"/><path d="M6 6h12v14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2Z"/><path d="M6 10h12"/></svg>';
+const juiceSvg = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#b97708" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 2h10l-1 18a2 2 0 0 1-2 2H10a2 2 0 0 1-2-2L7 2Z"/><path d="M6 6h12"/></svg>';
+const snackSvg = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#12875f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="3"/><path d="m8 8 8 8"/></svg>';
+const cookieSvg = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#e5484d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="9" cy="9" r="1" fill="#e5484d"/><circle cx="15" cy="10" r="1" fill="#e5484d"/><circle cx="11" cy="15" r="1" fill="#e5484d"/></svg>';
 const phoneImg = (src: string, alt: string, bg = "#ffffff") =>
   `<div style="width:100%;height:100%;overflow:hidden;background:${bg};"><img src="${src}" alt="${alt}" style="width:100%;height:100%;object-fit:cover;object-position:top center;display:block;" /></div>`;
 
 export const phoneScreens: string[] = [
-phoneImg("/assets/core product/Suffix-IT-Sales-Dashboard.jpg.jpeg", "Suffix IT Field Force Sales Dashboard Mobile App", "#f4f9ff"),
-`<div class="ah"><div><small>Saturday, 17 Oct</small><b>Attendance</b></div>${av(0)}</div><div class="c2 geo"><div class="gm"><svg viewBox="0 0 60 60"><rect width="60" height="60" fill="#eaf1f8"/><path d="M0 30H60M30 0V60" stroke="#fff" stroke-width="6"/><circle cx="30" cy="30" r="20" fill="#0072bc" opacity=".15"/><circle cx="30" cy="30" r="5" fill="#0072bc" stroke="#fff" stroke-width="2"/></svg></div><div><b>Banani Outlet</b><small>12 m from outlet</small><em class="vf">● Location verified</em></div></div><div class="rg"><div class="rb"><span id="wt">06:42:18</span><small>Working time</small></div></div><div class="bt g">Check out</div><div class="tl"><div><i class="dt"></i><b>Checked in</b><small>09:02 AM</small><em>On time</em></div><div><i class="dt a"></i><b>Break</b><small>01:10 PM</small><em class="p2">30 min</em></div></div><div class="wk">${['M','T','W','T','F','S','S'].map((d,i)=>`<span><small>${d}</small><i class="${['ok','ok','lt','ok','ok','nw',''][i]}"></i></span>`).join('')}</div>`,
-`<div class="ah"><div><small>Gulshan Mart</small><b>New order</b></div><span class="cnt">4</span></div><div class="sr light">${sr}Search products</div><div class="chs"><span class="a">All</span><span>Beverage</span><span>Snacks</span></div>${[[milkSvg,'Fresh Milk 1L','৳ 95',2,'#e2eefb'],[juiceSvg,'Mango Juice 250ml','৳ 35',6,'#fff0d3'],[snackSvg,'Potato Chips 50g','৳ 40',4,'#d6f5e8'],[cookieSvg,'Butter Biscuit','৳ 25',3,'#ffeadf']].map(([e,n,p,q,c])=>`<div class="pr2"><div class="pt" style="background:${c}">${e}</div><div><b>${n}</b><small>${p}</small></div><div class="qt"><i>−</i>${q}<i>+</i></div></div>`).join('')}<div class="cart"><div><small>4 products · 15 pcs</small><b>৳ 635</b></div><div class="bt">Place order</div></div>`,
-`<div class="ah"><div><small>Performance</small><b>Insights</b></div><div class="sg"><span>Day</span><span class="a">Week</span><span>Month</span></div></div><div class="kpi"><small>Total sales</small><b>৳ 4,82,500</b><em>▲ 12.4% vs last week</em></div><div class="c2"><div class="bs">${[48,62,40,78,66,90,72].map(h=>`<i style="--h:${h}%"></i>`).join('')}</div><div class="bl">${[...'MTWTFSS'].map(d=>`<span>${d}</span>`).join('')}</div></div><div class="t2"><div class="c2"><svg viewBox="0 0 36 36"><circle cx="18" cy="18" r="14" fill="none" stroke="#e3ebf6" stroke-width="5"/><circle cx="18" cy="18" r="14" fill="none" stroke="#0072bc" stroke-width="5" stroke-linecap="round" stroke-dasharray="69 88"/></svg><div><b>78%</b><small>Target</small></div></div><div class="c2"><div><b>142</b><small>Visits</small></div></div></div><div class="c2 tp"><b>Top performers</b>${[[0,92],[1,85]].map(([i,v])=>`<div>${av(i)}<span>${A[i].split(' ')[0]}</span><u><i style="width:${v}%"></i></u>${v}%</div>`).join('')}</div>`];
-const st=['ok|Present','ok|Present','lt|Late','ok|Present','ab|Absent'],tms=['09:02 AM','08:55 AM','09:48 AM','09:10 AM','—'];
+  phoneImg("/assets/core product/Suffix-IT-Sales-Dashboard.jpg.jpeg", "Suffix IT Field Force Sales Dashboard Mobile App", "#f4f9ff"),
+  `<div class="ah"><div><small>Saturday, 17 Oct</small><b>Attendance</b></div>${av(0)}</div><div class="c2 geo"><div class="gm"><svg viewBox="0 0 60 60"><rect width="60" height="60" fill="#eaf1f8"/><path d="M0 30H60M30 0V60" stroke="#fff" stroke-width="6"/><circle cx="30" cy="30" r="20" fill="#0072bc" opacity=".15"/><circle cx="30" cy="30" r="5" fill="#0072bc" stroke="#fff" stroke-width="2"/></svg></div><div><b>Banani Outlet</b><small>12 m from outlet</small><em class="vf">● Location verified</em></div></div><div class="rg"><div class="rb"><span id="wt">06:42:18</span><small>Working time</small></div></div><div class="bt g">Check out</div><div class="tl"><div><i class="dt"></i><b>Checked in</b><small>09:02 AM</small><em>On time</em></div><div><i class="dt a"></i><b>Break</b><small>01:10 PM</small><em class="p2">30 min</em></div></div><div class="wk">${['M', 'T', 'W', 'T', 'F', 'S', 'S'].map((d, i) => `<span><small>${d}</small><i class="${['ok', 'ok', 'lt', 'ok', 'ok', 'nw', ''][i]}"></i></span>`).join('')}</div>`,
+  `<div class="ah"><div><small>Gulshan Mart</small><b>New order</b></div><span class="cnt">4</span></div><div class="sr light">${sr}Search products</div><div class="chs"><span class="a">All</span><span>Beverage</span><span>Snacks</span></div>${[[milkSvg, 'Fresh Milk 1L', '৳ 95', 2, '#e2eefb'], [juiceSvg, 'Mango Juice 250ml', '৳ 35', 6, '#fff0d3'], [snackSvg, 'Potato Chips 50g', '৳ 40', 4, '#d6f5e8'], [cookieSvg, 'Butter Biscuit', '৳ 25', 3, '#ffeadf']].map(([e, n, p, q, c]) => `<div class="pr2"><div class="pt" style="background:${c}">${e}</div><div><b>${n}</b><small>${p}</small></div><div class="qt"><i>−</i>${q}<i>+</i></div></div>`).join('')}<div class="cart"><div><small>4 products · 15 pcs</small><b>৳ 635</b></div><div class="bt">Place order</div></div>`,
+  `<div class="ah"><div><small>Performance</small><b>Insights</b></div><div class="sg"><span>Day</span><span class="a">Week</span><span>Month</span></div></div><div class="kpi"><small>Total sales</small><b>৳ 4,82,500</b><em>▲ 12.4% vs last week</em></div><div class="c2"><div class="bs">${[48, 62, 40, 78, 66, 90, 72].map(h => `<i style="--h:${h}%"></i>`).join('')}</div><div class="bl">${[...'MTWTFSS'].map(d => `<span>${d}</span>`).join('')}</div></div><div class="t2"><div class="c2"><svg viewBox="0 0 36 36"><circle cx="18" cy="18" r="14" fill="none" stroke="#e3ebf6" stroke-width="5"/><circle cx="18" cy="18" r="14" fill="none" stroke="#0072bc" stroke-width="5" stroke-linecap="round" stroke-dasharray="69 88"/></svg><div><b>78%</b><small>Target</small></div></div><div class="c2"><div><b>142</b><small>Visits</small></div></div></div><div class="c2 tp"><b>Top performers</b>${[[0, 92], [1, 85]].map(([i, v]) => `<div>${av(i)}<span>${A[i].split(' ')[0]}</span><u><i style="width:${v}%"></i></u>${v}%</div>`).join('')}</div>`];
+const st = ['ok|Present', 'ok|Present', 'lt|Late', 'ok|Present', 'ab|Absent'], tms = ['09:02 AM', '08:55 AM', '09:48 AM', '09:10 AM', '—'];
 export const dashboardViews: string[] = [
-`<div class="dk"><span><b>24</b>Agents online</span><span><b>138</b>Visits today</span><span><b>56</b>Orders</span></div><div class="dgr"><div class="dmap">${map([[130,166,1],[270,76,2],[60,166,3],[340,76,4]],true)}</div><div class="dls">${[0,1,2,3].map(i=>`<div class="dr">${av(i)}<div>${A[i].split(' ')[0]}<small>${['On route','At outlet','On route','On break'][i]}</small></div><s class="${i==3?'idle':''}"></s></div>`).join('')}</div></div>`,
-`<div class="dk"><span><b>21</b>Present</span><span><b>2</b>Late</span><span><b>1</b>Absent</span></div><table class="tbl"><tr><th>Agent</th><th>Check in</th><th>Location</th><th>Status</th></tr>${A.map((n,i)=>{const[c,t]=st[i].split('|');return`<tr><td><div>${av(i)}${n}</div></td><td>${tms[i]}</td><td>${['Banani','Gulshan','Badda','Mirpur','—'][i]}</td><td><span class="pl2 ${c}">${t}</span></td></tr>`}).join('')}</table>`,
-`<div class="dk"><span><b>56</b>Orders today</span><span><b>৳ 1.2L</b>Order value</span><span><b>4</b>Pending</span></div><table class="tbl"><tr><th>Order</th><th>Outlet</th><th>Amount</th><th>Status</th></tr>${[['#1042','Banani Outlet','৳ 18,500','Synced','ok'],['#1043','Gulshan Mart','৳ 635','Synced','ok'],['#1044','Badda Store','৳ 9,200','Pending','lt'],['#1045','Mirpur Shop','৳ 14,750','Synced','ok'],['#1046','Uttara Mart','৳ 6,300','New','bl']].map(r=>`<tr><td><b>${r[0]}</b></td><td>${r[1]}</td><td>${r[2]}</td><td><span class="pl2 ${r[4]}">${r[3]}</span></td></tr>`).join('')}</table>`,
-`<div class="dk"><span><b>৳ 4.8L</b>Weekly sales</span><span><b>78%</b>Target</span><span><b>142</b>Visits</span></div><div class="drp"><div class="dch"><h5>Sales this week</h5><div class="dbs">${[48,62,40,78,66,90,72].map(h=>`<i style="--h:${h}%"></i>`).join('')}</div><div class="dbl">${[...'MTWTFSS'].map(d=>`<span>${d}</span>`).join('')}</div></div><div class="dch"><h5>Top performers</h5><div class="dlg">${[0,1,2].map(i=>`<span><i style="background:${col[i]}"></i>${A[i]}</span>`).join('')}</div></div></div>`];
+  `<div class="dk"><span><b>24</b>Agents online</span><span><b>138</b>Visits today</span><span><b>56</b>Orders</span></div><div class="dgr"><div class="dmap">${map([[130, 166, 1], [270, 76, 2], [60, 166, 3], [340, 76, 4]], true)}</div><div class="dls">${[0, 1, 2, 3].map(i => `<div class="dr">${av(i)}<div>${A[i].split(' ')[0]}<small>${['On route', 'At outlet', 'On route', 'On break'][i]}</small></div><s class="${i == 3 ? 'idle' : ''}"></s></div>`).join('')}</div></div>`,
+  `<div class="dk"><span><b>21</b>Present</span><span><b>2</b>Late</span><span><b>1</b>Absent</span></div><table class="tbl"><tr><th>Agent</th><th>Check in</th><th>Location</th><th>Status</th></tr>${A.map((n, i) => { const [c, t] = st[i].split('|'); return `<tr><td><div>${av(i)}${n}</div></td><td>${tms[i]}</td><td>${['Banani', 'Gulshan', 'Badda', 'Mirpur', '—'][i]}</td><td><span class="pl2 ${c}">${t}</span></td></tr>` }).join('')}</table>`,
+  `<div class="dk"><span><b>56</b>Orders today</span><span><b>৳ 1.2L</b>Order value</span><span><b>4</b>Pending</span></div><table class="tbl"><tr><th>Order</th><th>Outlet</th><th>Amount</th><th>Status</th></tr>${[['#1042', 'Banani Outlet', '৳ 18,500', 'Synced', 'ok'], ['#1043', 'Gulshan Mart', '৳ 635', 'Synced', 'ok'], ['#1044', 'Badda Store', '৳ 9,200', 'Pending', 'lt'], ['#1045', 'Mirpur Shop', '৳ 14,750', 'Synced', 'ok'], ['#1046', 'Uttara Mart', '৳ 6,300', 'New', 'bl']].map(r => `<tr><td><b>${r[0]}</b></td><td>${r[1]}</td><td>${r[2]}</td><td><span class="pl2 ${r[4]}">${r[3]}</span></td></tr>`).join('')}</table>`,
+  `<div class="dk"><span><b>৳ 4.8L</b>Weekly sales</span><span><b>78%</b>Target</span><span><b>142</b>Visits</span></div><div class="drp"><div class="dch"><h5>Sales this week</h5><div class="dbs">${[48, 62, 40, 78, 66, 90, 72].map(h => `<i style="--h:${h}%"></i>`).join('')}</div><div class="dbl">${[...'MTWTFSS'].map(d => `<span>${d}</span>`).join('')}</div></div><div class="dch"><h5>Top performers</h5><div class="dlg">${[0, 1, 2].map(i => `<span><i style="background:${col[i]}"></i>${A[i]}</span>`).join('')}</div></div></div>`];
 
-export const featureTabs: [string, string, string][] =[['Live tracking','See every field agent on the map in real time, with routes, speed and visit status.','24 agents online'],['Smart attendance','Check in and out with location verification, so attendance is always accurate.','Check-in verified'],['Order on the go','Take orders at the outlet and sync them to the office instantly.','Order synced to HQ'],['Reports & insights','Daily, weekly and monthly reports to guide better decisions.','Weekly report ready']];
+export const featureTabs: [string, string, string][] = [['Live tracking', 'See every field agent on the map in real time, with routes, speed and visit status.', '24 agents online'], ['Smart attendance', 'Check in and out with location verification, so attendance is always accurate.', 'Check-in verified'], ['Order on the go', 'Take orders at the outlet and sync them to the office instantly.', 'Order synced to HQ'], ['Reports & insights', 'Daily, weekly and monthly reports to guide better decisions.', 'Weekly report ready']];
 
 export interface CoreProductTabIcon {
   label: string;
@@ -53,9 +53,9 @@ export interface CoreProductConfig {
 
 const monitorDashboardViews: string[] = [
   `<div class="dk"><span><b>142</b>Substations live</span><span><b>99.6%</b>Uptime</span><span><b>0</b>Critical faults</span></div><table class="tbl"><tr><th>Feeder Node</th><th>Load</th><th>Voltage</th><th>Status</th></tr><tr><td><b>Substation-A1</b></td><td>78%</td><td>11.2 kV</td><td><span class="pl2 ok">Normal</span></td></tr><tr><td><b>Plant Line-B4</b></td><td>86%</td><td>415 V</td><td><span class="pl2 lt">Peak</span></td></tr><tr><td><b>Chiller Unit-02</b></td><td>62%</td><td>412 V</td><td><span class="pl2 ok">Normal</span></td></tr><tr><td><b>Boiler Bus-C</b></td><td>71%</td><td>11.0 kV</td><td><span class="pl2 ok">Normal</span></td></tr></table>`,
-  `<div class="dk"><span><b>14.8 MWh</b>Daily usage</span><span><b>0.98</b>Power factor</span><span><b>-11%</b>Peak waste</span></div><div class="drp"><div class="dch"><h5>Hourly plant load</h5><div class="dbs">${[54,68,72,88,82,64,74].map(h=>`<i style="--h:${h}%"></i>`).join('')}</div><div class="dbl">${['06','09','12','15','18','21','00'].map(d=>`<span>${d}</span>`).join('')}</div></div><div class="dch"><h5>Zone efficiency</h5><div class="dlg"><span><i style="background:#0072bc"></i>Line A · 98%</span><span><i style="background:#1fb88a"></i>Line B · 95%</span><span><i style="background:#8b6cf0"></i>HVAC · 92%</span></div></div></div>`,
+  `<div class="dk"><span><b>14.8 MWh</b>Daily usage</span><span><b>0.98</b>Power factor</span><span><b>-11%</b>Peak waste</span></div><div class="drp"><div class="dch"><h5>Hourly plant load</h5><div class="dbs">${[54, 68, 72, 88, 82, 64, 74].map(h => `<i style="--h:${h}%"></i>`).join('')}</div><div class="dbl">${['06', '09', '12', '15', '18', '21', '00'].map(d => `<span>${d}</span>`).join('')}</div></div><div class="dch"><h5>Zone efficiency</h5><div class="dlg"><span><i style="background:#0072bc"></i>Line A · 98%</span><span><i style="background:#1fb88a"></i>Line B · 95%</span><span><i style="background:#8b6cf0"></i>HVAC · 92%</span></div></div></div>`,
   `<div class="dk"><span><b>3</b>Active alerts</span><span><b>18 ms</b>Poll interval</span><span><b>Auto</b>SMS &amp; Push</span></div><table class="tbl"><tr><th>Event</th><th>Zone</th><th>Metric</th><th>Severity</th></tr><tr><td><b>Harmonic drift</b></td><td>Plant B4</td><td>THD 5.8%</td><td><span class="pl2 lt">Warning</span></td></tr><tr><td><b>Temp threshold</b></td><td>TX-09</td><td>76 °C</td><td><span class="pl2 lt">Watch</span></td></tr><tr><td><b>Phase balanced</b></td><td>Main Bus</td><td>±1.2%</td><td><span class="pl2 ok">Cleared</span></td></tr><tr><td><b>Backup sync</b></td><td>UPS Grid</td><td>100%</td><td><span class="pl2 ok">Ready</span></td></tr></table>`,
-  `<div class="dk"><span><b>30d</b>Audit logs</span><span><b>100%</b>ISO 50001</span><span><b>PDF</b>Export ready</span></div><div class="drp"><div class="dch"><h5>Monthly savings</h5><div class="dbs">${[42,58,64,75,80,86,94].map(h=>`<i style="--h:${h}%"></i>`).join('')}</div><div class="dbl">${[...'JFMAMJJ'].map(d=>`<span>${d}</span>`).join('')}</div></div><div class="dch"><h5>Compliance</h5><div class="dlg"><span><i style="background:#1fb88a"></i>Zero downtime</span><span><i style="background:#0072bc"></i>Scheduled PM</span><span><i style="background:#f5a623"></i>Cost optimized</span></div></div></div>`
+  `<div class="dk"><span><b>30d</b>Audit logs</span><span><b>100%</b>ISO 50001</span><span><b>PDF</b>Export ready</span></div><div class="drp"><div class="dch"><h5>Monthly savings</h5><div class="dbs">${[42, 58, 64, 75, 80, 86, 94].map(h => `<i style="--h:${h}%"></i>`).join('')}</div><div class="dbl">${[...'JFMAMJJ'].map(d => `<span>${d}</span>`).join('')}</div></div><div class="dch"><h5>Compliance</h5><div class="dlg"><span><i style="background:#1fb88a"></i>Zero downtime</span><span><i style="background:#0072bc"></i>Scheduled PM</span><span><i style="background:#f5a623"></i>Cost optimized</span></div></div></div>`
 ];
 
 const monitorPhoneScreens: string[] = [
@@ -83,6 +83,34 @@ const callCenterPhoneScreens: string[] = [
   callCenterPhoneImg("/assets/core product/EzyComm Unified Contact Center Login (1).png", "EzyComm Unified Contact Center Mobile View"),
   callCenterPhoneImg("/assets/core product/EzyComm Welcome and Sign-In Options.png", "EzyComm Agent & Admin Workspace Selection"),
   callCenterPhoneImg("/assets/core product/EzyComm Unified Contact Center Login (1).png", "EzyComm Contact Center Mobile Analytics & Timeclock"),
+];
+
+const telcoDashboardViews: string[] = [
+  callCenterImg("/assets/core product/icx-01-mediation.jpg", "Interconnect Billing (ICX) CDR Mediation & Switch Ingestion"),
+  callCenterImg("/assets/core product/icx-02-rating.jpg", "Interconnect Billing (ICX) Real-Time Voice Rating & Billing"),
+  callCenterImg("/assets/core product/icx-03-disputes.jpg", "Interconnect Billing (ICX) Bilateral Netting & Dispute Management"),
+  callCenterImg("/assets/core product/icx-04-reports.jpg", "Interconnect Billing (ICX) Trunk QoS & Carrier Analytics"),
+];
+
+const telcoPhoneScreens: string[] = [
+  callCenterPhoneImg("/assets/core product/icx-mobile-01.jpg", "ICX CDR Mediation Mobile Summary"),
+  callCenterPhoneImg("/assets/core product/icx-mobile-02.jpg", "ICX Rating & Billing Mobile View"),
+  callCenterPhoneImg("/assets/core product/icx-mobile-01.jpg", "ICX Settlement & Dispute Mobile View"),
+  callCenterPhoneImg("/assets/core product/icx-mobile-02.jpg", "ICX Live Carrier Alerts Mobile View"),
+];
+
+const erpDashboardViews: string[] = [
+  callCenterImg("/assets/core product/erp-01-finance.jpg", "Rupantor ERP General Ledger & Financial Management Dashboard"),
+  callCenterImg("/assets/core product/erp-02-inventory.jpg", "Rupantor ERP Procurement, Inventory & Multi-Warehouse Control"),
+  callCenterImg("/assets/core product/erp-03-operations.jpg", "Rupantor ERP Sales Orders, Production Planning & Asset Management"),
+  callCenterImg("/assets/core product/erp-04-reports.jpg", "Rupantor ERP Multi-Company Executive Reporting & Analytics"),
+];
+
+const erpPhoneScreens: string[] = [
+  callCenterPhoneImg("/assets/core product/erp-mobile-01.jpg", "Rupantor ERP Mobile Financial Summary"),
+  callCenterPhoneImg("/assets/core product/erp-mobile-02.jpg", "Rupantor ERP Mobile Procurement Approvals"),
+  callCenterPhoneImg("/assets/core product/erp-mobile-01.jpg", "Rupantor ERP Mobile Inventory & Sales"),
+  callCenterPhoneImg("/assets/core product/erp-mobile-02.jpg", "Rupantor ERP Mobile Executive KPIs"),
 ];
 
 export const coreProducts: CoreProductConfig[] = [
@@ -146,6 +174,50 @@ export const coreProducts: CoreProductConfig[] = [
       { label: "Agents", paths: ["M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2", "M9 7a4 4 0 1 0 0-8 4 4 0 0 0 0 8z"] },
       { label: "Tickets", paths: ["M4 5h16v14H4z", "M8 10h8M8 14h5"] },
       { label: "QA", paths: ["M5 20V10M12 20V4M19 20v-7"] },
+    ],
+  },
+  {
+    id: "telco-billing",
+    name: "Interconnect Billing",
+    shortName: "Telco Billing",
+    domain: "icx.suffixit.com",
+    ctaLabel: "Explore Interconnect Billing →",
+    ctaHref: "/products/interconnect-billing",
+    featureTabs: [
+      ["CDR mediation & conversion", "Ingest, normalize, and convert high-volume switch CDRs for ICX, IGW, IOF, and ANS operators.", "Millions of CDRs/hr"],
+      ["Voice rating & billing", "Automated carrier rate decks, bilateral settlement, and multi-currency interconnect invoicing.", "99.99% rating accuracy"],
+      ["Dispute & reconciliation", "Compare partner CDRs, isolate rate variances, and resolve interconnect disputes rapidly.", "Automated netting"],
+      ["Regulatory & QoS reports", "Generate daily/monthly BTRC compliance reports, trunk ASR/ACD alerts, and database health logs.", "24/7 carrier SLA"],
+    ],
+    dashboardViews: telcoDashboardViews,
+    phoneScreens: telcoPhoneScreens,
+    tabIcons: [
+      { label: "Mediation", paths: ["M3 12h4l3-7 4 14 3-7h4"] },
+      { label: "Billing", paths: ["M4 5h16v14H4z", "M8 10h8M8 14h5"] },
+      { label: "Disputes", paths: ["M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"] },
+      { label: "Reports", paths: ["M5 20V10M12 20V4M19 20v-7"] },
+    ],
+  },
+  {
+    id: "rupantar-erp",
+    name: "Rupantor ERP",
+    shortName: "ERP",
+    domain: "erp.suffixit.com",
+    ctaLabel: "Explore Rupantor ERP →",
+    ctaHref: "/products/rupantar-erp",
+    featureTabs: [
+      ["General Ledger & Financials", "Multi-company, multi-division, and multi-currency accounting with real-time financial reporting.", "Multi-company GL"],
+      ["Procurement & Inventory", "Streamline purchase orders, multi-warehouse stock control, and automated reorder workflows.", "Real-time stock sync"],
+      ["Sales, Production & Assets", "Unify sales orders, invoicing, production planning, CRM, and enterprise asset management.", "End-to-end ops"],
+      ["HR, Payroll & BI Reports", "Integrated HR & payroll processing with one-click Excel/PDF executive financial dashboards.", "Audit-ready reports"],
+    ],
+    dashboardViews: erpDashboardViews,
+    phoneScreens: erpPhoneScreens,
+    tabIcons: [
+      { label: "Finance", paths: ["M4 5h16v14H4z", "M8 10h8M8 14h5"] },
+      { label: "Inventory", paths: ["M5 8h14l-1 12H6z", "M9 8a3 3 0 0 1 6 0"] },
+      { label: "Operations", paths: ["M3 12h4l3-7 4 14 3-7h4"] },
+      { label: "Reports", paths: ["M5 20V10M12 20V4M19 20v-7"] },
     ],
   },
 ];

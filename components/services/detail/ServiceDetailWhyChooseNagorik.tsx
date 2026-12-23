@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useState, useRef, useEffect } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { motion } from "motion/react";
@@ -54,21 +54,64 @@ function WhyFlipCard({
   statusTag,
 }: FlipCardProps) {
   const [isFlipped, setIsFlipped] = useState(false);
+  const cardRef = useRef<HTMLDivElement>(null);
+
+  // Mobile / Touch Scroll-Triggered Auto-Flip:
+  // When scrolling on phones/tablets, each card smoothly flips when it enters the
+  // central viewport band and flips back as it scrolls out.
+  useEffect(() => {
+    const el = cardRef.current;
+    if (!el || typeof window === "undefined") return;
+
+    const mq = window.matchMedia("(max-width: 1023px), (hover: none)");
+    let observer: IntersectionObserver | null = null;
+
+    const setup = () => {
+      observer?.disconnect();
+      observer = null;
+      if (!mq.matches) {
+        setIsFlipped(false);
+        return;
+      }
+
+      observer = new IntersectionObserver(
+        (entries) => {
+          const entry = entries[0];
+          if (!entry) return;
+          setIsFlipped(entry.isIntersecting);
+        },
+        {
+          root: null,
+          rootMargin: "-30% 0px -30% 0px",
+          threshold: 0.25,
+        }
+      );
+      observer.observe(el);
+    };
+
+    setup();
+    mq.addEventListener("change", setup);
+    return () => {
+      observer?.disconnect();
+      mq.removeEventListener("change", setup);
+    };
+  }, []);
 
   // Center outwards dispersion ("makhkhan theke 2 dike choriye jabe")
   // Column 1 (center) pops in first, Column 0 spreads left, Column 2 spreads right
   const colIndex = index % 3;
   const initialAnim =
     colIndex === 0
-      ? { opacity: 0, x: 75, scale: 0.92 }
+      ? { opacity: 0, x: 48, scale: 0.94 }
       : colIndex === 2
-      ? { opacity: 0, x: -75, scale: 0.92 }
-      : { opacity: 0, y: 30, scale: 0.88 };
+      ? { opacity: 0, x: -48, scale: 0.94 }
+      : { opacity: 0, y: 26, scale: 0.92 };
 
   const animDelay = colIndex === 1 ? 0.05 : 0.14;
 
   return (
     <motion.div
+      ref={cardRef}
       initial={initialAnim}
       whileInView={{ opacity: 1, x: 0, y: 0, scale: 1 }}
       viewport={{ once: true, amount: 0.15 }}
@@ -78,10 +121,14 @@ function WhyFlipCard({
         ease: [0.16, 1, 0.3, 1],
       }}
       whileHover={{ y: -6 }}
-      className="group relative min-h-[340px] sm:min-h-[360px] [perspective:1000px] cursor-pointer select-none will-change-transform"
+      className="group relative min-h-[320px] sm:min-h-[350px] [perspective:1000px] cursor-pointer select-none will-change-transform"
       onClick={() => setIsFlipped((prev) => !prev)}
-      onMouseEnter={() => setIsFlipped(true)}
-      onMouseLeave={() => setIsFlipped(false)}
+      onPointerEnter={(e) => {
+        if (e.pointerType === "mouse") setIsFlipped(true);
+      }}
+      onPointerLeave={(e) => {
+        if (e.pointerType === "mouse") setIsFlipped(false);
+      }}
     >
       <div
         className={cn(
@@ -92,7 +139,7 @@ function WhyFlipCard({
         {/* FRONT SIDE (Pastel Aesthetic Card) */}
         <div
           className={cn(
-            "absolute inset-0 size-full rounded-[26px] border p-6 sm:p-7 shadow-xs flex flex-col justify-between [backface-visibility:hidden] [transform:rotateY(0deg)] transition-all",
+            "absolute inset-0 size-full rounded-[26px] border p-6 sm:p-7 shadow-[0_14px_34px_-16px_rgba(15,23,42,0.14)] flex flex-col justify-between [backface-visibility:hidden] [transform:rotateY(0deg)] transition-all",
             border,
             bg
           )}
@@ -101,10 +148,6 @@ function WhyFlipCard({
             <div className={cn("size-11 rounded-2xl flex items-center justify-center font-bold shadow-xs", iconBg)}>
               {icon}
             </div>
-            <span className="inline-flex items-center gap-1 rounded-full bg-white/80 px-2.5 py-1 text-[10px] font-bold text-slate-500 shadow-2xs backdrop-blur-xs border border-white/60">
-              <RotateCw size={10} className="text-[#0072bc]" />
-              <span>Hover to Flip</span>
-            </span>
           </div>
 
           <div>
@@ -177,13 +220,13 @@ export default function ServiceDetailWhyChooseNagorik({
   const defaultCards: FlipCardProps[] = [
     {
       icon: <Gauge size={20} />,
-      iconBg: "bg-sky-100 text-[#0072bc]",
-      border: "border-sky-200",
-      bg: "bg-[#f0f9ff]",
+      iconBg: "bg-[#0072bc] text-white shadow-md shadow-[#0072bc]/25",
+      border: "border-sky-300/90",
+      bg: "bg-gradient-to-br from-[#e0f2fe] via-[#ebf7ff] to-[#cfeaff]",
       title: "Sub-Second Performance & 95+ Core Web Vitals",
       desc: "Optimized server-side rendering, instant edge caching, and zero layout shift ensure customers never abandon slow loading product grids.",
       tag: "95+ Core Web Vitals",
-      tagColor: "border-sky-200 text-[#0072bc]",
+      tagColor: "border-sky-300/80 text-[#005a96]",
       backImage: "/assets/services/v2/why-suffix-01-architects.jpg",
       backTag: "Next.js SSR & Edge CDN",
       backTitle: "Sub-Second Response Guarantee",
@@ -192,13 +235,13 @@ export default function ServiceDetailWhyChooseNagorik({
     },
     {
       icon: <CreditCard size={20} />,
-      iconBg: "bg-purple-100 text-purple-700",
-      border: "border-purple-200",
-      bg: "bg-[#faf5ff]",
+      iconBg: "bg-purple-600 text-white shadow-md shadow-purple-600/25",
+      border: "border-purple-300/90",
+      bg: "bg-gradient-to-br from-[#f3e8ff] via-[#f8f0ff] to-[#e9d5ff]",
       title: "Multi-MFS & Instant Gateway Cascades",
       desc: "Seamlessly route transactions across bKash, Nagad, Visa, Mastercard, and international gateways with automatic payment failover.",
       tag: "Zero Lost Checkouts",
-      tagColor: "border-purple-200 text-purple-700",
+      tagColor: "border-purple-300/80 text-purple-800",
       backImage: "/assets/services/v2/why-suffix-02-teams.jpg",
       backTag: "Smart Payment Routing",
       backTitle: "Automated Gateway Cascades",
@@ -207,13 +250,13 @@ export default function ServiceDetailWhyChooseNagorik({
     },
     {
       icon: <Zap size={20} />,
-      iconBg: "bg-amber-100 text-amber-800",
-      border: "border-amber-200",
-      bg: "bg-[#fffbeb]",
+      iconBg: "bg-amber-500 text-white shadow-md shadow-amber-500/25",
+      border: "border-amber-300/90",
+      bg: "bg-gradient-to-br from-[#fef3c7] via-[#fff8dc] to-[#fde68a]",
       title: "Flash Sale Concurrency & Auto-Scaling",
       desc: "Architected to absorb tens of thousands of simultaneous shoppers during seasonal campaigns and discount drops without latency spikes.",
       tag: "50,000+ Concurrent Carts",
-      tagColor: "border-amber-200 text-amber-800",
+      tagColor: "border-amber-300/80 text-amber-900",
       backImage: "/assets/services/v2/why-suffix-03-sla-ops.jpg",
       backTag: "Elastic Pod Clusters",
       backTitle: "Zero-Crash Flash Campaigns",
@@ -222,13 +265,13 @@ export default function ServiceDetailWhyChooseNagorik({
     },
     {
       icon: <Boxes size={20} />,
-      iconBg: "bg-emerald-100 text-emerald-800",
-      border: "border-emerald-200",
-      bg: "bg-[#f0fdf4]",
+      iconBg: "bg-emerald-600 text-white shadow-md shadow-emerald-600/25",
+      border: "border-emerald-300/90",
+      bg: "bg-gradient-to-br from-[#dcfce7] via-[#ecfdf3] to-[#bbf7d0]",
       title: "Real-Time POS & Warehouse ERP Sync",
       desc: "Single-source-of-truth stock synchronization connecting brick-and-mortar store registers, central hubs, and online carts.",
       tag: "Real-Time Stock Decrement",
-      tagColor: "border-emerald-200 text-emerald-800",
+      tagColor: "border-emerald-300/80 text-emerald-900",
       backImage: "/assets/services/v2/why-suffix-04-migration.jpg",
       backTag: "Rupantar ERP & POS Link",
       backTitle: "Omnichannel Inventory Lock",
@@ -237,13 +280,13 @@ export default function ServiceDetailWhyChooseNagorik({
     },
     {
       icon: <Palette size={20} />,
-      iconBg: "bg-rose-100 text-rose-800",
-      border: "border-rose-200",
-      bg: "bg-[#fff1f2]",
+      iconBg: "bg-rose-600 text-white shadow-md shadow-rose-600/25",
+      border: "border-rose-300/90",
+      bg: "bg-gradient-to-br from-[#ffe4e6] via-[#fff0f2] to-[#fecdd3]",
       title: "Conversion-Driven UI/UX Design Systems",
       desc: "Frictionless 1-click checkout funnels, dynamic micro-animations, and sticky mobile purchase journeys engineered to maximize conversion rates.",
       tag: "+42% Mobile Conversion Lift",
-      tagColor: "border-rose-200 text-rose-800",
+      tagColor: "border-rose-300/80 text-rose-900",
       backImage: "/assets/services/v2/why-suffix-05-governance.jpg",
       backTag: "Award-Winning UX Systems",
       backTitle: "Frictionless Checkout Funnels",
@@ -252,13 +295,13 @@ export default function ServiceDetailWhyChooseNagorik({
     },
     {
       icon: <ShieldCheck size={20} />,
-      iconBg: "bg-indigo-100 text-indigo-800",
-      border: "border-indigo-200",
-      bg: "bg-[#eef2ff]",
+      iconBg: "bg-indigo-600 text-white shadow-md shadow-indigo-600/25",
+      border: "border-indigo-300/90",
+      bg: "bg-gradient-to-br from-[#e0e7ff] via-[#eef2ff] to-[#c7d2fe]",
       title: "Bank-Grade PCI-DSS & Data Encryption",
       desc: "End-to-end tokenization, encrypted customer transactions, automated fraud alerts, and continuous vulnerability patch cycles.",
       tag: "PCI-DSS & SOC-2 Ready",
-      tagColor: "border-indigo-200 text-indigo-800",
+      tagColor: "border-indigo-300/80 text-indigo-900",
       backImage: "/assets/services/v2/why-suffix-06-partnership.jpg",
       backTag: "Bank-Grade Vaults",
       backTitle: "Zero-Trust Encryption",
@@ -300,9 +343,9 @@ export default function ServiceDetailWhyChooseNagorik({
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.3 }}
           transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
-          className="trans-why-header mb-16 text-center max-w-2xl mx-auto"
+          className="trans-why-header mb-8 sm:mb-12 lg:mb-14 text-center max-w-2xl mx-auto"
         >
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black text-[#0f172a] tracking-tight">
+          <h2 className="text-2xl sm:text-4xl lg:text-5xl font-black text-[#0f172a] tracking-tight">
             Why Leading Brands Choose Suffix IT
           </h2>
           <p className="mt-4 text-sm sm:text-base text-[#475569] leading-relaxed">

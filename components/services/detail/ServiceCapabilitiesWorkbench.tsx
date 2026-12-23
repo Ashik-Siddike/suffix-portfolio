@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useState, useEffect } from "react";
 import Image from "next/image";
 import { AnimatePresence, motion } from "framer-motion";
 import {
@@ -31,6 +31,17 @@ export default function ServiceCapabilitiesWorkbench({
   mediaConfig: ServiceMediaConfig;
 }) {
   const [activeIdx, setActiveIdx] = useState<number>(0);
+
+  useEffect(() => {
+    const handler = (e: Event) => {
+      const idx = (e as CustomEvent<number>).detail;
+      if (typeof idx === "number" && idx >= 0) {
+        setActiveIdx(idx);
+      }
+    };
+    window.addEventListener("select-service-capability", handler);
+    return () => window.removeEventListener("select-service-capability", handler);
+  }, []);
 
   const items = service.capabilities ?? [];
   if (items.length === 0) return null;
@@ -169,13 +180,20 @@ export default function ServiceCapabilitiesWorkbench({
             className="lg:col-span-7 lg:sticky lg:top-24 lg:self-start"
           >
             <div className="flex w-full flex-col overflow-hidden rounded-[24px] border border-[#c5dcf2] bg-white shadow-[0_22px_50px_-20px_rgba(6,28,50,0.18)]">
-              <div className="relative aspect-[16/9] w-full overflow-hidden border-b border-[#e5eef8] bg-[#082038]">
+              <div
+                className={`relative w-full overflow-hidden border-b border-[#e5eef8] ${
+                  service.slug === "industrial-energy-monitoring"
+                    ? "aspect-[16/8.6] bg-[#18202c]"
+                    : "aspect-[16/9] bg-[#082038]"
+                }`}
+              >
                 {items.map((cap, idx) => {
                   const img =
                     mediaConfig.capabilityImages?.[idx] ||
                     fallbackImages[idx % fallbackImages.length] ||
                     mediaConfig.heroImage;
                   const isCurrent = idx === activeIdx;
+                  const isFullUiScreenshot = img.includes("/real-");
                   return (
                     <div
                       key={`svc-cap-img-${cap.title}`}
@@ -190,15 +208,17 @@ export default function ServiceCapabilitiesWorkbench({
                         alt={cap.title}
                         fill
                         sizes="(max-width: 1024px) 100vw, 55vw"
-                        className="object-cover"
+                        className={isFullUiScreenshot ? "object-contain bg-[#18202c]" : "object-cover"}
                       />
                     </div>
                   );
                 })}
-                <div
-                  aria-hidden="true"
-                  className="pointer-events-none absolute inset-0 z-20 bg-gradient-to-t from-[#061c32]/75 via-transparent to-transparent"
-                />
+                {service.slug !== "industrial-energy-monitoring" && (
+                  <div
+                    aria-hidden="true"
+                    className="pointer-events-none absolute inset-0 z-20 bg-gradient-to-t from-[#061c32]/75 via-transparent to-transparent"
+                  />
+                )}
               </div>
 
               <div className="shrink-0 min-h-[136px] sm:min-h-[144px] p-6 sm:p-7 flex flex-col justify-center">

@@ -33,7 +33,7 @@ const defaultProducts: ProductCardData[] = [
     badge: "erp",
     headline: "Unified supply chain,\nmulti-warehouse stock &\nstatutory compliance finance core.",
     metric: "99.98% Stock Accuracy",
-    version: "v4.2 Multi-GL",
+    version: "Multi-GL",
   },
   {
     slug: "field-force",
@@ -42,7 +42,7 @@ const defaultProducts: ProductCardData[] = [
     badge: "ffms",
     headline: "Real-time GPS telemetry,\ngeofenced beats &\noffline order booking.",
     metric: "100k+ Field Visits/Day",
-    version: "v2.8 Mobile",
+    version: "Mobile",
   },
   {
     slug: "rupantar-hcm",
@@ -51,7 +51,7 @@ const defaultProducts: ProductCardData[] = [
     badge: "hcm",
     headline: "Biometric timeclock sync,\nstatutory tax rules &\n1-click salary payslips.",
     metric: "Realtime IP Punch Sync",
-    version: "v3.4 Cloud",
+    version: "Cloud",
   },
   {
     slug: "smart-pos",
@@ -60,7 +60,7 @@ const defaultProducts: ProductCardData[] = [
     badge: "pos",
     headline: "Sub-50ms barcode checkout,\nsplit tender payments &\nthermal Z-report printing.",
     metric: "< 50ms Barcode Scan",
-    version: "v2.6 Touch",
+    version: "Touch",
   },
 
   // 2. Right Columns Products
@@ -71,7 +71,7 @@ const defaultProducts: ProductCardData[] = [
     badge: "web",
     headline: "High-speed storefront,\nERP stock synchronization &\ninstant bKash checkout.",
     metric: "< 0.8s Page Speed Index",
-    version: "v3.0 Next.js",
+    version: "Next.js",
   },
   {
     slug: "provident-fund",
@@ -80,7 +80,7 @@ const defaultProducts: ProductCardData[] = [
     badge: "pf",
     headline: "Automated trust records,\ncompounding interest &\nstatutory pension audit.",
     metric: "100% Statutory Rule Compliant",
-    version: "v2.1 Statutory",
+    version: "Statutory",
   },
   {
     slug: "hotel-booking",
@@ -89,7 +89,7 @@ const defaultProducts: ProductCardData[] = [
     badge: "pms",
     headline: "Realtime room calendar,\nseasonal tariff management &\nguest folio reservation.",
     metric: "99.9% Reservation Uptime",
-    version: "v2.0 Realtime",
+    version: "Realtime",
   },
   {
     slug: "interconnect-billing",
@@ -98,7 +98,7 @@ const defaultProducts: ProductCardData[] = [
     badge: "cdr",
     headline: "High-throughput CDR rating,\ncarrier settlements &\ntelecom regulatory reporting.",
     metric: "10M+ CDR / Hour",
-    version: "v3.5 Carrier",
+    version: "Carrier",
   },
 
   // 3. Left Columns Products
@@ -109,7 +109,7 @@ const defaultProducts: ProductCardData[] = [
     badge: "sms",
     headline: "High-deliverability SMS,\ntelco route failovers &\nencrypted WebRTC meetings.",
     metric: "500k SMS / Minute",
-    version: "v2.4 Telco",
+    version: "Telco",
   },
   {
     slug: "payroll-system",
@@ -118,7 +118,7 @@ const defaultProducts: ProductCardData[] = [
     badge: "pay",
     headline: "Configurable salary slabs,\nattendance deductions &\nBEFTN bank advice export.",
     metric: "1-Click Bank Advice",
-    version: "v3.1 BEFTN",
+    version: "BEFTN",
   },
   {
     slug: "rupantor-inventory",
@@ -127,7 +127,7 @@ const defaultProducts: ProductCardData[] = [
     badge: "wms",
     headline: "Multi-depot stock ledger,\nbatch serial barcodes &\nautomated reorder alarms.",
     metric: "0 Loss Discrepancy",
-    version: "v3.0 Multi-Depot",
+    version: "Multi-Depot",
   },
   {
     slug: "transformer-monitoring",
@@ -136,7 +136,7 @@ const defaultProducts: ProductCardData[] = [
     badge: "iot",
     headline: "Industrial RTU telemetry,\nthermal overload sensor &\n24/7 SMS SCADA alarms.",
     metric: "24/7 Live Thermal Monitor",
-    version: "v2.2 Edge",
+    version: "Edge",
   },
 ];
 

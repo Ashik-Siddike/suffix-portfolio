@@ -76,7 +76,7 @@ export default function SolutionSelector({ initialSolution, onSelectionChange }:
     if (!event.currentTarget.contains(event.relatedTarget)) setOpen(false);
   }} onKeyDown={event => { if (event.key === "Escape") setOpen(false); }}>
     <div>
-      <label id={`${id}-category-label`} htmlFor={`${id}-category-button`} className={styles.label}>Category <span>*</span></label>
+      <label id={`${id}-category-label`} htmlFor={`${id}-category-button`} className={styles.label}>Category *</label>
       <button ref={categoryButton} id={`${id}-category-button`} type="button" className={`${styles.categoryTrigger} ${open ? styles.focused : ""}`}
         aria-labelledby={`${id}-category-label ${id}-category-value`} aria-expanded={open} aria-haspopup="dialog" aria-controls={`${id}-picker`}
         onClick={() => { setQuery(""); setOpen(!open); }} onKeyDown={event => {
@@ -96,7 +96,7 @@ export default function SolutionSelector({ initialSolution, onSelectionChange }:
       </select>
     </div>
     <div className={styles.solution}>
-      <label htmlFor={`${id}-solution`} className={styles.label}>Product / Service <span>*</span></label>
+      <label htmlFor={`${id}-solution`} className={styles.label}>Product / Service *</label>
       <div className={`${styles.control} ${open ? styles.focused : ""}`}>
         <input ref={input} id={`${id}-solution`} name="solutionLabel" role="combobox" required disabled={!category}
           autoComplete="off" aria-expanded={open} aria-controls={`${id}-picker`} aria-haspopup="dialog"

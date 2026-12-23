@@ -1,4 +1,4 @@
-export type NavigationChild = { label: string; href: string; icon: string; description: string; group?: string };
+export type NavigationChild = { label: string; href: string; icon: string; description: string; group?: string; external?: boolean };
 export type NavigationItem = {
   id: string; label: string; href: string; sectionHash?: string;
   children?: NavigationChild[]; description?: string;
@@ -7,7 +7,16 @@ export type NavigationItem = {
 /** One menu source for desktop and mobile. */
 export const navigation: NavigationItem[] = [
   { id: "home", label: "Home", href: "/" },
-  { id: "about", label: "About", href: "/about" },
+  {
+    id: "company",
+    label: "Company",
+    href: "/about",
+    description: "Learn about Suffix IT Limited, our leadership, and our engineering sister concern.",
+    children: [
+      { label: "About Us", href: "/about", icon: "users", description: "Our story, mission, leadership & certifications" },
+      { label: "Our Sister Concern", href: "https://suffixengineering.com/", icon: "globe", description: "Suffix Engineering — Industrial & engineering solutions", external: true },
+    ],
+  },
   {
     id: "products", label: "Products", href: "/products", sectionHash: "#products",
     description: "Ready-made software for your people, customers and everyday operations.",
