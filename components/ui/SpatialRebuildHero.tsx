@@ -138,49 +138,28 @@ export default function SpatialRebuildHero() {
   return (
     <section
       id="hero"
-      className="relative min-h-screen lg:min-h-[640px] lg:h-[calc(100vh-64px)] lg:max-h-[860px] 2xl:max-h-[980px] min-[2400px]:max-h-[1120px] w-full overflow-x-clip lg:overflow-hidden bg-[#fafdff] border-b border-sky-100/90 flex items-center justify-center py-10 sm:py-12 lg:py-6 select-none"
+      className="relative min-h-screen lg:min-h-[640px] lg:h-[calc(100vh-64px)] lg:max-h-[860px] 2xl:max-h-[980px] min-[2400px]:max-h-[1120px] w-full overflow-x-clip lg:overflow-hidden bg-gradient-to-b from-[#f8fcff] via-[#f0f7fc] to-white border-b border-sky-100 flex items-center justify-center py-10 sm:py-12 lg:py-6 select-none"
     >
       {/* ─────────────────────────────────────────────────────────────
-          1. BACKGROUND EFFECTS (Modern Luminous Aurora Mesh + ShapeGrid)
+          1. BACKGROUND EFFECTS (ShapeGrid + HeroCurves + BentCircuit)
           ───────────────────────────────────────────────────────────── */}
       <div className="absolute inset-0 pointer-events-none z-0 overflow-hidden flex items-center justify-center">
-        {/* Top-Right Vibrant Electric Azure-Cyan Aurora */}
-        <div
-          aria-hidden="true"
-          className="pointer-events-none absolute -top-28 -right-20 h-[560px] w-[680px] rounded-full bg-[radial-gradient(circle_at_center,rgba(14,165,233,0.32)_0%,rgba(56,189,248,0.16)_42%,transparent_72%)] blur-3xl"
-        />
-        {/* Top-Left Luminous Indigo-Royal Atmospheric Glow */}
-        <div
-          aria-hidden="true"
-          className="pointer-events-none absolute -top-20 -left-24 h-[500px] w-[560px] rounded-full bg-[radial-gradient(circle_at_center,rgba(79,70,229,0.18)_0%,rgba(0,114,188,0.12)_45%,transparent_74%)] blur-3xl"
-        />
-        {/* Bottom-Right Glossy Turquoise-Cyan Depth */}
-        <div
-          aria-hidden="true"
-          className="pointer-events-none absolute -bottom-24 right-[10%] h-[440px] w-[540px] rounded-full bg-[radial-gradient(circle_at_center,rgba(6,182,212,0.24)_0%,rgba(56,189,248,0.10)_48%,transparent_75%)] blur-3xl"
-        />
-        {/* Crystalline Glass Specular Sheen */}
-        <div
-          aria-hidden="true"
-          className="pointer-events-none absolute inset-0 bg-[linear-gradient(125deg,rgba(255,255,255,0.72)_0%,transparent_38%,rgba(186,230,253,0.16)_68%,rgba(255,255,255,0.55)_100%)]"
-        />
-
         <ShapeGrid
-          className="absolute inset-0 size-full opacity-75"
+          className="absolute inset-0 size-full opacity-55"
           shape="square"
           direction="diagonal"
-          lineColor="#cfe4fb"
-          hoverColor="#0088ff"
-          hoverFillColor="#38bdf8"
-          fillOpacity={0.38}
+          lineColor="#cfe6f8"
+          hoverColor="#38bdf8"
+          hoverFillColor="#7dd3fc"
+          fillOpacity={0.18}
           cellSize={44}
           speed={0.35}
-          glow={0.95}
-          trail={0.85}
-          radius={2.2}
+          glow={0.45}
+          trail={0.65}
+          radius={1.8}
           clickCascade={true}
           intro={false}
-          fade={0.9}
+          fade={0.88}
         />
 
         <div
@@ -234,15 +213,15 @@ export default function SpatialRebuildHero() {
 
             {/* Monolithic Kinetic Headline with Two-Line Reserved Runway Typewriter */}
             <h1 className="order-1 lg:order-none relative z-30 text-center lg:text-left !m-0 text-[26px] sm:text-[clamp(28px,3.3vw,48px)] font-black leading-[1.14] tracking-[-0.03em] md:tracking-[-0.04em] text-[#061c32]">
-              We Build Software Solutions That{" "}
+              We build software solutions that{" "}
               <span className="block mt-1 min-h-[2.35em] overflow-visible leading-[1.14]">
                 <HeroTypewriter
                   words={[
-                    "Automate With AI.",
-                    "Power Your Business.",
-                    "Scale Your Enterprise.",
-                    "Deploy Smart Agents.",
-                    "Streamline Your Finances.",
+                    "Automate with AI.",
+                    "Power your business.",
+                    "Scale your enterprise.",
+                    "Deploy smart agents.",
+                    "Streamline your finances.",
                   ]}
                   typingSpeed={72}
                   deletingSpeed={36}

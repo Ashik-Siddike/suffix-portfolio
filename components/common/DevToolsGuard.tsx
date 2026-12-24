@@ -8,8 +8,14 @@ import { useEffect } from "react";
  * - Zero debugger loops or page blanking (never triggers crawler/Lighthouse penalties)
  * - Preserves normal right-click inside form inputs/textareas for user convenience
  */
+// Inspect / Right-Click / View-Source Toggle:
+// true  = Inspect (Blocked)
+// false = Inspect (Allowed)
+const BLOCK_INSPECT = false;
+
 export default function DevToolsGuard() {
   useEffect(() => {
+    if (!BLOCK_INSPECT) return;
     const isEditableTarget = (target: EventTarget | null) => {
       if (!(target instanceof HTMLElement)) return false;
       const tag = target.tagName;
