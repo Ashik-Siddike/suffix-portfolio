@@ -23,7 +23,21 @@ export default function FieldForceDemo() {
   const [productIndex, setProductIndex] = useState(0);
   const [active, setActive] = useState(0);
   const [mobileView, setMobileView] = useState<"web" | "phone">("web");
+  const [phoneTime, setPhoneTime] = useState("9:41");
   const root = useRef<HTMLDivElement>(null);
+
+  // Sync status bar clock with the visitor's local device time (client-only to avoid hydration mismatch).
+  useEffect(() => {
+    const updateClock = () => {
+      const now = new Date();
+      const h = now.getHours() % 12 || 12;
+      const m = String(now.getMinutes()).padStart(2, "0");
+      setPhoneTime(`${h}:${m}`);
+    };
+    updateClock();
+    const id = setInterval(updateClock, 30000);
+    return () => clearInterval(id);
+  }, []);
 
   const currentProduct = coreProducts[productIndex];
   const { featureTabs, dashboardViews, phoneScreens, tabIcons } = currentProduct;
@@ -193,8 +207,28 @@ export default function FieldForceDemo() {
             <div className="in">
               <div className="isl"></div>
               <div className="sbar">
-                <span>9:41</span>
-                <span>5G ▮▮▮ 82%</span>
+                <span className="sbar-time">{phoneTime}</span>
+                <span className="sbar-icons" aria-hidden="true">
+                  {/* iOS Cellular Signal Bars */}
+                  <svg className="sbar-sig" viewBox="0 0 17 11" fill="currentColor">
+                    <rect x="0" y="7" width="3" height="4" rx="0.9" />
+                    <rect x="4.5" y="5" width="3" height="6" rx="0.9" />
+                    <rect x="9" y="2.5" width="3" height="8.5" rx="0.9" />
+                    <rect x="13.5" y="0" width="3" height="11" rx="0.9" />
+                  </svg>
+                  {/* iOS Wi-Fi Icon */}
+                  <svg className="sbar-wifi" viewBox="0 0 16 12" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round">
+                    <path d="M1.4 4.2a9.8 9.8 0 0 1 13.2 0" />
+                    <path d="M3.9 6.9a6.2 6.2 0 0 1 8.2 0" />
+                    <circle cx="8" cy="10" r="1.1" fill="currentColor" stroke="none" />
+                  </svg>
+                  {/* iOS Battery Icon */}
+                  <svg className="sbar-bat" viewBox="0 0 25 12" fill="none">
+                    <rect x="0.75" y="0.75" width="20.5" height="10.5" rx="3" stroke="currentColor" strokeWidth="1.2" opacity="0.45" />
+                    <rect x="2.5" y="2.5" width="14" height="7" rx="1.6" fill="currentColor" />
+                    <path d="M23 4.2v3.6a1.4 1.4 0 0 0 0-3.6z" fill="currentColor" opacity="0.45" />
+                  </svg>
+                </span>
               </div>
               <div id="scs">
                 {phoneScreens.map((html, i) => (

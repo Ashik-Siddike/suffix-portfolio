@@ -3346,18 +3346,82 @@ h1 em {
 
 .sbar {
    position: absolute;
-   top: 0;
+   top: 10px;
    left: 0;
    right: 0;
-   height: 40px;
+   height: 21px;
    z-index: 5;
    display: flex;
    justify-content: space-between;
-   align-items: flex-end;
-   padding: 0 22px 7px;
-   font-size: 11px;
+   align-items: center;
+   padding: 0 16px;
+   font-size: 10.5px;
    font-weight: 800;
+   letter-spacing: -0.02em;
    color: #0e1626
+}
+
+.sbar-time {
+   line-height: 1;
+   padding-left: 3px
+}
+
+.sbar-icons {
+   display: inline-flex;
+   align-items: center;
+   gap: 3px;
+   line-height: 1
+}
+
+.sbar-sig {
+   width: 13px;
+   height: 9px;
+   display: block
+}
+
+.sbar-wifi {
+   width: 12px;
+   height: 9px;
+   display: block
+}
+
+.sbar-bat {
+   width: 19px;
+   height: 9.5px;
+   display: block
+}
+
+@media(max-width:560px) {
+   .isl {
+      width: 66px;
+      height: 19px;
+      margin-left: -33px
+   }
+
+   .sbar {
+      height: 19px;
+      padding: 0 12px;
+      font-size: 9.5px
+   }
+
+   .sbar-icons {
+      gap: 2.5px
+   }
+
+   .sbar-sig {
+      width: 11px;
+      height: 8px
+   }
+
+   .sbar-wifi {
+      width: 10px;
+      height: 8px
+   }
+
+   .sbar-bat {
+      width: 16px;
+      height: 8px
+   }
 }
 
 .scn {
