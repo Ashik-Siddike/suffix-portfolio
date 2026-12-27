@@ -1,9 +1,9 @@
 /** Content adapted from the public Suffix IT site. Provenance: docs/about-content-sources.md. */
 export const about = {
-  summary: "We’re Suffix IT Limited, a global enterprise software and ICT solutions company. Since 2017, we’ve helped organizations turn their technology needs into practical, scalable solutions.",
-  story: "We develop custom applications, websites and e-commerce platforms alongside ready-made products for HR, payroll, ERP and field operations. Our expertise also covers enterprise AI, cloud hosting, IT infrastructure and industrial IoT. From understanding a business requirement to maintaining the systems behind it, we bring software and technical services together for organizations worldwide.",
-  vision: "To become a globally recognised ICT solutions provider that responds to society’s needs and contributes positively to people’s lives.",
-  mission: "To use our passion for technology to help clients succeed, create rewarding opportunities for our people and contribute to the wider community.",
+  summary: "We’re Suffix IT Limited, a global enterprise software and ICT solutions company. Since 2017, we’ve helped organizations turn complex operational needs into practical, reliable software.",
+  story: "We build custom web and mobile applications alongside ready-to-deploy platforms for ERP, HR, payroll, retail, and field operations. Our engineering teams also deliver enterprise AI assistants, telecom billing systems, cloud infrastructure, and industrial IoT monitoring—supporting clients from initial planning through long-term operation.",
+  vision: "To become a globally recognized ICT solutions provider that responds to real operational needs and improves everyday work and life.",
+  mission: "To apply practical engineering to help clients succeed, create meaningful growth opportunities for our people, and contribute positively to the wider community.",
   images: {
     hero: "/assets/about/IMG_1891.JPG",
     collaboration: "/assets/about/IMG_1900.JPG",
@@ -22,7 +22,7 @@ export const values = [
 
 export const strengths = [
   { title: "Practical engineering expertise", text: "Our engineers work across business software, web and mobile applications, infrastructure and connected systems.", icon: "people" },
-  { title: "A solution that fits your operations", text: "Choose from ready-made products or develop a custom application around your organisation’s requirements.", icon: "focus" },
+  { title: "A solution that fits your operations", text: "Choose from ready-made products or develop a custom application around your organization’s requirements.", icon: "focus" },
   { title: "A clear scope from the start", text: "Discovery and software consulting help turn business requirements into a defined scope, with time and budget in view.", icon: "clock" },
   { title: "Support after launch", text: "Application maintenance, system upgrades and technical support help keep your technology working as your needs change.", icon: "support" },
   { title: "Expertise beyond software", text: "Cloud services, networks, servers, storage, backup and industrial IoT support the wider systems your business depends on.", icon: "layers" },
@@ -65,7 +65,7 @@ export const fullSpectrumPillars = [
     tag: "AI Products",
     href: "/ai",
     icon: "sparkles",
-    text: "Bangla & English AI chatbots, predictive AI Business Intelligence, smart call center QA, and autonomous ERP workflow agents.",
+    text: "Multilingual AI chatbots, plain-language business intelligence, automated call center QA, and document workflow agents connected to your business data.",
   },
   {
     title: "Web, Mobile & Telecom",

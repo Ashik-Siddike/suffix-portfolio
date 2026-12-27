@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useState, useEffect, useCallback } from "react";
+import React, { useState, useEffect, useCallback, useRef } from "react";
 import { ChevronLeft, ChevronRight, Star, Quote } from "lucide-react";
 import { cn } from "@/lib/utils";
 import EyebrowTitle from "@/components/ui/EyebrowTitle";
@@ -39,6 +39,9 @@ interface TestimonialCardProps {
   handleMove: (steps: number) => void;
   cardWidth: number;
   cardHeight: number;
+  dragOffset: number;
+  isDragging: boolean;
+  didDragRef: React.MutableRefObject<boolean>;
 }
 
 const TestimonialCard: React.FC<TestimonialCardProps> = ({
@@ -47,6 +50,9 @@ const TestimonialCard: React.FC<TestimonialCardProps> = ({
   handleMove,
   cardWidth,
   cardHeight,
+  dragOffset,
+  isDragging,
+  didDragRef,
 }) => {
   const isCenter = position === 0;
   const absPos = Math.abs(position);
@@ -68,8 +74,14 @@ const TestimonialCard: React.FC<TestimonialCardProps> = ({
 
   return (
     <div
-      onClick={() => handleMove(position)}
-      className="absolute left-1/2 top-1/2 cursor-pointer p-6 sm:p-8 transition-all duration-500 ease-out select-none rounded-[24px] sm:rounded-[28px] overflow-hidden"
+      onClick={() => {
+        if (didDragRef.current) return;
+        handleMove(position);
+      }}
+      className={cn(
+        "absolute left-1/2 top-1/2 p-6 sm:p-8 select-none rounded-[24px] sm:rounded-[28px] overflow-hidden",
+        isDragging ? "cursor-grabbing transition-none" : "cursor-grab transition-all duration-500 ease-out"
+      )}
       style={{
         width: cardWidth,
         height: cardHeight,
@@ -86,10 +98,10 @@ const TestimonialCard: React.FC<TestimonialCardProps> = ({
           : "2px solid #e2e8f0",
         transform: `
           translate(-50%, -50%) 
-          translateX(${(cardWidth * 0.75) * position}px)
+          translateX(${cardWidth * 0.75 * position + dragOffset}px)
           translateY(${isCenter ? -30 : position % 2 ? 14 : -10}px)
           scale(${scale})
-          rotate(${isCenter ? 0 : position > 0 ? 2.5 : -2.5}deg)
+          rotate(${isCenter ? dragOffset * 0.015 : position > 0 ? 2.5 : -2.5}deg)
         `,
         boxShadow: isCenter
           ? "0 25px 50px -10px rgba(0, 104, 181, 0.5), 0 0 0 1px rgba(255, 255, 255, 0.25) inset"
@@ -187,6 +199,11 @@ export const StaggerTestimonials: React.FC = () => {
   const [dimensions, setDimensions] = useState({ width: 380, height: 340 });
   const [testimonialsList, setTestimonialsList] = useState(testimonials);
   const [isHovered, setIsHovered] = useState(false);
+  const [isDragging, setIsDragging] = useState(false);
+  const [dragOffset, setDragOffset] = useState(0);
+
+  const dragStartXRef = useRef<number | null>(null);
+  const didDragRef = useRef(false);
 
   const handleMove = useCallback((steps: number) => {
     setTestimonialsList((prevList) => {
@@ -208,16 +225,57 @@ export const StaggerTestimonials: React.FC = () => {
     });
   }, []);
 
-  // Auto-play: Slide to the next testimonial every 2.5 seconds (pauses on hover)
+  // Auto-play: Slide to the next testimonial every 2.5 seconds (pauses on hover or drag)
   useEffect(() => {
-    if (isHovered) return;
+    if (isHovered || isDragging) return;
 
     const interval = setInterval(() => {
       handleMove(1);
     }, 2500);
 
     return () => clearInterval(interval);
-  }, [isHovered, handleMove]);
+  }, [isHovered, isDragging, handleMove]);
+
+  const handlePointerDown = (e: React.PointerEvent<HTMLDivElement>) => {
+    // Ignore pointer down on navigation buttons
+    if ((e.target as HTMLElement).closest("button")) return;
+    dragStartXRef.current = e.clientX;
+    didDragRef.current = false;
+    setIsDragging(true);
+    setDragOffset(0);
+    e.currentTarget.setPointerCapture(e.pointerId);
+  };
+
+  const handlePointerMove = (e: React.PointerEvent<HTMLDivElement>) => {
+    if (!isDragging || dragStartXRef.current === null) return;
+    const deltaX = e.clientX - dragStartXRef.current;
+    if (Math.abs(deltaX) > 8) {
+      didDragRef.current = true;
+    }
+    // Clamp live drag offset so cards follow smoothly without flying off screen
+    const clamped = Math.max(-220, Math.min(220, deltaX));
+    setDragOffset(clamped);
+  };
+
+  const finishDrag = (e?: React.PointerEvent<HTMLDivElement>) => {
+    if (!isDragging) return;
+    if (e && e.currentTarget.hasPointerCapture(e.pointerId)) {
+      e.currentTarget.releasePointerCapture(e.pointerId);
+    }
+    const threshold = 48;
+    if (dragOffset <= -threshold) {
+      handleMove(1);
+    } else if (dragOffset >= threshold) {
+      handleMove(-1);
+    }
+    dragStartXRef.current = null;
+    setIsDragging(false);
+    setDragOffset(0);
+    // Reset didDrag flag after the synthetic click event cycle
+    setTimeout(() => {
+      didDragRef.current = false;
+    }, 60);
+  };
 
   useEffect(() => {
     const updateSize = () => {
@@ -240,7 +298,14 @@ export const StaggerTestimonials: React.FC = () => {
       onMouseLeave={() => setIsHovered(false)}
       onTouchStart={() => setIsHovered(true)}
       onTouchEnd={() => setIsHovered(false)}
-      className="relative w-full overflow-hidden bg-transparent py-6 h-[430px] sm:h-[580px]"
+      onPointerDown={handlePointerDown}
+      onPointerMove={handlePointerMove}
+      onPointerUp={finishDrag}
+      onPointerCancel={finishDrag}
+      className={cn(
+        "relative w-full overflow-hidden bg-transparent py-6 h-[430px] sm:h-[580px] touch-pan-y select-none",
+        isDragging ? "cursor-grabbing" : "cursor-grab"
+      )}
     >
       {testimonialsList.map((testimonial, index) => {
         const position =
@@ -255,6 +320,9 @@ export const StaggerTestimonials: React.FC = () => {
             position={position}
             cardWidth={dimensions.width}
             cardHeight={dimensions.height}
+            dragOffset={dragOffset}
+            isDragging={isDragging}
+            didDragRef={didDragRef}
           />
         );
       })}

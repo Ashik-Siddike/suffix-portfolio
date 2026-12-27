@@ -199,13 +199,13 @@ export default function ContactPage() {
         <div className="ambient-shape pointer-events-none absolute -top-24 -left-24 w-[650px] h-[650px] rounded-full border border-sky-400/15 border-dashed animate-orbit-spin z-0" />
         <div className="ambient-shape pointer-events-none absolute top-12 left-12 w-[420px] h-[420px] rounded-full border border-sky-500/10 z-0" />
 
-        <div className="w max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <div className="w max-w-[1380px] mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           {/* ========================================================
               SECTION 1: SPLIT HERO + TAILORED CONSULTATION FORM
              ======================================================== */}
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-start mb-16 md:mb-24">
+          <div className="grid grid-cols-1 lg:grid-cols-[5.35fr_6.65fr] gap-8 lg:gap-9 xl:gap-10 items-start mb-16 md:mb-24">
             {/* Left Column: Heading, Subtitle & Lead Architect Profile */}
-            <div ref={leftColRef} className="lg:col-span-5 text-left pt-1">
+            <div ref={leftColRef} className="text-left pt-1">
               <h1
                 ref={headingRef}
                 className="text-3xl sm:text-4xl lg:text-[46px] font-black tracking-tight text-slate-900 leading-[1.15]"
@@ -247,7 +247,7 @@ export default function ContactPage() {
             </div>
 
             {/* Right Column: High-End Enterprise Form Card (First on mobile for immediate access) */}
-            <div className="order-first lg:order-none lg:col-span-7">
+            <div className="order-first lg:order-none">
               <div
                 ref={formCardRef}
                 className="rounded-[30px] sm:rounded-[36px] bg-white border border-slate-200/90 shadow-[0_25px_60px_-15px_rgba(0,104,181,0.12),0_4px_16px_rgba(15,23,42,0.04)] p-7 sm:p-10 text-left transition-all duration-300 hover:border-slate-300 relative"
@@ -270,7 +270,7 @@ export default function ContactPage() {
                 <UnifiedInquiryForm
                   submitLabel="Send Project Inquiry"
                   successTitle="Message Received!"
-                  successSubtitle="Thank you for reaching out to Suffix IT. Our solutions architect will review your project requirements and connect back shortly."
+                  successSubtitle="Thank you for contacting Suffix IT. A solutions architect will review your requirements and get back to you shortly."
                 />
               </div>
             </div>

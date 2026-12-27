@@ -96,8 +96,8 @@ export default async function ServiceDetailPage({
         serviceType: profile.seo?.serviceType ?? service.name,
         description: profile.seo?.description ?? service.summary,
         url: canonicalUrl,
-        areaServed: (profile.seo?.areaServed ?? ["Bangladesh", "Global"]).map((area) => ({
-          "@type": area === "Bangladesh" ? "Country" : "Place",
+        areaServed: (profile.seo?.areaServed ?? ["Worldwide"]).map((area) => ({
+          "@type": "Place",
           name: area,
         })),
         provider: {
@@ -106,13 +106,6 @@ export default async function ServiceDetailPage({
           name: "Suffix IT Limited",
           url: "https://suffixit.com",
           foundingDate: "2017",
-          address: {
-            "@type": "PostalAddress",
-            streetAddress: "Cha-70, 70/A, Rupayan Millennium Square (9A), Progoti Sharoni, North Badda, Gulshan",
-            addressLocality: "Dhaka",
-            postalCode: "1212",
-            addressCountry: "BD",
-          },
         },
         hasOfferCatalog: {
           "@type": "OfferCatalog",

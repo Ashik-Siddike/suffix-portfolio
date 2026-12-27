@@ -113,7 +113,7 @@ export default async function ProductDetailPage({
           telephone: site.phone,
           email: site.email,
         },
-        areaServed: ["BD", "Global"],
+        areaServed: "Worldwide",
       },
       {
         "@type": "BreadcrumbList",

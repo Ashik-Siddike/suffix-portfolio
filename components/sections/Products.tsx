@@ -177,7 +177,7 @@ export default function Products() {
             {/* Centered Header */}
             <div className="[&_.sh]:mb-0">
               <SectionHeader eyebrow="Our products">
-                <em></em>
+                <span className="sr-only">Enterprise Software, AI, Telecom &amp; IoT Products</span>
               </SectionHeader>
             </div>
 

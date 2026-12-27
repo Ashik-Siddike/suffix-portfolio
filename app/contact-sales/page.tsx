@@ -79,7 +79,7 @@ function ContactSalesContent() {
             backgroundSize: "28px 28px",
           }}
         />
-        <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="relative z-10 max-w-[1380px] mx-auto px-4 sm:px-6 lg:px-8">
           {/* Page Header */}
           <div className="max-w-3xl mb-7 sm:mb-9">
             <h1 className="text-3xl sm:text-4xl lg:text-[42px] font-black tracking-tight text-[#061c32] leading-[1.15]">
@@ -92,9 +92,9 @@ function ContactSalesContent() {
           </div>
 
           {/* 2-Column Split: Sales Inquiry Form (Left) + Salespersons Portraits (Right) */}
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-7 lg:gap-9 items-start">
+          <div className="grid grid-cols-1 lg:grid-cols-[6.6fr_5.4fr] gap-7 lg:gap-8 xl:gap-9 items-start">
             {/* Left: Sales Inquiry Form */}
-            <div className="lg:col-span-7 rounded-3xl border border-slate-200/90 bg-white p-6 sm:p-8 shadow-[0_20px_60px_-15px_rgba(0,114,188,0.12)]">
+            <div className="rounded-3xl border border-slate-200/90 bg-white p-6 sm:p-8 shadow-[0_20px_60px_-15px_rgba(0,114,188,0.12)]">
               <div className="mb-5 pb-4 border-b border-slate-100">
                 <h2 className="text-xl sm:text-2xl font-extrabold text-[#061c32]">
                   Request Commercial Proposal
@@ -113,7 +113,7 @@ function ContactSalesContent() {
             </div>
 
             {/* Right: Salespersons Cards Beside the Form */}
-            <div className="lg:col-span-5 flex flex-col gap-5">
+            <div className="flex flex-col gap-5">
               {salesTeam.map((person) => (
                 <div
                   key={person.id}
@@ -136,7 +136,7 @@ function ContactSalesContent() {
                           <h3 className="text-lg font-extrabold text-[#061c32] leading-snug">
                             {person.name}
                           </h3>
-                          <p className="text-xs font-bold text-[#0072bc] mt-0.5">
+                          <p className="text-xs font-bold text-[#0072bc] mt-0.5 whitespace-nowrap">
                             {person.role}
                           </p>
 

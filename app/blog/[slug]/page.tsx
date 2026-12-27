@@ -25,6 +25,19 @@ export async function generateMetadata({
     title: `${post.title} | Suffix IT Blog`,
     description: post.excerpt,
     alternates: { canonical: `/blog/${post.slug}` },
+    openGraph: {
+      title: `${post.title} | Suffix IT Blog`,
+      description: post.excerpt,
+      url: `/blog/${post.slug}`,
+      type: "article",
+      images: [{ url: post.image }],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: `${post.title} | Suffix IT Blog`,
+      description: post.excerpt,
+      images: [post.image],
+    },
   };
 }
 
@@ -37,8 +50,43 @@ export default async function BlogDetailPage({
   const post = getBlogPost(slug);
   if (!post) notFound();
 
+  const articleUrl = `https://suffixit.com/blog/${post.slug}`;
+  const blogJsonLd = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "@id": `${articleUrl}#article`,
+        headline: post.title,
+        description: post.excerpt,
+        image: `https://suffixit.com${post.image}`,
+        url: articleUrl,
+        mainEntityOfPage: articleUrl,
+        author: {
+          "@type": "Organization",
+          name: post.author,
+        },
+        publisher: {
+          "@id": "https://suffixit.com/#organization",
+        },
+      },
+      {
+        "@type": "BreadcrumbList",
+        itemListElement: [
+          { "@type": "ListItem", position: 1, name: "Home", item: "https://suffixit.com" },
+          { "@type": "ListItem", position: 2, name: "Blog", item: "https://suffixit.com/blog" },
+          { "@type": "ListItem", position: 3, name: post.title, item: articleUrl },
+        ],
+      },
+    ],
+  };
+
   return (
     <ServiceShell>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(blogJsonLd) }}
+      />
       <article className="py-8 sm:py-10 md:py-12 bg-gradient-to-b from-[#f4f9ff] via-white to-white">
         <div className={serviceContainer}>
           <div className="mx-auto max-w-3xl">

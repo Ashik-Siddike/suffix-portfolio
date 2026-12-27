@@ -107,13 +107,11 @@ export default function SwarmRebuildReveal({
 
     // Transition 1: Logo presentation -> Swarm Rebuild
     const t1 = setTimeout(() => {
-      console.log("[SwarmRebuild] Phase -> SWARM");
       setPhase("swarm");
     }, 1200);
 
     // Transition 2: Swarm complete -> Handover to live Hero
     const t2 = setTimeout(() => {
-      console.log("[SwarmRebuild] Phase -> COMPLETE");
       setPhase("complete");
       onComplete();
     }, 2800);

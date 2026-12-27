@@ -45,11 +45,11 @@ export const serviceMediaRegistry: Record<string, ServiceMediaConfig> = {
     capabilityImages: [
       "/assets/services/dedicated-teams/cap-01-fullstack-squads.jpg",
       "/assets/services/dedicated-teams/cap-02-mobile-pods.jpg",
-      "/assets/services/cloud-hosting/cap-02-aws-azure-gcp-k8s.jpg",
+      "/assets/audit-fixes/cloud-k8s-architecture.jpg",
       "/assets/services/dedicated-teams/cap-04-ui-ux-design-systems.jpg",
       "/assets/services/dedicated-teams/cap-05-scrum-pm.jpg",
       "/assets/services/it-ot-security/cap-04-cloud-cspm-devsecops.jpg",
-      "/assets/services/ai-solutions/cap-04-predictive-analytics.jpg",
+      "/assets/audit-fixes/ai-predictive-analytics.jpg",
       "/assets/services/v2/why-suffix-02-teams.jpg",
       "/assets/services/dedicated-teams/cap-09-qa-automation.jpg",
     ],

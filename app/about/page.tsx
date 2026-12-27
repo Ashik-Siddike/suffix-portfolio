@@ -26,20 +26,37 @@ import AboutProjectBanner from "@/components/sections/AboutProjectBanner";
 import ScrollProgress from "@/components/animations/ScrollProgress";
 // import { SuffixGlassReveal } from "@/components/ui/liquid-glass-logo-reveal";
 import { about } from "@/lib/about";
-import { site } from "@/lib/site";
+import { site, siteUrl } from "@/lib/site";
 import styles from "./about.styles";
 import "./about.motion.css";
 
 export const metadata: Metadata = {
-  title: "About Us | Suffix IT Limited",
+  title: "About Us — Global Enterprise Software, AI & IoT Company | Suffix IT",
   description:
-    "Discover Suffix IT Limited: an enterprise software, AI, web, mobile, telecom, cloud, and industrial IoT company delivering practical technology since 2017.",
+    "Suffix IT Limited is an ISO 9001, ISO 27001, and ISO 20000-1 certified software, AI, telecom, cloud, and industrial IoT company building business systems since 2017.",
   alternates: { canonical: "/about" },
   openGraph: {
-    title: "Software expertise. Business understanding. | Suffix IT",
+    title: "About Suffix IT Limited — Enterprise Software, AI & IoT Engineering",
     description:
-      "Meet the people behind Suffix IT’s software products, custom development and ICT services.",
+      "Meet the engineering teams behind Suffix IT’s ERP, HCM, telecom billing, AI automation, custom software, and industrial IoT platforms.",
     url: "/about",
+    type: "website",
+    siteName: site.name,
+    images: [
+      {
+        url: "/assets/about/suffix-it-corporate-day.webp",
+        width: 1200,
+        height: 630,
+        alt: "Suffix IT Limited Engineering & Delivery Team",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "About Suffix IT Limited — Enterprise Software, AI & IoT Engineering",
+    description:
+      "ISO-certified enterprise software, AI, telecom, cloud, and industrial IoT engineering since 2017.",
+    images: ["/assets/about/suffix-it-corporate-day.webp"],
   },
 };
 
@@ -51,11 +68,13 @@ function Photo({
   label,
   className = "",
   priority = false,
+  blurCaption = false,
 }: {
   src: string;
   label: string;
   className?: string;
   priority?: boolean;
+  blurCaption?: boolean;
 }) {
   return (
     <figure className={`${styles.photo} ${className}`}>
@@ -67,15 +86,53 @@ function Photo({
         sizes="(max-width: 760px) 100vw, (max-width: 1100px) 80vw, 1100px"
         data-about-parallax
       />
-      <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#041426]/80 via-[#041426]/28 via-32% to-transparent" aria-hidden="true" />
-      <figcaption className="relative z-10 [text-shadow:0_2px_8px_rgba(0,0,0,0.85)]">{label}</figcaption>
+      {!blurCaption && (
+        <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#041426]/80 via-[#041426]/28 via-32% to-transparent" aria-hidden="true" />
+      )}
+      <figcaption
+        className={
+          blurCaption
+            ? "relative z-10 !w-fit rounded-full bg-[#041426]/45 backdrop-blur-md border border-white/25 !px-4 !py-1.5 text-white shadow-lg [text-shadow:0_1px_4px_rgba(0,0,0,0.5)]"
+            : "relative z-10 [text-shadow:0_2px_8px_rgba(0,0,0,0.85)]"
+        }
+      >
+        {label}
+      </figcaption>
     </figure>
   );
 }
 
 export default function AboutPage() {
+  const aboutJsonLd = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "AboutPage",
+        "@id": `${siteUrl}/about#webpage`,
+        url: `${siteUrl}/about`,
+        name: "About Suffix IT Limited",
+        description: about.summary,
+        isPartOf: { "@id": `${siteUrl}/#website` },
+        about: { "@id": `${siteUrl}/#organization` },
+      },
+      {
+        "@type": "BreadcrumbList",
+        itemListElement: [
+          { "@type": "ListItem", position: 1, name: "Home", item: `${siteUrl}/` },
+          { "@type": "ListItem", position: 2, name: "About Us", item: `${siteUrl}/about` },
+        ],
+      },
+    ],
+  };
+
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(aboutJsonLd).replace(/</g, "\\u003c"),
+        }}
+      />
       <a className="skip" href="#main">
         Skip to content
       </a>
@@ -486,6 +543,7 @@ export default function AboutPage() {
                 <Photo
                   src={about.images.team}
                   label="Your next chapter could start here."
+                  blurCaption
                 />
                 <div
                   className={styles.careerSeal}

@@ -1,4 +1,4 @@
-import type { Product } from "@/lib/products";
+﻿import type { Product } from "@/lib/products";
 import type { ProductModule } from "@/lib/product-content";
 import type { ProductMediaConfig } from "@/components/products/productDataMap";
 import type { ProductProfile } from "./product-profiles";
@@ -19,18 +19,18 @@ export const aiSolutionsCatalog: Record<string, DedicatedSolutionEntry> = {
       kind: "software",
       tone: "blue",
       image: "/assets/products/ai-chatbot/live-demo.jpg",
-      badge: "Bangla / EN RAG AI",
+      badge: "multilingual / EN RAG AI",
       version: "Enterprise",
       highlightMetric: { label: "Query Resolution", value: "75%+ Auto" },
       summary:
-        "Enterprise Bangla, Banglish, and English RAG AI Chatbot & Virtual Assistant —automating 24/7 WhatsApp, Facebook Messenger, and web support with zero hallucinations, live ERP/order lookups, and warm human handoffs.",
-      features: ["Bangla, English & Banglish NLU", "Citation-grounded RAG & RBAC", "WhatsApp, Messenger & Web sync", "Live ERP lookup & human handoff"],
+        "Enterprise multilingual RAG AI Chatbot & Virtual Assistant—automating 24/7 messaging, social, and web support with zero hallucinations, live ERP/order lookups, and warm human handoffs.",
+      features: ["Multilingual NLU", "Citation-grounded RAG & RBAC", "Messaging & Web sync", "Live ERP lookup & human handoff"],
     },
     modules: [
-      { title: "Bangla, English & Banglish Conversational NLU", text: "Understands natural Bangla script, formal English, and everyday Banglish ('Bhai, delivery charge koto?') with multi-turn context memory and localized tone." },
+      { title: "Multilingual Conversational NLU", text: "Understands natural multiple scripts, formal English, and mixed regional phrasing with multi-turn context memory and localized tone." },
       { title: "Citation-Enforced RAG & RBAC Document Filtering", text: "Ingests product catalogs, PDFs, pricing sheets, and SOPs into hybrid semantic+keyword search—enforcing user-level RBAC before retrieval so answers stay grounded with zero hallucinations." },
-      { title: "Live ERP, E-Commerce & MFS Action Triggers", text: "Authenticate customers via OTP to check live parcel tracking, COD order status, invoices, bKash/Nagad payment confirmations, or employee HR leave balances securely via REST APIs." },
-      { title: "Omnichannel Web, WhatsApp & Messenger Inbox", text: "Deploy one synchronized AI brain across your website widget, WhatsApp Business API, Facebook Messenger, Instagram DMs, and Android/iOS mobile apps." },
+      { title: "Live ERP, E-Commerce & MFS Action Triggers", text: "Authenticate customers via OTP to check live parcel tracking, COD order status, invoices, digital payment confirmations, or employee HR leave balances securely via REST APIs." },
+      { title: "Omnichannel Web & Messaging Inbox", text: "Deploy one synchronized AI brain across your website widget, messaging APIs, social DMs, and Android/iOS mobile apps." },
       { title: "Warm Human Agent Handoff to EzyComm / CRM", text: "When frustration or complex edge cases arise, transfer chats seamlessly to live agents with full transcript history, sentiment score, and an AI summary so customers never repeat themselves." },
       { title: "Private VPC / On-Premise LLM & Guardrails", text: "Protect banking and corporate data with prompt-injection filters, PII redaction, zero public-model training retention, and optional private on-premise LLM deployment." },
     ],
@@ -39,11 +39,11 @@ export const aiSolutionsCatalog: Record<string, DedicatedSolutionEntry> = {
       architectureImage: "/assets/products/ai-chatbot/architecture.jpg",
       version: "Enterprise AI",
       releaseBadge: "Bilingual RAG Conversational AI",
-      tagline: "Automate 75%+ of Customer & Employee Queries Across Web, WhatsApp, Messenger & ERP",
+      tagline: "Automate 75%+ of Customer & Employee Queries Across Web, Messaging & ERP",
       telemetry: [
         { value: "< 1.2s", label: "Response Time", sub: "Streaming RAG inference" },
         { value: "75%+", label: "Auto-Resolution", sub: "Routine support deflection" },
-        { value: "24/7", label: "Bangla & EN Desk", sub: "Native Banglish fluency" },
+        { value: "24/7", label: "Multilingual Desk", sub: "Multilingual fluency" },
         { value: "100%", label: "Audit Logged", sub: "Zero public LLM training" },
       ],
       personas: [],
@@ -51,19 +51,19 @@ export const aiSolutionsCatalog: Record<string, DedicatedSolutionEntry> = {
         cloud: ["Zero-Retention LLM Gateway", "Hybrid Semantic + Keyword RAG", "TLS 1.3 & Webhook Auth", "99.95% Uptime SLA"],
         onPremise: ["Private VPC / On-Premise LLM", "Air-Gapped Vector Store", "RBAC ERP DB Bridge", "100% Data Sovereignty"],
       },
-      hardwareIntegrations: ["WhatsApp Business API", "Facebook Messenger", "EzyComm Contact Center", "Rupantar ERP"],
+      hardwareIntegrations: ["Business Messaging APIs", "Social Messaging", "EzyComm Contact Center", "Rupantar ERP"],
     },
     profile: {
       seo: {
-        title: "AI Chatbot & Virtual Assistant | Bangla/EN RAG, WhatsApp & ERP — Suffix IT",
+        title: "AI Chatbot & Virtual Assistant | Multilingual RAG, Messaging & ERP — Suffix IT",
         description:
-          "AI Chatbot & Virtual Assistant by Suffix IT Limited automates 24/7 customer support, lead qualification, and live ERP order lookups across Web, WhatsApp, and Facebook Messenger in fluent Bangla, Banglish, and English with zero-hallucination RAG guardrails.",
+          "AI Chatbot & Virtual Assistant by Suffix IT Limited automates 24/7 customer support, lead qualification, and live ERP order lookups across web, messaging apps, and social channels in fluent multilingual with zero-hallucination RAG guardrails.",
         keywords: [
-          "AI chatbot development company for enterprises",
-          "Bangla and Banglish AI chatbot software",
-          "WhatsApp and Facebook Messenger AI chatbot BD",
+          "AI chatbot development company for global teams",
+          "multilingual and conversational AI chatbot software",
+          "messaging and social AI chatbot",
           "enterprise RAG virtual assistant",
-          "ecommerce AI chatbot COD order tracking BD",
+          "ecommerce AI chatbot COD order tracking",
           "banking and fintech private AI chatbot",
           "zero hallucination RAG chatbot ERP integration",
           "AI customer support automation with live handoff",
@@ -71,19 +71,19 @@ export const aiSolutionsCatalog: Record<string, DedicatedSolutionEntry> = {
           "Suffix IT AI Chatbot and Virtual Assistant",
         ],
         applicationCategory: "CommunicationApplication",
-        operatingSystem: "Web Widget, WhatsApp Business API, Facebook Messenger, iOS/Android & On-Premise",
+        operatingSystem: "Web Widget, Business Messaging APIs, Social Messaging, iOS/Android & On-Premise",
       },
       aboutText:
-        "AI Chatbot & Virtual Assistant by Suffix IT Limited is an enterprise conversational AI platform engineered for e-commerce brands, banks, telecoms, hospitals, and corporate portals. Built on citation-enforced Retrieval-Augmented Generation (RAG), it understands Bangla, English, and Banglish naturally across Web, WhatsApp, and Facebook Messenger—answering queries in under 1.2 seconds, fetching live ERP/order data via secure APIs, and handing off escalations warmly to human agents.",
+        "AI Chatbot & Virtual Assistant by Suffix IT Limited is an enterprise conversational AI platform engineered for e-commerce brands, banks, telecoms, hospitals, and corporate portals. Built on citation-enforced Retrieval-Augmented Generation (RAG), it understands multilingual, English, and conversational naturally across web, messaging apps, and social channels—answering queries in under 1.2 seconds, fetching live ERP/order data via secure APIs, and handing off escalations warmly to human agents.",
       previewSummary:
-        "See how Suffix IT's AI Chatbot answers Bangla, Banglish, and English queries from your verified docs, fetches real-time order and invoice data from ERP, and transfers complex chats with full summaries to live agents.",
+        "See how Suffix IT's AI Chatbot answers multilingual queries from your verified docs, fetches real-time order and invoice data from ERP, and transfers complex chats with full summaries to live agents.",
       pillarsSubtitle:
-        "Move beyond clunky button-click bots and hallucinating generic wrappers—deploy a private, citation-grounded Bangla & English assistant wired straight into your live business systems.",
+        "Move beyond clunky button-click bots and hallucinating generic wrappers—deploy a private, citation-grounded Multilingual assistant wired straight into your live business systems.",
       pillars: [
         {
-          title: "Fluent Bangla, Banglish & English Conversational AI",
-          desc: "Handles code-switched customer messages across WhatsApp, Facebook Messenger, and Web naturally—remembering multi-turn context to guide shoppers, book appointments, and resolve inquiries 24/7.",
-          highlight: "Native Banglish NLU",
+          title: "Fluent Multilingual Conversational AI",
+          desc: "Handles code-switched customer messages across messaging apps, social channels, and web naturally—remembering multi-turn context to guide shoppers, book appointments, and resolve inquiries 24/7.",
+          highlight: "Multilingual NLU",
         },
         {
           title: "Citation-Enforced RAG, RBAC & Live ERP Actions",
@@ -98,7 +98,7 @@ export const aiSolutionsCatalog: Record<string, DedicatedSolutionEntry> = {
       ],
       moduleVisualOverrides: {
         0: {
-          badge: "Bangla, EN & Banglish",
+          badge: "multilingual, EN & conversational",
           card1Image: "/assets/products/ai-chatbot/mod-01-bilingual-nlu.jpg",
           card1Caption: "Natural Multi-Turn Chat Across Script & Local Phrasing",
           card2Role: "Customer Experience Director",
@@ -119,9 +119,9 @@ export const aiSolutionsCatalog: Record<string, DedicatedSolutionEntry> = {
           card3Stat: "75%+ Auto-Resolved",
         },
         3: {
-          badge: "WhatsApp, FB & Web",
+          badge: "Messaging & Web",
           card1Image: "/assets/products/ai-chatbot/mod-04-omnichannel-inbox.jpg",
-          card1Caption: "1 AI Brain Synced Across Web, WhatsApp & Messenger",
+          card1Caption: "1 AI Brain Synced Across Web & Messaging",
           card2Role: "Omnichannel Digital Manager",
           card3Stat: "24/7 Always-On",
         },
@@ -145,11 +145,11 @@ export const aiSolutionsCatalog: Record<string, DedicatedSolutionEntry> = {
         heading: "Built for Both",
         highlight: "Customers & Support Teams",
         subtitle:
-          "Automate 75%+ of repetitive customer and employee conversations around the clock in Bangla, Banglish, and English—while giving human agents warm context-rich escalations.",
+          "Automate 75%+ of repetitive customer and employee conversations around the clock in multilingual—while giving human agents warm context-rich escalations.",
         tab1Label: "Customer & Employee Experience",
         tab1Items: [
-          { title: "24/7 Instant Answers in Bangla, Banglish & English", desc: "Responds naturally in under 1.2 seconds across Website, WhatsApp Business, Facebook Messenger, and mobile apps." },
-          { title: "Self-Service Order, Delivery & Invoice Lookup", desc: "Authenticates customers via OTP to check live Suffix E-Commerce, Pathao/Steadfast parcel, or Rupantar ERP balances." },
+          { title: "24/7 Instant Answers in Multilingual", desc: "Responds naturally in under 1.2 seconds across Website, business messaging channels, and mobile apps." },
+          { title: "Self-Service Order, Delivery & Invoice Lookup", desc: "Authenticates customers via OTP to check live Suffix E-Commerce, courier parcel, or Rupantar ERP balances." },
           { title: "Automated Lead Qualification & Appointment Booking", desc: "Captures buyer requirements, verifies phone numbers, schedules demos or doctor slots, and pushes structured leads to CRM." },
           { title: "Internal HR, IT & SOP Policy Copilot", desc: "Answers employee leave, payroll, PF, and IT helpdesk questions securely with document-level RBAC permissions." },
           { title: "Rich Product Cards, Size Guides & Media", desc: "Guides shoppers through variants, pricing, and step-by-step troubleshooting without leaving chat." },
@@ -159,35 +159,35 @@ export const aiSolutionsCatalog: Record<string, DedicatedSolutionEntry> = {
           { title: "Zero-Code Knowledge Base Auto-Sync", desc: "Upload PDFs, policy docs, Excel price lists, or website URLs to refresh RAG vector embeddings in minutes." },
           { title: "Citation Enforcement & Safe Fallback Rules", desc: "Forces answers to anchor strictly to verified documents—triggering polite fallbacks instead of guessing." },
           { title: "Warm Agent Handoff to EzyComm / Helpdesk", desc: "Routes frustrated or complex chats directly to Tier-2 staff with full transcript, sentiment score, and concise summary." },
-          { title: "Prompt-Injection & PII Security Guardrails", desc: "Filters jailbreak attempts and masks sensitive card/NID numbers before inference with zero public-model training." },
+          { title: "Prompt-Injection & PII Security Guardrails", desc: "Filters jailbreak attempts and masks sensitive card and ID numbers before inference with zero public-model training." },
           { title: "Live Deflection, Intent & CSAT Analytics", desc: "Inspect top customer questions, containment rates, unanswered knowledge gaps, and conversion attribution live." },
         ],
         image: "/assets/products/ai-chatbot/ecosystem.jpg",
       },
       whyChoose: [
-        { title: "True Bangla, Banglish & EN Fluency", desc: "Understands real regional customer phrasing—including Romanized Banglish—far better than brittle keyword-button bots.", tag: "Native Banglish", backTag: "Language AI", backTitle: "Zero Language Friction", backSub: "Replies smoothly in the exact language and brand voice your customer uses.", statusTag: "Bilingual NLU" },
+        { title: "True Multilingual Fluency", desc: "Understands real regional customer phrasing—including mixed regional phrasing—far better than brittle keyword-button bots.", tag: "Multilingual", backTag: "Language AI", backTitle: "Zero Language Friction", backSub: "Replies smoothly in the exact language and brand voice your customer uses.", statusTag: "Bilingual NLU" },
         { title: "Zero-Hallucination Citation RAG", desc: "Hybrid semantic + keyword retrieval with strict source grounding ensures the bot never invents fake prices or policies.", tag: "Grounded RAG", backTag: "Accuracy", backTitle: "Verified Answers Only", backSub: "Enforces user-level RBAC before retrieval so restricted internal docs never leak.", statusTag: "Citation Checked" },
         { title: "Actionable ERP & E-Commerce Sync", desc: "Moves beyond static FAQs by authenticating users to track orders, verify MFS payments, create tickets, or check leave.", tag: "Live API Actions", backTag: "Transactional AI", backTitle: "Real-Time Lookups", backSub: "Cleanly separates read-only RAG from token-scoped write actions in ERP/CRM.", statusTag: "ERP Connected" },
-        { title: "75%+ Support Cost Deflection", desc: "Absorbs thousands of concurrent Eid-sale or billing inquiries instantly in under 1.2s without adding night-shift headcount.", tag: "Instant Scale", backTag: "Efficiency", backTitle: "24/7 Conversion Lift", backSub: "Turns midnight Facebook/WhatsApp inquiries into qualified orders automatically.", statusTag: "< 1.2s Reply" },
-        { title: "Seamless EzyComm Human Handoff", desc: "Knows when to escalate—handing live agents an instant summary, sentiment indicator, and full chat history in one click.", tag: "Human-in-Loop", backTag: "Warm Transfer", backTitle: "Zero Repeated Context", backSub: "Works natively with EzyComm Contact Center, Zendesk, Freshdesk, and custom CRMs.", statusTag: "Warm Transfer" },
+        { title: "75%+ Support Cost Deflection", desc: "Absorbs thousands of concurrent peak-sale or billing inquiries instantly in under 1.2s without adding night-shift headcount.", tag: "Instant Scale", backTag: "Efficiency", backTitle: "24/7 Conversion Lift", backSub: "Turns midnight social and messaging inquiries into qualified orders automatically.", statusTag: "< 1.2s Reply" },
+        { title: "Seamless EzyComm Human Handoff", desc: "Knows when to escalate—handing live agents an instant summary, sentiment indicator, and full chat history in one click.", tag: "Human-in-Loop", backTag: "Warm Transfer", backTitle: "Zero Repeated Context", backSub: "Works natively with EzyComm Contact Center and custom CRMs.", statusTag: "Warm Transfer" },
         { title: "ISO 27001 Private Cloud or On-Prem", desc: "Zero public LLM training retention, PII redaction, and full on-premise open-weight LLM options for banks and regulated firms.", tag: "Data Sovereign", backTag: "Enterprise Safe", backTitle: "Zero Data Leakage", backSub: "Engineered and supported by Suffix IT's ISO 27001 AI engineering team.", statusTag: "Private LLM Ready" },
       ],
       steps: [
-        { step: "01", title: "Knowledge Audit, Intents & Guardrail Design", desc: "Collect approved catalogs, PDFs, FAQs, RBAC boundaries, and select target channels (Web, WhatsApp, Messenger, internal portal)." },
+        { step: "01", title: "Knowledge Audit, Intents & Guardrail Design", desc: "Collect approved catalogs, PDFs, FAQs, RBAC boundaries, and select target channels (Web, messaging apps, social channels, internal portal)." },
         { step: "02", title: "Hybrid RAG Indexing & ERP/CRM API Wiring", desc: "Build clean chunked vector indexes, configure OTP-verified REST hooks to ERP/order systems, and connect live agent handoff." },
-        { step: "03", title: "Bangla/Banglish Red-Teaming & Accuracy QA", desc: "Stress-test Banglish phrasing, hallucination edge cases, prompt-injection filters, and live escalation routing before launch." },
+        { step: "03", title: "multilingual Red-Teaming & Accuracy QA", desc: "Stress-test conversational phrasing, hallucination edge cases, prompt-injection filters, and live escalation routing before launch." },
         { step: "04", title: "24/7 Go-Live & Continuous Deflection Tuning", desc: "Launch live across all channels with real-time intent, containment, and CSAT dashboards backed by AI support." },
       ],
       faqs: [
-        { q: "Can Suffix IT's AI Chatbot understand Bangla, English, and Romanized 'Banglish' accurately?", a: "Yes. It is specifically tuned for enterprise's real conversational patterns—understanding Bangla script, formal English, and mixed Banglish ('Bhai, delivery kobe pabo?') and replying naturally in the customer's chosen language." },
+        { q: "Can Suffix IT's AI Chatbot understand multilingual, English, and Romanized 'conversational' accurately?", a: "Yes. It is specifically tuned for enterprise's real conversational patterns—understanding multiple scripts, formal English, and mixed regional phrasing and replying naturally in the customer's chosen language." },
         { q: "How do you prevent the AI Chatbot from hallucinating wrong prices or fake policies?", a: "We use citation-enforced Hybrid RAG (semantic + keyword search) anchored strictly to your approved catalogs, PDFs, and SOPs. If a query isn't backed by verified company data, the bot triggers a safe fallback or escalates to a human agent rather than guessing." },
-        { q: "Can it connect to our website, WhatsApp Business, Facebook Messenger, and ERP simultaneously?", a: "Yes. One centrally managed AI brain connects across your website widget, official WhatsApp Business API, Facebook Messenger, Instagram DMs, and mobile apps—while authenticating users to fetch live order, parcel, invoice, or HR data from Rupantar ERP or custom APIs." },
+        { q: "Can it connect to our website, business messaging channels, and ERP simultaneously?", a: "Yes. One centrally managed AI brain connects across your website widget, official messaging APIs, social DMs, and mobile apps—while authenticating users to fetch live order, parcel, invoice, or HR data from Rupantar ERP or custom APIs." },
         { q: "How does live human agent handoff work when a customer needs personal assistance?", a: "When a customer asks for a human or our sentiment radar detects frustration, the chat transfers instantly to EzyComm or your live support desk with the entire transcript, customer profile, and a concise AI summary so the customer never repeats themselves." },
-        { q: "Will our confidential corporate or banking data be used to train public AI models?", a: "Never. We deploy over zero-data-retention enterprise API agreements or 100% private VPC / on-premise open-weight LLM servers inside, complete with pre-retrieval RBAC permission checks, PII redaction, and ISO 27001 security." },
+        { q: "Will our confidential corporate or banking data be used to train public AI models?", a: "Never. We deploy over zero-data-retention enterprise API agreements or 100% private VPC / on-premise open-weight LLM servers inside your region, complete with pre-retrieval RBAC permission checks, PII redaction, and ISO 27001 security." },
         { q: "Can we also use it internally as an HR, IT, or SOP Virtual Assistant for employees?", a: "Yes. Many enterprises deploy it inside their intranet or Rupantar HCM portal so employees get instant answers on leave balances, PF rules, payroll policies, and IT troubleshooting with strict role-based document access." },
-        { q: "How quickly can we launch an enterprise AI Chatbot with Suffix IT?", a: "A RAG-grounded omnichannel website and WhatsApp/Messenger assistant typically launches in 2 to 3 weeks; deep transactional ERP/banking integrations or private on-premise LLM setups usually roll out in 3 to 6 weeks." },
+        { q: "How quickly can we launch an enterprise AI Chatbot with Suffix IT?", a: "A RAG-grounded omnichannel website and messaging assistant typically launches in 2 to 3 weeks; deep transactional ERP/banking integrations or private on-premise LLM setups usually roll out in 3 to 6 weeks." },
       ],
-      teamTags: ["Bangla/EN RAG + Guardrails", "ISO 9001 & 27001"],
+      teamTags: ["Multilingual RAG + Guardrails", "ISO 9001 & 27001"],
       showVideoTeaser: false,
       showPortfolio: false,
     },
@@ -219,7 +219,7 @@ export const aiSolutionsCatalog: Record<string, DedicatedSolutionEntry> = {
       },
       {
         title: "Predictive Demand, Revenue & Cashflow Forecasting",
-        text: "Run time-series machine learning models across SKU sales, seasonal cycles (including Eid and regional peaks), and debtor aging to forecast stock needs and incoming cashflow.",
+        text: "Run time-series machine learning models across SKU sales, seasonal cycles (including peak-season and regional peaks), and debtor aging to forecast stock needs and incoming cashflow.",
       },
       {
         title: "Automated Anomaly, Margin & Risk Detection",
@@ -227,11 +227,11 @@ export const aiSolutionsCatalog: Record<string, DedicatedSolutionEntry> = {
       },
       {
         title: "Automated Executive Reporting & Morning Digests",
-        text: "Eliminate manual Excel consolidation with scheduled narrative KPI briefings delivered every morning via Email, WhatsApp, or interactive boardroom dashboards.",
+        text: "Eliminate manual Excel consolidation with scheduled narrative KPI briefings delivered every morning via email, messaging, or interactive dashboards.",
       },
       {
         title: "Unified ERP, POS & Multi-Database Data Layer",
-        text: "Blend live read-replica streams from Rupantar ERP, Smart POS, Field Force, ODMS, SAP, Odoo, SQL Server, PostgreSQL, and Oracle into one governed analytical model.",
+        text: "Blend live read-replica streams from Rupantar ERP, Smart POS, Field Force, ODMS, external ERPs, and enterprise SQL databases into one governed analytical model.",
       },
       {
         title: "Row-Level Governance (RBAC) & Query Lineage",
@@ -255,7 +255,7 @@ export const aiSolutionsCatalog: Record<string, DedicatedSolutionEntry> = {
         cloud: ["Read-Replica Warehouse Sync", "Audited Semantic Layer", "Scheduled Digest Engine", "SSO & Row-Level RBAC"],
         onPremise: ["Private VPC / On-Premise BI", "Direct Rupantar & SQL Bridge", "Zero External Data Egress", "Local Model Inference"],
       },
-      hardwareIntegrations: ["Rupantar ERP & Smart POS", "SAP / Odoo / Oracle", "PostgreSQL / SQL Server / MySQL", "Power BI & REST APIs"],
+      hardwareIntegrations: ["Rupantar ERP & Smart POS", "Enterprise SQL & ERPs", "PostgreSQL / SQL Server / MySQL", "BI & REST APIs"],
     },
     profile: {
       seo: {
@@ -269,14 +269,14 @@ export const aiSolutionsCatalog: Record<string, DedicatedSolutionEntry> = {
           "conversational analytics NL2SQL ERP",
           "automated executive reporting",
           "demand forecasting software FMCG retail",
-          "Power BI alternative ERP analytics",
+          "enterprise AI BI analytics",
           "machine learning business intelligence",
           "enterprise data analytics company",
           "governed BI software Rupantar ERP",
         ],
       },
       aboutText:
-        "AI-Powered Business Intelligence by Suffix IT Limited (global enterprises & global) leverages artificial intelligence, machine learning, and governed data analytics to transform raw ERP, POS, supply chain, and financial records into clear executive decisions. Running strictly over read-only analytical replicas with a verified semantic layer, it lets leaders query metrics in plain language, spot anomalies early, predict SKU demand and cashflow, and automate daily reporting—without manual spreadsheets or hallucinated numbers.",
+        "AI-Powered Business Intelligence by Suffix IT Limited (worldwide) leverages artificial intelligence, machine learning, and governed data analytics to transform raw ERP, POS, supply chain, and financial records into clear executive decisions. Running strictly over read-only analytical replicas with a verified semantic layer, it lets leaders query metrics in plain language, spot anomalies early, predict SKU demand and cashflow, and automate daily reporting—without manual spreadsheets or hallucinated numbers.",
       previewSummary:
         "Unify multi-branch ERP, POS, field sales, and accounting data into governed conversational BI, machine learning forecasts, real-time margin alerts, and automated boardroom digests.",
       pillarsSubtitle:
@@ -323,14 +323,14 @@ export const aiSolutionsCatalog: Record<string, DedicatedSolutionEntry> = {
         3: {
           badge: "Automated Digests",
           card1Image: "/assets/products/ai-bi/mod-04-executive-digests.jpg",
-          card1Caption: "Scheduled Morning KPI Narratives via Email, WhatsApp & PDF",
+          card1Caption: "Scheduled Morning KPI Narratives via Email, Messaging & PDF",
           card2Role: "Group Operations Director",
           card3Stat: "Zero Manual Pivots",
         },
         4: {
           badge: "Unified Data Layer",
           card1Image: "/assets/products/ai-bi/mod-05-unified-data-layer.jpg",
-          card1Caption: "Live Connectors for Rupantar ERP, POS, SAP, Odoo & SQL",
+          card1Caption: "Live Connectors for Rupantar ERP, POS & SQL",
           card2Role: "Head of Data & Enterprise IT",
           card3Stat: "Single Truth Hub",
         },
@@ -351,7 +351,7 @@ export const aiSolutionsCatalog: Record<string, DedicatedSolutionEntry> = {
         tab1Label: "CXOs & Business Leaders",
         tab1Items: [
           { title: "Ask Questions in Plain Language", desc: "Type 'Compare Q3 gross margin by division vs target' and get verified tables, charts, and narrative takeaways instantly." },
-          { title: "Automated Morning KPI Briefings", desc: "Receive concise daily summaries of yesterday's revenue, collections, stock alerts, and top branch variances on email or WhatsApp." },
+          { title: "Automated Morning KPI Briefings", desc: "Receive concise daily summaries of yesterday's revenue, collections, stock alerts, and top branch variances on email or messaging." },
           { title: "Early Margin, Churn & Cash Warnings", desc: "Spot shrinking product margins, slowing distributor reorders, or rising overdue receivables weeks before quarter-end." },
           { title: "Multi-Branch & Territory Benchmarks", desc: "Rank outlets, factories, territories, and product categories side by side without chasing regional Excel sheets." },
           { title: "1-Click Boardroom Exports", desc: "Export clean visual packs and executive commentary ready for board meetings and bank reviews." },
@@ -361,7 +361,7 @@ export const aiSolutionsCatalog: Record<string, DedicatedSolutionEntry> = {
           { title: "Read-Only Governed Semantic Layer", desc: "Lock official accounting and operational definitions once so every NL2SQL query returns audited, single-source numbers." },
           { title: "Automated ML Forecasting Pipelines", desc: "Run Prophet, gradient-boosted, and time-series models over historical ERP ledgers without maintaining ad-hoc notebooks." },
           { title: "Row-Level Access Control (RBAC)", desc: "Enforce branch, company, and department security predicates automatically on every generated query and digest." },
-          { title: "Cross-System ERP & SQL Blending", desc: "Unify Rupantar ERP, Smart POS, FFMS, ODMS, SAP, Odoo, and legacy SQL databases without brittle manual CSV imports." },
+          { title: "Cross-System ERP & SQL Blending", desc: "Unify Rupantar ERP, Smart POS, FFMS, ODMS, and legacy SQL databases without brittle manual CSV imports." },
           { title: "Full SQL Lineage & Cost Governance", desc: "Inspect exact underlying queries, execution latency, and user audit logs—with zero production database lockups." },
         ],
         image: "/assets/products/ai-bi/ecosystem.jpg",
@@ -371,7 +371,7 @@ export const aiSolutionsCatalog: Record<string, DedicatedSolutionEntry> = {
         { title: "ML Demand & Cash Forecasting", desc: "Predict seasonal surges, SKU reorder dates, and cashflow gaps before stockouts or liquidity squeezes hit.", tag: "Predictive ML", backTag: "Supply & Finance", backTitle: "Look Ahead", backSub: "Cuts dead stock and missed sales with SKU- and branch-level projections.", statusTag: "94%+ Fit" },
         { title: "24/7 Anomaly & Risk Radar", desc: "Flags irregular discounts, margin drops, billing errors, and overdue accounts automatically.", tag: "Risk Control", backTag: "Proactive Alerts", backTitle: "Zero Blind Spots", backSub: "Catches operational leaks mid-month instead of after closing.", statusTag: "Live Alerts" },
         { title: "Read-Only Semantic Governance", desc: "Queries run exclusively on read replicas through verified metric definitions—never hallucinating financial KPIs.", tag: "Data Safe", backTag: "Single Truth", backTitle: "Audit-Grade Numbers", backSub: "Production ERP ledgers remain isolated with strict row-level RBAC.", statusTag: "RBAC Enforced" },
-        { title: "Unifies ERP, POS & Field Data", desc: "Connects Rupantar ERP, Smart POS, ODMS, SAP, Odoo, PostgreSQL, SQL Server, and Oracle in one hub.", tag: "Unified Data", backTag: "No Silos", backTitle: "One Executive View", backSub: "Eliminates conflicting department spreadsheets permanently.", statusTag: "Multi-Source" },
+        { title: "Unifies ERP, POS & Field Data", desc: "Connects Rupantar ERP, Smart POS, ODMS, and enterprise SQL databases in one hub.", tag: "Unified Data", backTag: "No Silos", backTitle: "One Executive View", backSub: "Eliminates conflicting department spreadsheets permanently.", statusTag: "Multi-Source" },
         { title: "Private Hosting & No Seat Tax", desc: "Deploy on your private VPC or on-premise servers without escalating per-viewer BI license fees.", tag: "Lower TCO", backTag: "Data Sovereignty", backTitle: "You Own Your Data", backSub: "Zero external LLM training on confidential financials—ISO 27001 ready.", statusTag: "Private VPC" },
       ],
       steps: [
@@ -383,10 +383,10 @@ export const aiSolutionsCatalog: Record<string, DedicatedSolutionEntry> = {
       faqs: [
         { q: "Does AI-Powered Business Intelligence ever modify or slow down our live ERP database?", a: "Never. All conversational queries, dashboards, and forecasting pipelines run strictly in read-only mode against isolated analytical views or dedicated read replicas, keeping your production ERP transactions completely unaffected." },
         { q: "How do you prevent AI from hallucinating financial or sales numbers?", a: "Our NL2SQL engine never guesses math in prose. It translates plain-language questions into deterministic SQL over a CFO-approved semantic layer, executes against your real database, renders exact database figures, and shows the underlying query lineage." },
-        { q: "How does Suffix IT's AI BI compare to Microsoft Power BI or Tableau?", a: "Power BI and Tableau excel at analyst-built static dashboards, but non-technical leaders still wait on DAX/SQL specialists and pay growing per-seat licenses. Suffix IT delivers native conversational analytics, automated ML forecasting, proactive anomaly alerts, and private VPC hosting—and can also sit alongside Power BI as an executive AI layer." },
-        { q: "Which ERPs and databases can AI BI connect to?", a: "It connects natively to Rupantar ERP, Smart POS, Field Force, ODMS, PostgreSQL, MySQL, Microsoft SQL Server, Oracle, SAP, Odoo, and REST APIs—unifying multi-branch finance, retail, manufacturing, and distribution datasets." },
+        { q: "How does Suffix IT's AI BI compare to traditional BI suites?", a: "Traditional BI tools excel at analyst-built static dashboards, but non-technical leaders still wait on DAX/SQL specialists and pay growing per-seat licenses. Suffix IT delivers native conversational analytics, automated ML forecasting, proactive anomaly alerts, and private VPC hosting—and can also sit alongside BI tools as an executive AI layer." },
+        { q: "Which ERPs and databases can AI BI connect to?", a: "It connects natively to Rupantar ERP, Smart POS, Field Force, ODMS, enterprise SQL databases and external ERPs, and REST APIs—unifying multi-branch finance, retail, manufacturing, and distribution datasets." },
         { q: "Can we restrict which branches, companies, or profit figures each manager sees?", a: "Yes. Mandatory row-level access control (RBAC) enforces company, branch, territory, and department boundaries on every conversational query, dashboard chart, and scheduled digest." },
-        { q: "How accurate are the demand and cashflow forecasting models for enterprise market seasonality?", a: "Models are trained directly on your multi-year SKU, distributor, and collection history—explicitly accounting for local seasonal spikes such as Eid, Pohela Boishakh, monsoon cycles, and supplier lead times—and retrain automatically as new data flows in." },
+        { q: "How accurate are the demand and cashflow forecasting models for enterprise market seasonality?", a: "Models are trained directly on your multi-year SKU, distributor, and collection history—explicitly accounting for local seasonal spikes such as peak holidays, seasonal cycles, and supplier lead times—and retrain automatically as new data flows in." },
         { q: "Can we host AI BI on-premise or in a private VPC, and how long does implementation take?", a: "Yes. We support private VPC and full on-premise deployment with zero external data egress for banks, groups of companies, and regulated enterprises. Core conversational BI and automated digests typically launch in 3 to 5 weeks, with custom ML forecasting models calibrated over weeks 4 to 6." },
       ],
       teamTags: ["Governed NL2SQL & ML", "ISO 9001 & 27001"],
@@ -402,13 +402,13 @@ export const aiSolutionsCatalog: Record<string, DedicatedSolutionEntry> = {
       kind: "software",
       tone: "sky",
       image: "/assets/products/ai-call-center/live-demo.jpg",
-      badge: "Bangla Voice AI · 100% QA",
+      badge: "Multilingual Voice AI · 100% QA",
       version: "Voice AI",
       highlightMetric: { label: "QA Coverage", value: "100% Calls" },
       summary:
-        "Intelligent AI contact center software automating inbound and outbound calls with Bangla/English voice bots, real-time agent assist, live sentiment alerts, auto-summaries, and 100% call QA scoring.",
+        "Intelligent AI contact center software automating inbound and outbound calls with multilingual voice bots, real-time agent assist, live sentiment alerts, auto-summaries, and 100% call QA scoring.",
       features: [
-        "Bangla & English AI voice bots",
+        "Multilingual AI voice bots",
         "Real-time agent assist copilot",
         "Live acoustic sentiment alerts",
         "Automated 100% call QA scoring",
@@ -416,7 +416,7 @@ export const aiSolutionsCatalog: Record<string, DedicatedSolutionEntry> = {
     },
     modules: [
       {
-        title: "Bangla, Banglish & English Voice Bots (Inbound & Outbound)",
+        title: "Multilingual Voice Bots (Inbound & Outbound)",
         text: "Replace rigid 'Press 1, Press 2' DTMF menus with conversational ASR/TTS tuned for regional accents—resolving tier-1 inquiries and running automated outbound COD confirmations, reminders, and voice surveys 24/7.",
       },
       {
@@ -436,8 +436,8 @@ export const aiSolutionsCatalog: Record<string, DedicatedSolutionEntry> = {
         text: "Auto-generate structured post-call summaries, disposition codes, and follow-up tickets the moment a call hangs up—cutting After-Call Work (ACW) and Average Handle Time by up to 35%.",
       },
       {
-        title: "Dual-Channel Searchable Transcripts & EzyComm / 096 SIP Core",
-        text: "Index 100% of AES-256 encrypted stereo recordings into searchable Bangla/English text logs—deployed natively on Suffix EzyComm or overlaid onto existing 096XX SIP trunks and Asterisk/FreeSWITCH PBXs.",
+        title: "Dual-Channel Searchable Transcripts & EzyComm / SIP Core",
+        text: "Index 100% of AES-256 encrypted stereo recordings into searchable multilingual text logs—deployed natively on Suffix EzyComm or overlaid onto existing enterprise SIP trunks and standard SIP PBXs.",
       },
     ],
     mediaConfig: {
@@ -445,47 +445,47 @@ export const aiSolutionsCatalog: Record<string, DedicatedSolutionEntry> = {
       architectureImage: "/assets/products/ai-call-center/architecture.jpg",
       version: "Voice AI",
       releaseBadge: "AI-Powered Contact Center",
-      tagline: "Streamline Inbound & Outbound Calls With Bangla Voice AI, Live Agent Copilot & 100% Automated QA",
+      tagline: "Streamline Inbound & Outbound Calls With Multilingual Voice AI, Live Agent Copilot & 100% Automated QA",
       telemetry: [
         { value: "100%", label: "Call QA Audited", sub: "Up from ~2% manual sampling" },
         { value: "-35%", label: "Handle Time", sub: "Live assist & auto-wrap-up" },
-        { value: "< 800ms", label: "Voice Bot Turn", sub: "Bangla, Banglish & English ASR" },
-        { value: "24/7", label: "Inbound & Outbound", sub: "096XX SIP, WebRTC & CRM sync" },
+        { value: "< 800ms", label: "Voice Bot Turn", sub: "Multilingual ASR" },
+        { value: "24/7", label: "Inbound & Outbound", sub: "SIP, WebRTC & CRM sync" },
       ],
       personas: [],
       deploymentSpecs: {
-        cloud: ["096XX SIP & WebRTC Core", "Streaming Bangla/EN ASR", "AES-256 Encrypted Archives", "Real-Time CRM Webhooks"],
+        cloud: ["enterprise SIP & WebRTC Core", "Streaming Multilingual ASR", "AES-256 Encrypted Archives", "Real-Time CRM Webhooks"],
         onPremise: ["Private Telecom Cluster", "Local GPU Speech Inference", "On-Premise Call Vault", "Native EzyComm / PBX Bridge"],
       },
-      hardwareIntegrations: ["Suffix EzyComm Core", "BTRC 096XX SIP Trunks", "Asterisk / FreeSWITCH PBX", "Rupantar ERP & CRM"],
+      hardwareIntegrations: ["Suffix EzyComm Core", "Enterprise SIP Trunks", "Standard SIP PBX", "Rupantar ERP & CRM"],
     },
     profile: {
       seo: {
-        title: "AI Call Center Software | Bangla Voice Bot, Agent Assist & 100% QA | Suffix IT",
+        title: "AI Call Center Software | multilingual Voice Bot, Agent Assist & 100% QA | Suffix IT",
         description:
-          "Automate and scale customer support with Suffix IT's AI Call Center Software. Natural Bangla/English voice bots, outbound COD verification, live agent assist, sentiment alerts, and 100% automated call QA over 096XX SIP & EzyComm.",
+          "Automate and scale customer support with Suffix IT's AI Call Center Software. Natural multilingual voice bots, outbound COD verification, live agent assist, sentiment alerts, and 100% automated call QA over Enterprise SIP & EzyComm.",
         keywords: [
           "AI call center software",
-          "Bangla AI voice bot contact center",
+          "multilingual AI voice bot contact center",
           "automated call center QA software",
           "conversational IVR software",
           "AI contact center agent assist",
-          "call transcription and sentiment analysis Bangla",
+          "call transcription and sentiment analysis multilingual",
           "automated COD order confirmation call",
-          "096 SIP AI call center solution",
+          "SIP AI call center solution",
           "on-premise AI contact center software",
           "EzyComm AI voice automation Suffix IT",
         ],
       },
       aboutText:
-        "AI Call Center Software by Suffix IT Limited (global enterprises & global) is an intelligent contact center automation and conversation-intelligence platform built for banks, telecoms, e-commerce brands, hospitals, ISPs, and BPOs. Powered natively by Suffix EzyComm or integrated with existing 096XX SIP trunks and PBXs, it combines Bangla, Banglish, and English AI voice bots for inbound and outbound calls with real-time agent assist, live sentiment alerts, instant CRM wrap-up notes, and 100% automated QA scoring.",
+        "AI Call Center Software by Suffix IT Limited (worldwide) is an intelligent contact center automation and conversation-intelligence platform built for banks, telecoms, e-commerce brands, hospitals, ISPs, and BPOs. Powered natively by Suffix EzyComm or integrated with existing enterprise SIP trunks and PBXs, it combines multilingual AI voice bots for inbound and outbound calls with real-time agent assist, live sentiment alerts, instant CRM wrap-up notes, and 100% automated QA scoring.",
       previewSummary:
-        "Handle tier-1 inbound inquiries and outbound COD/reminder calls with natural Bangla/English Voice AI while giving human agents live knowledge prompts, zero-typing call wrap-ups, and 100% automated QA coverage.",
+        "Handle tier-1 inbound inquiries and outbound COD/reminder calls with natural multilingual Voice AI while giving human agents live knowledge prompts, zero-typing call wrap-ups, and 100% automated QA coverage.",
       pillarsSubtitle:
         "Replace frustrating keypad IVR trees, manual wrap-up typing, and 2% random call audits with localized Voice AI and full-floor conversation intelligence.",
       pillars: [
         {
-          title: "Natural Bangla, Banglish & English Voice Automation",
+          title: "Natural Multilingual Voice Automation",
           desc: "Understands regional accents and code-switched speech to resolve inbound inquiries, book appointments, and execute automated outbound COD confirmations and payment reminders round the clock.",
           highlight: "< 800ms Voice Turn",
         },
@@ -502,7 +502,7 @@ export const aiSolutionsCatalog: Record<string, DedicatedSolutionEntry> = {
       ],
       moduleVisualOverrides: {
         0: {
-          badge: "Bangla & EN Voice Bot",
+          badge: "Multilingual Voice Bot",
           card1Image: "/assets/products/ai-call-center/mod-01-voice-bots.jpg",
           card1Caption: "Natural Spoken IVR & Outbound COD / Reminder Calling",
           card2Role: "Head of Customer Experience",
@@ -537,7 +537,7 @@ export const aiSolutionsCatalog: Record<string, DedicatedSolutionEntry> = {
           card3Stat: "-35% Wrap-Up Time",
         },
         5: {
-          badge: "096 SIP & On-Premise",
+          badge: "SIP & On-Premise",
           card1Image: "/assets/products/ai-call-center/mod-06-searchable-transcripts.jpg",
           card1Caption: "Searchable Stereo Transcripts Over EzyComm or Existing PBX",
           card2Role: "Telecom & Security Architect",
@@ -562,36 +562,36 @@ export const aiSolutionsCatalog: Record<string, DedicatedSolutionEntry> = {
         tab2Items: [
           { title: "100% Automated QA Scorecards", desc: "Audit every single inbound and outbound call for greeting, verification, accuracy, politeness, and resolution—never missing compliance breaches." },
           { title: "Live Frustration Alerts & Whisper / Barge-In", desc: "Spot rising negative sentiment on the live wallboard and whisper guidance or join the call before escalation." },
-          { title: "Searchable Bangla & English Call Transcripts", desc: "Search thousands of hours of dual-channel recordings by keyword, product complaint, competitor mention, or agent." },
+          { title: "Searchable Multilingual Call Transcripts", desc: "Search thousands of hours of dual-channel recordings by keyword, product complaint, competitor mention, or agent." },
           { title: "Automated Outbound Campaign Analytics", desc: "Track answer rates, COD confirmation ratios, promise-to-pay outcomes, and callback schedules in real time." },
           { title: "Targeted Agent Coaching Benchmarks", desc: "Pinpoint exact coaching moments, talk-to-listen ratios, and winning objection-handling scripts across shifts." },
         ],
         image: "/assets/products/ai-call-center/ecosystem.jpg",
       },
       whyChoose: [
-        { title: "Bangla & Banglish Voice AI", desc: "Tuned for regional dialects and natural Bangla-English code-switching across inbound IVR and outbound voice bots.", tag: "Localized ASR", backTag: "Voice Bot", backTitle: "Zero IVR Frustration", backSub: "Resolves routine calls and COD confirmations 24/7 without keypad mazes.", statusTag: "< 800ms Turn" },
+        { title: "Multilingual Voice AI", desc: "Tuned for regional dialects and natural multilingual-English code-switching across inbound IVR and outbound voice bots.", tag: "Localized ASR", backTag: "Voice Bot", backTitle: "Zero IVR Frustration", backSub: "Resolves routine calls and COD confirmations 24/7 without keypad mazes.", statusTag: "< 800ms Turn" },
         { title: "100% Automated Call QA", desc: "Replaces slow 1–2% manual call sampling with objective rubric scoring on every single customer conversation.", tag: "Full QA Audit", backTag: "Compliance", backTitle: "Zero Blind Spots", backSub: "Flags script misses, rude tone, and compliance risks automatically.", statusTag: "100% Audited" },
         { title: "35% Faster Call Wrap-Up", desc: "Live agent copilot plus instant post-call summaries slash Average Handle Time and eliminate manual note typing.", tag: "Zero ACW Typing", backTag: "Productivity", backTitle: "More Calls Handled", backSub: "Agents stay focused on customers while CRM notes populate automatically.", statusTag: "-35% AHT" },
         { title: "Live Acoustic Sentiment Radar", desc: "Combines voice tone and live transcript cues to alert supervisors when a caller grows frustrated mid-call.", tag: "Churn Defense", backTag: "Live Floor", backTitle: "Proactive Saves", backSub: "Whisper or barge in immediately to rescue critical accounts.", statusTag: "Real-Time Alerts" },
-        { title: "Native 096XX SIP & EzyComm", desc: "Runs natively on Suffix EzyComm or plugs straight into your existing BTRC 096XX IPTSP trunks and Asterisk/FreeSWITCH PBX.", tag: "Plug & Upgrade", backTag: "Telephony", backTitle: "No Rip-and-Replace", backSub: "Keep your existing hotline numbers and SIP carriers with zero downtime.", statusTag: "SIP & WebRTC" },
+        { title: "Native Enterprise SIP & EzyComm", desc: "Runs natively on Suffix EzyComm or plugs straight into your existing enterprise SIP trunks and standard SIP PBXs.", tag: "Plug & Upgrade", backTag: "Telephony", backTitle: "No Rip-and-Replace", backSub: "Keep your existing hotline numbers and SIP carriers with zero downtime.", statusTag: "SIP & WebRTC" },
         { title: "No USD Per-Seat CCaaS Tax", desc: "Avoid $150+/seat monthly global CCaaS bills with private VPC or full on-premise speech inference inside.", tag: "Data Sovereign", backTag: "Lower TCO", backTitle: "Bank-Grade Privacy", backSub: "AES-256 call archives and ISO 27001 security with local in-house engineering.", statusTag: "On-Prem Ready" },
       ],
       steps: [
-        { step: "01", title: "SIP Trunk, Queue & Rubric Audit", desc: "Connect EzyComm or your existing 096XX SIP/PBX trunks and map inbound/outbound flows and QA scorecards." },
-        { step: "02", title: "Bangla ASR, Knowledge & CRM Sync", desc: "Connect SOPs for live agent assist, configure voice bot intents, and map CRM/ERP webhook fields." },
-        { step: "03", title: "Sentiment & QA Scorecard Calibration", desc: "Tune Bangla/Banglish domain vocabulary, escalation thresholds, and automated QA evaluation weights." },
+        { step: "01", title: "SIP Trunk, Queue & Rubric Audit", desc: "Connect EzyComm or your existing enterprise SIP/PBX trunks and map inbound/outbound flows and QA scorecards." },
+        { step: "02", title: "Multilingual ASR, Knowledge & CRM Sync", desc: "Connect SOPs for live agent assist, configure voice bot intents, and map CRM/ERP webhook fields." },
+        { step: "03", title: "Sentiment & QA Scorecard Calibration", desc: "Tune multilingual domain vocabulary, escalation thresholds, and automated QA evaluation weights." },
         { step: "04", title: "Floor Go-Live & 100% QA Activation", desc: "Launch voice bots, live agent desktop copilot, and automated supervisor QA dashboards across all shifts." },
       ],
       faqs: [
-        { q: "Can the AI Voice Bot and transcription engine accurately understand regional Bangla and 'Banglish'?", a: "Yes. Unlike generic global voice bots that fail on code-switched speech, our ASR and NLU pipelines are calibrated for regional accents and natural Bangla-English mixing (for example, 'Amar order status ki?' or 'Internet slow kaj korche'), plus domain product names." },
+        { q: "Can the AI Voice Bot and transcription engine accurately understand regional multilingual speech?", a: "Yes. Unlike generic global voice bots that fail on code-switched speech, our ASR and NLU pipelines are calibrated for regional accents and natural multilingual-English mixing (such as order status or service checks), plus domain product names." },
         { q: "Can it automate both incoming customer inquiries and outgoing calls like COD confirmation or bill reminders?", a: "Yes. Inbound voice bots triage FAQs, check order/account status, and route complex calls by spoken intent, while outbound AI dialers run automated e-commerce Cash-on-Delivery (COD) confirmations, appointment reminders, EMI alerts, and CSAT voice polls." },
-        { q: "Do we need to replace our existing 096XX hotline or PBX to deploy Suffix IT's AI Call Center Software?", a: "No. You can deploy it as an all-in-one stack on Suffix IT's EzyComm platform or connect it seamlessly over SIP/RTP recording and streaming bridges to your existing BTRC-approved 096XX IPTSP trunks, Asterisk, FreeSWITCH, or enterprise PBX." },
+        { q: "Do we need to replace our existing enterprise hotline or PBX to deploy Suffix IT's AI Call Center Software?", a: "No. You can deploy it as an all-in-one stack on Suffix IT's EzyComm platform or connect it seamlessly over SIP/RTP recording and streaming bridges to your existing enterprise SIP trunks, standard SIP or enterprise PBX." },
         { q: "How does automated 100% Call QA scoring work compared to traditional manual QA?", a: "Manual QA teams typically listen to only 1% to 2% of calls. Our engine transcribes dual-channel audio (agent and caller separated) on 100% of calls and evaluates every conversation against your custom checklist—greeting, KYC verification, script accuracy, politeness, and resolution—flagging low-scoring calls for targeted coaching." },
-        { q: "How does Suffix IT compare to global platforms like Genesys Cloud, Five9, or Observe.AI?", a: "Global CCaaS and QA overlays often cost $120 to $240+ USD per seat monthly, struggle with spoken Bangla/Banglish, and keep voice recordings outside. Suffix IT combines localized Voice AI, Live Agent Assist, and 100% Auto-QA with native 096XX SIP support, local BDT billing, and on-premise deployment options." },
+        { q: "How does Suffix IT compare to global platforms like legacy global CCaaS platforms?", a: "Global CCaaS and QA overlays often cost $120 to $240+ USD per seat monthly, struggle with spoken multilingual, and keep voice recordings outside your region. Suffix IT combines localized Voice AI, Live Agent Assist, and 100% Auto-QA with native enterprise SIP support, local predictable local billing, and on-premise deployment options." },
         { q: "Can supervisors intervene live when a caller becomes angry or frustrated?", a: "Yes. Our live wallboard tracks acoustic tone, speaking overlap, and frustration keywords in real time—sending instant alerts so supervisors can listen in, whisper private guidance to the agent, or barge into the call before churn occurs." },
-        { q: "Can call recordings and AI models run on-premise for banks, telecoms, and regulated enterprises?", a: "Yes. All recordings and transcripts are encrypted with AES-256 under strict role-based access control, and we offer private BDIX VPC or 100% air-gapped on-premise deployment with local GPU speech inference. Typical rollout takes 2 to 5 weeks." },
+        { q: "Can call recordings and AI models run on-premise for banks, telecoms, and regulated enterprises?", a: "Yes. All recordings and transcripts are encrypted with AES-256 under strict role-based access control, and we offer private private VPC or 100% air-gapped on-premise deployment with local GPU speech inference. Typical rollout takes 2 to 5 weeks." },
       ],
-      teamTags: ["Bangla Voice AI & 100% QA", "096 SIP · ISO 27001"],
+      teamTags: ["Multilingual Voice AI & 100% QA", "SIP · ISO 27001"],
       showVideoTeaser: false,
       showPortfolio: false,
     },
@@ -608,9 +608,9 @@ export const aiSolutionsCatalog: Record<string, DedicatedSolutionEntry> = {
       version: "Orchestrator",
       highlightMetric: { label: "Manual Work", value: "-90% Entry" },
       summary:
-        "Streamline enterprise operations with autonomous AI agents and multi-system workflow automation—handling invoice & challan OCR, 3-way PO matching, human-in-the-loop approvals, and ERP/CRM execution.",
+        "Streamline enterprise operations with autonomous AI agents and multi-system workflow automation—handling invoice & document OCR, 3-way PO matching, human-in-the-loop approvals, and ERP/CRM execution.",
       features: [
-        "Bangla/EN invoice & challan OCR",
+        "Multilingual invoice & document OCR",
         "Automated 3-way PO-GRN matching",
         "Human-in-the-loop approval gates",
         "Idempotent ERP & API workflows",
@@ -619,19 +619,19 @@ export const aiSolutionsCatalog: Record<string, DedicatedSolutionEntry> = {
     modules: [
       {
         title: "Intelligent Document, Invoice & Challan OCR (IDP)",
-        text: "Extract structured line items, quantities, BIN/TIN tax IDs, statutory challan numbers, LC shipping fields, and MFS/bank payment slips from messy PDFs, scans, and emails with 99%+ field validation.",
+        text: "Extract structured line items, quantities, tax IDs, statutory tax document numbers, LC shipping fields, and MFS/bank payment slips from messy PDFs, scans, and emails with 99%+ field validation.",
       },
       {
         title: "Deterministic 3-Way PO, GRN & Tax Matching",
-        text: "Cross-check extracted vendor invoices against ERP Purchase Orders and warehouse Goods Receipt Notes—catching duplicate bills, price variances, short deliveries, and VDS/TDS discrepancies automatically.",
+        text: "Cross-check extracted vendor invoices against ERP Purchase Orders and warehouse Goods Receipt Notes—catching duplicate bills, price variances, short deliveries, and withholding tax discrepancies automatically.",
       },
       {
         title: "Human-in-the-Loop (HITL) Exception & Approval Gates",
-        text: "Pause execution whenever spend limits or variance tolerances are exceeded, dispatching side-by-side PDF comparison cards to managers via Web, Email, WhatsApp, or Teams for 1-click sign-off.",
+        text: "Pause execution whenever spend limits or variance tolerances are exceeded, dispatching side-by-side PDF comparison cards to managers via Web, email or team chat for 1-click sign-off.",
       },
       {
         title: "Multi-System ERP, CRM, Email & Webhook Orchestration",
-        text: "Connect end-to-end operational chains across Rupantar ERP, SAP, Odoo, CRM, IMAP inboxes, courier portals, and bank feeds with idempotent execution keys and Dead-Letter Queue (DLQ) retries.",
+        text: "Connect end-to-end operational chains across Rupantar ERP, CRM, IMAP inboxes, courier portals, and bank feeds with idempotent execution keys and Dead-Letter Queue (DLQ) retries.",
       },
       {
         title: "Autonomous Operations, Procurement & Triage Agents",
@@ -657,43 +657,43 @@ export const aiSolutionsCatalog: Record<string, DedicatedSolutionEntry> = {
       personas: [],
       deploymentSpecs: {
         cloud: ["Isolated Container Workers", "AES-256 Document Vault", "Idempotent Webhook & Cron Bus", "RBAC Approval Center"],
-        onPremise: ["Self-Hosted Private VPC / LAN", "Local OCR & LLM Inference", "Direct Rupantar / SAP / SQL Bridge", "Zero External Data Egress"],
+        onPremise: ["Self-Hosted Private VPC / LAN", "Local OCR & LLM Inference", "Direct Rupantar / ERP / SQL Bridge", "Zero External Data Egress"],
       },
-      hardwareIntegrations: ["Rupantar ERP & SAP / Odoo", "Email (IMAP / M365 / Gmail)", "High-Speed ADF Scanners", "WhatsApp, Teams & REST APIs"],
+      hardwareIntegrations: ["Rupantar ERP & External ERPs", "Corporate Email (IMAP/SMTP)", "High-Speed ADF Scanners", "Chat Apps & REST APIs"],
     },
     profile: {
       seo: {
         title: "AI Agents & Workflow Automation Software | Invoice OCR & ERP Automation | Suffix IT",
         description:
-          "Automate repetitive back-office tasks, invoice & challan OCR, 3-way PO matching, and multi-system ERP/CRM workflows with Suffix IT's AI Agents & Workflow Automation. Human-in-the-loop guardrails, private self-hosted deployment, and full audit trails.",
+          "Automate repetitive back-office tasks, invoice & document OCR, 3-way PO matching, and multi-system ERP/CRM workflows with Suffix IT's AI Agents & Workflow Automation. Human-in-the-loop guardrails, private self-hosted deployment, and full audit trails.",
         keywords: [
           "AI agents and workflow automation",
           "business process automation software",
           "invoice OCR and 3-way PO matching AI",
           "enterprise AI agent development",
-          "ERP workflow automation Rupantar SAP Odoo",
+          "ERP workflow automation enterprise ERP",
           "intelligent document processing IDP",
-          "self-hosted n8n RPA alternative",
+          "self-hosted workflow automation alternative",
           "human in the loop AI financial automation",
           "automated bank and MFS reconciliation AI",
           "private on-premise AI workflow engine Suffix IT",
         ],
       },
       aboutText:
-        "AI Agents & Workflow Automation by Suffix IT Limited (global enterprises & global) streamlines enterprise operations by combining autonomous AI agents—capable of reading unstructured documents, analyzing business context, and making rule-governed decisions—with resilient multi-system workflow orchestration across ERP, CRM, email, banking, and messaging. Built with deterministic financial guardrails, Human-in-the-Loop (HITL) approval gates, and private VPC or on-premise hosting, it cuts manual data entry by up to 90% while eliminating costly human errors.",
+        "AI Agents & Workflow Automation by Suffix IT Limited (worldwide) streamlines enterprise operations by combining autonomous AI agents—capable of reading unstructured documents, analyzing business context, and making rule-governed decisions—with resilient multi-system workflow orchestration across ERP, CRM, email, banking, and messaging. Built with deterministic financial guardrails, Human-in-the-Loop (HITL) approval gates, and private VPC or on-premise hosting, it cuts manual data entry by up to 90% while eliminating costly human errors.",
       previewSummary:
-        "Connect unstructured emails, PDFs, Compliance challans, and payment slips straight into Rupantar ERP, SAP, Odoo, and CRM through guardrailed AI agents, 3-way matching, and 1-click human exception approvals.",
+        "Connect unstructured emails, PDFs, compliance documents, and payment slips straight into Rupantar ERP, external ERPs, and CRM through guardrailed AI agents, 3-way matching, and 1-click human exception approvals.",
       pillarsSubtitle:
-        "Go beyond fragile Zapier scripts and expensive legacy screen-scraping RPA—combine LLM document intelligence with deterministic ERP controls and complete auditability.",
+        "Go beyond fragile basic trigger tools scripts and expensive legacy screen-scraping RPA—combine LLM document intelligence with deterministic ERP controls and complete auditability.",
       pillars: [
         {
           title: "Autonomous Document & Context Intelligence (IDP)",
-          desc: "Reads multi-page vendor invoices, delivery challans, statutory tax forms, LC packs, and bKash/bank payment advices—normalizing messy SKU names and tax lines without rigid template breakage.",
+          desc: "Reads multi-page vendor invoices, delivery notes, statutory tax forms, LC packs, and digital payment advices—normalizing messy SKU names and tax lines without rigid template breakage.",
           highlight: "90% Less Data Entry",
         },
         {
           title: "Deterministic Guardrails & Human-in-the-Loop Safety",
-          desc: "Every financial tolerance, VDS/TDS check, and spend limit runs on strict deterministic rules—pausing mismatches automatically for 1-click manager approval instead of guessing.",
+          desc: "Every financial tolerance, withholding tax check, and spend limit runs on strict deterministic rules—pausing mismatches automatically for 1-click manager approval instead of guessing.",
           highlight: "Zero Rogue Postings",
         },
         {
@@ -704,7 +704,7 @@ export const aiSolutionsCatalog: Record<string, DedicatedSolutionEntry> = {
       ],
       moduleVisualOverrides: {
         0: {
-          badge: "Bangla/EN IDP OCR",
+          badge: "Multilingual IDP OCR",
           card1Image: "/assets/products/ai-agents/mod-01-document-ocr.jpg",
           card1Caption: "Multi-Line Invoice, Statutory Challan & LC Document Extraction",
           card2Role: "Accounts Payable Manager",
@@ -754,29 +754,29 @@ export const aiSolutionsCatalog: Record<string, DedicatedSolutionEntry> = {
           "Free finance, supply chain, and customer operations teams from repetitive copy-pasting—while giving CFOs, auditors, and CISOs strict policy gates and full traceability.",
         tab1Label: "Finance, Procurement & Ops",
         tab1Items: [
-          { title: "Zero-Touch Vendor Invoice & Challan Intake", desc: "Ingest PDFs and scanned bills from email or scanners, extracting vendor BIN, SKUs, quantities, Compliance, and totals automatically." },
+          { title: "Zero-Touch Vendor Invoice & Challan Intake", desc: "Ingest PDFs and scanned bills from email or scanners, extracting vendor tax ID, SKUs, quantities, Compliance, and totals automatically." },
           { title: "Automated 3-Way PO & GRN Reconciliation", desc: "Instantly verify billed quantities and unit prices against approved Purchase Orders and warehouse Goods Receipt Notes." },
-          { title: "Daily Bank, MFS & Courier Settlement Matching", desc: "Reconcile commercial bank statements, bKash/Nagad merchant settlements, and COD courier remittances against ERP ledgers." },
+          { title: "Daily Bank, MFS & Courier Settlement Matching", desc: "Reconcile commercial bank statements, digital wallet merchant settlements, and COD courier remittances against ERP ledgers." },
           { title: "Smart Email, Ticket & Order Triage", desc: "Classify inbound customer or supplier emails, extract attachments, create CRM/ERP drafts, and chase missing documents." },
           { title: "1-Click Exception Review Workspace", desc: "Managers review only the 8–10% of flagged variances with highlighted diffs instead of manually checking every routine voucher." },
         ],
         tab2Label: "IT, Security & Audit Leaders",
         tab2Items: [
-          { title: "Deterministic Spend & Policy Guardrails", desc: "Hard-coded mathematical tolerances, VDS/TDS rules, and DOA approval matrices ensure agents never execute unauthorized postings." },
+          { title: "Deterministic Spend & Policy Guardrails", desc: "Hard-coded mathematical tolerances, withholding tax rules, and DOA approval matrices ensure agents never execute unauthorized postings." },
           { title: "Immutable Step-by-Step Audit Lineage", desc: "Every extracted field, confidence score, rule check, human sign-off, and API payload links permanently to the source PDF." },
-          { title: "Idempotent ERP & Legacy Connectors", desc: "Integrates cleanly with Rupantar ERP, SAP, Odoo, Oracle, SQL databases, and REST/GraphQL APIs without duplicate writes." },
+          { title: "Idempotent ERP & Legacy Connectors", desc: "Integrates cleanly with Rupantar ERP and enterprise SQL databases, SQL databases, and REST/GraphQL APIs without duplicate writes." },
           { title: "Dead-Letter Queues & Auto-Retry Resilience", desc: "Gracefully survives downstream network blips or third-party API downtime without dropping a single business transaction." },
           { title: "Private VPC / On-Premise & Zero Per-Task Fees", desc: "Deploy inside your own servers with zero public LLM training retention and flat predictable infrastructure costs." },
         ],
         image: "/assets/products/ai-agents/ecosystem.jpg",
       },
       whyChoose: [
-        { title: "90% Less Manual Data Entry", desc: "Turns unstructured PDFs, scanned challans, and email attachments into validated ERP drafts automatically.", tag: "IDP + OCR", backTag: "Productivity", backTitle: "Instant Voucher Intake", backSub: "Eliminates hours of repetitive typing and spreadsheet copy-pasting.", statusTag: "-90% Effort" },
+        { title: "90% Less Manual Data Entry", desc: "Turns unstructured PDFs, scanned invoices, and email attachments into validated ERP drafts automatically.", tag: "IDP + OCR", backTag: "Productivity", backTitle: "Instant Voucher Intake", backSub: "Eliminates hours of repetitive typing and spreadsheet copy-pasting.", statusTag: "-90% Effort" },
         { title: "Human-in-the-Loop Control", desc: "High-value disbursements and price/quantity mismatches always pause for 1-click manager sign-off.", tag: "Safe Autonomy", backTag: "Governance", backTitle: "Zero Rogue Actions", backSub: "Combines AI speed on routine work with human judgment on exceptions.", statusTag: "HITL Guarded" },
-        { title: "3-Way PO & Compliance Verification", desc: "Catches duplicate vendor bills, short deliveries, and wrong tax/TDS calculations before cash leaves.", tag: "Leakage Defense", backTag: "Finance", backTitle: "100% Cross-Checked", backSub: "Matches PO, warehouse GRN, and vendor invoice line by line in seconds.", statusTag: "Zero Overpay" },
-        { title: "No Per-Task SaaS Penalties", desc: "Avoid runaway Zapier/Make task bills or $25k+ UiPath bot licenses with self-hosted private execution.", tag: "Predictable TCO", backTag: "Self-Hosted", backTitle: "Scale Without Tax", backSub: "Process tens of thousands of monthly documents on flat infrastructure.", statusTag: "Flat Cost" },
-        { title: "Idempotent API & ERP Sync", desc: "Connects Rupantar ERP, SAP, Odoo, CRM, M365/Gmail, WhatsApp, and bank feeds with DLQ retry safety.", tag: "Enterprise Bus", backTag: "Reliability", backTitle: "Zero Duplicate Writes", backSub: "Engineered with transaction deduplication and dead-letter monitoring.", statusTag: "Fault-Tolerant" },
-        { title: "ISO 27001 Private Execution", desc: "Deploy in an isolated BDIX VPC or air-gapped on-premise cluster with immutable statutory audit logs.", tag: "Data Sovereign", backTag: "Security", backTitle: "100% Confidential", backSub: "Your contracts, invoices, and ledgers never train external AI models.", statusTag: "On-Prem Ready" },
+        { title: "3-Way PO & Compliance Verification", desc: "Catches duplicate vendor bills, short deliveries, and wrong tax calculations before cash leaves.", tag: "Leakage Defense", backTag: "Finance", backTitle: "100% Cross-Checked", backSub: "Matches PO, warehouse GRN, and vendor invoice line by line in seconds.", statusTag: "Zero Overpay" },
+        { title: "No Per-Task SaaS Penalties", desc: "Avoid runaway basic automation task bills or $25k+ legacy RPA bot licenses with self-hosted private execution.", tag: "Predictable TCO", backTag: "Self-Hosted", backTitle: "Scale Without Tax", backSub: "Process tens of thousands of monthly documents on flat infrastructure.", statusTag: "Flat Cost" },
+        { title: "Idempotent API & ERP Sync", desc: "Connects Rupantar ERP, CRM, corporate email, messaging APIs, and bank feeds with DLQ retry safety.", tag: "Enterprise Bus", backTag: "Reliability", backTitle: "Zero Duplicate Writes", backSub: "Engineered with transaction deduplication and dead-letter monitoring.", statusTag: "Fault-Tolerant" },
+        { title: "ISO 27001 Private Execution", desc: "Deploy in an isolated private VPC or air-gapped on-premise cluster with immutable statutory audit logs.", tag: "Data Sovereign", backTag: "Security", backTitle: "100% Confidential", backSub: "Your contracts, invoices, and ledgers never train external AI models.", statusTag: "On-Prem Ready" },
       ],
       steps: [
         { step: "01", title: "Process & Exception Audit", desc: "Map high-volume repetitive workflows (AP invoices, reconciliations, order intake) and failure modes." },
@@ -785,11 +785,11 @@ export const aiSolutionsCatalog: Record<string, DedicatedSolutionEntry> = {
         { step: "04", title: "Production Rollout & Audit SLA", desc: "Go live with automated execution, 1-click exception queues, and real-time SLA/audit dashboards." },
       ],
       faqs: [
-        { q: "What is the difference between an AI Agent, traditional RPA, and tools like Zapier or n8n?", a: "Zapier handles simple linear triggers and becomes expensive at high volume, while legacy RPA breaks whenever a PDF layout or UI button shifts. Suffix IT combines layout-agnostic AI Agents (capable of reading messy documents and reasoning over context) with deterministic workflow orchestration, idempotent ERP APIs, and self-hosted execution." },
+        { q: "What is the difference between an AI Agent, traditional RPA, and basic workflow automation tools?", a: "Basic trigger tools handle simple linear flows and get costly at high volume, while legacy RPA breaks whenever a PDF layout or UI button changes. Suffix IT pairs layout-agnostic AI agents with deterministic workflow orchestration, idempotent ERP APIs, and self-hosted execution." },
         { q: "Can an AI Agent post financial vouchers or payments without human approval?", a: "Only within the exact deterministic boundaries you authorize. Most enterprises auto-stage or auto-post 100%-matched routine items under a set cap while routing any price/quantity variance, low-confidence OCR field, or high-value disbursement to a Human-in-the-Loop (HITL) manager queue for 1-click sign-off." },
-        { q: "Can the OCR and document agent handle enterprise invoices, statutory delivery challans, LC docs, and MFS slips?", a: "Yes. Our Intelligent Document Processing (IDP) pipeline reads multi-page English and Bangla PDFs, scanned delivery challans, statutory tax forms, commercial LC packing lists, commercial bank advices, and bKash/Nagad settlement statements—validating BIN/TIN numbers and line-item math automatically." },
+        { q: "Can the OCR and document agent handle enterprise invoices, statutory delivery notes, LC docs, and MFS slips?", a: "Yes. Our Intelligent Document Processing (IDP) pipeline reads multi-page English and multilingual PDFs, scanned delivery notes, statutory tax forms, commercial LC packing lists, commercial bank advices, and digital wallet settlement statements—validating tax registration numbers and line-item math automatically." },
         { q: "How do you prevent duplicate ERP entries if an API or internet connection drops mid-workflow?", a: "Every workflow step uses cryptographic idempotency keys, transactional state checkpoints, and Dead-Letter Queues (DLQ). If a downstream ERP or email server times out, the orchestrator retries safely without ever creating duplicate invoices or journal vouchers." },
-        { q: "Which ERPs, accounting platforms, and business tools can Suffix IT integrate with?", a: "We integrate natively with Rupantar ERP, Rupantar HCM, Smart POS, ODMS, SAP, Odoo, Oracle, Microsoft Dynamics, custom SQL/PostgreSQL databases, Microsoft 365, Google Workspace, WhatsApp Business API, Slack/Teams, and local courier/payment gateways." },
+        { q: "Which ERPs, accounting platforms, and business tools can Suffix IT integrate with?", a: "We integrate natively with Rupantar ERP, Rupantar HCM, Smart POS, ODMS, external ERPs, custom SQL databases, cloud office suites, business messaging APIs, team chat, and regional payment gateways." },
         { q: "Will our confidential financial documents or contracts be exposed to public AI model training?", a: "Never. We deploy over zero-data-retention enterprise endpoints or 100% self-hosted open-weight vision/language models inside your private VPC or on-premise servers, governed by ISO 27001 security controls and AES-256 encryption." },
         { q: "How long does it take to deploy a production AI Agent workflow?", a: "A focused high-ROI workflow—such as automated invoice OCR + 3-way PO matching or daily bank/COD settlement reconciliation—typically reaches shadow testing in 2 to 3 weeks and full production go-live in 4 to 6 weeks." },
       ],
@@ -825,7 +825,7 @@ export const aiSolutionsCatalog: Record<string, DedicatedSolutionEntry> = {
       },
       {
         title: "Private LLM, RAG & Agentic AI Architecture",
-        text: "Design zero-data-leakage generative AI, Bangla/English RAG, NL2SQL BI, and IDP agent architectures hosted on isolated BDIX VPCs or local on-premise GPU clusters.",
+        text: "Design zero-data-leakage generative AI, multilingual RAG, NL2SQL BI, and IDP agent architectures hosted on isolated private VPCs or local on-premise GPU clusters.",
       },
       {
         title: "Industrial IoT (IIoT), PLC Retrofit & Edge Specifications",
@@ -841,7 +841,7 @@ export const aiSolutionsCatalog: Record<string, DedicatedSolutionEntry> = {
       },
       {
         title: "ERP/SCADA Integration & Production MLOps Handover",
-        text: "Connect edge telemetry and AI pipelines directly into Rupantar ERP, SAP, Odoo, MES, or SCADA—complete with model-drift monitoring, 100% IP handover, and 24/7 SLAs.",
+        text: "Connect edge telemetry and AI pipelines directly into Rupantar ERP, MES, or SCADA—complete with model-drift monitoring, 100% IP handover, and 24/7 SLAs.",
       },
     ],
     mediaConfig: {
@@ -861,7 +861,7 @@ export const aiSolutionsCatalog: Record<string, DedicatedSolutionEntry> = {
         cloud: ["Private VPC AI & Vector Core", "TLS 1.3 MQTT & Time-Series DB", "Zero-Trust API & RBAC Mesh", "MLOps Cost & Drift Guardrails"],
         onPremise: ["Air-Gapped On-Premise GPU AI", "Purdue Level 3.5 OT/IT IDMZ", "Local Edge Store-and-Forward", "Direct SCADA, PLC & ERP Bridge"],
       },
-      hardwareIntegrations: ["Modbus / OPC-UA / MQTT Gateways", "Siemens / Schneider / Delta PLCs", "Private GPU & BDIX Servers", "Rupantar ERP, SAP & SCADA"],
+      hardwareIntegrations: ["Modbus / OPC-UA / MQTT Gateways", "Industrial PLCs", "Private GPU & Private Servers", "Rupantar ERP & SCADA"],
     },
     profile: {
       seo: {
@@ -874,7 +874,7 @@ export const aiSolutionsCatalog: Record<string, DedicatedSolutionEntry> = {
           "Industrial IoT consulting",
           "AIoT architecture and PoC development",
           "private on-premise LLM consulting",
-          "Industry 4.0 smart factory consultancy RMG",
+          "Industry 4.0 smart factory consultancy",
           "SCADA Modbus MQTT IoT consultant",
           "AI strategy and ROI roadmap enterprise",
           "OT IT cybersecurity IEC 62443 consulting",
@@ -882,7 +882,7 @@ export const aiSolutionsCatalog: Record<string, DedicatedSolutionEntry> = {
         ],
       },
       aboutText:
-        "AI & IoT Consultancy by Suffix IT Limited (global enterprises & global) helps manufacturing groups, RMG exporters, utilities, banks, telecoms, and multi-branch enterprises leverage Artificial Intelligence and Internet of Things (AIoT) technologies to automate workflows, gain predictive operational insights, and engineer smarter production systems. Backed by 10+ years of engineering delivery and ISO 9001, ISO 27001, and ISO 20000-1 certifications, our architects deliver vendor-neutral hardware/software blueprints, private LLM & OT-security designs, and 3-week live Proofs of Concept that transition cleanly into full-scale ROI.",
+        "AI & IoT Consultancy by Suffix IT Limited (worldwide) helps manufacturing groups, utilities, banks, telecoms, and multi-branch enterprises leverage Artificial Intelligence and Internet of Things (AIoT) technologies to automate workflows, gain predictive operational insights, and engineer smarter production systems. Backed by 10+ years of engineering delivery and ISO 9001, ISO 27001, and ISO 20000-1 certifications, our architects deliver vendor-neutral hardware/software blueprints, private LLM & OT-security designs, and 3-week live Proofs of Concept that transition cleanly into full-scale ROI.",
       previewSummary:
         "Go from executive AI/IoT ambition to an audited architecture blueprint, vendor-neutral hardware/LLM BOM, IEC 62443 security design, and a working 3-week Proof of Concept wired to your real data.",
       pillarsSubtitle:
@@ -895,7 +895,7 @@ export const aiSolutionsCatalog: Record<string, DedicatedSolutionEntry> = {
         },
         {
           title: "Unified Sensor-to-Boardroom Architecture (IT + OT)",
-          desc: "Bridges physical RS-485 Modbus/OPC-UA sensors, legacy machine retrofits, and SCADA feeds with time-series ML, private RAG/LLM copilots, and live Rupantar ERP / SAP workflows.",
+          desc: "Bridges physical RS-485 Modbus/OPC-UA sensors, legacy machine retrofits, and SCADA feeds with time-series ML, private RAG/LLM copilots, and live ERP workflows.",
           highlight: "Edge Hardware + AI",
         },
         {
@@ -989,8 +989,8 @@ export const aiSolutionsCatalog: Record<string, DedicatedSolutionEntry> = {
       faqs: [
         { q: "What tangible deliverables do we receive from an AI & IoT Consultancy engagement?", a: "You receive an executive ROI & prioritized use-case matrix, end-to-end reference architecture diagrams, a vendor-neutral hardware/sensor and GPU/cloud Bill of Materials (BOM), an ISA/IEC 62443 & ISO 27001 security governance plan, and a phased implementation budget—followed optionally by a working 3-week Proof of Concept." },
         { q: "How do you prevent our AI or IoT pilot from getting stuck in 'PoC Purgatory'?", a: "Most pilots fail because they test toy datasets without considering ERP integration, dirty sensor telemetry, or OT security. We design every 3-week PoC against real operational data, production security boundaries, and measurable business KPIs (downtime saved, kWh cut, or hours automated) so scaling up is frictionless." },
-        { q: "Can we connect older non-smart factory machinery and legacy ERPs without replacing them?", a: "Yes. For legacy textile, RMG, pharma, power, and manufacturing equipment lacking modern ports, we specify non-invasive clamp-on CT current sensors, PT100 thermal probes, optical counters, and IP65 RS-485 Modbus/MQTT edge gateways—bridging data cleanly into legacy SQL, SAP, Odoo, or Rupantar ERP." },
-        { q: "Can you architect a 100% private AI system that never sends company data to public cloud LLMs?", a: "Yes. For banks, telecoms, government bodies, and industrial groups, we size and architect air-gapped on-premise GPU servers or isolated BDIX VPC deployments running open-weight LLMs and local RAG/OCR engines with pre-retrieval RBAC and zero external data egress." },
+        { q: "Can we connect older non-smart factory machinery and legacy ERPs without replacing them?", a: "Yes. For legacy textile, pharma, power, and manufacturing equipment lacking modern ports, we specify non-invasive clamp-on CT current sensors, PT100 thermal probes, optical counters, and IP65 RS-485 Modbus/MQTT edge gateways—bridging data cleanly into legacy SQL, existing ERPs or Rupantar ERP." },
+        { q: "Can you architect a 100% private AI system that never sends company data to public cloud LLMs?", a: "Yes. For banks, telecoms, government bodies, and industrial groups, we size and architect air-gapped on-premise GPU servers or isolated private VPC deployments running open-weight LLMs and local RAG/OCR engines with pre-retrieval RBAC and zero external data egress." },
         { q: "How do you ensure connecting IoT sensors and AI systems won't expose factory PLCs to cyberattacks?", a: "We follow ISA/IEC 62443 Purdue-Model segmentation—isolating Level 0–2 sensors and PLCs behind a Level 3.5 Industrial DMZ with encrypted MQTT brokers, read-only telemetry paths, and strict Human-in-the-Loop (HITL) controls so AI agents can never autonomously trigger unsafe actuator commands." },
         { q: "Are we locked into buying specific hardware or hiring Suffix IT for the full build after consulting?", a: "No. Every architecture blueprint and hardware/software BOM uses open industrial and software standards (Modbus, OPC-UA, MQTT, PostgreSQL, Docker, open-weight/standard LLM APIs) that any qualified team can execute—though our 50+ engineers are ready whenever you want turnkey PoC-to-production delivery." },
         { q: "How long does the advisory and Proof of Concept process take?", a: "An executive Discovery, Data/Site Audit, and Architecture + ROI Blueprint typically completes in 2 weeks, and a focused live working Proof of Concept takes an additional 3 weeks (5 weeks total from kickoff to validated pilot results)." },
@@ -1063,7 +1063,7 @@ export const iotSolutionsCatalog: Record<string, DedicatedSolutionEntry> = {
         { value: "AI OCR", label: "High Accuracy", sub: "Low-light, motion blur & all-weather capture" },
         { value: "Live", label: "Entry / Exit", sub: "Real-time camera & barrier gate processing" },
         { value: "Instant", label: "Security Alerts", sub: "Unauthorized & stolen vehicle detection" },
-        { value: "Multi-Zone", label: "Scalable", sub: "Standalone gate to multi-EPZ deployments" },
+        { value: "Multi-Zone", label: "Scalable", sub: "Standalone gate to multi-zone deployments" },
       ],
       personas: [],
       deploymentSpecs: {
@@ -1169,7 +1169,7 @@ export const iotSolutionsCatalog: Record<string, DedicatedSolutionEntry> = {
           "Automate real-time Entry/Exit license plate recognition for gate officers while giving zone directors searchable logs, Gate Pass tracking, and multi-zone analytics.",
         tab1Label: "Gate Security & Control Teams",
         tab1Items: [
-          { title: "Live Entry & Exit ANPR Camera Feeds", desc: "Monitor real-time gate cameras with instant Bangla/English license plate OCR, cropped plate photos, and vehicle snapshots." },
+          { title: "Live Entry & Exit ANPR Camera Feeds", desc: "Monitor real-time gate cameras with instant multilingual license plate OCR, cropped plate photos, and vehicle snapshots." },
           { title: "Instant Unauthorized & Stolen Alerts", desc: "Receive immediate alerts whenever an unauthorized vehicle, blacklisted plate, or custom security rule is triggered." },
           { title: "Authorized & Stickered Vehicle Tracking", desc: "Automatically distinguish authorized, stickered, and visitor vehicles staying inside the zone in real time." },
           { title: "Smart Filtering in Any Condition", desc: "AI algorithms focus strictly on vehicles and license plates—working accurately in low light, motion blur, or bad weather." },
@@ -1186,7 +1186,7 @@ export const iotSolutionsCatalog: Record<string, DedicatedSolutionEntry> = {
         image: "/assets/products/vehicle-management/real-04-vehicles-logs-gatepass.jpg",
       },
       whyChoose: [
-        { title: "High-Accuracy AI OCR", desc: "Identifies number plates accurately even in low light, motion blur, or bad weather.", tag: "AI Recognition", backTag: "ANPR Engine", backTitle: "All-Weather OCR", backSub: "Advanced AI & OCR capture Bangla and English license plates automatically.", statusTag: "High Accuracy" },
+        { title: "High-Accuracy AI OCR", desc: "Identifies number plates accurately even in low light, motion blur, or bad weather.", tag: "AI Recognition", backTag: "ANPR Engine", backTitle: "All-Weather OCR", backSub: "Advanced AI & OCR capture multilingual license plates automatically.", statusTag: "High Accuracy" },
         { title: "Real-Time Gate Processing", desc: "Captures and processes Entry & Exit vehicle data instantaneously for immediate response.", tag: "Live Processing", backTag: "Gate Control", backTitle: "Zero Gate Bottlenecks", backSub: "Eliminates manual paper registers and speeds up vehicle throughput.", statusTag: "Real-Time" },
         { title: "Instant Security Alerts", desc: "Sends immediate alerts for unauthorized vehicles, stolen plates, or custom security rules.", tag: "24/7 Alerts", backTag: "Security", backTitle: "Proactive Defense", backSub: "Protects restricted zones, industrial parks, and high-security premises.", statusTag: "Instant Alerts" },
         { title: "Smart Object Filtering", desc: "Automatically filters out non-relevant objects to focus strictly on vehicles and license plates.", tag: "Smart Filter", backTag: "Precision AI", backTitle: "Clean Detection", backSub: "Reduces false triggers across busy industrial and city gates.", statusTag: "AI Filtered" },
@@ -1204,7 +1204,7 @@ export const iotSolutionsCatalog: Record<string, DedicatedSolutionEntry> = {
         { q: "Does the ANPR recognition work at night, in bad weather, or with moving vehicles?", a: "Yes. Our AI recognition engine is engineered for high accuracy even in challenging conditions such as low light, motion blur, and bad weather, while Smart Filtering ignores non-relevant objects." },
         { q: "Can it integrate with our existing CCTV cameras, barrier gates, and databases?", a: "Yes. The system is compatible with existing surveillance cameras, automated barrier gates, access control systems, third-party APIs, and enterprise databases via LAN, Ethernet, or Wireless Terminal Boxes." },
         { q: "What alerts and security controls are included?", a: "The platform tracks Authorized, Stickered, and Unauthorized vehicles staying inside the zone in real time and sends instant alerts for unauthorized vehicles, stolen vehicles, or custom security rules." },
-        { q: "Where can Suffix IT's ANPR Vehicle Management System be deployed?", a: "It is built for Industrial & Commercial Premises (such as Export Processing Zones and factories), Parking Management, Security Surveillance in restricted areas, Traffic Management, and Smart Cities." },
+        { q: "Where can Suffix IT's ANPR Vehicle Management System be deployed?", a: "It is built for Industrial & Commercial Premises (such as industrial zones and factories), Parking Management, Security Surveillance in restricted areas, Traffic Management, and Smart Cities." },
         { q: "What reports can administrators download from the Back Office software?", a: "Admins can search historical Vehicle Logs by date or plate and export Vehicles Reports (with or without images), Entry/Exit Reports, Gate Pass Vehicles Reports, and Gate Pass Summary Reports in XLS/PDF format." },
       ],
       teamTags: ["ANPR · AI License Plate OCR", "Multi-Zone Gate Control"],

@@ -33,7 +33,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         heading: "RS-485 Modbus Telemetry & Remote On/Off Control",
-        body: "By mounting industrial ecoMetrix IoT Gateway Devices inside Main Distribution Boards (MDBs) and utility rooms, plant engineers collect live telemetry every second over RS-485 Modbus and 4–20 mA sensor loops. Operators gain real-time dashboards for grid, solar, and generator load alongside remote On/Off switching and instant threshold alarms.",
+        body: "By mounting industrial EcoMetrix IoT Gateway Devices inside Main Distribution Boards (MDBs) and utility rooms, plant engineers collect live telemetry every second over RS-485 Modbus and 4–20 mA sensor loops. Operators gain real-time dashboards for grid, solar, and generator load alongside remote On/Off switching and instant threshold alarms.",
       },
       {
         heading: "Automated Carbon Footprint & Utility Billing",
@@ -76,7 +76,7 @@ export const blogPosts: BlogPost[] = [
     author: "Suffix IT Telecom Engineering",
     authorRole: "Carrier Billing & Mediation Team",
     excerpt:
-      "How ICX, IGW, IOF, and ANS operators process millions of switch CDRs accurately with automated rate decks, bilateral netting, dispute reconciliation, and regulatory reporting.",
+      "How carrier and interconnect operators process millions of switch CDRs accurately with automated rate decks, bilateral netting, dispute reconciliation, and regulatory reporting.",
     image: "/assets/core product/icx-01-mediation.jpg",
     sections: [
       {

@@ -10,19 +10,19 @@ const processCards: ProjectData[] = [
     title: "Understand",
     subtitle: "Discovery & Architecture Strategy",
     description:
-      "We dive deep into your operational workflows, user journeys, and technical dependencies to eliminate blind spots and craft a predictable engineering roadmap.",
+      "We map your daily workflows, user roles, and system requirements up front so everyone agrees on a clear, practical build plan.",
     items: [
       {
         title: "Strategic Discovery Workshop",
-        desc: "In-depth sessions with stakeholders to align business KPIs, operational goals, and core user roles.",
+        desc: "Focused sessions with your team to align business priorities, daily workflows, and user permissions.",
       },
       {
         title: "Architecture & Feasibility Matrix",
-        desc: "Selecting the optimal database, framework, and cloud stack tailored for high concurrency and scalability.",
+        desc: "Choosing the right database, application stack, and hosting setup for long-term speed and reliability.",
       },
       {
         title: "Crystal-Clear Scope & Milestone Plan",
-        desc: "Comprehensive SRS document and sprint breakdown with predictable timelines and zero surprise costs.",
+        desc: "Written requirements and milestone schedules with transparent timelines and predictable budgets.",
       },
     ],
     deliverable: "SRS Specification · Tech Architecture · Sprint Roadmap",
@@ -38,22 +38,22 @@ const processCards: ProjectData[] = [
     title: "Design",
     subtitle: "UI/UX & Interactive Prototyping",
     description:
-      "Before writing a line of code, we sculpt high-converting interfaces and tangible prototypes that your stakeholders and end-users can test, review, and validate.",
+      "Before writing code, we design clean screens and interactive prototypes so your team can test every step and give early feedback.",
     items: [
       {
         title: "User Journeys & Wireframing",
-        desc: "Mapping intuitive navigation flows, clear information hierarchies, and responsive screen structures.",
+        desc: "Clear page layouts and navigation flows built around how people actually complete tasks.",
       },
       {
         title: "Design System & Polished UI",
-        desc: "Crafting modern, brand-aligned interfaces with consistent design tokens, sleek typography, and components.",
+        desc: "Consistent colors, typography, and reusable interface components aligned with your brand.",
       },
       {
         title: "Clickable Interactive Prototypes",
-        desc: "Live Figma prototypes that let your team experience real user interactions and refine UX before development.",
+        desc: "Interactive prototypes that let your team walk through real screens and refine details before development.",
       },
     ],
-    deliverable: "Figma Prototype · Component Library · UX Validation Report",
+    deliverable: "Interactive Prototype · Component Library · UX Review Report",
     link: "/assets/process/design.jpg",
     video: "/assets/process/design.mp4",
     videoWebm: "/assets/process/design.webm",
@@ -66,19 +66,19 @@ const processCards: ProjectData[] = [
     title: "Build",
     subtitle: "Agile Engineering & Rigorous QA",
     description:
-      "Our dedicated squads build scalable, enterprise-grade software through focused two-week sprints, paired with automated testing and continuous client demonstrations.",
+      "Our engineering teams build your software in two-week sprints, sharing working progress regularly while running automated quality checks.",
     items: [
       {
         title: "Focused Two-Week Agile Sprints",
-        desc: "Rapid incremental development with working software delivered at every milestone for your continuous feedback.",
+        desc: "Steady, measurable progress with working features demonstrated at the end of every sprint.",
       },
       {
         title: "Scalable Clean Architecture",
-        desc: "Enterprise frontend and backend engineering following clean code practices, microservices, and secure APIs.",
+        desc: "Well-structured frontend, backend, and API code built for security and straightforward maintenance.",
       },
       {
         title: "Automated Testing & Multi-Device QA",
-        desc: "Rigorous unit, integration, and security checks guaranteeing bulletproof stability across web, iOS, and Android.",
+        desc: "Thorough functional, integration, and security testing across web browsers, Android, and iOS devices.",
       },
     ],
     deliverable: "Production Codebase · Test Coverage Reports · Staging Environment",
@@ -94,19 +94,19 @@ const processCards: ProjectData[] = [
     title: "Launch & Support",
     subtitle: "Production Release & 24/7 Operations",
     description:
-      "We guarantee a seamless zero-downtime go-live, thorough operational team training, cloud infrastructure scaling, and proactive SLA-backed maintenance.",
+      "We handle production deployment, train your staff, monitor server health, and provide ongoing technical support under clear SLAs.",
     items: [
       {
         title: "Zero-Downtime Deployment",
-        desc: "Automated CI/CD pipeline rollout to AWS, cloud clusters, or on-premise servers with instant rollback safety.",
+        desc: "Automated release pipelines deploy updates to cloud clusters or on-premise servers with safe rollback controls.",
       },
       {
         title: "Hands-On Training & Documentation",
-        desc: "Comprehensive operational documentation, user manuals, and admin walk-through sessions for smooth team adoption.",
+        desc: "Clear user guides, admin manuals, and live training sessions so your teams adopt the system confidently.",
       },
       {
         title: "Proactive 24/7 Monitoring & SLA",
-        desc: "Continuous uptime tracking, automated backups, security patching, and dedicated long-term technical evolution.",
+        desc: "Continuous uptime checks, scheduled backups, security updates, and responsive technical support.",
       },
     ],
     deliverable: "Live Production Release · User & Admin Manuals · Ongoing SLA Support",

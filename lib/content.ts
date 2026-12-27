@@ -130,16 +130,28 @@ export const steps = [
 ];
 
 export const faqs = [
-  { q: "What does Suffix IT do?", a: "Suffix IT is a global software, AI, and ICT solutions company. We build ready-made products such as Field Force, Rupantar HCM and ERP, and develop custom web, mobile, and IoT software." },
-  { q: "Can I try Field Force before buying?", a: "Yes. Request a demo and our team will show you the web dashboard and mobile app with your own use case." },
-  { q: "Do you build custom software?", a: "Yes. We build websites, mobile apps and business systems from scratch, or extend the products you already use." },
-  { q: "Do you offer hosting and support after launch?", a: "Yes. We provide domain, cloud hosting, storage, backup and ongoing maintenance." },
+  {
+    q: "What does Suffix IT Limited do?",
+    a: "Suffix IT Limited is an ISO 9001, ISO 27001, and ISO 20000-1 certified enterprise software, AI, and ICT solutions company established in 2017. We deliver ready-made platforms including Rupantar ERP, HCM & Payroll, Field Force Management (FFMS), Smart POS, and Interconnect Billing alongside custom web, mobile, cloud, and industrial IoT engineering.",
+  },
+  {
+    q: "Can we request a live demo before choosing a Suffix IT product?",
+    a: "Yes. You can book a tailored walkthrough of our web dashboards and mobile applications mapped directly to your organization's daily workflows.",
+  },
+  {
+    q: "Does Suffix IT build custom software and integrate with existing systems?",
+    a: "Yes. Our engineering teams design and build custom web portals, Android and iOS mobile apps, AI assistants, and secure API integrations with full source-code ownership.",
+  },
+  {
+    q: "Do you provide managed cloud hosting, backups, and long-term SLA support?",
+    a: "Yes. Suffix IT provides managed cloud or on-premise deployment, automated disaster-recovery backups, security updates, and 24/7 post-launch SLA support.",
+  },
 ];
 
 export const certifications = [
-  { heading: "Certifications", items: [["shield-check", "ISO 9001:2015", "Quality management"], ["shield-lock", "ISO 27001", "Information security"]] },
-  { heading: "Memberships", items: [["landmark", "BASIS", "Software & information services"], ["shopping-bag", "e-CAB", "E-commerce association"], ["monitor", "BCS", "Bangladesh Computer Samity"]] },
-  { heading: "Partnerships", items: [["cloud", "Cloud partner", "Hosting & infrastructure"], ["message-circle", "SMS & payment partner", "Gateways and telecom"]] },
+  { heading: "Certifications", items: [["shield-check", "ISO 9001:2015", "Quality management"], ["shield-lock", "ISO 27001:2022", "Information security"], ["shield-check", "ISO 20000-1:2018", "IT service management"]] },
+  { heading: "Memberships", items: [["landmark", "BASIS", "Software & IT services"], ["monitor", "BACCO", "Contact center & BPO"]] },
+  { heading: "Partnerships", items: [["cloud", "Cloud partner", "Hosting & infrastructure"], ["message-circle", "Telecom & security", "Enterprise networking"]] },
 ];
 
 export const footerColumns: { title: string; links: Link[] }[] = [

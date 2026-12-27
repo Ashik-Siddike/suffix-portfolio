@@ -1,9 +1,34 @@
+import type { Metadata } from "next";
 import dynamic from "next/dynamic";
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import ScrollProgress from "@/components/animations/ScrollProgress";
 import JsonLd from "@/components/layout/JsonLd";
+import { site } from "@/lib/site";
 import Hero, { VideoHero, SpatialHero, EditorialHero } from "@/components/sections/Hero";
+
+export const metadata: Metadata = {
+  title: site.title,
+  description:
+    "Suffix IT Limited builds enterprise ERP, HCM & payroll, field force automation, telecom billing, AI assistants, industrial IoT, and custom software for growing organizations.",
+  alternates: { canonical: "/" },
+  openGraph: {
+    type: "website",
+    url: "/",
+    siteName: site.name,
+    title: site.title,
+    description:
+      "Suffix IT Limited builds enterprise ERP, HCM & payroll, field force automation, telecom billing, AI assistants, industrial IoT, and custom software for growing organizations.",
+    images: [
+      {
+        url: "/assets/services/services-hero-cinematic.jpg",
+        width: 1200,
+        height: 630,
+        alt: `${site.name} — Global Enterprise Software, AI & IoT Solutions`,
+      },
+    ],
+  },
+};
 import Stats from "@/components/sections/Stats";
 import Clients from "@/components/sections/Clients";
 import Partnerships from "@/components/sections/Partnerships";

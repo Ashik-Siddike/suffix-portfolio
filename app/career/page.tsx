@@ -25,13 +25,27 @@ import ServiceShell, {
   serviceHeading,
 } from "@/components/services/ServiceShell";
 import { servicePalette } from "@/lib/service-palette";
-import { site } from "@/lib/site";
+import { site, siteUrl } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Careers & Open Positions | Suffix IT Limited",
+  title: "Careers & Open Engineering Roles | Suffix IT Limited",
   description:
-    "Join Suffix IT Limited. Explore open engineering, mobile development, ERP consulting, and cloud roles across our global delivery teams.",
+    "Join Suffix IT Limited. Explore open software engineering, mobile app, DevOps cloud, and ERP consulting roles across our global delivery teams.",
   alternates: { canonical: "/career" },
+  openGraph: {
+    title: "Careers & Open Engineering Roles | Suffix IT Limited",
+    description:
+      "Build enterprise software, AI systems, mobile apps, and industrial IoT platforms with Suffix IT Limited.",
+    url: "/career",
+    type: "website",
+    siteName: site.name,
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Careers & Open Engineering Roles | Suffix IT Limited",
+    description:
+      "Explore open engineering, mobile, cloud, and ERP consulting roles at Suffix IT Limited.",
+  },
 };
 
 const openRoles = [
@@ -42,7 +56,7 @@ const openRoles = [
     location: "Hybrid / Remote",
     experience: "4+ years",
     description:
-      "Architect high-throughput enterprise web applications, ERP dashboards, and microservices for large-scale operations.",
+      "Design and build high-volume web applications, ERP portals, and backend APIs used daily by enterprise operations teams.",
     skills: ["Next.js", "React", "TypeScript", "Node.js", "PostgreSQL", "Docker"],
   },
   {
@@ -52,7 +66,7 @@ const openRoles = [
     location: "Hybrid / Remote",
     experience: "3+ years",
     description:
-      "Build butter-smooth 60fps cross-platform mobile apps for field force management, GPS telemetry, and retail POS.",
+      "Build responsive 60fps cross-platform mobile apps for field sales teams, live GPS tracking, offline order capture, and retail POS.",
     skills: ["Flutter", "Dart", "SQLite Offline Sync", "REST APIs", "Native Android/iOS"],
   },
   {
@@ -62,7 +76,7 @@ const openRoles = [
     location: "On-site / Hybrid",
     experience: "3+ years",
     description:
-      "Manage AWS/GCP multi-AZ clusters, automated Kubernetes deployments, CI/CD pipelines, and 24/7 SRE telemetry.",
+      "Manage multi-zone cloud clusters, automated container deployments, release pipelines, backups, and 24/7 infrastructure monitoring.",
     skills: ["AWS", "Kubernetes", "Docker", "Terraform", "CI/CD", "Prometheus"],
   },
   {
@@ -72,8 +86,8 @@ const openRoles = [
     location: "Hybrid / Global",
     experience: "3+ years",
     description:
-      "Work directly with enterprise clients to audit supply chain workflows, general ledger accounts, and statutory Statutory Compliance compliance.",
-    skills: ["ERP Systems", "Supply Chain", "Financial Accounting", "Statutory Compliance Audit"],
+      "Work directly with enterprise clients to map supply chain workflows, configure general ledger accounts, and align financial tax and audit rules.",
+    skills: ["ERP Systems", "Supply Chain", "Financial Accounting", "Tax & Audit Rules"],
   },
 ];
 
@@ -81,38 +95,66 @@ const perks = [
   {
     icon: Laptop,
     title: "Modern Tech Stack",
-    desc: "Work with modern frameworks, high-end hardware, and cutting-edge cloud tooling.",
+    desc: "Work with modern frameworks, dependable workstations, and reliable cloud and developer tooling.",
   },
   {
     icon: Rocket,
     title: "Rapid Career Growth",
-    desc: "Transparent promotion pathways, leadership mentorship, and technical ownership.",
+    desc: "Clear promotion paths, architecture mentorship, and real ownership over production systems.",
   },
   {
     icon: GraduationCap,
     title: "Learning & Certifications",
-    desc: "Dedicated allowances for professional certifications (AWS, Kubernetes, Scrum).",
+    desc: "Dedicated allowances for recognized engineering, cloud architecture, security, and project management certifications.",
   },
   {
     icon: HeartHandshake,
     title: "Inclusive Culture",
-    desc: "Collaborative, ego-free engineering environment where your ideas take center stage.",
+    desc: "Collaborative, respectful engineering culture where practical ideas shape the product.",
   },
   {
     icon: Clock,
     title: "Work-Life Harmony",
-    desc: "Flexible hybrid working arrangements, supportive sick leave, and paid vacations.",
+    desc: "Flexible hybrid schedules, paid time off, and sustainable sprint planning.",
   },
   {
     icon: ShieldCheck,
     title: "Provident Fund & Festival Bonuses",
-    desc: "Company-contributed provident fund, bi-annual festival bonuses, and health coverage.",
+    desc: "Company-matched provident fund, bi-annual performance and festival bonuses, and health support.",
   },
 ];
 
 export default function CareerPage() {
+  const careerJsonLd = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": `${siteUrl}/career#webpage`,
+        url: `${siteUrl}/career`,
+        name: "Careers & Open Engineering Roles | Suffix IT Limited",
+        description:
+          "Explore software engineering, mobile development, cloud infrastructure, and ERP consulting careers at Suffix IT Limited.",
+        isPartOf: { "@id": `${siteUrl}/#website` },
+      },
+      {
+        "@type": "BreadcrumbList",
+        itemListElement: [
+          { "@type": "ListItem", position: 1, name: "Home", item: `${siteUrl}/` },
+          { "@type": "ListItem", position: 2, name: "Careers", item: `${siteUrl}/career` },
+        ],
+      },
+    ],
+  };
+
   return (
     <ServiceShell>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(careerJsonLd).replace(/</g, "\\u003c"),
+        }}
+      />
       {/* 1. Hero Section */}
       <section
         className="relative overflow-hidden border-b border-[#0072bc]/10 !pt-8 !pb-8 sm:!pt-10 sm:!pb-10 md:!pt-12 md:!pb-12"

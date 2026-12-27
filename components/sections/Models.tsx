@@ -26,7 +26,7 @@ const engagementModels: EngagementModel[] = [
     num: "01",
     name: "Ready-made Products",
     subtitle: "Turnkey Enterprise Platforms",
-    description: "License proven solutions like Field Force (FFMS), Rupantar HCM and ERP to go live immediately with zero R&D delays.",
+    description: "Deploy proven platforms like Field Force (FFMS), Rupantar ERP, and HCM & Payroll so your teams go live fast without months of R&D.",
     tags: ["Field Force", "Rupantar ERP", "Smart POS"],
     clipId: "clip-original",
     image: "/assets/models/products.jpg",
@@ -37,7 +37,7 @@ const engagementModels: EngagementModel[] = [
     num: "02",
     name: "Custom Development",
     subtitle: "Tailored Web, Mobile & Cloud",
-    description: "Architecting bespoke digital platforms, mission-critical portals, and mobile apps engineered around your exact operational workflows.",
+    description: "We design and build custom web platforms, internal portals, and mobile apps tailored to how your teams actually work.",
     tags: ["Web Platforms", "Mobile Apps", "Custom APIs"],
     clipId: "clip-hexagons",
     image: "/assets/models/custom.jpg",
@@ -48,7 +48,7 @@ const engagementModels: EngagementModel[] = [
     num: "03",
     name: "Dedicated Team",
     subtitle: "Senior Engineering Squads",
-    description: "Extend your engineering capacity with dedicated Suffix software developers, UI/UX designers, and QA specialists working as your in-house team.",
+    description: "Add dedicated Suffix software developers, UI/UX designers, and QA engineers who collaborate daily as part of your in-house team.",
     tags: ["Full-Stack Devs", "UI/UX Designers", "QA Specialists"],
     clipId: "clip-pixels",
     image: "/assets/models/team.jpg",
@@ -59,7 +59,7 @@ const engagementModels: EngagementModel[] = [
     num: "04",
     name: "Hosting & Support",
     subtitle: "24/7 Cloud Operations & SLA",
-    description: "Enterprise cloud hosting, automated disaster recovery backups, security hardening, and proactive round-the-clock maintenance handled for you.",
+    description: "Managed cloud hosting, scheduled disaster-recovery backups, security updates, and 24/7 technical maintenance handled for you.",
     tags: ["Cloud Infra", "Automated Backups", "24/7 SLA"],
     clipId: "clip-quad",
     image: "/assets/models/hosting.jpg",
@@ -215,9 +215,9 @@ export default function Models() {
             </div>
 
             {/* 2-Column Content Grid */}
-            <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-10 items-center">
+            <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-center">
               {/* Left Column: 4 Suffix IT Engagement Cards */}
-              <div className="lg:col-span-7 flex flex-col gap-3">
+              <div className="lg:col-span-6 flex flex-col gap-3">
                 {engagementModels.map((item, index) => {
                   const isActive = activeIndex === index;
 
@@ -312,8 +312,8 @@ export default function Models() {
               </div>
 
               {/* Right Column: 3D Isometric Illustration Wrapper */}
-              <div className="lg:col-span-5 hidden lg:flex items-center justify-center">
-                <div className="relative max-h-[360px] xl:max-h-[410px] w-full max-w-[410px] aspect-square flex items-center justify-center">
+              <div className="lg:col-span-6 hidden lg:flex items-center justify-center">
+                <div className="relative max-h-[460px] xl:max-h-[520px] w-full max-w-[520px] aspect-square flex items-center justify-center">
                   {/* Dynamic Ambient Glow */}
                   <div
                     className="absolute w-[85%] h-[85%] blur-3xl rounded-full pointer-events-none transition-all duration-700 opacity-30"

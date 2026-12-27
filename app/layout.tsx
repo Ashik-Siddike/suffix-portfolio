@@ -25,11 +25,34 @@ const serif = localFont({
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
-  title: site.title,
+  title: {
+    default: site.title,
+    template: "%s",
+  },
   description: site.description,
   applicationName: site.shortName,
-  alternates: { canonical: "/" },
-  robots: { index: true, follow: true },
+  keywords: [
+    "Suffix IT Limited",
+    "enterprise software development",
+    "ERP software",
+    "HCM and payroll software",
+    "field force management software",
+    "telecom interconnect billing",
+    "enterprise AI solutions",
+    "industrial IoT monitoring",
+    "custom software engineering",
+  ],
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+      "max-video-preview": -1,
+    },
+  },
   icons: {
     icon: "/android-chrome-192x192.png",
     shortcut: "/android-chrome-192x192.png",
@@ -37,17 +60,23 @@ export const metadata: Metadata = {
   },
   openGraph: {
     type: "website",
-    url: "/",
     siteName: site.name,
     title: site.title,
     description: site.description,
-    images: [{ url: site.logo, ...site.logoSize, alt: site.shortName }],
+    images: [
+      {
+        url: "/assets/services/services-hero-cinematic.jpg",
+        width: 1200,
+        height: 630,
+        alt: `${site.name} — Enterprise Software, AI & IoT Solutions`,
+      },
+    ],
   },
   twitter: {
-    card: "summary",
+    card: "summary_large_image",
     title: site.title,
     description: site.description,
-    images: [site.logo],
+    images: ["/assets/services/services-hero-cinematic.jpg"],
   },
 };
 

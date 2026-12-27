@@ -6,11 +6,55 @@ import ServiceShell, { ServiceCTA, serviceContainer } from "@/components/service
 import { blogPosts } from "@/lib/blog";
 import { servicePalette } from "@/lib/service-palette";
 
+const title = "Blog & Engineering Insights | Suffix IT Limited";
+const description =
+  "Technical articles, architecture notes, and product insights from Suffix IT on ERP, Field Force, Industrial IoT, Cloud, and Telecom systems.";
+
 export const metadata: Metadata = {
-  title: "Blog & Engineering Insights | Suffix IT Limited",
-  description:
-    "Technical articles, architecture notes, and product insights from Suffix IT on ERP, Field Force, Industrial IoT, Cloud, and Telecom systems.",
+  title,
+  description,
   alternates: { canonical: "/blog" },
+  openGraph: {
+    title,
+    description,
+    url: "/blog",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title,
+    description,
+  },
+};
+
+const blogListJsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "CollectionPage",
+      "@id": "https://suffixit.com/blog#collection",
+      name: title,
+      description,
+      url: "https://suffixit.com/blog",
+      isPartOf: { "@id": "https://suffixit.com/#website" },
+      mainEntity: {
+        "@type": "ItemList",
+        itemListElement: blogPosts.map((post, index) => ({
+          "@type": "ListItem",
+          position: index + 1,
+          name: post.title,
+          url: `https://suffixit.com/blog/${post.slug}`,
+        })),
+      },
+    },
+    {
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: "https://suffixit.com" },
+        { "@type": "ListItem", position: 2, name: "Blog", item: "https://suffixit.com/blog" },
+      ],
+    },
+  ],
 };
 
 export default function BlogPage() {
@@ -18,6 +62,10 @@ export default function BlogPage() {
 
   return (
     <ServiceShell>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(blogListJsonLd) }}
+      />
       {/* Hero */}
       <section
         className="relative overflow-hidden border-b border-[#0072bc]/10 !pt-8 !pb-8 sm:!pt-10 sm:!pb-10 md:!pt-12 md:!pb-12"

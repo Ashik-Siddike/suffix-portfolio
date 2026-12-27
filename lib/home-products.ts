@@ -145,11 +145,11 @@ const portfolioProducts: ProductItem[] = [
     "category": "iot",
     "title": "Industrial Energy Monitoring",
     "icon": "cpu",
-    "description": "Monitor Electricity, Water, Air Compressors, Boilers, and Temp/Humidity live—with remote On/Off controlling, real-time alerts, and automated utility billing.",
+    "description": "Track electricity, water, gas, air compressors, and boilers in real time with remote on/off control, threshold alerts, and automated utility billing.",
     "checklist": [
-      "Energy, Water, Compressor, Boiler & BMS",
-      "Remote On/Off control & real-time alerts",
-      "Carbon footprint & automated billing"
+      "Electricity, water, compressor, boiler & BMS",
+      "Remote on/off control & real-time alerts",
+      "Carbon tracking & automated utility billing"
     ],
     "techTags": [
       "Multi-Utility",
@@ -194,8 +194,8 @@ const portfolioProducts: ProductItem[] = [
       "Telematics",
       "Maintenance"
     ],
-    "actionLabel": "Discuss This Solution",
-    "actionHref": "/contact"
+    "actionLabel": "Explore Solution",
+    "actionHref": "/iot/vehicle-management"
   },
   {
     "id": "custom-apps",
@@ -240,37 +240,37 @@ const portfolioProducts: ProductItem[] = [
     "category": "ai",
     "title": "AI Chatbot & Virtual Assistant",
     "icon": "message-square",
-    "description": "24/7 Bangla and English conversational support connected directly to your ERP, orders, and support desk.",
+    "description": "24/7 multilingual customer and internal help-desk assistant connected directly to your orders, ERP records, and support team.",
     "checklist": [
-      "Bangla & English natural language support",
+      "Multilingual natural-language answers",
       "Live order, invoice & HR leave lookup",
       "Smooth handoff to human support agents"
     ],
     "techTags": ["AI Chatbot", "Virtual Assistant", "ERP Sync"],
     "actionLabel": "Explore Solution",
-    "actionHref": "/contact-sales?solution=ai-chatbot"
+    "actionHref": "/ai/ai-chatbot"
   },
   {
     "id": "ai-bi",
     "category": "ai",
     "title": "AI Business Intelligence (AI BI)",
     "icon": "cpu",
-    "description": "Turn multi-branch sales, inventory, and financial ledgers into plain-language forecasts and executive alerts.",
+    "description": "Ask plain-language questions across sales, inventory, and finance data to get instant forecasts and executive alerts.",
     "checklist": [
-      "Natural-language queries over ERP data",
+      "Plain-language queries over ERP data",
       "Demand forecasting & stock alerts",
       "Automated daily executive digests"
     ],
     "techTags": ["AI BI", "Forecasting", "Analytics"],
     "actionLabel": "Explore Solution",
-    "actionHref": "/contact-sales?solution=ai-bi"
+    "actionHref": "/ai/ai-bi"
   },
   {
     "id": "ai-call-center",
     "category": "ai",
     "title": "AI Call Center Software",
     "icon": "phone",
-    "description": "Intelligent call routing, live agent assist, and automated quality scoring for customer operations.",
+    "description": "Smart voice routing, real-time agent guidance, and automated quality scoring for high-volume contact centers.",
     "checklist": [
       "Smart IVR & intent-based queue routing",
       "Real-time call transcription & sentiment",
@@ -278,22 +278,22 @@ const portfolioProducts: ProductItem[] = [
     ],
     "techTags": ["Voice AI", "Smart IVR", "QA Scoring"],
     "actionLabel": "Explore Solution",
-    "actionHref": "/contact-sales?solution=ai-call-center"
+    "actionHref": "/ai/ai-call-center"
   },
   {
     "id": "ai-agents",
     "category": "ai",
     "title": "AI Agent & Workflow Automation",
     "icon": "bot",
-    "description": "Autonomous agents that read documents, validate approvals, and execute tasks across your ERP and CRM.",
+    "description": "Software agents that read incoming documents, check approval rules, and complete routine tasks across your ERP and CRM.",
     "checklist": [
       "Automated invoice OCR & PO matching",
       "Multi-step approvals with audit trails",
-      "Direct ERP, Email & REST API sync"
+      "Direct ERP, email & REST API sync"
     ],
     "techTags": ["AI Agents", "Workflow AI", "Automation"],
     "actionLabel": "Explore Solution",
-    "actionHref": "/contact-sales?solution=ai-agents"
+    "actionHref": "/ai/ai-agents"
   }
 ];
 
@@ -305,13 +305,13 @@ export const homeProducts: ProductItem[] = [
         title: "Field Force Management (FFMS)",
         icon: "map-pin",
         description:
-          "Complete field operations suite: real-time GPS tracking across all 64 districts, offline-first mobile order booking, beat plan adherence, and distributor stock sync.",
+          "Track field reps on a live GPS map, verify store visits, capture orders offline on mobile, and sync sales straight to your central office.",
         checklist: [
-          "99.2% GPS geofencing & beat adherence",
-          "Full offline mode with SQLite local auto-sync",
-          "Instant DSR order booking & receipt printing",
+          "99.2% GPS geofencing & route adherence",
+          "Full offline mode with local auto-sync",
+          "Instant mobile order booking & receipt printing",
         ],
-        techTags: ["Flutter Mobile", "Offline SQLite", "Geofencing", "DSR Booking"],
+        techTags: ["Flutter Mobile", "Offline SQLite", "Geofencing", "Mobile Orders"],
         actionLabel: "View Product Details",
         actionHref: "/products/field-force",
       },
@@ -323,11 +323,11 @@ export const homeProducts: ProductItem[] = [
         title: "Rupantar ERP Suite",
         icon: "layers",
         description:
-          "Unified enterprise ERP for multi-warehouse inventory tracking, procurement approvals, automated invoicing, and double-entry general ledger accounting.",
+          "Run multi-warehouse inventory, purchasing approvals, sales billing, and double-entry accounting from one connected platform across every branch.",
         checklist: [
           "Real-time central inventory across all branches",
-          "Procurement PO creation & 3-way matching",
-          "Automated Statutory Compliance compliance invoicing",
+          "Purchase orders with 3-way invoice matching",
+          "Automated tax & statutory compliance invoicing",
         ],
         techTags: ["Multi-Warehouse", "Sales & Billing", "Procurement PO", "General Ledger"],
         actionLabel: "View Product Details",
@@ -341,11 +341,11 @@ export const homeProducts: ProductItem[] = [
         title: "Rupantar HCM & Payroll",
         icon: "users",
         description:
-          "End-to-end employee lifecycle, biometric attendance machines integration, automated statutory payroll, and employee self-service mobile app.",
+          "Manage employee records, biometric attendance sync, shift rosters, tax deductions, and monthly salary payouts in one place.",
         checklist: [
-          "Biometric device sync (TCP/IP & API)",
-          "Provident fund & tax slab calculation",
-          "Leave approval & shift roaster workflows",
+          "Biometric attendance device sync (TCP/IP & API)",
+          "Provident fund & income tax calculation",
+          "Leave approvals & shift roster schedules",
         ],
         techTags: ["Biometric Sync", "Bank Advice", "Tax Slabs", "Employee Portal"],
         actionLabel: "View Product Details",
@@ -359,11 +359,11 @@ export const homeProducts: ProductItem[] = [
         title: "Smart POS & Billing",
         icon: "receipt",
         description:
-          "Rapid barcode checkout, thermal receipt printing, offline sale preservation, and multi-counter cash drawer reconciliation.",
+          "Fast barcode checkout, thermal receipt printing, offline billing during internet drops, and clear end-of-shift cash drawer counts.",
         checklist: [
-          "Works offline during internet cuts",
-          "Instant daily shift end & cash auditing",
-          "Touch-screen & barcode terminal ready",
+          "Keeps billing offline during internet drops",
+          "Quick daily shift close & cash reconciliation",
+          "Touch-screen & barcode scanner ready",
         ],
         techTags: ["Thermal Print", "Daily Ledger", "Touch POS", "Cash Drawer"],
         actionLabel: "View Product Details",
@@ -377,11 +377,11 @@ export const homeProducts: ProductItem[] = [
         title: "Suffix E-commerce",
         icon: "shopping-cart",
         description:
-          "High-converting digital storefront, multi-currency cart, payment gateways integration, and automated courier API dispatch.",
+          "Launch a fast online store with multi-currency checkout, online payment integration, live warehouse stock sync, and automated delivery dispatch.",
         checklist: [
-          "Headless high-speed Next.js storefront",
+          "High-speed Next.js storefront",
           "Real-time warehouse stock reservation",
-          "Abandoned cart recovery & automated SMS",
+          "Abandoned cart recovery & order alerts",
         ],
         techTags: ["Next.js Fast", "Courier API", "Multi-Currency", "Stock Sync"],
         actionLabel: "View Product Details",
@@ -395,11 +395,11 @@ export const homeProducts: ProductItem[] = [
         title: "Provident Fund Management",
         icon: "landmark",
         description:
-          "Statutory provident fund accounting: member ledgers, automated monthly interest accrual, loan against PF, and annual audit reports.",
+          "Manage employee provident fund accounts with member ledgers, monthly contribution matching, profit distribution, loan tracking, and audit reports.",
         checklist: [
           "Individual employee online ledger statements",
-          "Configurable interest rates & profit sharing",
-          "Loan application & installment deduction",
+          "Configurable return rates & profit sharing",
+          "PF loan applications & payroll deductions",
         ],
         techTags: ["Member Portal", "Loan Engine", "Statutory Audit", "Profit Sharing"],
         actionLabel: "View Product Details",
@@ -413,13 +413,13 @@ export const homeProducts: ProductItem[] = [
         title: "Interconnect Billing (ICX)",
         icon: "radio-tower",
         description:
-          "Carrier-grade CDR rating engine handling millions of concurrent calls, SMS settlements, interconnect tariffs, and regulatory invoices.",
+          "High-volume telecom billing software that processes millions of daily call records, applies multi-tier carrier rates, and automates partner settlements.",
         checklist: [
-          "Multi-tier peak/off-peak tariff matrices",
-          "Real-time fraud traffic detection & alert",
-          "BTRC & ANS/ICX automated reconciliation",
+          "Multi-tier peak & off-peak tariff matrices",
+          "Real-time anomalous traffic detection & alerts",
+          "Automated carrier & regulatory reconciliation",
         ],
-        techTags: ["High CDR", "Carrier Invoice", "Tariff Matrix", "BTRC Audit"],
+        techTags: ["High CDR", "Carrier Invoice", "Tariff Matrix", "Regulatory Audit"],
         actionLabel: "View Product Details",
         actionHref: "/products/interconnect-billing",
       },

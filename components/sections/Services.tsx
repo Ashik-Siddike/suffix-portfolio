@@ -8,7 +8,7 @@ const services = [
   {
     "icon": "code",
     "title": "Custom Software",
-    "desc": "Bespoke business platforms, web applications, and scalable core engines engineered around your organization's precise operating workflows.",
+    "desc": "Custom web applications, internal portals, and core business systems built around how your teams actually operate.",
     "tags": [
       "Enterprise Architecture"
     ],
@@ -19,7 +19,7 @@ const services = [
   {
     "icon": "smartphone",
     "title": "Mobile Apps",
-    "desc": "Native iOS, Android, and Flutter apps built with offline-first SQLite sync, push alerts, and biometric security.",
+    "desc": "Android, iOS, and cross-platform mobile apps with offline data sync, push notifications, and biometric login.",
     "tags": [
       "iOS & Android"
     ],
@@ -30,7 +30,7 @@ const services = [
   {
     "icon": "globe",
     "title": "Web & E-Commerce",
-    "desc": "Blazing-fast digital storefronts, member portals, and headless commerce platforms with automated checkout and real-time inventory.",
+    "desc": "Fast corporate websites, customer portals, and online stores with smooth checkout and live inventory updates.",
     "tags": [
       "High-Conversion"
     ],
@@ -41,7 +41,7 @@ const services = [
   {
     "icon": "cpu",
     "title": "IoT Solutions",
-    "desc": "Connected hardware sensors, GPS vehicle tracking telematics, and real-time operational telemetry streams directly into live dashboards.",
+    "desc": "Connect industrial sensors, utility meters, and fleet hardware directly to live monitoring dashboards and alerts.",
     "tags": [
       "Smart Telemetry"
     ],
@@ -52,7 +52,7 @@ const services = [
   {
     "icon": "cloud",
     "title": "Hosting & Cloud",
-    "desc": "Reliable enterprise domain registration, high-speed managed cloud hosting, automated SSL, AWS cloud infrastructure, and 24/7 server monitoring.",
+    "desc": "Managed cloud servers, domain and SSL setup, automated scaling, and 24/7 uptime monitoring for critical workloads.",
     "tags": [
       "Managed Cloud"
     ],
@@ -85,7 +85,7 @@ const services = [
   {
     "icon": "handshake",
     "title": "BPO & Staffing",
-    "desc": "Extend your workforce with dedicated Suffix developers, QA specialists, and support engineers working seamlessly as part of your team.",
+    "desc": "Add dedicated Suffix software engineers, QA specialists, and technical support staff directly to your delivery team.",
     "tags": [
       "Dedicated Tech Talent"
     ],

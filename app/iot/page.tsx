@@ -2,26 +2,34 @@ import type { Metadata } from "next";
 import ServiceShell, { ServiceCTA } from "@/components/services/ServiceShell";
 import IotExplorer from "@/components/iot/IotExplorer";
 
+const title = "Industrial IoT, Smart Energy & Fleet Telematics Solutions | Suffix IT Limited";
+const description =
+  "Explore Suffix IT's Industrial IoT & Connected Hardware Suite: Transformer Monitoring, Industrial Energy Monitoring (EMS), Automation & IoT (PLC/SCADA), and Vehicle Management System.";
+
 export const metadata: Metadata = {
-  title: "Industrial IoT, Smart Energy & Fleet Telematics Solutions | Suffix IT Limited",
-  description:
-    "Explore Suffix IT's Industrial IoT & Connected Hardware Suite for enterprises: Transformer Monitoring, Industrial Energy Monitoring (EMS), Automation & IoT (PLC/SCADA), and Vehicle Management System.",
+  title,
+  description,
   keywords: [
     "Industrial IoT solutions",
     "transformer monitoring",
     "industrial energy monitoring system",
     "vehicle management system",
     "fleet telematics and fuel monitoring software",
-    "Modbus MQTT SCADA IoT company",
+    "industrial automation IoT company",
     "Suffix IT IoT suite",
   ],
   alternates: { canonical: "/iot" },
   openGraph: {
-    title: "Industrial IoT, Smart Energy & Fleet Telematics Solutions | Suffix IT Limited",
+    title,
     description:
       "Connect substation transformers, factory energy loads, PLC sensors, and corporate vehicle fleets into real-time operational dashboards and ERP workflows.",
     url: "/iot",
     type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title,
+    description,
   },
 };
 

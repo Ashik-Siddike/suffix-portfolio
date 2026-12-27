@@ -394,7 +394,7 @@ const sectorProof = [
   "Power & Utilities",
   "Enterprise Conglomerates",
   "FMCG & Distribution",
-  "RMG & Manufacturing",
+  "Apparel & Manufacturing",
   "Hospitality",
 ];
 
@@ -608,7 +608,7 @@ const pillarExtras: Record<
   },
   "Enterprise AI & Automation": {
     span: "lg:col-span-5",
-    chips: ["Bangla & English AI", "AI BI Forecasting", "AI Call Center", "Workflow Agents"],
+    chips: ["Multilingual Chatbots", "AI BI Forecasting", "AI Call Center", "Workflow Agents"],
     accent: "#6d28d9",
     barGradient: "linear-gradient(90deg, #6d28d9, #a78bfa, #0068B5)",
     cornerGlow: "rgba(139, 92, 246, 0.14)",
@@ -1162,7 +1162,7 @@ export function AboutLifeSection() {
                   </span>
                 </div>
                 <span className="font-serif italic text-xl sm:text-2xl text-sky-200 leading-tight">
-                  We dream big. We win together.
+                  Practical craft. Shared progress.
                 </span>
               </figcaption>
             </div>

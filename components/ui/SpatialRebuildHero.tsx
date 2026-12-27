@@ -56,7 +56,7 @@ const HERO_PRODUCT_CARDS: HeroCardConfig[] = [
     title: "Sales & Distribution",
     subtitle: "Order & Distributor Management (ODMS)",
     image: "/assets/products/hero-odms-portrait-v2.png",
-    href: "/contact?solution=odms",
+    href: "/products/odms",
   },
   {
     id: "pos-billing",
@@ -68,16 +68,16 @@ const HERO_PRODUCT_CARDS: HeroCardConfig[] = [
   {
     id: "ai-chatbot",
     title: "AI Chatbot & Virtual Assistant",
-    subtitle: "24/7 Bangla & English Conversational AI",
+    subtitle: "24/7 Multilingual Conversational AI",
     image: "/assets/products/hero-ai-chatbot-portrait-v2.png",
-    href: "/contact-sales?solution=ai-chatbot",
+    href: "/ai/ai-chatbot",
   },
   {
     id: "ai-bi",
     title: "AI Business Intelligence (AI BI)",
     subtitle: "Predictive Forecasting & Executive KPIs",
     image: "/assets/products/hero-ai-bi-portrait-v2.png",
-    href: "/contact-sales?solution=ai-bi",
+    href: "/ai/ai-bi",
   },
 ];
 
@@ -164,25 +164,9 @@ export default function SpatialRebuildHero() {
 
         <div
           className="absolute inset-0 overflow-hidden -translate-y-14 sm:-translate-y-24 lg:-translate-y-28 transition-opacity duration-1000 ease-out"
-          style={{ opacity: 0.75 }}
+          style={{ opacity: 0.65 }}
         >
           <HeroCurves />
-        </div>
-
-        <div
-          className="absolute inset-0 flex items-start justify-center -translate-y-4 sm:-translate-y-10 lg:-translate-y-14 pointer-events-none transition-opacity duration-1000 ease-out"
-          style={{ opacity: 0.55 }}
-        >
-          <BentCircuit className="w-full max-w-6xl h-auto" />
-        </div>
-
-        {/* Mirrored Bottom Circuit Traces framing below the Hero cards */}
-        <div
-          className="absolute inset-0 flex items-end justify-center translate-y-4 sm:translate-y-8 lg:translate-y-10 pointer-events-none transition-opacity duration-1000 ease-out"
-          style={{ opacity: 1 }}
-          aria-hidden="true"
-        >
-          <BentCircuit className="w-full max-w-6xl h-auto scale-y-[-1] scale-x-[-1]" />
         </div>
 
         <div
@@ -270,6 +254,14 @@ export default function SpatialRebuildHero() {
             className="order-2 lg:order-none relative z-10 flex items-center justify-center w-full overflow-visible"
           >
             <div className="relative w-full overflow-visible flex items-center justify-center">
+              {/* Paired 45° PCB Circuit Traces radiating directly behind the product cards */}
+              <div
+                aria-hidden="true"
+                className="pointer-events-none absolute inset-0 -inset-x-6 sm:-inset-x-10 flex items-center justify-center z-0"
+              >
+                <BentCircuit className="w-full max-w-[740px] h-auto opacity-95" />
+              </div>
+
               <SpatialCardCarousel
                 items={SUFFIX_SOFTWARE_ITEMS}
                 theme="light"

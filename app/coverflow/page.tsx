@@ -32,7 +32,7 @@ const PRODUCT_COVERS: CoverFlowItem[] = [
   },
   {
     title: "Telecom Billing Engine (ICX)",
-    subtitle: "50M+ Daily CDRs • BTRC Tariff Matrix",
+    subtitle: "50M+ Daily CDRs • Carrier Tariff Matrix",
     src: "/assets/products/product-icx-billing-light.jpg",
   },
   {
@@ -55,7 +55,7 @@ export default function CoverFlowPage() {
       <div className="w-full max-w-7xl mx-auto flex flex-col items-center">
         <div className="text-center mb-8">
           <span className="text-xs font-mono font-bold tracking-widest text-cyan-400 uppercase bg-cyan-950/60 border border-cyan-800/50 px-3 py-1 rounded-full">
-            Apple-Grade 3D Cover Flow
+            Interactive 3D Product Showcase
           </span>
           <h1 className="text-3xl md:text-5xl font-black mt-3 tracking-tight">
             Our Ready-Made Products

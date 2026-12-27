@@ -32,6 +32,8 @@ export const IOT_HERO_SLUGS = new Set([
 ]);
 
 export function IotHeroVisual({ slug, name, heroVisual }: IotHeroVisualProps) {
+  const [activeHotspot, setActiveHotspot] = React.useState<"top" | "middle" | "bottom">("top");
+
   if (slug === "automation-iot") {
     return (
       <div className="relative mx-auto w-full max-w-[600px] rounded-[26px] border border-[#cfe0f2] bg-gradient-to-br from-[#061c32] via-[#0a2746] to-[#0d355e] p-5 sm:p-7 text-white shadow-[0_28px_64px_-24px_rgba(6,28,50,0.45)]">
@@ -194,8 +196,6 @@ export function IotHeroVisual({ slug, name, heroVisual }: IotHeroVisualProps) {
   }
 
   // Default: transformer-monitoring (Transformer Cutaway + Live Sensor Hotspots)
-  const [activeHotspot, setActiveHotspot] = React.useState<"top" | "middle" | "bottom">("top");
-
   const hotspots = [
     {
       id: "top" as const,

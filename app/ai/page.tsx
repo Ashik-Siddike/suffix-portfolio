@@ -2,14 +2,17 @@ import type { Metadata } from "next";
 import ServiceShell, { ServiceCTA } from "@/components/services/ServiceShell";
 import AiExplorer from "@/components/ai/AiExplorer";
 
+const title = "Enterprise AI Solutions | RAG Chatbot, AI BI, Voice AI & Agents | Suffix IT";
+const description =
+  "Explore Suffix IT's Enterprise AI Suite: multilingual RAG AI Chatbot, AI-Powered Business Intelligence, AI Call Center Software with 100% QA, Autonomous Workflow Agents, and AI & IoT Consultancy.";
+
 export const metadata: Metadata = {
-  title: "Enterprise AI Solutions | Bangla RAG Chatbot, AI BI, Voice AI & Agents | Suffix IT",
-  description:
-    "Explore Suffix IT's Enterprise AI Suite for enterprises: Bangla/English RAG AI Chatbot, AI-Powered Business Intelligence, AI Call Center Software (100% QA), Autonomous Workflow Agents, and AI & IoT Consultancy.",
+  title,
+  description,
   keywords: [
     "enterprise AI solutions",
     "AI software development company",
-    "Bangla AI chatbot and voice bot",
+    "multilingual AI chatbot and voice bot",
     "AI business intelligence software",
     "AI call center 100% QA software",
     "AI agents and workflow automation",
@@ -17,11 +20,16 @@ export const metadata: Metadata = {
   ],
   alternates: { canonical: "/ai" },
   openGraph: {
-    title: "Enterprise AI Products & Solutions | Suffix IT Limited",
+    title,
     description:
-      "Deploy private, citation-grounded Bangla & English AI chatbots, governed NL2SQL BI, 100%-QA voice AI contact centers, and guardrailed ERP workflow agents.",
+      "Deploy private, citation-grounded multilingual AI chatbots, governed analytics BI, 100%-QA voice AI contact centers, and guardrailed ERP workflow agents.",
     url: "/ai",
     type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title,
+    description,
   },
 };
 
@@ -35,7 +43,7 @@ export default function AiPage() {
         name: "Enterprise AI Solutions — Suffix IT Limited",
         url: "https://suffixit.com/ai",
         description:
-          "Enterprise AI products, conversational RAG assistants, governed NL2SQL BI, voice AI contact center automation, IDP workflow agents, and AIoT consultancy by Suffix IT Limited for global enterprises.",
+          "Enterprise AI products, conversational RAG assistants, governed BI analytics, voice AI contact center automation, document workflow agents, and AIoT consultancy by Suffix IT Limited.",
         mainEntity: {
           "@type": "ItemList",
           itemListElement: [
@@ -91,7 +99,7 @@ export default function AiPage() {
       <AiExplorer />
       <ServiceCTA
         title="Ready to bring practical, private AI into your enterprise workflows?"
-        text="Speak with Suffix IT's AI architects to scope Bangla/English RAG chatbots, governed BI forecasting, 100%-QA voice AI, or guardrailed ERP workflow agents."
+        text="Speak with Suffix IT's AI architects to scope multilingual RAG chatbots, governed BI forecasting, 100%-QA voice AI, or guardrailed ERP workflow agents."
       />
     </ServiceShell>
   );

@@ -195,13 +195,13 @@ export default function SalesTeamLeadership({ stacked = false, showHeading = tru
               <div className="absolute top-0 inset-x-8 h-[2px] bg-gradient-to-r from-transparent via-[#0068B5] to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 rounded-full" />
 
               {/* Portrait thumbnail */}
-              <div className={`exec-portrait-container relative ${stacked ? "w-32 h-36 sm:w-36 sm:h-auto sm:min-h-[150px]" : "w-32 h-36 sm:w-40 sm:h-auto min-h-[156px]"} rounded-2xl overflow-hidden bg-slate-100 shrink-0 border border-slate-200/90 shadow-xs ring-1 ring-slate-900/5 group-hover:ring-2 group-hover:ring-[#0068B5]/30 transition-all`}>
+              <div className={`exec-portrait-container relative ${stacked ? "w-28 h-32 sm:w-28 xl:w-32 sm:h-auto sm:min-h-[146px]" : "w-32 h-36 sm:w-40 sm:h-auto min-h-[156px]"} rounded-2xl overflow-hidden bg-slate-100 shrink-0 border border-slate-200/90 shadow-xs ring-1 ring-slate-900/5 group-hover:ring-2 group-hover:ring-[#0068B5]/30 transition-all`}>
                 <Image
                   src={exec.image}
                   alt={exec.name}
                   fill
                   unoptimized
-                  sizes={stacked ? "144px" : "(max-width: 640px) 128px, 160px"}
+                  sizes={stacked ? "128px" : "(max-width: 640px) 128px, 160px"}
                   className="exec-portrait-img object-cover object-top transition-transform duration-500 group-hover:scale-106"
                 />
                 <div className="exec-shimmer-sweep pointer-events-none absolute inset-0 bg-gradient-to-r from-transparent via-white/50 to-transparent skew-x-12" />
@@ -209,12 +209,12 @@ export default function SalesTeamLeadership({ stacked = false, showHeading = tru
 
               {/* Information & Quick Actions */}
               <div className="flex-1 min-w-0 flex flex-col justify-between w-full text-left">
-                <div className="flex items-start justify-between gap-2.5">
-                  <div className="min-w-0">
-                    <h4 className={`${stacked ? "text-base sm:text-lg leading-snug" : "text-lg sm:text-xl truncate"} font-extrabold text-slate-900 group-hover:text-[#0068B5] transition-colors`}>
+                <div className="flex items-start justify-between gap-3">
+                  <div className="min-w-0 flex-1">
+                    <h4 className={`${stacked ? "text-[15px] xl:text-[16px] leading-snug whitespace-nowrap" : "text-lg sm:text-xl truncate"} font-extrabold text-slate-900 group-hover:text-[#0068B5] transition-colors`}>
                       {exec.name}
                     </h4>
-                    <div className="inline-flex items-center gap-1.5 mt-1 px-2.5 py-0.5 rounded-md bg-sky-50 border border-sky-200/60 text-[#0068B5] text-[10px] font-bold uppercase tracking-wide">
+                    <div className="inline-flex items-center gap-1.5 mt-1 px-2 py-0.5 rounded-md bg-sky-50 border border-sky-200/60 text-[#0068B5] text-[9.5px] font-bold uppercase tracking-normal whitespace-nowrap">
                       {exec.role}
                     </div>
                     {stacked ? <p className="text-[11px] font-medium text-slate-500 mt-2 flex items-center gap-1.5">
@@ -225,13 +225,15 @@ export default function SalesTeamLeadership({ stacked = false, showHeading = tru
                       <span>{exec.availability}</span>
                     </p>}
                   </div>
-                  <ContactQRCode
-                    name={exec.name}
-                    role={exec.role}
-                    phone={exec.phone}
-                    email={contactEmail}
-                    size={stacked ? 68 : 76}
-                  />
+                  <div className="shrink-0">
+                    <ContactQRCode
+                      name={exec.name}
+                      role={exec.role}
+                      phone={exec.phone}
+                      email={contactEmail}
+                      size={stacked ? 64 : 76}
+                    />
+                  </div>
                 </div>
 
                 {/* Contact actions */}

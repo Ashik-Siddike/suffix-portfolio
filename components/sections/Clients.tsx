@@ -31,7 +31,7 @@ export default function Clients() {
       <div className="w">
         <SectionHeader
           eyebrow="Our clients"
-          text="From public-sector institutions to market-defining enterprises, leading teams worldwide rely on Suffix IT's software every single day."
+          text="Public institutions, telecom operators, manufacturers, and growing enterprises run their daily operations on Suffix IT software."
         >
           Trusted by <em>leading organizations</em> worldwide
         </SectionHeader>

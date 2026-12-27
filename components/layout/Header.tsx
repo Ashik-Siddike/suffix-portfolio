@@ -56,7 +56,7 @@ const DROPDOWN_PREVIEWS: Record<string, DropdownPreviewConfig> = {
     headlinePrefix: "Expertise that ",
     headlineAccent: "works together.",
     description: "End-to-end software, infrastructure, cloud, and managed ICT delivery built for scale.",
-    meta: "14 Core Engineering Practices",
+    meta: "19 Core Engineering Practices",
     ctaLabel: "View all services",
   },
   ai: {

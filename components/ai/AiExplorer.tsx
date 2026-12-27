@@ -32,12 +32,12 @@ const aiProducts: AiEntry[] = [
       kind: "software",
       tone: "blue",
       image: "/assets/products/ai-chatbot-real.jpg",
-      badge: "Bangla & English NLP",
+      badge: "Multilingual NLP",
       version: "Enterprise",
       highlightMetric: { label: "Availability", value: "24/7 Live" },
       summary:
-        "24/7 Bangla and English conversational support connected directly to your ERP, orders, invoices, and HR support desk.",
-      features: ["Bangla & English NLU", "Live ERP & order lookup"],
+        "24/7 multilingual conversational support connected directly to your ERP, orders, invoices, and HR support desk.",
+      features: ["Multilingual NLU", "Live ERP & order lookup"],
     },
   },
   {
@@ -136,8 +136,7 @@ export default function AiExplorer() {
 
               <p className="mt-4 max-w-[600px] text-[15px] sm:text-base leading-[1.78] text-[#17162a]/75">
                 Deploy practical, production-ready AI across your customer support, call center,
-                financial analytics, and ERP approvals—engineered for both Bangla and English
-                operations.
+                financial analytics, and ERP approvals—built for multilingual enterprise teams.
               </p>
 
               <div className="mt-7 flex flex-wrap items-center gap-3.5">
@@ -160,7 +159,7 @@ export default function AiExplorer() {
               <div className="mt-7 flex flex-wrap items-center gap-x-6 gap-y-2 text-xs font-semibold text-[#062b43]/75">
                 <span className="inline-flex items-center gap-1.5">
                   <CheckCircle2 size={14} className="text-[#0072bc]" />
-                  Bangla &amp; English NLP
+                  Multilingual NLP
                 </span>
                 <span className="inline-flex items-center gap-1.5">
                   <CheckCircle2 size={14} className="text-[#0072bc]" />

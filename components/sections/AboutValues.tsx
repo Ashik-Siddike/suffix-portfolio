@@ -46,14 +46,19 @@ export default function AboutValues() {
       {scenes.map((scene, index) => <div key={scene.image + index} className={styles.valueScene} data-active={active === `value-${index}`} aria-hidden={active !== `value-${index}`}>
         <Image src={scene.image} alt={`${scene.line} — Suffix IT office`} fill priority sizes="(max-width: 760px) 100vw, 50vw" />
         <div
-          className="pointer-events-none absolute inset-x-0 bottom-0 h-44 z-[1]"
+          className="pointer-events-none absolute inset-x-0 bottom-0 h-52 z-[1]"
           style={{
             background:
-              "linear-gradient(to top, rgba(4, 20, 38, 0.88) 0%, rgba(4, 20, 38, 0.55) 55%, transparent 100%)",
+              "linear-gradient(to top, rgba(4, 20, 38, 0.92) 0%, rgba(4, 20, 38, 0.68) 52%, transparent 100%)",
           }}
           aria-hidden="true"
         />
-        <div className={`${styles.sceneCaption} z-10 [text-shadow:0_2px_10px_rgba(0,0,0,0.85)]`}><span>{values[index].tag}</span><h3>{scene.line}</h3></div>
+        <div className={`${styles.sceneCaption} z-10 [text-shadow:0_2px_10px_rgba(0,0,0,0.9)]`}>
+          <span className="!bg-[#041426]/75 backdrop-blur-md !border-white/30 !text-white shadow-md">
+            {values[index].tag}
+          </span>
+          <h3>{scene.line}</h3>
+        </div>
       </div>)}
       <span className={styles.sceneMark} aria-hidden="true"><ArrowUpRight /></span>
     </div>
