@@ -164,7 +164,7 @@ export const productMediaRegistry: Record<string, ProductMediaConfig> = {
     ],
   },
   "rupantar-hcm": {
-    heroImage: "/assets/products/rupantar-hcm/hcm-payroll-dashboard-hero.jpg",
+    heroImage: "/assets/products/rupantar-erp/rupantar-erp-dashboard-3x2.jpg",
     architectureImage: "/assets/products/rupantar-hcm/architecture.jpg",
     version: "Enterprise HCM",
     releaseBadge: "Full-Cycle HR & Talent Suite",
@@ -224,7 +224,7 @@ export const productMediaRegistry: Record<string, ProductMediaConfig> = {
     hardwareIntegrations: ["Biometric Attendance", "Facial Recognition Scanners", "RFID Proximity Cards", "Rupantar ERP Core"],
   },
   "rupantar-erp": {
-    heroImage: "/assets/products/rupantar-erp/rupantar-erp-dashboard-3x2.jpg",
+    heroImage: "/assets/products/rupantar-hcm/hcm-payroll-dashboard-hero.jpg",
     architectureImage: "/assets/products/rupantar-erp/architecture.jpg",
     version: "Unified Core",
     releaseBadge: "Statutory-Compliant Compliance & Supply Chain",
