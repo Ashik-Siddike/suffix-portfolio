@@ -10,8 +10,8 @@ import { useEffect } from "react";
  */
 // Inspect / Right-Click / View-Source Toggle:
 // true  = Inspect (Blocked)
-// false = Inspect (Allowed)
-const BLOCK_INSPECT = false;
+//  = Inspect (Allowed)
+const BLOCK_INSPECT = true;
 
 export default function DevToolsGuard() {
   useEffect(() => {

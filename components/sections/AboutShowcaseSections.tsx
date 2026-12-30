@@ -1133,25 +1133,27 @@ export function AboutLifeSection() {
             transition={{ duration: 0.95, ease: easeOutLuxury }}
             className="group relative lg:col-span-8 m-0 overflow-hidden rounded-[30px] border border-[#0072bc]/15 bg-[#061c32] shadow-[0_26px_64px_-22px_rgba(6,28,50,0.28)]"
           >
-            <div className="relative aspect-[16/10] sm:aspect-[16/9] lg:h-full lg:min-h-[450px] w-full overflow-hidden">
-              <Image
-                src="/assets/about/suffix-it-team-culture.jpg"
-                alt="Suffix IT team together — One Team, Shared Ambition"
-                fill
-                sizes="(max-width: 1024px) 100vw, 68vw"
-                className="object-cover object-center transition-transform duration-700 ease-out group-hover:scale-[1.035]"
-              />
+            <div className="relative flex flex-col w-full lg:h-full lg:min-h-[450px]">
+              <div className="relative aspect-[7/5] sm:aspect-[16/9] lg:aspect-auto lg:h-full lg:min-h-[450px] w-full overflow-hidden">
+                <Image
+                  src="/assets/about/suffix-it-team-culture.jpg"
+                  alt="Suffix IT team together — One Team, Shared Ambition"
+                  fill
+                  sizes="(max-width: 1024px) 100vw, 68vw"
+                  className="object-cover object-center transition-transform duration-700 ease-out group-hover:scale-[1.035]"
+                />
 
-              {/* Top-Left Real Moment Badge */}
-              <div className="absolute left-5 top-5 inline-flex items-center gap-2 rounded-full border border-white/25 bg-[#041426]/45 px-3.5 py-1.5 text-[11px] font-bold text-white backdrop-blur-md">
-                <span className="size-2 rounded-full bg-emerald-400" />
-                <span>Life at Suffix IT</span>
+                {/* Top-Left Real Moment Badge */}
+                <div className="absolute left-3 top-3 sm:left-5 sm:top-5 inline-flex items-center gap-2 rounded-full border border-white/25 bg-[#041426]/55 px-3 py-1 sm:px-3.5 sm:py-1.5 text-[10px] sm:text-[11px] font-bold text-white backdrop-blur-md">
+                  <span className="size-1.5 sm:size-2 rounded-full bg-emerald-400" />
+                  <span>Life at Suffix IT</span>
+                </div>
               </div>
 
-              {/* Bottom Editorial Caption */}
+              {/* Mobile: sits cleanly BELOW the photo so no faces are covered. Tablet/Desktop: floating glass caption */}
               <figcaption
-                style={{ backgroundColor: "rgba(4, 20, 38, 0.86)" }}
-                className="absolute inset-x-5 bottom-5 flex flex-col sm:flex-row sm:items-end sm:justify-between gap-3 rounded-2xl border border-white/15 p-4 sm:p-5 text-white backdrop-blur-md shadow-lg"
+                style={{ backgroundColor: "rgba(4, 20, 38, 0.92)" }}
+                className="flex flex-col sm:absolute sm:inset-x-5 sm:bottom-5 sm:flex-row sm:items-end sm:justify-between gap-2 sm:gap-3 border-t border-white/15 sm:border sm:rounded-2xl p-4 sm:p-5 text-white sm:backdrop-blur-md sm:shadow-lg"
               >
                 <div>
                   <span className="block text-sm sm:text-base font-extrabold tracking-tight text-white">
@@ -1161,7 +1163,7 @@ export function AboutLifeSection() {
                     Suffix IT Limited · Engineering &amp; Delivery Team
                   </span>
                 </div>
-                <span className="font-serif italic text-xl sm:text-2xl text-sky-200 leading-tight">
+                <span className="font-serif italic text-lg sm:text-2xl text-sky-200 leading-tight">
                   Practical craft. Shared progress.
                 </span>
               </figcaption>

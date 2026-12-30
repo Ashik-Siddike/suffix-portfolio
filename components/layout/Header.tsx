@@ -623,7 +623,9 @@ function Navigation({ pathname }: { pathname: string }) {
               <span>Software &amp; ICT solutions</span>
             </div>
             <ul className="grid list-none gap-1 p-0">
-              {navigation.map((item) => (
+              {navigation
+                .filter((item) => item.id !== "contact" && item.id !== "contact-sales")
+                .map((item) => (
                 <li key={item.id}>
                   <div
                     className={`flex items-center rounded-[14px] ${current(item) ? "bg-[#e8f3fc] text-[var(--br)]" : "text-[var(--ink)]"
